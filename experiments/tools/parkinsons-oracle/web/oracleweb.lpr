@@ -3198,7 +3198,7 @@ end;
 
 procedure LoadStatus;
 begin
-  if GStatusLoading then
+  if (GRenderer = nil) or GStatusLoading then
     Exit;
   GStatusLoading := True;
   Request('oracle_status', TJSObject.new,

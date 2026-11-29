@@ -269,7 +269,7 @@
         "Wide spatula"
       ],
       "steps": [
-        "Whisk mashed banana, almond milk, 1 tablespoon almond oil, orange zest, and cinnamon in a mixing bowl, then stir in buckwheat flour, baking powder, and grated apple until a soft batter forms.",
+        "Whisk mashed banana, almond milk, orange zest, cinnamon, and two-thirds of the almond oil in a mixing bowl, then stir in buckwheat flour, baking powder, and grated apple until a soft batter forms.",
         "Warm remaining almond oil in a nonstick skillet over medium-low heat and spoon quarter-cup rounds into the pan.",
         "Cook 3 minutes until tiny bubbles settle across the top, flip gently with a wide spatula, and cook 2 minutes more until golden and plush."
       ],
@@ -2010,13 +2010,14 @@
           "amount": 1,
           "unit": "",
           "item": "sweet-tart Honeycrisp or Braeburn apple",
-          "note": "cored and cut into 8 wedges"
+          "note": "cored and sliced into eighths"
         },
         {
           "key": "salmon",
           "amount": 10,
           "unit": "oz",
-          "item": "two center-cut salmon fillets"
+          "item": "center-cut salmon",
+          "note": "about 5 oz per fillet"
         },
         {
           "key": "broccoli",
@@ -2061,9 +2062,9 @@
         "Small brush or spoon"
       ],
       "steps": [
-        "Heat oven to 400°F (205°C) and line a sheet pan with parchment; toss carrots, broccoli, and apple wedges with 1.5 tablespoons olive oil, half the thyme, and black pepper.",
+        "Heat the oven to 400°F (205°C) and line a sheet pan with parchment. Toss the carrots, broccoli, and apple wedges with three-quarters of the olive oil, half the thyme, and the black pepper.",
         "Roast the vegetables and apples 6 minutes first, then scoot them aside and place salmon fillets in the center.",
-        "Brush salmon with Dijon mustard, remaining olive oil, and thyme, and roast 11 to 12 minutes until salmon flakes effortlessly with a fork."
+        "Brush the salmon with Dijon mustard, the remaining olive oil, and the remaining thyme. Roast for 11 to 12 minutes until the salmon flakes effortlessly with a fork."
       ],
       "tips": [
         "Pre-sliced carrot coins and bagged broccoli florets make this complete dinner almost zero-chop.",
@@ -2285,6 +2286,7 @@
         "chicken",
         "brown rice",
         "saffron",
+        "chicken broth",
         "ginger",
         "turmeric",
         "olive oil",
@@ -2315,8 +2317,14 @@
           "key": "saffron",
           "amount": 1,
           "unit": "pinch",
-          "item": "saffron threads",
-          "note": "steeped in 0.75 cup warm chicken broth"
+          "item": "saffron threads"
+        },
+        {
+          "key": "chicken broth",
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "low-sodium chicken broth",
+          "note": "warmed"
         },
         {
           "key": "ginger",
@@ -2349,7 +2357,7 @@
         "Wooden spoon"
       ],
       "steps": [
-        "Steep saffron threads in 3/4 cup warm low-sodium chicken broth for 5 minutes.",
+        "Steep the saffron threads in the warm chicken broth for 5 minutes.",
         "Warm olive oil in a large skillet over medium heat, sauté chicken pieces with ginger and turmeric for 5 minutes, then add diced apples and saffron broth.",
         "Fold in cooked brown rice, cover, and simmer gently 10 minutes until tender and juicy; top with fresh cilantro before serving."
       ],
@@ -2378,6 +2386,7 @@
         "apple",
         "salmon",
         "butternut squash",
+        "water",
         "sage",
         "rosemary",
         "olive oil",
@@ -2395,13 +2404,20 @@
           "key": "salmon",
           "amount": 10,
           "unit": "oz",
-          "item": "two skinless salmon fillets"
+          "item": "skinless salmon",
+          "note": "about 5 oz per fillet"
         },
         {
           "key": "butternut squash",
           "amount": 2.5,
           "unit": "cups",
           "item": "pre-cubed butternut squash"
+        },
+        {
+          "key": "water",
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "water"
         },
         {
           "key": "sage",
@@ -2436,8 +2452,8 @@
         "Potato masher"
       ],
       "steps": [
-        "Heat oven to 375°F (190°C); place salmon in a small baking dish, coat with 1 tablespoon olive oil, rosemary, and black pepper, and bake 14 to 16 minutes until flaky.",
-        "Meanwhile, simmer butternut squash and diced apple in 1/2 cup water in a covered saucepan for 15 minutes until very soft.",
+        "Heat the oven to 375°F (190°C). Place the salmon in a small baking dish and coat it with the rosemary, the black pepper, and half the olive oil. Bake for 14 to 16 minutes until flaky.",
+        "Meanwhile, combine the butternut squash, diced apple, and water in a saucepan. Cover and simmer for 15 minutes until very soft.",
         "Mash squash and apple right in the pot with remaining olive oil and minced sage until velvety, spoon onto plates, and top with warm salmon."
       ],
       "tips": [

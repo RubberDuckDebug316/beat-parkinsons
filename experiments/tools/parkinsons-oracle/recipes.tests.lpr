@@ -195,6 +195,10 @@ begin
     // Verify kitchen scaling & unit formatting helpers.
     Check(FormatRecipeAmount(0.25) = '1/4', 'FormatRecipeAmount(0.25) -> 1/4');
     Check(FormatRecipeAmount(0.333) = '1/3', 'FormatRecipeAmount(0.333) -> 1/3');
+    Check(FormatRecipeAmount(0.75 * 0.5) = '3/8', 'Half of 3/4 cup displays as 3/8.');
+    Check(FormatRecipeAmount(1.36) = '1 3/8', 'Mixed amounts use the closest kitchen fraction.');
+    Check(FormatRecipeAmount(0.71) = '3/4', 'Chooses the closer of two-thirds and three-quarters.');
+    Check(FormatRecipeAmount(0.56) = '0.6', 'Uses tenths outside the kitchen-fraction tolerance.');
     Check(FormatRecipeAmount(0.5) = '1/2', 'FormatRecipeAmount(0.5) -> 1/2');
     Check(FormatRecipeAmount(1.5) = '1 1/2', 'FormatRecipeAmount(1.5) -> 1 1/2');
     Check(FormatRecipeAmount(2.0) = '2', 'FormatRecipeAmount(2.0) -> 2');
