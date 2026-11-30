@@ -11,6 +11,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Scooped raw cantaloupe halves filled with creamy Greek yogurt, fresh mint, chopped walnuts, toasted oats, and honey.",
+      "image": "cantaloupe/cantaloupe-breakfast-yogurt-boat.webp",
+      "image_alt": "Two cantaloupe halves filled with Greek yogurt are topped with walnuts, toasted oats, and chopped mint.",
       "ingredients": [
         "cantaloupe",
         "greek yogurt",
@@ -90,6 +92,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sweet raw cantaloupe cubes paired with cool cottage cheese, bright lime zest, a hint of fresh ginger, and cracked black pepper.",
+      "image": "cantaloupe/cantaloupe-breakfast-cottage-ginger-bowl.webp",
+      "image_alt": "Diced cantaloupe sits beside cottage cheese topped with grated ginger, lime zest, and chopped mint.",
       "ingredients": [
         "cantaloupe",
         "cottage cheese",
@@ -167,6 +171,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky soaked almond-milk chia pudding swirled with fresh raw cantaloupe puree, lime zest, and juicy diced melon.",
+      "image": "cantaloupe/cantaloupe-breakfast-chia-parfait.webp",
+      "image_alt": "Orange cantaloupe purée and vanilla chia pudding are layered in a glass topped with diced melon.",
       "ingredients": [
         "cantaloupe",
         "chia seed",
@@ -243,6 +249,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp whole-grain toast spread with creamy ricotta and topped with thin ribbons of raw cantaloupe, basil, olive oil, and honey.",
+      "image": "cantaloupe/cantaloupe-breakfast-ricotta-honey-toast.webp",
+      "image_alt": "Cantaloupe ribbons and torn basil top a slice of toast spread with whipped ricotta.",
       "ingredients": [
         "cantaloupe",
         "ricotta",
@@ -321,6 +329,8 @@
       "cook_minutes": 6,
       "servings": 1,
       "summary": "Gentle warm vanilla-cinnamon oatmeal contrasted with cool diced raw cantaloupe and toasted sliced almonds.",
+      "image": "cantaloupe/cantaloupe-breakfast-warm-oat-melon-bowl.webp",
+      "image_alt": "Diced cantaloupe and sliced almonds top a warm bowl of creamy vanilla rolled oats.",
       "ingredients": [
         "cantaloupe",
         "oats",
@@ -397,6 +407,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp salad of cubed raw cantaloupe and cool cucumber tossed with fresh basil, lime juice, olive oil, and cracked black pepper.",
+      "image": "cantaloupe/cantaloupe-lunch-cucumber-basil-salad.webp",
+      "image_alt": "Cantaloupe cubes and thick cucumber slices fill a shallow bowl with torn fresh basil.",
       "ingredients": [
         "cantaloupe",
         "cucumber",
@@ -475,6 +487,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky chilled summer soup blending raw cantaloupe, peeled cucumber, fresh ginger, lime, mint, olive oil, and black pepper.",
+      "image": "cantaloupe/cantaloupe-lunch-cold-melon-soup.webp",
+      "image_alt": "Sliced mint and cracked black pepper top a shallow bowl of smooth orange cantaloupe gazpacho.",
       "ingredients": [
         "cantaloupe",
         "cucumber",
@@ -560,6 +574,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Filling no-cook bowl pairing tender chickpeas and raw cantaloupe cubes with red onion, parsley, lemon, olive oil, and black pepper.",
+      "image": "cantaloupe/cantaloupe-lunch-chickpea-mint-bowl.webp",
+      "image_alt": "Juicy cantaloupe cubes, chickpeas, and thin red onion slices are tossed with fresh parsley.",
       "ingredients": [
         "cantaloupe",
         "chickpea",
@@ -647,6 +663,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool tender poached chicken arranged over leafy greens with sweet cantaloupe, creamy avocado, lime vinaigrette, and cilantro.",
+      "image": "cantaloupe/cantaloupe-lunch-avocado-shrimp-salad.webp",
+      "image_alt": "Shredded poached chicken, avocado slices, and cantaloupe cubes sit on leafy greens with fresh cilantro.",
       "ingredients": [
         "cantaloupe",
         "chicken",
@@ -741,6 +759,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sweet raw cantaloupe contrasted with crisp diced celery stalk, toasted walnuts, fresh mint, lemon juice, and olive oil.",
+      "image": "cantaloupe/cantaloupe-lunch-celery-walnut-crunch.webp",
+      "image_alt": "Cantaloupe cubes and sliced celery are tossed with chopped mint and toasted walnuts.",
       "ingredients": [
         "cantaloupe",
         "celery stalk",
@@ -827,6 +847,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky oven-baked salmon topped with a cool raw salsa of diced cantaloupe, cucumber, fresh ginger, cilantro, and lime.",
+      "image": "cantaloupe/cantaloupe-dinner-salmon-melon-salsa.webp",
+      "image_alt": "Fresh diced cantaloupe and cucumber salsa tops a baked salmon fillet on a ceramic plate.",
       "ingredients": [
         "cantaloupe",
         "salmon",
@@ -921,6 +943,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Juicy pan-seared thyme chicken plated alongside cool raw cantaloupe ribbons, creamy avocado, baby greens, and olive oil.",
+      "image": "cantaloupe/cantaloupe-dinner-herb-chicken-melon-plate.webp",
+      "image_alt": "Warm sliced thyme chicken sits beside cool cantaloupe ribbons and overlapping avocado slices on a plate.",
       "ingredients": [
         "cantaloupe",
         "chicken",
@@ -1006,6 +1030,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Gentle baked cod over warm quinoa topped with diced raw cantaloupe, sweet onion, fresh basil, lemon, and olive oil.",
+      "image": "cantaloupe/cantaloupe-dinner-cod-melon-herb-bowl.webp",
+      "image_alt": "A flaky cod fillet over quinoa is topped with finely diced cantaloupe and basil relish.",
       "ingredients": [
         "cantaloupe",
         "cod",
@@ -1100,6 +1126,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Crisp-edged ginger-garlic tofu over warm rice paired with cool raw cantaloupe cubes, cucumber, lime, and sesame oil.",
+      "image": "cantaloupe/cantaloupe-dinner-spiced-tofu-melon-bowl.webp",
+      "image_alt": "Golden tofu cubes, diced cucumber, and chunks of cantaloupe are arranged over cooked rice.",
       "ingredients": [
         "cantaloupe",
         "tofu",
@@ -1195,6 +1223,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Creamy olive-oil-warmed white beans with garlic and black pepper served with a bright raw cantaloupe, mint, and lemon salad.",
+      "image": "cantaloupe/cantaloupe-dinner-white-bean-melon-skillet.webp",
+      "image_alt": "Creamy white beans sit next to diced cantaloupe tossed with sliced mint in a shallow bowl.",
       "ingredients": [
         "cantaloupe",
         "white bean",
@@ -1282,6 +1312,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright orange smoothie blending chilled raw cantaloupe, plain Greek yogurt, fresh ginger, bright lime, and cold water.",
+      "image": "cantaloupe/cantaloupe-smoothie-ginger-lime.webp",
+      "image_alt": "Fine foam tops a tall glass of smooth orange cantaloupe, ginger, and lime smoothie.",
       "ingredients": [
         "cantaloupe",
         "greek yogurt",
@@ -1352,6 +1384,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Light green smoothie combining naturally sweet raw cantaloupe, baby spinach, cucumber, fresh mint, and chilled coconut water.",
+      "image": "cantaloupe/cantaloupe-smoothie-spinach-mint.webp",
+      "image_alt": "Ice floats on a bright green cantaloupe, spinach, and mint smoothie in a clear tumbler.",
       "ingredients": [
         "cantaloupe",
         "spinach",
@@ -1420,6 +1454,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny creamsicle-style smoothie blending raw cantaloupe, peeled sweet orange, Greek yogurt, vanilla, and chilled milk.",
+      "image": "cantaloupe/cantaloupe-smoothie-orange-creamsicle.webp",
+      "image_alt": "A pale orange cantaloupe, sweet orange, and vanilla smoothie fills a short clear glass.",
       "ingredients": [
         "cantaloupe",
         "orange",
@@ -1489,6 +1525,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Gentle, filling breakfast smoothie combining juicy raw cantaloupe, half a ripe banana, rolled oats, cinnamon, and almond milk.",
+      "image": "cantaloupe/cantaloupe-smoothie-banana-oat.webp",
+      "image_alt": "A short tumbler holds a thick pale beige-orange cantaloupe, banana, and rolled oat smoothie.",
       "ingredients": [
         "cantaloupe",
         "banana",
@@ -1557,6 +1595,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright coral smoothie blending sweet raw cantaloupe, tart raspberries, lime juice, honey, and chilled water or yogurt.",
+      "image": "cantaloupe/cantaloupe-smoothie-raspberry-lime.webp",
+      "image_alt": "A clear glass holds a smooth bright coral cantaloupe, raspberry, and lime smoothie.",
       "ingredients": [
         "cantaloupe",
         "raspberry",
@@ -1625,6 +1665,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Pure, ultra-refreshing Mexican-style melon cooler blending ripe raw cantaloupe with fresh lime juice and cold water.",
+      "image": "cantaloupe/cantaloupe-juice-classic-agua-fresca.webp",
+      "image_alt": "Fresh mint leaves and ice sit in a glass of orange cantaloupe and lime agua fresca.",
       "ingredients": [
         "cantaloupe",
         "lime",
@@ -1689,6 +1731,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunshiny cold-pressed juice combining raw cantaloupe, sweet carrots, fresh ginger root, and bright lemon.",
+      "image": "cantaloupe/cantaloupe-juice-carrot-ginger-press.webp",
+      "image_alt": "A short clear glass holds bright orange cantaloupe, carrot, and ginger juice with a still surface.",
       "ingredients": [
         "cantaloupe",
         "carrot",
@@ -1753,6 +1797,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Spa-fresh green-gold juice pairing juicy raw cantaloupe with cool cucumber, fresh mint, and a squeeze of lime.",
+      "image": "cantaloupe/cantaloupe-juice-cucumber-mint-cooler.webp",
+      "image_alt": "Ice cubes float in a short glass of yellow-green cantaloupe, cucumber, and spearmint cooler.",
       "ingredients": [
         "cantaloupe",
         "cucumber",
@@ -1823,6 +1869,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant citrus-melon tonic blending raw cantaloupe, fresh orange juice, turmeric, lemon, and a tiny pinch of black pepper.",
+      "image": "cantaloupe/cantaloupe-juice-orange-turmeric-tonic.webp",
+      "image_alt": "A clear tumbler holds frothy golden orange cantaloupe and turmeric juice.",
       "ingredients": [
         "cantaloupe",
         "orange",
@@ -1892,6 +1940,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp green-melon juice balancing sweet raw cantaloupe with mineral-fresh celery stalk, crisp apple, and lemon.",
+      "image": "cantaloupe/cantaloupe-juice-celery-apple-cooler.webp",
+      "image_alt": "A short clear glass holds smooth vivid green cantaloupe, celery, and apple juice.",
       "ingredients": [
         "cantaloupe",
         "celery stalk",
@@ -1955,6 +2005,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating morning fruit bowl pairing ripe cantaloupe cubes, sliced banana, sweet blueberries, torn spearmint, cinnamon, and cold-pressed flaxseed oil over yogurt.",
+      "image": "cantaloupe/cantaloupe-syn-breakfast-cantaloupe-banana-blueberry-spearmint-bowl.webp",
+      "image_alt": "Cantaloupe, banana, and blueberries sit on thick Greek yogurt scattered with spearmint.",
       "ingredients": [
         "cantaloupe",
         "banana",
@@ -2041,6 +2093,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Soothing quick pearl barley gently spiced with ginger and cinnamon, topped with cool juicy cantaloupe, orange zest, and cold-pressed walnut oil.",
+      "image": "cantaloupe/cantaloupe-syn-breakfast-cantaloupe-orange-ginger-barley-bowl.webp",
+      "image_alt": "Diced cantaloupe tops a bowl of warm cinnamon pearl barley flecked with orange zest.",
       "ingredients": [
         "cantaloupe",
         "barley",
@@ -2125,6 +2179,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy ricotta topped with diced cantaloupe, fresh raspberries, chopped lemon balm, a pinch of black pepper, and fruity olive oil.",
+      "image": "cantaloupe/cantaloupe-syn-breakfast-cantaloupe-raspberry-lemon-balm-ricotta.webp",
+      "image_alt": "Two bowls of whipped ricotta hold diced cantaloupe, raspberries, and chopped lemon balm.",
       "ingredients": [
         "cantaloupe",
         "raspberry",
@@ -2203,6 +2259,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool overnight oats gently scented with golden saffron and cardamom-like anise seed, topped with juicy cantaloupe, halved cherries, and pumpkin seed oil.",
+      "image": "cantaloupe/cantaloupe-syn-breakfast-cantaloupe-cherry-saffron-oats.webp",
+      "image_alt": "Cantaloupe cubes and halved sweet cherries top golden saffron oats with a swirl of pumpkin seed oil.",
       "ingredients": [
         "cantaloupe",
         "cherry",
@@ -2288,6 +2346,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Gently warmed cantaloupe and red grapes bathed in mild black tea with grated ginger and fresh sweet basil over soft cottage cheese.",
+      "image": "cantaloupe/cantaloupe-syn-breakfast-cantaloupe-black-tea-basil-fruit-compote.webp",
+      "image_alt": "Tea-poached melon chunks and halved grapes sit in syrup on cottage cheese with sliced basil.",
       "ingredients": [
         "cantaloupe",
         "grape",
@@ -2366,6 +2426,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool coastal lunch salad uniting flaky poached salmon, sweet cantaloupe cubes, thinly sliced celery stalk, fresh tarragon, black pepper, and olive oil.",
+      "image": "cantaloupe/cantaloupe-syn-lunch-cantaloupe-salmon-celery-tarragon-salad.webp",
+      "image_alt": "Flaked salmon, chunks of cantaloupe, and sliced celery are tossed with tarragon dressing.",
       "ingredients": [
         "cantaloupe",
         "salmon",
@@ -2450,6 +2512,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Mediterranean grain bowl pairing shredded chicken, cooked pearl barley, sweet cantaloupe, fresh cilantro, tangy sumac, and olive oil.",
+      "image": "cantaloupe/cantaloupe-syn-lunch-cantaloupe-chicken-cilantro-sumac-barley.webp",
+      "image_alt": "Shredded chicken, pearl barley, and diced cantaloupe are mixed together with chopped cilantro and sumac.",
       "ingredients": [
         "cantaloupe",
         "chicken",
@@ -2533,6 +2597,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky no-cook chilled golden melon soup blended with crisp celery stalk, grated ginger, fresh orange juice, ribboned shiso, and toasted sesame oil.",
+      "image": "cantaloupe/cantaloupe-syn-lunch-cantaloupe-shiso-ginger-sesame-chilled-soup.webp",
+      "image_alt": "Thin shiso ribbons and a drizzle of sesame oil top a bowl of smooth cantaloupe gazpacho.",
       "ingredients": [
         "cantaloupe",
         "celery stalk",
@@ -2610,6 +2676,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soft fresh mozzarella pearls tossed with ripe cantaloupe, sweet blueberries, torn basil, black pepper, and cold-pressed walnut oil.",
+      "image": "cantaloupe/cantaloupe-syn-lunch-cantaloupe-blueberry-basil-walnut-salad.webp",
+      "image_alt": "Cantaloupe cubes, blueberries, and mozzarella pearls are tossed with fresh basil in a shallow bowl.",
       "ingredients": [
         "cantaloupe",
         "blueberry",
@@ -2685,6 +2753,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Moroccan-inspired lunch bowl combining tender chickpeas, diced cantaloupe, crisp celery stalk, turmeric, cumin, spearmint, and olive oil.",
+      "image": "cantaloupe/cantaloupe-syn-lunch-cantaloupe-turmeric-cumin-celery-chickpea-bowl.webp",
+      "image_alt": "Diced cantaloupe, chickpeas, and chopped celery are tossed in a golden spiced dressing.",
       "ingredients": [
         "cantaloupe",
         "celery stalk",
@@ -2775,6 +2845,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Gentle pan-poached salmon topped with diced cantaloupe, grated ginger, torn sweet basil, orange juice, cilantro, and light rice bran oil.",
+      "image": "cantaloupe/cantaloupe-syn-dinner-cantaloupe-salmon-ginger-rice-bran-bowl.webp",
+      "image_alt": "Warm diced cantaloupe and chopped basil salsa is spooned over a pale pink poached salmon fillet.",
       "ingredients": [
         "cantaloupe",
         "salmon",
@@ -2857,6 +2929,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender diced chicken gently simmered with thyme, minced rosemary, celery stalk, golden cantaloupe chunks, black pepper, and olive oil.",
+      "image": "cantaloupe/cantaloupe-syn-dinner-cantaloupe-chicken-thyme-rosemary-skillet.webp",
+      "image_alt": "Herb chicken pieces and caramelized cantaloupe sit over soft pearl barley with pan juices.",
       "ingredients": [
         "cantaloupe",
         "chicken",
@@ -2940,6 +3014,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Comforting stove-top barley simmered with diced celery stalk, fresh sage, gently roasted cantaloupe, black pepper, and cold-pressed walnut oil.",
+      "image": "cantaloupe/cantaloupe-syn-dinner-cantaloupe-barley-sage-walnut-oil-risotto.webp",
+      "image_alt": "Tender cantaloupe cubes and celery sit in creamy cooked pearl barley flecked with sage.",
       "ingredients": [
         "cantaloupe",
         "barley",
@@ -3024,6 +3100,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Silky cooled or warm soba noodles tossed with toasted sesame oil, a gentle floral pinch of Sichuan pepper, grated ginger, shiso, chicken, and sweet cantaloupe.",
+      "image": "cantaloupe/cantaloupe-syn-dinner-cantaloupe-shiso-sichuan-sesame-noodle-bowl.webp",
+      "image_alt": "Soft soba noodles, shredded chicken, and diced cantaloupe are tossed with thin shiso ribbons.",
       "ingredients": [
         "cantaloupe",
         "shiso",
@@ -3108,6 +3186,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Smooth comforting red lentil stew gently sweetened with diced cantaloupe and seasoned with turmeric, crushed fennel seed, ginger, black pepper, and sunflower oil.",
+      "image": "cantaloupe/cantaloupe-syn-dinner-cantaloupe-turmeric-fennel-lentil-stew.webp",
+      "image_alt": "Chunks of cooked cantaloupe sit in thick golden lentil stew in a shallow bowl.",
       "ingredients": [
         "cantaloupe",
         "turmeric",
@@ -3198,6 +3278,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hydrating creamy smoothie blending sweet cantaloupe, frozen banana, wild blueberries, fresh ginger, and cold-pressed flaxseed oil.",
+      "image": "cantaloupe/cantaloupe-syn-smoothie-cantaloupe-banana-blueberry-flax-smoothie.webp",
+      "image_alt": "A tall glass holds a creamy purple cantaloupe, banana, and blueberry smoothie with light foam.",
       "ingredients": [
         "cantaloupe",
         "banana",
@@ -3273,6 +3355,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Radiant orange-gold smoothie uniting ripe cantaloupe, sweet orange, turmeric, a pinch of black pepper, fresh ginger, and mild olive oil.",
+      "image": "cantaloupe/cantaloupe-syn-smoothie-cantaloupe-orange-turmeric-pepper-smoothie.webp",
+      "image_alt": "A clear tumbler holds a smooth bright golden cantaloupe, orange, and turmeric smoothie.",
       "ingredients": [
         "cantaloupe",
         "orange",
@@ -3355,6 +3439,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rosy-peach garden smoothie blending ripe cantaloupe, raspberries, cooling spearmint, lemon balm, and cold-pressed walnut oil.",
+      "image": "cantaloupe/cantaloupe-syn-smoothie-cantaloupe-raspberry-spearmint-walnut-smoothie.webp",
+      "image_alt": "A creamy salmon-pink cantaloupe, raspberry, and yogurt smoothie fills a clear glass.",
       "ingredients": [
         "cantaloupe",
         "raspberry",
@@ -3431,6 +3517,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety stone-fruit and melon blend combining cantaloupe, dark cherries, soft cooked barley, ground cinnamon, and pumpkin seed oil.",
+      "image": "cantaloupe/cantaloupe-syn-smoothie-cantaloupe-cherry-cinnamon-barley-smoothie.webp",
+      "image_alt": "A clear tumbler holds smooth muted cherry-pink cantaloupe and barley smoothie.",
       "ingredients": [
         "cantaloupe",
         "cherry",
@@ -3506,6 +3594,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp hydrating smoothie combining sweet cantaloupe, frozen grapes, tender sweet basil, grated ginger, and mild sunflower oil.",
+      "image": "cantaloupe/cantaloupe-syn-smoothie-cantaloupe-grape-basil-ginger-smoothie.webp",
+      "image_alt": "A lightly frothy pale orange cantaloupe and grape smoothie fills a tall clear glass.",
       "ingredients": [
         "cantaloupe",
         "grape",
@@ -3581,6 +3671,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing golden-green juice pressing sweet cantaloupe with crisp celery stalk, fresh orange juice, grated ginger, and spearmint.",
+      "image": "cantaloupe/cantaloupe-syn-juice-cantaloupe-celery-orange-ginger-juice.webp",
+      "image_alt": "Ice cubes float in a short glass of yellow-green cantaloupe, celery, and orange juice.",
       "ingredients": [
         "cantaloupe",
         "celery stalk",
@@ -3651,6 +3743,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunlit golden melon tonic brightened with turmeric, a tiny pinch of black pepper, fresh lemon balm, orange juice, and a touch of flaxseed oil.",
+      "image": "cantaloupe/cantaloupe-syn-juice-cantaloupe-turmeric-black-pepper-lemon-balm-juice.webp",
+      "image_alt": "A clear glass holds a golden cantaloupe and turmeric tonic with a thin line of bubbles.",
       "ingredients": [
         "cantaloupe",
         "turmeric",
@@ -3727,6 +3821,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant pink-coral cooler blending sweet cantaloupe, tangy raspberries, seedless grapes, and fresh shiso leaves.",
+      "image": "cantaloupe/cantaloupe-syn-juice-cantaloupe-raspberry-shiso-grape-cooler.webp",
+      "image_alt": "A tall clear glass holds bright pink cantaloupe, raspberry, and shiso cooler with a little foam.",
       "ingredients": [
         "cantaloupe",
         "raspberry",
@@ -3796,6 +3892,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Smooth chilled black tea blended with strained cantaloupe juice, orange juice, a whisper of cinnamon, and a pinch of clove.",
+      "image": "cantaloupe/cantaloupe-syn-juice-cantaloupe-black-tea-cinnamon-clove-iced.webp",
+      "image_alt": "A tall glass holds a warm amber cantaloupe and spiced black tea cooler with ice cubes.",
       "ingredients": [
         "cantaloupe",
         "black tea",
@@ -3865,6 +3963,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Aromatic sunset juice pairing cantaloupe, sweet cherries, fresh sweet basil, and a light chilled fennel seed tea infusion.",
+      "image": "cantaloupe/cantaloupe-syn-juice-cantaloupe-cherry-basil-fennel-press.webp",
+      "image_alt": "A short tumbler holds strained orange-red cantaloupe and cherry juice with fine surface bubbles.",
       "ingredients": [
         "cantaloupe",
         "cherry",

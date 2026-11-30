@@ -11,6 +11,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Nutty toasted buckwheat groats simmered in oat milk with finely ground caraway, cinnamon, tender sautéed Honeycrisp apple, sliced almonds, and a finishing drizzle of walnut oil.",
+      "image": "caraway/caraway-breakfast-rye-spiced-apple-buckwheat-porridge.webp",
+      "image_alt": "Soft sautéed apple pieces and sliced almonds top a bowl of caraway-spiced buckwheat porridge.",
       "ingredients": [
         "caraway",
         "buckwheat groats",
@@ -105,6 +107,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Plump cooked pearl barley warmed with oat milk, chopped Medjool dates, clove, cinnamon, and ground caraway beneath soft skillet-baked apple slices glossed with almond oil.",
+      "image": "caraway/caraway-breakfast-baked-apple-caraway-barley-bowl.webp",
+      "image_alt": "Tender red apple slices sit on a bowl of creamy pearl barley with chopped dates.",
       "ingredients": [
         "caraway",
         "barley",
@@ -199,6 +203,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Soft-folded olive-oil eggs cooked over sweet sautéed shredded carrots, finely crushed caraway, fresh thyme, snipped celery leaf, and cracked black pepper.",
+      "image": "caraway/caraway-breakfast-savory-carrot-caraway-skillet-eggs.webp",
+      "image_alt": "Soft scrambled eggs tossed with grated carrot are scattered with fresh celery leaves and thyme.",
       "ingredients": [
         "caraway",
         "carrot",
@@ -285,6 +291,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Mild North African skillet eggs poached in a fragrant tomato and sweet red bell pepper sauce bloomed with toasted ground caraway, coriander seed, cumin, olive oil, and fresh cilantro.",
+      "image": "caraway/caraway-breakfast-tunisian-harissa-caraway-shakshuka.webp",
+      "image_alt": "Four softly set eggs sit in a chunky red bell pepper sauce topped with fresh cilantro.",
       "ingredients": [
         "caraway",
         "coriander seed",
@@ -386,6 +394,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Crisp-tender sliced button mushrooms and cooked buckwheat groats pan-sizzled in olive oil with ground caraway and rosemary, crowned with soft-cooked eggs and peppery arugula.",
+      "image": "caraway/caraway-breakfast-mushroom-caraway-buckwheat-hash.webp",
+      "image_alt": "Two tender eggs sit on a buckwheat and mushroom hash over a bed of fresh arugula.",
       "ingredients": [
         "caraway",
         "button mushroom",
@@ -477,6 +487,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Cake-soft baked oatmeal perfumed with sweet orange zest, ground caraway, cinnamon, tender diced dried apricots, and crunchy almonds, finished with cold-pressed flaxseed oil.",
+      "image": "caraway/caraway-breakfast-apricot-caraway-almond-baked-oats.webp",
+      "image_alt": "Soft baked oats with stewed apricot and sliced almonds fill a shallow ceramic bowl.",
       "ingredients": [
         "caraway",
         "apricot",
@@ -571,6 +583,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Creamy dill-and-caraway cashew spread layered on warm whole-grain rye toast with sweet pre-cooked beetroot slices, baby arugula, walnut oil, and cracked black pepper.",
+      "image": "caraway/caraway-breakfast-beetroot-caraway-cashew-rye-toast.webp",
+      "image_alt": "Roasted beetroot slices and baby arugula sit on rye toast spread with whipped cashew cream.",
       "ingredients": [
         "caraway",
         "beetroot",
@@ -665,6 +679,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety overnight chia pudding whisked with puréed roasted butternut squash, almond milk, Medjool date sweetness, bright orange zest, ginger, cinnamon, and subtle ground caraway.",
+      "image": "caraway/caraway-breakfast-sweet-squash-caraway-chia-pudding.webp",
+      "image_alt": "Orange segments sit on creamy butternut squash chia pudding in a shallow ceramic bowl.",
       "ingredients": [
         "caraway",
         "butternut squash",
@@ -758,6 +774,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Effortless Nordic morning plate pairing silky smoked salmon with thinly sliced cucumber, avocado, a drizzle of olive oil warmed with ground caraway and dill seed, and black pepper.",
+      "image": "caraway/caraway-breakfast-smoked-salmon-caraway-cucumber-plate.webp",
+      "image_alt": "Cold-smoked salmon, cucumber rounds, and avocado slices share a plate with caraway and dill oil.",
       "ingredients": [
         "caraway",
         "salmon",
@@ -851,6 +869,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Pliable, softly folded buckwheat crepes scented with a whisper of ground caraway and cinnamon, filled with jammy skillet-warmed blueberries and sweet banana slices.",
+      "image": "caraway/caraway-breakfast-berry-caraway-buckwheat-crepes.webp",
+      "image_alt": "Folded buckwheat crepes are filled with soft banana slices and warm blueberries in their juices.",
       "ingredients": [
         "caraway",
         "buckwheat groats",
@@ -944,6 +964,8 @@
       "cook_minutes": 28,
       "servings": 4,
       "summary": "Deeply comforting Alpine broth simmering tender pearl barley, golden button mushrooms, sweet carrots, celery stalk, bay leaf, thyme, and toasted caraway seeds.",
+      "image": "caraway/caraway-lunch-austrian-caraway-barley-mushroom-soup.webp",
+      "image_alt": "Button mushroom slices, tender carrots, and pearl barley sit in a bowl of golden caraway broth.",
       "ingredients": [
         "caraway",
         "barley",
@@ -1050,6 +1072,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Warm nutty brown rice crowned with sheet-pan carrots and chickpeas roasted in olive oil with Tunisian caraway-coriander-cumin spice, fresh cilantro, and bright orange.",
+      "image": "caraway/caraway-lunch-tunisian-tabil-carrot-chickpea-bowl.webp",
+      "image_alt": "Roasted carrots and chickpeas sit over brown rice topped with orange zest and freshly chopped cilantro.",
       "ingredients": [
         "caraway",
         "coriander seed",
@@ -1151,6 +1175,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Tender shredded cabbage and celery wilted gently with warm caraway-cider dressing, tossed with sweet beetroot cubes, crisp apple strips, baby arugula, and toasted walnut oil.",
+      "image": "caraway/caraway-lunch-bavarian-warm-beet-apple-caraway-slaw.webp",
+      "image_alt": "Diced beetroot, crisp apple strips, and shredded cabbage fill a warm slaw with arugula.",
       "ingredients": [
         "caraway",
         "beetroot",
@@ -1252,6 +1278,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Silky golden soup blending roasted-sweet butternut squash with ground caraway, fresh ginger, turmeric, and cracked black pepper, swirled with nutty Austrian pumpkin seed oil.",
+      "image": "caraway/caraway-lunch-caraway-squash-ginger-velvet-soup.webp",
+      "image_alt": "A dark green pumpkin seed oil swirl tops a smooth orange squash and ginger soup.",
       "ingredients": [
         "caraway",
         "butternut squash",
@@ -1344,6 +1372,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Tender shredded chicken and warm pearl barley tossed with finely diced celery, snipped celery leaves, sweet apple, fresh tarragon, and a lemony ground-caraway olive oil vinaigrette.",
+      "image": "caraway/caraway-lunch-caraway-chicken-barley-celery-salad.webp",
+      "image_alt": "Shredded chicken, pearl barley, diced apple, and celery fill a shallow bowl flecked with tarragon.",
       "ingredients": [
         "caraway",
         "chicken",
@@ -1451,6 +1481,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Caramelized broccoli florets, sweet bell pepper strips, and golden chickpeas roasted with ground caraway, cumin, and olive oil, finished over baby arugula with bright sumac and lemon.",
+      "image": "caraway/caraway-lunch-caraway-broccoli-bell-pepper-chickpea-bowl.webp",
+      "image_alt": "Roasted broccoli, sweet pepper strips, and chickpeas sit on arugula under a dusting of ruby sumac.",
       "ingredients": [
         "caraway",
         "broccoli",
@@ -1551,6 +1583,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Silky oat-milk fish chowder gently simmering tender diced Yukon potatoes, carrots, celery, ground caraway, and dill seed before poaching flaky salmon fillets right in the pot.",
+      "image": "caraway/caraway-lunch-nordic-salmon-caraway-dill-chowder.webp",
+      "image_alt": "Poached salmon pieces, tender potatoes, and soft carrot cubes fill a creamy bowl of dill chowder.",
       "ingredients": [
         "caraway",
         "salmon",
@@ -1657,6 +1691,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Spoon-soft North African red lentil stew layered with sweet carrots, diced red bell pepper, toasted caraway, coriander seed, cumin, turmeric, olive oil, and a whisper of cayenne.",
+      "image": "caraway/caraway-lunch-moroccan-harissa-caraway-lentil-stew.webp",
+      "image_alt": "Soft red lentils, diced carrots, and sweet peppers fill a thick orange-red stew in a shallow bowl.",
       "ingredients": [
         "caraway",
         "carrot",
@@ -1764,6 +1800,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Hearty grain salad marrying tender jarred artichoke hearts, thyme-sautéed button mushrooms, nutty buckwheat groats, peppery baby arugula, and warm caraway-olive oil dressing.",
+      "image": "caraway/caraway-lunch-caraway-artichoke-mushroom-buckwheat-salad.webp",
+      "image_alt": "Roasted button mushrooms, artichoke quarters, and warm buckwheat groats sit on a bed of fresh arugula.",
       "ingredients": [
         "caraway",
         "artichoke",
@@ -1863,6 +1901,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Light, restorative Central European broth simmering ribboned green cabbage, sweet bell pepper, carrot, celery, bay leaf, and creamy cannellini beans infused with toasted caraway.",
+      "image": "caraway/caraway-lunch-hungarian-caraway-cabbage-bean-broth.webp",
+      "image_alt": "White beans, cabbage, carrots, and red pepper pieces sit in a bowl of golden broth.",
       "ingredients": [
         "caraway",
         "carrot",
@@ -1969,6 +2009,8 @@
       "cook_minutes": 32,
       "servings": 4,
       "summary": "Juicy boneless chicken thighs rubbed with olive oil, ground caraway, rosemary, and thyme, roasted on a single pan alongside sweet carrots and tender beetroot wedges.",
+      "image": "caraway/caraway-dinner-czech-caraway-roast-chicken-root-veg.webp",
+      "image_alt": "Roasted chicken thighs sit with browned carrot pieces and beetroot wedges on a pale ceramic plate.",
       "ingredients": [
         "caraway",
         "chicken",
@@ -2068,6 +2110,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Flaky oven-baked salmon fillets brushed with olive oil, ground caraway, ground fennel seed, and sweet orange zest, roasted beside tender asparagus spears and broccoli florets.",
+      "image": "caraway/caraway-dinner-caraway-fennel-orange-baked-salmon.webp",
+      "image_alt": "Two baked salmon fillets flecked with caraway sit beside roasted asparagus and broccoli florets.",
       "ingredients": [
         "caraway",
         "fennel seed",
@@ -2160,6 +2204,8 @@
       "cook_minutes": 40,
       "servings": 4,
       "summary": "Fork-tender stew beef braised gently in rich broth with toasted ground caraway, bay leaf, thyme, carrots, button mushrooms, and plump pearl barley.",
+      "image": "caraway/caraway-dinner-viennese-braised-beef-caraway-barley.webp",
+      "image_alt": "Braised beef chunks, mushrooms, pearl barley, and tender carrot rounds sit in a glossy brown broth.",
       "ingredients": [
         "caraway",
         "beef",
@@ -2266,6 +2312,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Aromatic Maghreb stew simmering cubed butternut squash, chickpeas, and sweet apricots in olive oil infused with ground caraway, coriander seed, cumin, and cinnamon, topped with almonds.",
+      "image": "caraway/caraway-dinner-tunisian-caraway-apricot-squash-tagine.webp",
+      "image_alt": "Tender squash cubes, stewed apricots, and chickpeas are topped with sliced toasted almonds in a warm bowl.",
       "ingredients": [
         "caraway",
         "coriander seed",
@@ -2373,6 +2421,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Tender golden chicken braised in savory broth with ground caraway, garden sage, thyme, sweet apple wedges, and halved Brussels sprouts that turn buttery in the pan sauce.",
+      "image": "caraway/caraway-dinner-caraway-apple-braised-chicken-brussels.webp",
+      "image_alt": "Braised chicken thighs sit with caramelized apple wedges and halved Brussels sprouts in glossy herb broth.",
       "ingredients": [
         "caraway",
         "chicken",
@@ -2472,6 +2522,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Savory European-inspired rice skillet combining pre-cooked brown rice, deeply browned button mushrooms, diced carrots, celery, thyme, ground caraway, walnut oil, and toasted almonds.",
+      "image": "caraway/caraway-dinner-caraway-mushroom-brown-rice-pilaf.webp",
+      "image_alt": "Sliced button mushrooms and diced vegetables are tossed through brown rice topped with toasted sliced almonds.",
       "ingredients": [
         "caraway",
         "button mushroom",
@@ -2569,6 +2621,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Delicately spiced salmon fillets crusted with ground caraway and dill seed, served over oven-warmed beetroot slices, baby arugula, sweet orange segments, and nutty walnut oil.",
+      "image": "caraway/caraway-dinner-nordic-caraway-dill-salmon-beet-arugula.webp",
+      "image_alt": "Two roast salmon pieces rest on a salad of warm beets, orange segments, and fresh arugula.",
       "ingredients": [
         "caraway",
         "salmon",
@@ -2662,6 +2716,8 @@
       "cook_minutes": 42,
       "servings": 4,
       "summary": "Velvety Central European beef stew enriched with sweet bell peppers, carrots, crushed tomatoes, bay leaf, sweet Hungarian paprika, and generous ground caraway.",
+      "image": "caraway/caraway-dinner-hungarian-caraway-beef-pepper-goulash.webp",
+      "image_alt": "Braised beef chunks, carrot rounds, and sweet pepper pieces fill a deep red caraway goulash.",
       "ingredients": [
         "caraway",
         "beef",
@@ -2769,6 +2825,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Golden roasted butternut squash cubes, tender broccoli, and crispy-edged chickpeas glazed in olive oil, ground caraway, turmeric, black pepper, tart sumac, and toasted cashews.",
+      "image": "caraway/caraway-dinner-sheet-pan-caraway-squash-broccoli-chickpeas.webp",
+      "image_alt": "Roasted squash, broccoli, and chickpeas fill a shallow dish topped with toasted cashews and sumac.",
       "ingredients": [
         "caraway",
         "butternut squash",
@@ -2869,6 +2927,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Sweet halved bell peppers baked until silky around a savory filling of nutty buckwheat groats, sautéed button mushrooms, carrots, summer savory, ground caraway, and crushed tomato.",
+      "image": "caraway/caraway-dinner-german-caraway-buckwheat-stuffed-peppers.webp",
+      "image_alt": "Red and yellow pepper halves hold a buckwheat and mushroom filling in a pool of tomato sauce.",
       "ingredients": [
         "caraway",
         "bell pepper",
@@ -2968,6 +3028,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Silky autumn-bakery smoothie blending chilled steeped caraway infusion with crisp apple, ripe banana, cinnamon, almond butter, cold-pressed flaxseed oil, and creamy oat yogurt.",
+      "image": "caraway/caraway-smoothie-toasted-caraway-apple-cinnamon-oat-shake.webp",
+      "image_alt": "A tall clear glass holds a smooth beige apple, cinnamon, and caraway oat yogurt smoothie.",
       "ingredients": [
         "caraway",
         "apple",
@@ -3053,6 +3115,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Deep purple, velvety morning smoothie uniting strained caraway tea, frozen wild blueberries, ripe banana, creamy soaked cashews, cinnamon, chia seeds, and almond milk.",
+      "image": "caraway/caraway-smoothie-caraway-blueberry-cashew-digestive-blend.webp",
+      "image_alt": "A clear tumbler holds a smooth purple blueberry and cashew smoothie made with caraway tea.",
       "ingredients": [
         "caraway",
         "blueberry",
@@ -3139,6 +3203,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Bright sunlit smoothie blending cooled caraway-seed tea with peeled sweet orange, juicy apricots, fresh ginger, a touch of turmeric, sweet almond oil, and coconut yogurt.",
+      "image": "caraway/caraway-smoothie-caraway-orange-apricot-golden-smoothie.webp",
+      "image_alt": "A short clear glass holds smooth golden apricot, orange, and caraway smoothie.",
       "ingredients": [
         "caraway",
         "orange",
@@ -3225,6 +3291,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Rich jewel-toned shake pairing chilled caraway infusion with frozen blackberries, sweet Medjool date, creamy banana, cinnamon, oat milk, and cold-pressed walnut oil.",
+      "image": "caraway/caraway-smoothie-caraway-blackberry-date-walnut-shake.webp",
+      "image_alt": "A dark purple blackberry, date, and caraway smoothie fills a clear glass near the rim.",
       "ingredients": [
         "caraway",
         "blackberry",
@@ -3310,6 +3378,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Soothing caffeine-free afternoon or evening smoothie blending chilled caraway-and-chamomile infusion with bright raspberries, banana, almond butter, flaxseed oil, and almond milk.",
+      "image": "caraway/caraway-smoothie-caraway-raspberry-chamomile-calming-blend.webp",
+      "image_alt": "A short clear glass holds a creamy pink raspberry and almond smoothie made with caraway and chamomile.",
       "ingredients": [
         "caraway",
         "chamomile",
@@ -3396,6 +3466,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Silky carrot-cake-inspired smoothie combining soft steamed carrots, chilled caraway infusion, sweet orange juice, peeled apple, fresh ginger, cinnamon, and creamy cashew butter.",
+      "image": "caraway/caraway-smoothie-caraway-carrot-apple-ginger-cream.webp",
+      "image_alt": "A short glass holds a smooth bright orange carrot, apple, and caraway smoothie.",
       "ingredients": [
         "caraway",
         "carrot",
@@ -3482,6 +3554,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Decadent crimson smoothie blending tender cooked beetroot, sweet dark cherries, chilled caraway tea, banana, unsweetened dark chocolate, almond milk, and flaxseed oil.",
+      "image": "caraway/caraway-smoothie-caraway-beetroot-cherry-cacao-smoothie.webp",
+      "image_alt": "A deep burgundy beetroot, cherry, and chocolate caraway smoothie fills a clear tumbler.",
       "ingredients": [
         "caraway",
         "beetroot",
@@ -3568,6 +3642,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Refreshing pale-peach digestive smoothie blending chilled caraway-and-fennel infusion with ripe cantaloupe, peeled cucumber, fresh spearmint, chia, and hydrating coconut water.",
+      "image": "caraway/caraway-smoothie-caraway-cantaloupe-fennel-mint-smoothie.webp",
+      "image_alt": "A tall glass holds a pale orange cantaloupe, mint, and caraway smoothie with fine bubbles.",
       "ingredients": [
         "caraway",
         "fennel seed",
@@ -3654,6 +3730,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Lively Scandinavian-inspired pink smoothie pairing chilled caraway infusion with tart cranberries, juicy sweet orange, Medjool date, cinnamon, smooth cashews, and almond milk.",
+      "image": "caraway/caraway-smoothie-caraway-cranberry-orange-cashew-blend.webp",
+      "image_alt": "A clear glass holds a smooth rose-pink cranberry, orange, and cashew smoothie with caraway.",
       "ingredients": [
         "caraway",
         "cranberry",
@@ -3740,6 +3818,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Fragrant European orchard shake blending strained caraway-and-anise tea with ripe pear, peeled apple, banana, ground chia, walnut oil, and tangy oat-milk yogurt.",
+      "image": "caraway/caraway-smoothie-caraway-pear-anise-oat-yogurt-shake.webp",
+      "image_alt": "A clear tumbler holds a creamy beige pear and oat yogurt smoothie with fine speckles.",
       "ingredients": [
         "caraway",
         "anise seed",
@@ -3833,6 +3913,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Crisp European digestive cooler pairing crystal-clear steeped caraway and fennel seed tea with fresh-pressed sweet apple juice, bright orange, and a warming ribbon of fresh ginger.",
+      "image": "caraway/caraway-juice-bavarian-caraway-fennel-apple-tonic.webp",
+      "image_alt": "Clear ice cubes sit in a short glass of golden apple, caraway, and fennel tonic.",
       "ingredients": [
         "caraway",
         "fennel seed",
@@ -3914,6 +3996,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Gentle old-world apothecary cooler steeping caraway, fennel, anise seed, and whole chamomile blossoms, finished with chilled pressed apple juice and a squeeze of lemon.",
+      "image": "caraway/caraway-juice-three-seed-caraway-anise-chamomile-cooler.webp",
+      "image_alt": "A short glass holds pale golden caraway, anise, and chamomile infusion with ice.",
       "ingredients": [
         "caraway",
         "anise seed",
@@ -3998,6 +4082,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Luminous amber press uniting crisp carrot and sweet orange juice with chilled steeped caraway-ginger tea, fresh turmeric root, and a tiny whisper of black pepper.",
+      "image": "caraway/caraway-juice-caraway-carrot-orange-turmeric-press.webp",
+      "image_alt": "Ice cubes float in a short glass of bright orange carrot, turmeric, and caraway juice.",
       "ingredients": [
         "caraway",
         "carrot",
@@ -4088,6 +4174,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Jewel-red pressed tonic marrying earthy beetroot, crisp apple, and cooling celery stalk juice with strained steeped caraway-ginger infusion and bright lemon.",
+      "image": "caraway/caraway-juice-caraway-beetroot-apple-celery-elixir.webp",
+      "image_alt": "A deep red beetroot, apple, and caraway press fills a short glass with a smooth surface.",
       "ingredients": [
         "caraway",
         "beetroot",
@@ -4177,6 +4265,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Spa-crisp pale-green press combining strained caraway-spearmint infusion with cool English cucumber, sweet green apple, celery stalk juice, and bright lime.",
+      "image": "caraway/caraway-juice-caraway-cucumber-spearmint-lime-refresher.webp",
+      "image_alt": "Ice cubes sit in a glass of translucent green cucumber, spearmint, and caraway refresher.",
       "ingredients": [
         "caraway",
         "cucumber",
@@ -4266,6 +4356,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Festive ruby cooler steeping whole caraway seeds with a single clove and cinnamon stick, chilled and mixed with unsweetened cranberry juice, sweet orange juice, and sparkling water.",
+      "image": "caraway/caraway-juice-caraway-cranberry-orange-clove-spritzer.webp",
+      "image_alt": "Tiny bubbles rise in a clear glass of ruby cranberry, orange, and caraway cooler.",
       "ingredients": [
         "caraway",
         "cranberry",
@@ -4350,6 +4442,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Silky coral-gold juice blending chilled caraway, lemon balm, and ginger tea with fresh-pressed sweet cantaloupe, crisp cucumber, and a squeeze of lime.",
+      "image": "caraway/caraway-juice-caraway-cantaloupe-lemon-balm-cooler.webp",
+      "image_alt": "A clear tumbler holds smooth orange cantaloupe and caraway juice with a level surface.",
       "ingredients": [
         "caraway",
         "cantaloupe",
@@ -4435,6 +4529,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Velvet-purple antioxidant cooler combining chilled steeped caraway, cinnamon, and ginger tea with pure dark grape juice and strained juicy blackberries.",
+      "image": "caraway/caraway-juice-caraway-grape-blackberry-cinnamon-tonic.webp",
+      "image_alt": "A short glass holds deep purple grape, blackberry, and caraway press over clear ice.",
       "ingredients": [
         "caraway",
         "grape",
@@ -4512,6 +4608,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Deep crimson tonic steeping caraway and coriander seeds with ginger, chilled and blended with pure tart cherry juice and sweet pressed orange.",
+      "image": "caraway/caraway-juice-caraway-cherry-coriander-citrus-press.webp",
+      "image_alt": "Ice floats in a short glass of dark red tart cherry, orange, and caraway tonic.",
       "ingredients": [
         "caraway",
         "coriander seed",
@@ -4589,6 +4687,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Crisp amber iced tea brewing smooth black tea alongside whole caraway seeds, a cinnamon stick, and clove, cooled and brightened with sweet apple juice and orange.",
+      "image": "caraway/caraway-juice-vienna-black-tea-caraway-apple-cooler.webp",
+      "image_alt": "A clear tumbler holds amber black tea, apple, and caraway cooler with ice cubes.",
       "ingredients": [
         "caraway",
         "black tea",
