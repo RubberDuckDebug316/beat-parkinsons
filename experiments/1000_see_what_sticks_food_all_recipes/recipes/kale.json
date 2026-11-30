@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Creamy savory oatmeal simmered in vegetable broth with golden turmeric, folded with silky garlic-wilted baby kale, olive oil, lemon, and toasted pumpkin seeds.",
+      "image": "kale/kale-breakfast-savory-garlic-kale-turmeric-oats.webp",
+      "image_alt": "Golden savory oats are folded with wilted kale and scattered with toasted pumpkin seeds in a stoneware bowl.",
       "ingredients": [
         "kale",
         "oats",
@@ -111,6 +113,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Hearty egg-free breakfast skillet marrying tender small-diced sweet potato, warm turmeric-crumbled tofu, silky ribboned Lacinato kale, and bright lemon.",
+      "image": "kale/kale-breakfast-golden-tofu-lacinato-kale-sweet-potato-hash.webp",
+      "image_alt": "Crumbled golden tofu, diced sweet potato, and ribbons of kale fill a shallow bowl of breakfast hash.",
       "ingredients": [
         "kale",
         "firm tofu",
@@ -205,6 +209,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Crisp toasted sourdough smeared with creamy lemon-smashed white beans, vibrant blanched kale-walnut pesto, and plush ripe avocado slices.",
+      "image": "kale/kale-breakfast-kale-walnut-pesto-white-bean-avocado-toast.webp",
+      "image_alt": "Avocado slices fan across sourdough toast layered with smashed white beans and dark green kale pesto.",
       "ingredients": [
         "kale",
         "walnut",
@@ -300,6 +306,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Egg-free Provençal golden chickpea flatbread baked crisp-tender in olive oil and topped with garlic-sautéed shiitake mushrooms, silky kale, and thyme.",
+      "image": "kale/kale-breakfast-chickpea-flour-kale-shiitake-socca.webp",
+      "image_alt": "A round golden chickpea flatbread is topped with sautéed shiitake slices and wilted kale.",
       "ingredients": [
         "kale",
         "chickpeas",
@@ -394,6 +402,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky lemon-and-olive-oil massaged baby kale crowned with omega-3 wild smoked salmon, cool cucumber slices, fresh dill weed, and toasted seeded rye.",
+      "image": "kale/kale-breakfast-smoked-salmon-massaged-kale-rye-plate.webp",
+      "image_alt": "Folded smoked salmon rests on dressed kale beside cucumber rounds and seeded rye toast.",
       "ingredients": [
         "kale",
         "salmon",
@@ -488,6 +498,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Comforting Japanese-inspired warm savory rice porridge swirled with mild white miso, fresh ginger, ribboned baby kale, scallions, and toasted sesame oil.",
+      "image": "kale/kale-breakfast-warm-miso-ginger-kale-brown-rice-congee.webp",
+      "image_alt": "A bowl of ginger rice porridge holds dark kale ribbons beneath sliced scallions and scattered sesame seeds.",
       "ingredients": [
         "kale",
         "brown rice",
@@ -580,6 +592,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Earthy toasted buckwheat groats folded with blistered cherry tomatoes, garlic-braised Lacinato kale, extra-virgin olive oil, fresh basil, and hemp hearts.",
+      "image": "kale/kale-breakfast-savory-buckwheat-garlic-kale-tomato-pilaf.webp",
+      "image_alt": "Buckwheat groats are tossed with wilted kale, blistered cherry tomatoes, torn basil, and hemp hearts.",
       "ingredients": [
         "kale",
         "buckwheat groats",
@@ -672,6 +686,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Handheld Middle Eastern morning pocket filled with lightly mashed cumin chickpeas, olive-oil wilted baby kale, fresh parsley, and silky lemon-tahini drizzle.",
+      "image": "kale/kale-breakfast-cumin-chickpea-baby-kale-tahini-pita.webp",
+      "image_alt": "A whole wheat pita pocket is filled with chickpeas, cooked kale, and a pale tahini drizzle.",
       "ingredients": [
         "kale",
         "chickpeas",
@@ -766,6 +782,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Velvety spoon-soft golden cornmeal polenta crowned with fragrant rosemary-garlic button mushrooms, braised Lacinato kale, black pepper, and olive oil.",
+      "image": "kale/kale-breakfast-creamy-polenta-rosemary-kale-mushrooms.webp",
+      "image_alt": "Golden polenta fills a bowl beneath browned mushroom slices, rosemary leaves, and glossy wilted kale.",
       "ingredients": [
         "kale",
         "polenta",
@@ -859,6 +877,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Turkish-inspired cool probiotic yogurt swirled beneath warm olive-oil garlic baby kale, crisp diced cucumber, crushed omega-3 walnuts, and lemon zest.",
+      "image": "kale/kale-breakfast-savory-yogurt-warm-garlic-kale-walnut-bowl.webp",
+      "image_alt": "Deep green wilted kale tops creamy yogurt with diced cucumber, toasted walnuts, and flecks of lemon zest.",
       "ingredients": [
         "kale",
         "yogurt",
@@ -952,6 +972,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky hand-massaged Lacinato kale ribbons tossed with crisp sweet apple, thinly sliced celery stalk, toasted omega-3 walnuts, and honey-lemon olive oil.",
+      "image": "kale/kale-lunch-massaged-lacinato-kale-apple-celery-walnut-salad.webp",
+      "image_alt": "Thin apple slices, celery, and crumbled walnuts are tucked among glossy dark kale ribbons.",
       "ingredients": [
         "kale",
         "apple",
@@ -1047,6 +1069,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Hearty Italian-countryside soup simmering creamy cannellini beans, sweet carrot, celery, crushed tomatoes, rosemary, and abundant ribboned Tuscan kale.",
+      "image": "kale/kale-lunch-tuscan-ribollita-white-bean-kale-soup.webp",
+      "image_alt": "A bowl of tomato broth holds white beans, diced carrots, and wide ribbons of tender kale.",
       "ingredients": [
         "kale",
         "white beans",
@@ -1165,6 +1189,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Velvety ripe avocado massaged directly into tender kale leaves as a built-in dressing, topped with warm sweet potato, spiced chickpeas, quinoa, and hemp hearts.",
+      "image": "kale/kale-lunch-avocado-massaged-kale-sweet-potato-quinoa-bowl.webp",
+      "image_alt": "Quinoa, roasted sweet potato cubes, and chickpeas rest on creamy avocado-dressed kale with scattered hemp hearts.",
       "ingredients": [
         "kale",
         "avocado",
@@ -1264,6 +1290,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-bright lunch salad marrying tender olive-oil massaged kale with vacuum-steamed beetroot wedges, juicy orange segments, fresh mint, and crunchy pistachios.",
+      "image": "kale/kale-lunch-ruby-beet-orange-massaged-kale-pistachio-salad.webp",
+      "image_alt": "Ruby beet wedges and orange segments sit on kale with chopped pistachios and fresh mint leaves.",
       "ingredients": [
         "kale",
         "beetroot",
@@ -1351,6 +1379,8 @@
       "cook_minutes": 17,
       "servings": 4,
       "summary": "Soothing sunlit lentil soup infused with fresh ginger root, golden turmeric, cracked black pepper, sweet carrot, and generous handfuls of wilted baby kale.",
+      "image": "kale/kale-lunch-golden-red-lentil-ginger-turmeric-kale-soup.webp",
+      "image_alt": "A bowl of thick golden lentil soup shows diced carrot and silky dark green kale leaves.",
       "ingredients": [
         "kale",
         "red lentils",
@@ -1460,6 +1490,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mediterranean grain salad combining warm or chilled cooked pearl barley, silky lemon-massaged kale, flaky olive-oil tuna, olives, cherry tomatoes, and dill weed.",
+      "image": "kale/kale-lunch-olive-oil-tuna-kale-barley-lemon-salad.webp",
+      "image_alt": "Flaked tuna tops a bowl of barley, kale, cherry tomatoes, and dark Kalamata olives.",
       "ingredients": [
         "kale",
         "tuna",
@@ -1553,6 +1585,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Refreshing buckwheat soba noodle bowl where hot noodles gently wilt tender ribboned kale right in the colander before meeting edamame, carrot, and ginger-sesame tamari.",
+      "image": "kale/kale-lunch-sesame-ginger-shredded-kale-edamame-soba.webp",
+      "image_alt": "Soba noodles are tossed with edamame, kale ribbons, carrot matchsticks, and scattered toasted sesame seeds.",
       "ingredients": [
         "kale",
         "soba noodles",
@@ -1651,6 +1685,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant green hummus blended from chickpeas, baby kale, and walnuts smeared thick onto soft whole-wheat wraps with tender shredded chicken and crisp bell pepper.",
+      "image": "kale/kale-lunch-kale-walnut-hummus-chicken-pepper-wrap.webp",
+      "image_alt": "Four sliced wheat wrap halves reveal shredded chicken, red pepper strips, and green kale hummus.",
       "ingredients": [
         "kale",
         "chickpeas",
@@ -1751,6 +1787,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Autumn harvest grain bowl uniting caramelized thyme-roasted butternut squash, tender olive-oil kale, chewy warm farro, tart apple, and crunchy pumpkin seeds.",
+      "image": "kale/kale-lunch-roasted-butternut-kale-farro-pumpkin-seed-bowl.webp",
+      "image_alt": "Roasted squash cubes, kale, farro, chopped apple, and pumpkin seeds fill a speckled ceramic bowl.",
       "ingredients": [
         "kale",
         "butternut squash",
@@ -1852,6 +1890,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Egg-free, dairy-free Caesar-style kale salad drenched in creamy lemon-garlic-caper tahini emulsion and crowned with warm olive-oil roasted chickpeas and pumpkin seeds.",
+      "image": "kale/kale-lunch-tahini-caesar-massaged-kale-spiced-chickpeas.webp",
+      "image_alt": "Spiced roasted chickpeas and pumpkin seeds are scattered over kale with a creamy tahini dressing.",
       "ingredients": [
         "kale",
         "chickpeas",
@@ -1954,6 +1994,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Flaky olive-oil seared wild salmon nestled over velvety dairy-free garlic-cashew creamed Lacinato kale and tender boiled baby Yukon gold potatoes.",
+      "image": "kale/kale-dinner-pan-seared-salmon-cashew-creamed-kale-potatoes.webp",
+      "image_alt": "A seared salmon fillet rests on creamed kale beside golden baby potatoes on a pale plate.",
       "ingredients": [
         "kale",
         "salmon",
@@ -2055,6 +2097,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Fragrant East African-inspired slow-braised kale infused with sweet onion, fresh ginger, garlic, green cardamom, and turmeric alongside warm green lentils and millet.",
+      "image": "kale/kale-dinner-ethiopian-gomen-ginger-kale-lentils-millet.webp",
+      "image_alt": "Braised kale and lentils are spooned over a bed of fluffy golden millet in a shallow bowl.",
       "ingredients": [
         "kale",
         "green lentils",
@@ -2169,6 +2213,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Savory Mediterranean skillet uniting tender herb-seared chicken thighs, sweet olive-oil sun-dried tomatoes, garlic, thyme, and silky broth-braised Lacinato kale.",
+      "image": "kale/kale-dinner-tuscan-chicken-sun-dried-tomato-kale-skillet.webp",
+      "image_alt": "Pieces of chicken with dark wilted kale and strips of sun-dried tomato sit in a shallow bowl.",
       "ingredients": [
         "kale",
         "chicken",
@@ -2264,6 +2310,8 @@
       "cook_minutes": 13,
       "servings": 3,
       "summary": "Twisty whole-wheat pasta tossed with vibrant blanched kale-and-walnut pesto, tender steamed broccoli florets, garlic, olive oil, and bright lemon zest.",
+      "image": "kale/kale-dinner-whole-wheat-fusilli-kale-walnut-pesto-broccoli.webp",
+      "image_alt": "Kale pesto coats whole wheat fusilli and small broccoli florets, with lemon zest scattered over the bowl.",
       "ingredients": [
         "kale",
         "whole wheat pasta",
@@ -2356,6 +2404,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Fragrant golden coconut curry simmering fork-tender sweet potato, protein-rich chickpeas, fresh ginger, turmeric, and lush ribbons of baby kale over brown rice.",
+      "image": "kale/kale-dinner-coconut-turmeric-sweet-potato-kale-chickpea-curry.webp",
+      "image_alt": "Golden coconut curry with sweet potato, chickpeas, and kale is spooned over cooked brown rice.",
       "ingredients": [
         "kale",
         "sweet potato",
@@ -2477,6 +2527,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Pork-free Portuguese comfort classic pureeing sweet Yukon potatoes and garlic into golden satin broth ribboned with hair-thin kale and warm smoky paprika chickpeas.",
+      "image": "kale/kale-dinner-portuguese-caldo-verde-potato-garlic-kale-soup.webp",
+      "image_alt": "A bowl of creamy potato soup holds thin kale ribbons and a mound of smoked paprika chickpeas.",
       "ingredients": [
         "kale",
         "potato",
@@ -2580,6 +2632,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Omega-3-rich mackerel baked over sweet caramelized carrots and fennel bulb, finished with warm lemon-tossed Lacinato kale wilted right on the hot sheet pan.",
+      "image": "kale/kale-dinner-sheet-pan-mackerel-fennel-carrots-kale.webp",
+      "image_alt": "Two baked mackerel fillets rest on wilted kale, roasted carrot pieces, and caramelized fennel wedges.",
       "ingredients": [
         "kale",
         "mackerel",
@@ -2676,6 +2730,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Umami-packed Asian skillet tossing velvety rice noodles with golden tofu, meaty shiitake caps, fresh ginger, garlic, and silky tamari-glazed Lacinato kale.",
+      "image": "kale/kale-dinner-shiitake-garlic-tofu-kale-rice-noodle-stir-fry.webp",
+      "image_alt": "Wide rice noodles coil among browned tofu cubes, shiitake slices, and dark green kale ribbons.",
       "ingredients": [
         "kale",
         "firm tofu",
@@ -2785,6 +2841,8 @@
       "cook_minutes": 28,
       "servings": 4,
       "summary": "Aromatic Moroccan-inspired one-pot braise uniting tender bite-size lamb, warm Ceylon cinnamon and cumin, sweet diced tomatoes, chickpeas, and silky Lacinato kale.",
+      "image": "kale/kale-dinner-moroccan-spiced-lamb-chickpea-kale-stew.webp",
+      "image_alt": "Lamb chunks, chickpeas, and wilted kale fill a bowl of tomato stew topped with chopped cilantro.",
       "ingredients": [
         "kale",
         "lamb",
@@ -2900,6 +2958,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Rustic Mediterranean plant-based dinner pairing golden roasted cauliflower florets with creamy rosemary-garlic white beans, velvety braised kale, and toasted walnuts.",
+      "image": "kale/kale-dinner-roasted-cauliflower-kale-white-bean-skillet.webp",
+      "image_alt": "Roasted cauliflower crowns a shallow bowl of wilted kale, creamy white beans, and chopped toasted walnuts.",
       "ingredients": [
         "kale",
         "cauliflower",
@@ -3002,6 +3062,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Antioxidant-rich purple smoothie hiding two generous cups of tender baby kale beneath sweet wild blueberries, omega-3 walnuts, banana, and probiotic kefir.",
+      "image": "kale/kale-smoothies-velvet-baby-kale-blueberry-walnut-kefir.webp",
+      "image_alt": "Two clear glasses hold deep violet blueberry and kefir smoothies with soft swirls on their surfaces.",
       "ingredients": [
         "kale",
         "blueberry",
@@ -3080,6 +3142,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunlit emerald smoothie balancing sweet frozen pineapple and creamy banana with tender baby kale, zesty fresh ginger, lime, and hydrating coconut water.",
+      "image": "kale/kale-smoothies-pineapple-banana-kale-ginger-sunshine.webp",
+      "image_alt": "Two bright green pineapple and kale smoothies stand in plain glasses on warm linen.",
       "ingredients": [
         "kale",
         "pineapple",
@@ -3158,6 +3222,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mousse-smooth jade smoothie whipping buttery avocado, ripe orchard pear, tender baby kale, fresh spearmint, and lemon juice in chilled almond milk.",
+      "image": "kale/kale-smoothies-satin-avocado-kale-pear-spearmint-silk.webp",
+      "image_alt": "A silky green avocado, kale, and pear smoothie sits in a short glass on pale stone.",
       "ingredients": [
         "kale",
         "avocado",
@@ -3243,6 +3309,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lush chartreuse smoothie marrying frozen ripe mango and tangy coconut yogurt with tender baby kale, anti-inflammatory turmeric, black pepper, and fresh lime.",
+      "image": "kale/kale-smoothies-mango-kale-turmeric-lime-coconut-glow.webp",
+      "image_alt": "A yellow-green mango and kale smoothie fills a clear tumbler, with a soft swirl on the surface.",
       "ingredients": [
         "kale",
         "mango",
@@ -3327,6 +3395,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy berry-rose smoothie pairing ripe frozen strawberries, tender baby kale, plant-protein hemp hearts, chia seeds, and oat milk.",
+      "image": "kale/kale-smoothies-strawberry-kale-hemp-chia-oat-blend.webp",
+      "image_alt": "A raspberry-pink strawberry and kale smoothie with tiny dark flecks fills a clear glass.",
       "ingredients": [
         "kale",
         "strawberry",
@@ -3403,6 +3473,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Pie-spiced nourishing blend uniting crisp sweet apple, rolled oats, creamy almond butter, tender baby kale, Ceylon cinnamon, and chilled oat milk.",
+      "image": "kale/kale-smoothies-apple-cinnamon-kale-almond-butter-oats.webp",
+      "image_alt": "A pale green apple and kale oat smoothie shows fine spice flecks in a clear tumbler.",
       "ingredients": [
         "kale",
         "apple",
@@ -3487,6 +3559,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Rich chocolate-cherry velvet shake seamlessly tucking tender baby kale into frozen dark cherries, unsweetened cocoa powder, ground flaxseed, banana, and oat milk.",
+      "image": "kale/kale-smoothies-cherry-cocoa-kale-flax-antioxidant-shake.webp",
+      "image_alt": "A deep reddish brown cherry and cocoa smoothie sits in a clear glass with a smooth surface.",
       "ingredients": [
         "kale",
         "cherry",
@@ -3563,6 +3637,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright summer-orchard smoothie blending frozen sliced peaches, baby kale, refreshing ginger, fragrant lemon balm leaves, pumpkin seeds, and almond milk.",
+      "image": "kale/kale-smoothies-peach-ginger-kale-lemon-balm-frost.webp",
+      "image_alt": "A muted yellow-green peach and kale smoothie fills a clear tumbler with fine green flecks.",
       "ingredients": [
         "kale",
         "peach",
@@ -3647,6 +3723,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ultra-hydrating garden smoothie pairing sweet chilled cantaloupe and cool cucumber with baby kale, fresh sweet basil, flaxseed oil, lime, and chilled water.",
+      "image": "kale/kale-smoothies-cantaloupe-kale-cucumber-basil-refresh.webp",
+      "image_alt": "A vivid green cantaloupe and kale smoothie with a lightly bubbly surface stands on pale stone.",
       "ingredients": [
         "kale",
         "cantaloupe",
@@ -3738,6 +3816,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Plush deep-plum smoothie uniting juicy ripe black plums, frozen blackberries, tender baby kale, creamy probiotic yogurt, chia seeds, and almond milk.",
+      "image": "kale/kale-smoothies-plum-blackberry-kale-yogurt-velvet.webp",
+      "image_alt": "A deep purple blackberry and plum yogurt smoothie fills a short glass with a softly swirled top.",
       "ingredients": [
         "kale",
         "plum",
@@ -3816,6 +3896,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp jewel-green vitality press balancing mineral-fresh Lacinato kale, hydrating cucumber, and celery stalk with sweet-tart green apple and bright lemon.",
+      "image": "kale/kale-juices-classic-emerald-kale-cucumber-celery-apple-press.webp",
+      "image_alt": "A clear glass of dark green kale, cucumber, and celery juice has a bright foamy rim.",
       "ingredients": [
         "kale",
         "cucumber",
@@ -3899,6 +3981,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright golden-emerald juice marrying juicy fresh pineapple and cooling spearmint with tender Lacinato kale, zingy ginger root, and a squeeze of lime.",
+      "image": "kale/kale-juices-tropical-pineapple-lacinato-kale-ginger-mint.webp",
+      "image_alt": "Bright green pineapple and kale juice is poured over ice in a clear tumbler.",
       "ingredients": [
         "kale",
         "pineapple",
@@ -3978,6 +4062,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Earth-meets-sunshine juice combining sweet carrots, juicy peeled orange, Lacinato kale, golden turmeric root, and a tiny whisper of cracked black pepper.",
+      "image": "kale/kale-juices-vibrant-kale-carrot-orange-turmeric-press.webp",
+      "image_alt": "A golden carrot, kale, and orange juice fills a short glass with finely speckled foam.",
       "ingredients": [
         "kale",
         "carrot",
@@ -4059,6 +4145,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Rich crimson vitality press pairing nitrate-rich raw beetroot and mineral-rich Lacinato kale with crisp sweet apple, fresh ginger, and bright lemon.",
+      "image": "kale/kale-juices-ruby-beetroot-kale-apple-lemon-elixir.webp",
+      "image_alt": "A short clear glass holds ruby beet and kale juice with a pink frothy surface.",
       "ingredients": [
         "kale",
         "beetroot",
@@ -4140,6 +4228,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Delicate jade-gold press uniting juicy sweet pear and soothing fennel bulb with tender baby kale, fragrant lemon balm, and fresh lemon.",
+      "image": "kale/kale-juices-gentle-pear-fennel-baby-kale-lemon-balm-press.webp",
+      "image_alt": "Yellow-green pear, fennel, and kale juice sits in a tumbler with fine bubbles along the rim.",
       "ingredients": [
         "kale",
         "pear",
@@ -4221,6 +4311,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing melon-fresh press blending juicy seedless watermelon and cool cucumber with tender baby kale, bright lime juice, and a pinch of sea salt.",
+      "image": "kale/kale-juices-watermelon-baby-kale-cucumber-lime-hydrator.webp",
+      "image_alt": "A light red watermelon and kale cooler fills a plain tumbler with visible ice cubes.",
       "ingredients": [
         "kale",
         "watermelon",
@@ -4299,6 +4391,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sparkling-clean emerald press marrying crisp seedless green grapes and refreshing peppermint with Lacinato kale, celery stalk, and bright lemon.",
+      "image": "kale/kale-juices-green-grape-kale-celery-peppermint-cooler.webp",
+      "image_alt": "A clear glass of green grape and kale juice is topped by a thin ring of light green foam.",
       "ingredients": [
         "kale",
         "grape",
@@ -4379,6 +4473,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep violet-ruby press blending plump blueberries, sweet crisp apple, baby kale, fresh ginger, and bright lemon into a sleek strained juice.",
+      "image": "kale/kale-juices-blueberry-baby-kale-ginger-lemon-press.webp",
+      "image_alt": "Deep magenta blueberry and kale juice is served over ice in a tumbler on pale stone.",
       "ingredients": [
         "kale",
         "blueberry",
@@ -4458,6 +4554,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Polyphenol-rich emerald refresher blending chilled cold-brew sencha green tea with strained baby kale, crisp apple, fresh lime, and raw honey.",
+      "image": "kale/kale-juices-cold-brew-sencha-kale-apple-lime-tonic.webp",
+      "image_alt": "A tall glass holds dark green sencha, kale, and apple tonic with ice floating at the top.",
       "ingredients": [
         "kale",
         "green tea",
@@ -4537,6 +4635,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Effervescent spa mocktail swirling strained baby kale, English cucumber, tender cilantro, and bright lime into chilled coconut water and crisp sparkling water.",
+      "image": "kale/kale-juices-sparkling-coconut-water-kale-cucumber-cilantro.webp",
+      "image_alt": "A lime green kale and coconut water spritz fills a short glass with ice and fine bubbles.",
       "ingredients": [
         "kale",
         "cucumber",
