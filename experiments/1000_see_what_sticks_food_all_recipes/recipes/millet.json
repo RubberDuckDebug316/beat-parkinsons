@@ -11,6 +11,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Dry-toasted hulled millet simmered velvety in unsweetened oat milk with bursting wild blueberries, Ceylon cinnamon, toasted walnuts, chia seeds, and cold-pressed flaxseed oil.",
+      "image": "millet/millet-breakfast-toasted-millet-wild-blueberry-cinnamon-porridge.webp",
+      "image_alt": "Plush blueberry millet porridge is topped with finely chopped walnuts and a sheen of flaxseed oil.",
       "ingredients": [
         "millet",
         "oat milk",
@@ -97,6 +99,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Fragrant green cardamom millet cooked tender in almond milk and topped with soft ginger-warmed pear slices, chopped dates, pumpkin seeds, and toasted almonds.",
+      "image": "millet/millet-breakfast-cardamom-roasted-pear-almond-millet-bowl.webp",
+      "image_alt": "Warm cardamom millet holds soft diced pears and dates beneath toasted almonds and pumpkin seeds.",
       "ingredients": [
         "millet",
         "pear",
@@ -192,6 +196,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Plush coconut-simmered millet perfumed with Ceylon cinnamon and a whisper of clove, crowned with warm mashed ripe banana, toasted sesame seeds, and hemp hearts.",
+      "image": "millet/millet-breakfast-ethiopian-caramelized-banana-clove-millet-porridge.webp",
+      "image_alt": "Banana slices, toasted sesame seeds, and hemp hearts top a bowl of creamy coconut millet porridge.",
       "ingredients": [
         "millet",
         "coconut milk",
@@ -286,6 +292,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Soothing Chinese-style golden millet congee simmered with ginger, garlic, and tender shiitake mushrooms, finished with baby spinach, scallions, black pepper, and toasted sesame oil.",
+      "image": "millet/millet-breakfast-savory-turmeric-spinach-shiitake-millet-congee.webp",
+      "image_alt": "Golden millet congee holds sliced shiitake mushrooms and wilted spinach with fresh scallions on top.",
       "ingredients": [
         "millet",
         "shiitake mushroom",
@@ -388,6 +396,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Fluffy savory South Indian breakfast pilaf tempering cumin, grated ginger, onion, and diced carrot in olive oil before steaming toasted millet with lemon and fresh cilantro.",
+      "image": "millet/millet-breakfast-south-indian-carrot-ginger-millet-upma.webp",
+      "image_alt": "Fluffy millet upma is studded with diced carrot and topped with cashews and chopped cilantro.",
       "ingredients": [
         "millet",
         "carrot",
@@ -490,6 +500,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Cozy skillet breakfast pairing cinnamon-softened diced apples with pre-cooked toasted millet, ground flaxseed, toasted pecans, maple syrup, and a splash of warm oat milk.",
+      "image": "millet/millet-breakfast-skillet-apple-pecan-maple-millet-crumble.webp",
+      "image_alt": "Cinnamon-softened apple pieces and tender millet are topped with finely chopped toasted pecans.",
       "ingredients": [
         "millet",
         "apple",
@@ -582,6 +594,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Silky coconut-warmed cooked millet brightened with lime-macerated strawberries, snipped fresh spearmint, chia seeds, roasted pistachios, and a touch of honey.",
+      "image": "millet/millet-breakfast-coconut-millet-macerated-strawberry-pistachio.webp",
+      "image_alt": "Creamy coconut millet is topped with macerated strawberries, their juices, and chopped roasted pistachios.",
       "ingredients": [
         "millet",
         "coconut milk",
@@ -677,6 +691,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Warm savory breakfast skillet tossing fluffy cooked millet with lightly smashed chickpeas, blistered cherry tomatoes, garlic, baby spinach, oregano, lemon, and olive oil.",
+      "image": "millet/millet-breakfast-mediterranean-chickpea-tomato-oregano-skillet.webp",
+      "image_alt": "Warm millet with chickpeas, blistered cherry tomatoes, and wilted spinach fills a shallow ceramic bowl.",
       "ingredients": [
         "millet",
         "chickpeas",
@@ -778,6 +794,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Zero-morning-cook chilled parfait layering tender cooked millet with spiced sweet potato puree, unsweetened oat milk, wild blueberries, ground flaxseed, and toasted walnuts.",
+      "image": "millet/millet-breakfast-chilled-sweet-potato-ginger-walnut-millet-parfait.webp",
+      "image_alt": "A clear jar layers sweet potato millet with wild blueberries beneath toasted chopped walnuts.",
       "ingredients": [
         "millet",
         "sweet potato",
@@ -870,6 +888,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Indulgent yet nourishing warm chocolate millet pudding swirled with unsweetened cacao, creamy almond butter, juicy dark cherries, chia seeds, and cold-pressed walnut oil.",
+      "image": "millet/millet-breakfast-dark-cherry-cacao-almond-butter-millet-pudding.webp",
+      "image_alt": "A warm chocolate millet pudding is topped with dark cherry halves and swirled almond butter.",
       "ingredients": [
         "millet",
         "cherry",
@@ -955,6 +975,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Gluten-free Levantine tabbouleh tossing fluffy toasted yellow millet with abundant flat-leaf parsley, cool spearmint, diced cucumber, ripe tomato, pomegranate arils, lemon, and olive oil.",
+      "image": "millet/millet-lunch-levantine-herb-tabbouleh-cucumber-pomegranate.webp",
+      "image_alt": "Toasted millet tabbouleh with cucumber, tomato, and fresh herbs is topped with ruby pomegranate arils.",
       "ingredients": [
         "millet",
         "parsley",
@@ -1058,6 +1080,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-toned lunch salad combining warm or chilled fluffy millet with diced roasted beetroot, peppery baby arugula, orange segments, dill weed, walnuts, and apple cider vinaigrette.",
+      "image": "millet/millet-lunch-roasted-beetroot-walnut-arugula-millet-salad.webp",
+      "image_alt": "Roasted beetroot, orange segments, and toasted walnuts top a millet and baby arugula salad.",
       "ingredients": [
         "millet",
         "beetroot",
@@ -1159,6 +1183,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp bento-inspired bowl tossing fluffy millet with shelled edamame, matchstick carrot, cool cucumber, scallions, toasted sesame seeds, and a bright ginger-rice-vinegar sesame dressing.",
+      "image": "millet/millet-lunch-japanese-sesame-edamame-carrot-millet-bento.webp",
+      "image_alt": "A millet bento bowl holds shelled edamame, carrot matchsticks, cucumber slices, scallions, and toasted sesame seeds.",
       "ingredients": [
         "millet",
         "edamame",
@@ -1260,6 +1286,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Aromatic North African grain salad pairing fluffy millet and tender chickpeas with grated sweet carrot, fresh cilantro, toasted almonds, cumin, a hint of cinnamon, lemon, and olive oil.",
+      "image": "millet/millet-lunch-moroccan-chickpea-carrot-cumin-millet-salad.webp",
+      "image_alt": "Millet is tossed with chickpeas, grated carrot, cilantro, and chopped toasted almonds in a shallow bowl.",
       "ingredients": [
         "millet",
         "chickpeas",
@@ -1363,6 +1391,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Restorative midday soup swirling mellow white miso off-heat into a ginger-shiitake broth filled with tender cooked millet, silken tofu cubes, baby bok choy, scallions, and sesame oil.",
+      "image": "millet/millet-lunch-warm-miso-ginger-tofu-bok-choy-millet-soup.webp",
+      "image_alt": "A light miso broth holds silken tofu cubes, millet, sliced shiitake, bok choy, and scallions.",
       "ingredients": [
         "millet",
         "tofu",
@@ -1466,6 +1496,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Omega-3 rich no-cook lunch layering warm or cool fluffy millet with flaked cooked salmon, baby arugula, crisp cucumber, celery, fresh dill weed, pumpkin seeds, lemon, and olive oil.",
+      "image": "millet/millet-lunch-mediterranean-poached-salmon-dill-millet-bowl.webp",
+      "image_alt": "Flaked salmon rests on millet, baby arugula, cucumber, and celery with fresh dill and toasted pepitas.",
       "ingredients": [
         "millet",
         "salmon",
@@ -1568,6 +1600,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Bright Latin-inspired grain bowl pairing lime-tossed fluffy millet with cumin-warmed black beans, crisp red bell pepper, creamy sliced avocado, red onion, cilantro, and olive oil.",
+      "image": "millet/millet-lunch-mexican-black-bean-avocado-cilantro-lime-millet.webp",
+      "image_alt": "Cilantro-lime millet is topped with black beans, diced red pepper, minced onion, and diced avocado.",
       "ingredients": [
         "millet",
         "black beans",
@@ -1672,6 +1706,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "One-skillet Mediterranean lunch folding fluffy millet into garlicky cannellini beans, tender artichoke hearts, baby spinach, Greek oregano, toasted pumpkin seeds, lemon, and olive oil.",
+      "image": "millet/millet-lunch-greek-white-bean-artichoke-oregano-millet-pilaf.webp",
+      "image_alt": "A millet pilaf holds artichoke hearts, cannellini beans, and wilted spinach with toasted pumpkin seeds.",
       "ingredients": [
         "millet",
         "white beans",
@@ -1773,6 +1809,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Fragrant turmeric-ginger roasted cauliflower florets tossed with soft cooked millet and red lentils, tucked into crisp romaine cups with fresh cilantro, black pepper, and lime.",
+      "image": "millet/millet-lunch-curried-cauliflower-lentil-turmeric-millet-cups.webp",
+      "image_alt": "Crisp romaine leaves hold golden roasted cauliflower, cooked millet, red lentils, and chopped cilantro.",
       "ingredients": [
         "millet",
         "cauliflower",
@@ -1873,6 +1911,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Scandinavian-inspired cold grain salad pairing fluffy millet with omega-3 rich flaked mackerel, crisp diced apple, celery, fresh dill, flat-leaf parsley, lemon, and walnut oil.",
+      "image": "millet/millet-lunch-nordic-mackerel-apple-celery-dill-millet-salad.webp",
+      "image_alt": "Flaked mackerel, diced apple, celery, and fresh dill are tossed with millet in a shallow bowl.",
       "ingredients": [
         "millet",
         "mackerel",
@@ -1977,6 +2017,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Comforting dairy-free risotto simmering toasted hulled millet in warm vegetable broth with golden shiitake caps, sweet shallot, garlic, fresh thyme, wilted spinach, black pepper, and olive oil.",
+      "image": "millet/millet-dinner-creamy-shiitake-thyme-garlic-millet-risotto.webp",
+      "image_alt": "Golden shiitake slices and wilted spinach sit in creamy millet risotto with cracked black pepper.",
       "ingredients": [
         "millet",
         "shiitake mushroom",
@@ -2078,6 +2120,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Aromatic one-pot stew simmering tender chicken bites, sweet potato cubes, and chickpeas with onion, ginger, turmeric, and Ceylon cinnamon, spooned over fluffy toasted millet with cilantro.",
+      "image": "millet/millet-dinner-moroccan-chicken-sweet-potato-cinnamon-millet-tagine.webp",
+      "image_alt": "Chicken, sweet potatoes, and chickpeas are spooned over fluffy millet and scattered with chopped cilantro.",
       "ingredients": [
         "millet",
         "chicken",
@@ -2189,6 +2233,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Effortless omega-3 dinner roasting garlic-dill salmon fillets alongside crisp asparagus on one pan, served over fluffy lemon-olive-oil toasted millet studded with toasted pumpkin seeds.",
+      "image": "millet/millet-dinner-sheet-pan-herb-salmon-asparagus-millet-pilaf.webp",
+      "image_alt": "Roasted salmon and asparagus are served beside lemon-dill millet studded with toasted pumpkin seeds.",
       "ingredients": [
         "millet",
         "salmon",
@@ -2291,6 +2337,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Soul-warming Italian one-pot stew simmering toasted millet directly with sweet carrot, garlic, onion, rosemary, diced tomato, creamy cannellini beans, and Tuscan kale in vegetable broth.",
+      "image": "millet/millet-dinner-tuscan-white-bean-kale-rosemary-millet-stew.webp",
+      "image_alt": "Cannellini beans, diced carrots, tomatoes, and ribboned Tuscan kale fill a warm millet stew.",
       "ingredients": [
         "millet",
         "white beans",
@@ -2403,6 +2451,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Golden pan-seared tofu glazed in ginger, garlic, low-sodium tamari, and toasted sesame oil over fluffy steamed millet alongside tender bright broccoli florets and scallions.",
+      "image": "millet/millet-dinner-korean-sesame-tofu-broccoli-ginger-millet-skillet.webp",
+      "image_alt": "Sesame-glazed tofu and broccoli sit over fluffy millet with scallions and toasted sesame seeds.",
       "ingredients": [
         "millet",
         "tofu",
@@ -2505,6 +2555,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Ayurvedic-inspired soothing one-pot meal simmering hulled millet and split red lentils together with whole cumin, ginger, golden turmeric, black pepper, wilted spinach, cilantro, and olive oil.",
+      "image": "millet/millet-dinner-indian-golden-khichdi-red-lentil-millet-pot.webp",
+      "image_alt": "Golden millet and red lentil khichdi holds wilted spinach beneath chopped fresh cilantro.",
       "ingredients": [
         "millet",
         "lentils",
@@ -2611,6 +2663,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Jewel-bright Persian-style dinner steaming toasted millet in fragrant saffron broth with fresh parsley and dill, topped with tenderly seared onion-spiced lamb, roasted pistachios, and lemon.",
+      "image": "millet/millet-dinner-persian-saffron-pistachio-herb-lamb-millet-pilaf.webp",
+      "image_alt": "Seared lamb and soft onions sit over golden saffron millet with herbs and chopped pistachios.",
       "ingredients": [
         "millet",
         "lamb",
@@ -2715,6 +2769,8 @@
       "cook_minutes": 26,
       "servings": 3,
       "summary": "Autumn-inspired cozy skillet-to-oven bake layering tender roasted butternut squash, caramelized onion, garlic, and toasted millet in savory broth, crowned with crispy sage leaves and walnuts.",
+      "image": "millet/millet-dinner-roasted-butternut-sage-walnut-millet-bake.webp",
+      "image_alt": "A golden butternut squash and millet bake is topped with whole crisp sage leaves and walnuts.",
       "ingredients": [
         "millet",
         "butternut squash",
@@ -2817,6 +2873,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Sweet halved bell peppers baked tender around a savory stuffing of fluffy yellow millet, diced zucchini, smashed chickpeas, ripe tomato, garlic, oregano, olive oil, and torn fresh basil.",
+      "image": "millet/millet-dinner-mediterranean-stuffed-bell-pepper-chickpea-millet.webp",
+      "image_alt": "Tender red pepper halves hold millet, chickpea, zucchini, and tomato filling with strips of fresh basil.",
       "ingredients": [
         "millet",
         "bell pepper",
@@ -2921,6 +2979,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Celebrating millet's West African heritage, this silky tomato-ginger stew simmers tender sweet potato and sliced okra with onion, garlic, toasted pepitas, and cilantro over fluffy steamed millet.",
+      "image": "millet/millet-dinner-west-african-sweet-potato-okra-tomato-millet-stew.webp",
+      "image_alt": "Tomato, sliced okra, and sweet potato stew is spooned over millet and topped with cilantro.",
       "ingredients": [
         "millet",
         "sweet potato",
@@ -3031,6 +3091,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Satin-smooth antioxidant breakfast shake blending chilled soft cooked yellow millet with wild blueberries, frozen banana, unsweetened oat milk, Ceylon cinnamon, and cold-pressed flaxseed oil.",
+      "image": "millet/millet-smoothies-velvet-blueberry-banana-flaxseed-millet-shake.webp",
+      "image_alt": "A clear glass holds a thick purple blueberry, banana, and millet smoothie with a smooth surface.",
       "ingredients": [
         "millet",
         "blueberry",
@@ -3107,6 +3169,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunlit anti-inflammatory smoothie blending tender cooked millet with frozen mango chunks, light coconut milk, grated fresh ginger, turmeric, black pepper, lime juice, and hemp hearts.",
+      "image": "millet/millet-smoothies-golden-mango-turmeric-ginger-coconut-millet.webp",
+      "image_alt": "A clear glass holds a smooth golden mango, turmeric, and coconut millet smoothie.",
       "ingredients": [
         "millet",
         "mango",
@@ -3198,6 +3262,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky horchata-inspired shake blending chilled cooked millet, almond milk, smooth almond butter, sweet strawberries, pitted Medjool date, chia seeds, and fragrant Ceylon cinnamon.",
+      "image": "millet/millet-smoothies-strawberry-almond-cinnamon-millet-horchata-shake.webp",
+      "image_alt": "A plain clear glass holds pale pink strawberry and almond millet horchata shake with fine foam.",
       "ingredients": [
         "millet",
         "strawberry",
@@ -3281,6 +3347,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Decadent velvety shake blending chilled soft millet, pitted dark cherries, unsweetened cacao powder, toasted walnuts, frozen banana, ground flaxseed, and unsweetened oat milk.",
+      "image": "millet/millet-smoothies-dark-cherry-cacao-walnut-millet-velvet.webp",
+      "image_alt": "A clear tumbler holds a smooth dark cherry, cacao, and walnut millet shake.",
       "ingredients": [
         "millet",
         "cherry",
@@ -3364,6 +3432,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing jade-green smoothie combining chilled soft millet, ripe juicy pear, tender baby spinach, fresh spearmint, ginger, lemon juice, hemp hearts, and light coconut milk.",
+      "image": "millet/millet-smoothies-green-spinach-pear-spearmint-hemp-millet-blend.webp",
+      "image_alt": "A plain clear glass holds a pale green spinach and pear millet smoothie with fine foam.",
       "ingredients": [
         "millet",
         "spinach",
@@ -3456,6 +3526,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Autumn pie-inspired sustaining shake blending chilled cooked millet, roasted sweet potato, toasted pecans, unsweetened oat milk, ginger, Ceylon cinnamon, chia seeds, and pure maple syrup.",
+      "image": "millet/millet-smoothies-roasted-sweet-potato-pecan-cinnamon-millet-shake.webp",
+      "image_alt": "A short clear glass holds thick orange sweet potato and pecan millet shake.",
       "ingredients": [
         "millet",
         "sweet potato",
@@ -3547,6 +3619,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Synbiotic deep-violet smoothie uniting prebiotic chilled cooked millet and toasted pepitas with live-culture plain kefir, juicy blackberries, frozen banana, and unsweetened oat milk.",
+      "image": "millet/millet-smoothies-blackberry-kefir-pumpkin-seed-millet-smoothie.webp",
+      "image_alt": "A clear tumbler holds deep violet blackberry and kefir millet smoothie with a bare surface.",
       "ingredients": [
         "millet",
         "blackberry",
@@ -3623,6 +3697,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright hydrating smoothie blending chilled cooked millet with frozen pineapple, peeled English cucumber, fresh sweet basil, grated ginger, lime juice, chia seeds, and light coconut milk.",
+      "image": "millet/millet-smoothies-pineapple-cucumber-basil-ginger-millet-cooler.webp",
+      "image_alt": "Pale yellow-green pineapple, cucumber, and basil millet smoothie fills a clear glass with fine green flecks.",
       "ingredients": [
         "millet",
         "pineapple",
@@ -3714,6 +3790,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Fragrant peach-blossom shake blending chilled tender millet with frozen ripe peaches, green cardamom, shelled pistachios, unsweetened almond milk, banana, and cold-pressed flaxseed oil.",
+      "image": "millet/millet-smoothies-peach-cardamom-pistachio-millet-sunrise.webp",
+      "image_alt": "A clear glass holds a thick pale peach millet smoothie with fine blended pistachio flecks.",
       "ingredients": [
         "millet",
         "peach",
@@ -3797,6 +3875,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Caffeine-free calming evening shake uniting chilled red rooibos tea, unsweetened oat milk, soft cooked millet, plump figs, toasted walnuts, pitted date, and Ceylon cinnamon.",
+      "image": "millet/millet-smoothies-fig-walnut-rooibos-millet-evening-shake.webp",
+      "image_alt": "A plain glass holds a frothy tan fig, walnut, and rooibos millet shake.",
       "ingredients": [
         "millet",
         "fig",
@@ -3882,6 +3962,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light, ultra-refreshing Mexican-style horchata blending soaked toasted millet, raw almonds, Ceylon cinnamon, pitted date, and orange zest with cold water, then straining clean over ice.",
+      "image": "millet/millet-juices-mexican-cinnamon-orange-millet-horchata-cooler.webp",
+      "image_alt": "A short clear tumbler holds pale creamy orange and millet horchata served over ice.",
       "ingredients": [
         "millet",
         "water",
@@ -3962,6 +4044,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-crimson West African cooler uniting chilled steeped hibiscus tea, silky strained toasted millet water, freshly pressed ginger juice, bright lime, spearmint, and a kiss of honey.",
+      "image": "millet/millet-juices-west-african-hibiscus-ginger-millet-bissap-cooler.webp",
+      "image_alt": "A tall glass of crimson hibiscus and millet agua fresca holds ice and fresh spearmint.",
       "ingredients": [
         "millet",
         "hibiscus",
@@ -4049,6 +4133,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Featherlight summer cooler pressing juicy watermelon, peeled English cucumber, and fresh spearmint through a fine sieve into chilled strained toasted millet water and crisp lime juice.",
+      "image": "millet/millet-juices-watermelon-spearmint-lime-millet-agua-fresca.webp",
+      "image_alt": "A clear tumbler is filled with rosy watermelon and spearmint millet agua fresca over ice.",
       "ingredients": [
         "millet",
         "watermelon",
@@ -4127,6 +4213,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous amber press uniting strained sweet carrot and orange juice with fresh ginger, golden turmeric, a tiny pinch of black pepper, and silky chilled toasted millet water.",
+      "image": "millet/millet-juices-golden-carrot-orange-turmeric-millet-water-tonic.webp",
+      "image_alt": "Bright orange carrot and turmeric millet-water tonic fills a short clear glass with ice.",
       "ingredients": [
         "millet",
         "carrot",
@@ -4212,6 +4300,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Clean green electrolyte-style cooler combining freshly strained cucumber, celery stalk, flat-leaf parsley, and ginger juice with chilled silky toasted millet water and bright lemon.",
+      "image": "millet/millet-juices-cucumber-celery-lemon-parsley-millet-garden-cooler.webp",
+      "image_alt": "A clear tumbler holds vivid green cucumber, celery, and parsley millet-water cooler with fine foam.",
       "ingredients": [
         "millet",
         "cucumber",
@@ -4298,6 +4388,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Orchard-bright crimson press blending crisp sweet apple and ruby pomegranate arils with Ceylon cinnamon and lemon, strained clean into velvety chilled toasted millet water.",
+      "image": "millet/millet-juices-pomegranate-apple-cinnamon-millet-water-press.webp",
+      "image_alt": "A clear glass holds ruby pomegranate and apple millet-water press served over clear ice.",
       "ingredients": [
         "millet",
         "pomegranate",
@@ -4376,6 +4468,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Aromatic golden melon agua fresca pressing ripe cantaloupe, fresh sweet basil leaves, and a hint of ginger cleanly into chilled toasted millet water brightened with fresh lime.",
+      "image": "millet/millet-juices-cantaloupe-basil-lime-chilled-millet-cooler.webp",
+      "image_alt": "A short clear glass holds golden cantaloupe and basil millet-water cooler over ice.",
       "ingredients": [
         "millet",
         "cantaloupe",
@@ -4453,6 +4547,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep garnet botanical press combining finely strained sweet beetroot, dark sweet cherries, fresh ginger, and bright lemon with soothing chilled toasted millet water.",
+      "image": "millet/millet-juices-beetroot-dark-cherry-ginger-millet-ruby-tonic.webp",
+      "image_alt": "Deep garnet beetroot and dark cherry millet-water tonic is served over ice in a clear glass.",
       "ingredients": [
         "millet",
         "beetroot",
@@ -4531,6 +4627,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soothing post-meal digestif cooler pairing lightly steeped fennel-seed toasted millet water with freshly strained golden pineapple, crisp peppermint leaves, and zesty lime.",
+      "image": "millet/millet-juices-pineapple-peppermint-fennel-millet-water-press.webp",
+      "image_alt": "Pale golden pineapple, peppermint, and fennel millet-water cooler is served over ice in a clear glass.",
       "ingredients": [
         "millet",
         "pineapple",
@@ -4610,6 +4708,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Delicate botanical cooler pressing sweet green grapes, fragrant fresh shiso leaves, and lemon balm through a fine sieve into chilled strained toasted millet water and bright lemon.",
+      "image": "millet/millet-juices-green-grape-shiso-lemon-balm-millet-infusion.webp",
+      "image_alt": "A clear glass holds pale green grape, shiso, and lemon balm millet infusion over ice.",
       "ingredients": [
         "millet",
         "grape",

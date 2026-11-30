@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Creamy garlic-scented cannellini beans and skillet-burst cherry tomatoes warmed in extra-virgin olive oil and folded off-heat with sweet floral marjoram over whole-grain toast.",
+      "image": "marjoram/marjoram-breakfast-tuscan-white-bean-tomato-toast.webp",
+      "image_alt": "Whole-grain toast holds warm cannellini beans, burst cherry tomatoes, and fresh sweet marjoram.",
       "ingredients": ["marjoram", "cannellini beans", "tomato", "whole grain bread", "garlic", "olive oil", "black pepper"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 2, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "finely chopped (or 1 tsp dried sweet marjoram)"},
@@ -43,6 +45,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Plush savory rolled oats simmered soft and crowned with browned shiitake mushrooms, wilted baby spinach, olive oil, cracked black pepper, and fragrant marjoram.",
+      "image": "marjoram/marjoram-breakfast-savory-shiitake-spinach-oat-porridge.webp",
+      "image_alt": "Savory rolled oats are topped with seared shiitake mushrooms, wilted spinach, and chopped marjoram.",
       "ingredients": ["marjoram", "oats", "shiitake mushroom", "spinach", "garlic", "olive oil", "black pepper"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1.5, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "chopped"},
@@ -75,6 +79,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Caramelized skillet-softened pear wedges layered over cool plain Greek yogurt with crushed toasted walnuts, lemon zest, honey, and delicate fresh sweet marjoram leaves.",
+      "image": "marjoram/marjoram-breakfast-warm-pear-yogurt-marjoram-bowl.webp",
+      "image_alt": "Warm honeyed pear wedges are nestled in Greek yogurt with chopped toasted walnuts and fresh marjoram.",
       "ingredients": ["marjoram", "pear", "yogurt", "walnut", "honey", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1, "unit": "tbsp", "item": "fresh sweet marjoram leaves", "note": "tender small leaves"},
@@ -107,6 +113,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Fragrant Levantine breakfast warming tender chickpeas in olive oil with garlic, ruby sumac, lemon juice, toasted sesame seeds, and sweet marjoram.",
+      "image": "marjoram/marjoram-breakfast-levantine-olive-oil-marjoram-chickpea-skillet.webp",
+      "image_alt": "Warm chickpeas are tossed with diced tomato, ground sumac, toasted sesame seeds, and sweet marjoram.",
       "ingredients": ["marjoram", "chickpeas", "sumac", "garlic", "sesame seed", "lemon", "olive oil", "tomato"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 2, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "chopped (or 1 tsp dried)"},
@@ -140,6 +148,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Velvety egg-free morning scramble combining soft crumbled tofu, diced red bell pepper, olive oil, golden turmeric, sweet basil, and fresh marjoram.",
+      "image": "marjoram/marjoram-breakfast-tofu-bell-pepper-marjoram-scramble.webp",
+      "image_alt": "Golden soft tofu is scrambled with diced red bell peppers, chopped marjoram, and ribboned basil.",
       "ingredients": ["marjoram", "tofu", "bell pepper", "basil", "turmeric", "olive oil", "garlic"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1.5, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "finely chopped"},
@@ -172,6 +182,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Autumnal savory breakfast pairing nutty buckwheat groats and tender diced butternut squash with olive oil, toasted pumpkin seeds, cinnamon-warmth, and sweet marjoram.",
+      "image": "marjoram/marjoram-breakfast-savory-buckwheat-roasted-squash-marjoram.webp",
+      "image_alt": "Roasted butternut squash is folded through buckwheat groats scattered with marjoram and toasted pumpkin seeds.",
       "ingredients": ["marjoram", "buckwheat groats", "butternut squash", "pumpkin seed", "onion", "olive oil", "black pepper"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1.5, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "chopped"},
@@ -204,6 +216,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Velvety almond-milk oatmeal simmered with ripe chopped apricots, sliced toasted almonds, vanilla, flaxseed oil, and a delicate finishing scatter of fresh sweet marjoram.",
+      "image": "marjoram/marjoram-breakfast-apricot-almond-marjoram-oats.webp",
+      "image_alt": "Warm almond milk oats hold stewed apricots, toasted sliced almonds, and finely chopped marjoram.",
       "ingredients": ["marjoram", "oats", "apricot", "almond", "almond milk", "flaxseed oil", "vanilla"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 2, "unit": "tsp", "item": "fresh sweet marjoram leaves", "note": "finely minced"},
@@ -236,6 +250,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Crisp dark rye toast layered with lemon-bright smashed avocado, juicy ripe tomato slices, extra-virgin olive oil, cracked black pepper, and fresh sweet marjoram.",
+      "image": "marjoram/marjoram-breakfast-avocado-tomato-marjoram-rye-tartine.webp",
+      "image_alt": "Dark rye toast with smashed avocado and ripe tomato slices is topped with fresh marjoram leaves.",
       "ingredients": ["marjoram", "rye bread", "avocado", "tomato", "lemon", "olive oil", "black pepper"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 2, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "whole small leaves"},
@@ -268,6 +284,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Cozy savory grain breakfast sautéing sliced button mushrooms and sweet leeks in olive oil with warm cooked pearl barley, caraway, and sweet marjoram.",
+      "image": "marjoram/marjoram-breakfast-mushroom-leek-barley-morning-bowl.webp",
+      "image_alt": "Tender pearl barley is tossed with browned button mushrooms, soft leeks, and finely chopped marjoram.",
       "ingredients": ["marjoram", "button mushroom", "leek", "barley", "caraway", "olive oil", "garlic"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1.5, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "chopped (or 1 tsp dried)"},
@@ -300,6 +318,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing probiotic breakfast layering thick kefir and Greek yogurt with wild blueberries, sweet orange zest, toasted rolled oats, chia seeds, and fresh sweet marjoram.",
+      "image": "marjoram/marjoram-breakfast-kefir-blueberry-orange-marjoram-parfait.webp",
+      "image_alt": "Wild blueberries, orange segments, and toasted oats top a glass of creamy kefir and yogurt.",
       "ingredients": ["marjoram", "kefir", "yogurt", "blueberry", "orange", "oats", "chia seed"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1, "unit": "tsp", "item": "fresh sweet marjoram leaves", "note": "very finely snipped"},
@@ -332,6 +352,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Hearty German-inspired Linsensuppe simmering green lentils, diced carrots, celery stalk, sweet onion, and caraway in rich broth finished generously with sweet marjoram and lemon.",
+      "image": "marjoram/marjoram-lunch-german-lentil-carrot-caraway-marjoram-soup.webp",
+      "image_alt": "Tender green lentils, diced carrots, celery, and sweet marjoram fill a bowl of warm soup.",
       "ingredients": ["marjoram", "lentil", "carrot", "celery stalk", "onion", "caraway", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 2, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "chopped (or 1.5 tsp dried sweet marjoram)"},
@@ -365,6 +387,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Genoese coastal salad pairing creamy cannellini beans, peppery baby arugula, crushed toasted walnuts, lemon juice, fruity olive oil, and abundant fresh sweet marjoram.",
+      "image": "marjoram/marjoram-lunch-ligurian-walnut-marjoram-white-bean-salad.webp",
+      "image_alt": "Cannellini beans and baby arugula are tossed with chopped toasted walnuts and fresh marjoram.",
       "ingredients": ["marjoram", "cannellini beans", "arugula", "walnut", "lemon", "olive oil", "garlic"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 0.25, "unit": "cup", "item": "fresh sweet marjoram leaves"},
@@ -397,6 +421,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Meltingly soft olive-oil roasted eggplant cubes and warm chickpeas folded into whole-wheat wraps with lemon-tahini sauce, romaine lettuce, tomato, and fresh marjoram.",
+      "image": "marjoram/marjoram-lunch-mediterranean-roasted-eggplant-chickpea-wrap.webp",
+      "image_alt": "A whole-wheat wrap holds roasted eggplant, chickpeas, romaine, diced tomato, and creamy tahini sauce.",
       "ingredients": ["marjoram", "eggplant", "chickpeas", "sesame seed", "romaine lettuce", "tomato", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 3, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "chopped"},
@@ -430,6 +456,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Ribollita-inspired midday pot simmering tender kale ribbons, cooked pearl barley, white beans, sweet garlic, and crushed tomatoes finished with olive oil and fresh marjoram.",
+      "image": "marjoram/marjoram-lunch-tuscan-kale-barley-tomato-marjoram-soup.webp",
+      "image_alt": "Cannellini beans, pearl barley, and Tuscan kale sit in tomato broth with chopped marjoram.",
       "ingredients": ["marjoram", "kale", "barley", "cannellini beans", "tomato", "garlic", "olive oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 3, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "chopped"},
@@ -462,6 +490,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Sun-drenched Provençal vegetable sauté of diced zucchini, sweet bell pepper, ripe tomato, garlic, and olive oil tossed over warm quinoa with abundant fresh marjoram.",
+      "image": "marjoram/marjoram-lunch-provencal-zucchini-bell-pepper-quinoa-bowl.webp",
+      "image_alt": "Sautéed zucchini, peppers, and ripe tomato are spooned over warm quinoa with fresh marjoram.",
       "ingredients": ["marjoram", "zucchini", "bell pepper", "tomato", "quinoa", "garlic", "olive oil", "thyme"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 3, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "chopped"},
@@ -495,6 +525,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender shredded poached chicken tossed with quartered artichoke hearts, crisp celery stalk, romaine ribbons, lemon-olive oil dressing, and fragrant fresh marjoram.",
+      "image": "marjoram/marjoram-lunch-poached-chicken-artichoke-marjoram-salad.webp",
+      "image_alt": "Shredded poached chicken, romaine, and quartered artichoke hearts are tossed with marjoram and lemon dressing.",
       "ingredients": ["marjoram", "chicken", "artichoke", "celery stalk", "romaine lettuce", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 3, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "roughly chopped"},
@@ -527,6 +559,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Cozy ful-medames-style warm bowl mashing tender fava beans with cumin, garlic, fresh lemon juice, olive oil, diced ripe tomato, and fragrant sweet marjoram.",
+      "image": "marjoram/marjoram-lunch-egyptian-fava-bean-marjoram-olive-oil-bowl.webp",
+      "image_alt": "Warm mashed fava beans are topped with finely diced ripe tomato and sweet marjoram.",
       "ingredients": ["marjoram", "fava beans", "tomato", "cumin", "garlic", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 2, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "chopped (or 1 tsp dried)"},
@@ -559,6 +593,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Golden pan-browned button mushrooms deglazed with a splash of lemon and vegetable broth, tossed off-heat with fresh sweet marjoram and spooned over warm toasted rye.",
+      "image": "marjoram/marjoram-lunch-button-mushroom-rye-toast-marjoram.webp",
+      "image_alt": "Golden sliced button mushrooms and fresh marjoram are piled onto a thick slice of rye toast.",
       "ingredients": ["marjoram", "button mushroom", "rye bread", "garlic", "onion", "thyme", "olive oil", "lemon"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 2, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "chopped"},
@@ -592,6 +628,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous jewel-toned lunch salad combining tender cooked beetroot wedges, sweet navel orange segments, baby arugula, chopped pistachios, olive oil, and fresh marjoram.",
+      "image": "marjoram/marjoram-lunch-roasted-beet-orange-pistachio-marjoram-salad.webp",
+      "image_alt": "Roasted beetroot, orange segments, and arugula are scattered with chopped pistachios and fresh marjoram leaves.",
       "ingredients": ["marjoram", "beetroot", "orange", "pistachio", "arugula", "olive oil", "lemon"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 2, "unit": "tbsp", "item": "fresh sweet marjoram leaves"},
@@ -624,6 +662,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Silky autumn soup simmering diced butternut squash, crisp apple, sweet onion, and garlic in broth until spoon-soft, blended smooth and finished with fresh sweet marjoram.",
+      "image": "marjoram/marjoram-lunch-velvety-butternut-apple-marjoram-bisque.webp",
+      "image_alt": "Smooth golden butternut squash and apple bisque is topped with toasted pumpkin seeds and fresh marjoram.",
       "ingredients": ["marjoram", "butternut squash", "apple", "onion", "garlic", "olive oil", "pumpkin seed"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 2, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "chopped, divided"},
@@ -656,6 +696,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Homestyle Italian skillet supper braising tender chicken thighs in crushed tomatoes, sweet onions, garlic, olive oil, and lemon zest showered generously with sweet marjoram.",
+      "image": "marjoram/marjoram-dinner-italian-braised-chicken-tomato-marjoram.webp",
+      "image_alt": "Tomato-braised chicken and sweet onions are served over warm grains with finely chopped marjoram.",
       "ingredients": ["marjoram", "chicken", "tomato", "onion", "garlic", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 0.25, "unit": "cup", "item": "fresh marjoram leaves", "note": "roughly chopped"},
@@ -688,6 +730,8 @@
       "cook_minutes": 35,
       "servings": 4,
       "summary": "Comforting Czech-inspired quick goulash simmering finely diced lean beef, sweet carrots, mushrooms, paprika-warmed onion, and caraway finished with abundant sweet marjoram.",
+      "image": "marjoram/marjoram-dinner-central-european-beef-mushroom-marjoram-stew.webp",
+      "image_alt": "Diced beef, carrots, and sliced button mushrooms sit in a rich paprika and caraway stew.",
       "ingredients": ["marjoram", "beef", "button mushroom", "carrot", "onion", "caraway", "garlic", "olive oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 3, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "chopped (or 1.5 tsp dried sweet marjoram)"},
@@ -721,6 +765,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Moist sheet-pan salmon baked gently beside crisp-tender broccoli florets brushed with garlic olive oil, bright lemon zest, and a lush finish of fresh sweet marjoram.",
+      "image": "marjoram/marjoram-dinner-herb-crusted-salmon-roasted-broccoli-marjoram.webp",
+      "image_alt": "Baked salmon and roasted broccoli are scattered with fresh marjoram and bright lemon zest.",
       "ingredients": ["marjoram", "salmon", "broccoli", "lemon", "garlic", "olive oil", "black pepper"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 3, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "finely chopped, divided"},
@@ -753,6 +799,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Eastern Mediterranean skillet supper combining lean ground lamb, meltingly tender diced eggplant, chickpeas, ripe tomatoes, warm cinnamon, and fragrant sweet marjoram.",
+      "image": "marjoram/marjoram-dinner-mediterranean-lamb-chickpea-eggplant-braise.webp",
+      "image_alt": "Ground lamb, chickpeas, and soft diced eggplant are simmered in tomatoes and spooned over brown rice.",
       "ingredients": ["marjoram", "lamb", "eggplant", "chickpeas", "tomato", "onion", "cinnamon", "olive oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 0.25, "unit": "cup", "item": "fresh marjoram leaves", "note": "chopped"},
@@ -786,6 +834,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Ligurian salsa di noci-inspired dinner folding velvety blended walnuts, sweet olive-oil leeks, garlic, lemon zest, and abundant fresh marjoram into warm brown rice.",
+      "image": "marjoram/marjoram-dinner-ligurian-walnut-marjoram-brown-rice-risotto.webp",
+      "image_alt": "A bowl of creamy brown rice holds tender leeks and a glossy walnut and marjoram sauce.",
       "ingredients": ["marjoram", "brown rice", "walnut", "leek", "garlic", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 0.25, "unit": "cup", "item": "fresh sweet marjoram leaves", "note": "chopped, divided"},
@@ -818,6 +868,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized diced sweet potatoes, sweet bell peppers, and warm black beans roasted with cumin and olive oil, finished with avocado, lime-bright lemon, and sweet marjoram.",
+      "image": "marjoram/marjoram-dinner-roasted-sweet-potato-black-bean-marjoram-tray.webp",
+      "image_alt": "Roasted sweet potatoes, red peppers, and black beans are tossed with diced avocado and fresh marjoram.",
       "ingredients": ["marjoram", "sweet potato", "black beans", "bell pepper", "avocado", "cumin", "olive oil", "lemon"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 3, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "chopped"},
@@ -851,6 +903,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Ligurian-style steamed littleneck clams bathed in a fragrant pan broth of burst cherry tomatoes, garlic, lemon juice, extra-virgin olive oil, and abundant fresh marjoram.",
+      "image": "marjoram/marjoram-dinner-steamed-clams-garlic-tomato-marjoram-broth.webp",
+      "image_alt": "Open littleneck clams sit in garlic and cherry tomato broth with marjoram and warm bread.",
       "ingredients": ["marjoram", "clams", "tomato", "garlic", "lemon", "olive oil", "whole grain bread"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 0.25, "unit": "cup", "item": "fresh sweet marjoram leaves", "note": "plus a few sprigs for steaming"},
@@ -883,6 +937,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Deeply aromatic Central European plant-based supper braising meaty shiitakes, sweet caramelized onions, garlic, and toasted buckwheat groats finished with walnut oil and marjoram.",
+      "image": "marjoram/marjoram-dinner-german-shiitake-buckwheat-marjoram-casserole.webp",
+      "image_alt": "Meaty shiitake mushrooms and caramelized onion are tossed with buckwheat groats and chopped marjoram.",
       "ingredients": ["marjoram", "shiitake mushroom", "buckwheat groats", "onion", "garlic", "olive oil", "walnut oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 3, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "chopped"},
@@ -915,6 +971,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Caramelized golden cauliflower florets roasted with olive oil, garlic, and rosemary, tossed warm with creamy cannellini beans, lemon zest, and abundant fresh sweet marjoram.",
+      "image": "marjoram/marjoram-dinner-tuscan-roast-cauliflower-cannellini-marjoram.webp",
+      "image_alt": "Golden roasted cauliflower florets are tossed with creamy cannellini beans and chopped fresh marjoram.",
       "ingredients": ["marjoram", "cauliflower", "cannellini beans", "rosemary", "garlic", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 0.25, "unit": "cup", "item": "fresh sweet marjoram leaves", "note": "roughly chopped"},
@@ -947,6 +1005,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Mediterranean weeknight skillet warming crisp-tender asparagus, garlic, nutty pearl barley, and flaky olive-oil tuna finished with bright lemon and fresh sweet marjoram.",
+      "image": "marjoram/marjoram-dinner-lemon-garlic-tuna-asparagus-barley-skillet.webp",
+      "image_alt": "Flaked tuna, tender asparagus pieces, and pearl barley are tossed with fresh marjoram and lemon zest.",
       "ingredients": ["marjoram", "tuna", "asparagus", "barley", "garlic", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 3, "unit": "tbsp", "item": "fresh marjoram leaves", "note": "chopped"},
@@ -979,6 +1039,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant violet Mediterranean smoothie blending wild blueberries, juicy peeled navel orange, Greek yogurt, oat milk, flaxseed oil, and floral fresh sweet marjoram.",
+      "image": "marjoram/marjoram-smoothies-mediterranean-orange-blueberry-marjoram.webp",
+      "image_alt": "A short clear glass holds a smooth violet blueberry, orange, yogurt, and marjoram smoothie.",
       "ingredients": ["marjoram", "orange", "blueberry", "yogurt", "oat milk", "flaxseed oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1, "unit": "tsp", "item": "fresh sweet marjoram leaves", "note": "tender leaves"},
@@ -1010,6 +1072,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush dairy-free ruby smoothie uniting frozen dark sweet cherries, smooth almond butter, almond milk, orange zest, flaxseed oil, and fresh sweet marjoram leaves.",
+      "image": "marjoram/marjoram-smoothies-dark-cherry-almond-flax-marjoram.webp",
+      "image_alt": "A velvety ruby dark cherry and almond smoothie fills a short clear glass.",
       "ingredients": ["marjoram", "cherry", "almond", "almond milk", "orange", "flaxseed oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1, "unit": "tsp", "item": "fresh sweet marjoram leaves"},
@@ -1041,6 +1105,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Gentle fiber-rich breakfast shake blending ripe orchard pear, frozen banana, rolled oats, chilled oat milk, cinnamon, and delicate fresh sweet marjoram.",
+      "image": "marjoram/marjoram-smoothies-orchard-pear-banana-oat-marjoram.webp",
+      "image_alt": "A clear glass holds a thick pale tan pear, banana, and rolled oat smoothie.",
       "ingredients": ["marjoram", "pear", "banana", "oats", "oat milk", "cinnamon"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1, "unit": "tsp", "item": "fresh sweet marjoram leaves"},
@@ -1072,6 +1138,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich amethyst berry smoothie pairing plump blackberries, plain Greek yogurt, lemon juice, cold water, cold-pressed walnut oil, and fragrant sweet marjoram.",
+      "image": "marjoram/marjoram-smoothies-blackberry-yogurt-walnut-oil-marjoram.webp",
+      "image_alt": "A clear glass holds a smooth deep purple blackberry, Greek yogurt, and marjoram smoothie.",
       "ingredients": ["marjoram", "blackberry", "yogurt", "lemon", "walnut oil", "water"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1, "unit": "tsp", "item": "fresh sweet marjoram leaves"},
@@ -1103,6 +1171,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Golden Provençal smoothie blending chilled ripe cantaloupe, sweet apricots, plain Greek yogurt, fruity extra-virgin olive oil, and fresh marjoram leaves.",
+      "image": "marjoram/marjoram-smoothies-apricot-cantaloupe-olive-oil-marjoram.webp",
+      "image_alt": "A smooth golden apricot and cantaloupe yogurt smoothie fills an unmarked clear glass.",
       "ingredients": ["marjoram", "apricot", "cantaloupe", "yogurt", "olive oil", "lemon"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1, "unit": "tsp", "item": "fresh sweet marjoram leaves"},
@@ -1134,6 +1204,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rosy gut-friendly smoothie uniting tangy plain kefir, sweet strawberries, crisp cored apple, chia seeds, and aromatic fresh sweet marjoram leaves.",
+      "image": "marjoram/marjoram-smoothies-strawberry-apple-kefir-marjoram.webp",
+      "image_alt": "A clear glass holds a frothy light pink strawberry, apple, and kefir smoothie.",
       "ingredients": ["marjoram", "strawberry", "apple", "kefir", "chia seed", "lemon"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1, "unit": "tsp", "item": "fresh sweet marjoram leaves"},
@@ -1165,6 +1237,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Artisanal dairy-free cacao shake blending frozen banana, finely chopped 70% dark chocolate, fresh orange zest, oat milk, walnut oil, and a whisper of sweet marjoram.",
+      "image": "marjoram/marjoram-smoothies-dark-chocolate-orange-banana-marjoram.webp",
+      "image_alt": "A plain clear glass holds a smooth dark chocolate, orange, and banana smoothie.",
       "ingredients": ["marjoram", "dark chocolate", "orange", "banana", "oat milk", "walnut oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 0.75, "unit": "tsp", "item": "fresh sweet marjoram leaves", "note": "finely minced"},
@@ -1196,6 +1270,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Calming botanical smoothie blending frozen seedless red grapes, tart raspberries, lemon balm leaves, almond milk, flaxseed oil, and fresh sweet marjoram.",
+      "image": "marjoram/marjoram-smoothies-red-grape-raspberry-lemon-balm-marjoram.webp",
+      "image_alt": "A clear tumbler holds a smooth ruby red grape, raspberry, and lemon balm smoothie.",
       "ingredients": ["marjoram", "grape", "raspberry", "lemon balm", "almond milk", "flaxseed oil"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1, "unit": "tsp", "item": "fresh sweet marjoram leaves"},
@@ -1227,6 +1303,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety autumn-spiced shake blending chilled roasted sweet potato, soft Medjool date, oat milk, Ceylon cinnamon, almond butter, and a delicate hint of sweet marjoram.",
+      "image": "marjoram/marjoram-smoothies-roasted-sweet-potato-date-cinnamon-marjoram.webp",
+      "image_alt": "A short clear glass holds a creamy golden sweet potato and date smoothie over two ice cubes.",
       "ingredients": ["marjoram", "sweet potato", "date", "cinnamon", "almond", "oat milk"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 0.75, "unit": "tsp", "item": "fresh sweet marjoram leaves", "note": "finely minced"},
@@ -1258,6 +1336,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky pale-jade smoothie blending cool peeled cucumber, juicy ripe pear, creamy avocado, fresh lemon juice, baby spinach, cold water, and fragrant fresh marjoram.",
+      "image": "marjoram/marjoram-smoothies-cucumber-pear-avocado-lemon-marjoram.webp",
+      "image_alt": "A clear glass holds a silky pale green cucumber, pear, and avocado smoothie.",
       "ingredients": ["marjoram", "cucumber", "pear", "avocado", "spinach", "lemon", "water"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1.5, "unit": "tsp", "item": "fresh sweet marjoram leaves"},
@@ -1290,6 +1370,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous autumn orchard press uniting sweet apples, juicy ripe pear, fresh lemon juice, cold water, and delicate floral sweet marjoram leaves.",
+      "image": "marjoram/marjoram-juices-apple-pear-fresh-marjoram-orchard-press.webp",
+      "image_alt": "A clear glass holds golden apple and pear press over ice with one small marjoram sprig.",
       "ingredients": ["marjoram", "apple", "pear", "lemon", "water"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 2, "unit": "tbsp", "item": "fresh sweet marjoram leaves"},
@@ -1320,6 +1402,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-bright Levantine citrus cooler pairing freshly pressed sweet orange juice, ruby pomegranate arils, lemon juice, and gently bruised fresh sweet marjoram.",
+      "image": "marjoram/marjoram-juices-mediterranean-orange-pomegranate-marjoram.webp",
+      "image_alt": "A short tumbler holds bright red orange and pomegranate marjoram cooler served over ice.",
       "ingredients": ["marjoram", "orange", "pomegranate arils", "lemon", "water"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 2, "unit": "tbsp", "item": "fresh sweet marjoram leaves"},
@@ -1350,6 +1434,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Traditional Mediterranean herbal marjoram tea steeped gently and chilled, combined with pressed crisp apple, grated fresh ginger, and bright lemon juice.",
+      "image": "marjoram/marjoram-juices-steeped-marjoram-lemon-ginger-apple-tonic.webp",
+      "image_alt": "A clear glass holds pale golden apple, ginger, and marjoram infusion over clear ice cubes.",
       "ingredients": ["marjoram", "apple", "ginger", "lemon", "water"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 2, "unit": "tsp", "item": "dried sweet marjoram (or 2 tbsp fresh sprigs)", "note": "steeped covered 4 minutes in 3/4 cup hot water and chilled"},
@@ -1380,6 +1466,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Polyphenol-rich violet juice pressing chilled purple grapes, wild blueberries, fresh lemon juice, cold water, and aromatic sweet marjoram leaves.",
+      "image": "marjoram/marjoram-juices-purple-grape-blueberry-marjoram-botanical.webp",
+      "image_alt": "A short clear glass holds deep violet purple grape and blueberry juice served over ice.",
       "ingredients": ["marjoram", "grape", "blueberry", "lemon", "water"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1.5, "unit": "tbsp", "item": "fresh sweet marjoram leaves"},
@@ -1410,6 +1498,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Velvety sunlit Mediterranean nectar uniting chilled steeped sweet marjoram tea, fresh orange juice, ripe apricots, and a touch of lemon.",
+      "image": "marjoram/marjoram-juices-apricot-orange-marjoram-sunlit-press.webp",
+      "image_alt": "A clear glass holds smooth bright orange apricot and marjoram press with ice.",
       "ingredients": ["marjoram", "apricot", "orange", "lemon", "water"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1.5, "unit": "tsp", "item": "dried sweet marjoram (or 1.5 tbsp fresh)", "note": "steeped in 1/2 cup hot water 4 minutes and chilled"},
@@ -1440,6 +1530,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean emerald garden juice pressing hydrating celery stalks, crisp green apple, peeled cucumber, fresh lemon juice, and tender fresh sweet marjoram.",
+      "image": "marjoram/marjoram-juices-celery-apple-lemon-marjoram-garden-press.webp",
+      "image_alt": "Vivid green celery and apple juice is served over ice in a plain clear tumbler.",
       "ingredients": ["marjoram", "celery stalk", "apple", "cucumber", "lemon"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1.5, "unit": "tbsp", "item": "fresh sweet marjoram leaves"},
@@ -1470,6 +1562,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Smooth ruby iced cooler steeping mild black tea with sweet marjoram, then blending with strained dark sweet cherries and a splash of fresh orange juice.",
+      "image": "marjoram/marjoram-juices-dark-cherry-black-tea-marjoram-cooler.webp",
+      "image_alt": "A clear tumbler is filled with deep ruby cherry and black tea cooler over ice.",
       "ingredients": ["marjoram", "black tea", "cherry", "orange", "water"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1.5, "unit": "tbsp", "item": "fresh marjoram sprigs", "note": "steeped with black tea 3 minutes and strained"},
@@ -1500,6 +1594,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny tangerine wellness juice pressing sweet carrots, juicy peeled navel orange, crisp apple, fresh ginger, and aromatic sweet marjoram leaves.",
+      "image": "marjoram/marjoram-juices-carrot-orange-apple-marjoram-golden.webp",
+      "image_alt": "A glass holds bright orange carrot and apple marjoram juice over two visible ice cubes.",
       "ingredients": ["marjoram", "carrot", "orange", "apple", "ginger"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1.5, "unit": "tbsp", "item": "fresh sweet marjoram leaves"},
@@ -1530,6 +1626,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp hydrating summer cooler pressing sweet ripe cantaloupe, peeled cucumber, fresh spearmint, lemon juice, and delicate fresh sweet marjoram.",
+      "image": "marjoram/marjoram-juices-cantaloupe-cucumber-spearmint-marjoram.webp",
+      "image_alt": "A short clear glass holds golden cantaloupe, cucumber, and spearmint cooler served over ice.",
       "ingredients": ["marjoram", "cantaloupe", "cucumber", "spearmint", "lemon"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1.5, "unit": "tbsp", "item": "fresh sweet marjoram leaves"},
@@ -1560,6 +1658,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Earthy-sweet crimson juice pressing raw beetroot, juicy ripe pear, hydrating celery stalk, fresh lemon juice, and floral fresh sweet marjoram.",
+      "image": "marjoram/marjoram-juices-beetroot-pear-lemon-marjoram-ruby.webp",
+      "image_alt": "A clear tumbler holds crimson beetroot, pear, and marjoram press served over ice.",
       "ingredients": ["marjoram", "beetroot", "pear", "celery stalk", "lemon"],
       "ingredient_details": [
         {"key": "marjoram", "amount": 1.5, "unit": "tbsp", "item": "fresh sweet marjoram leaves"},

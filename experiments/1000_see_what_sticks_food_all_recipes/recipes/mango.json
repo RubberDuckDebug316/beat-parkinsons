@@ -11,6 +11,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky saffron-and-cardamom pureed ripe mango swirled over thick probiotic yogurt with soaked chia seeds, crushed green pistachios, and spearmint.",
+      "image": "mango/mango-breakfast-cardamom-aamras-mango-yogurt-pistachio-bowl.webp",
+      "image_alt": "Golden cardamom mango purée pools over thick yogurt with diced mango, chopped pistachios, and fresh spearmint.",
       "ingredients": [
         "mango",
         "yogurt",
@@ -99,6 +101,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Nutty cooked brown rice gently warmed in light coconut milk with fresh ginger and lime zest, crowned with ripe mango fans and toasted sesame seeds.",
+      "image": "mango/mango-breakfast-warm-coconut-brown-rice-mango-sesame.webp",
+      "image_alt": "Thin mango ribbons are fanned beside warm coconut brown rice and sprinkled with toasted sesame seeds.",
       "ingredients": [
         "mango",
         "brown rice",
@@ -184,6 +188,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead rolled oats steeped in turmeric-black pepper oat milk with ground flaxseed, layered with juicy diced mango and smooth cashew butter.",
+      "image": "mango/mango-breakfast-golden-turmeric-mango-overnight-oats.webp",
+      "image_alt": "A glass jar of turmeric mango overnight oats is topped with diced mango and swirls of cashew butter.",
       "ingredients": [
         "mango",
         "oats",
@@ -274,6 +280,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Toasty buckwheat groats simmered soft in oat milk and topped with gently skillet-warmed ginger mango, Ceylon cinnamon, walnuts, and flaxseed oil.",
+      "image": "mango/mango-breakfast-warm-buckwheat-caramelized-ginger-mango-walnut.webp",
+      "image_alt": "Warm buckwheat porridge holds soft ginger warmed mango pieces and a topping of chopped toasted walnuts.",
       "ingredients": [
         "mango",
         "buckwheat groats",
@@ -361,6 +369,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tangy live-culture kefir layered with golden mango cubes, ruby raspberries, toasted rolled oats, nutty hemp hearts, pumpkin seeds, and honey.",
+      "image": "mango/mango-breakfast-kefir-mango-raspberry-hemp-parfait.webp",
+      "image_alt": "A clear parfait bowl shows layers of kefir, diced mango, and raspberries beneath toasted pumpkin seeds.",
       "ingredients": [
         "mango",
         "kefir",
@@ -445,6 +455,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Delicate dairy-free, egg-free chickpea flour crepes filled with softly stewed lime-spearmint mango and dusted with toasted almonds.",
+      "image": "mango/mango-breakfast-chickpea-coconut-crepes-warm-mango-lime.webp",
+      "image_alt": "Thin folded chickpea crepes hold warm mango lime compote and are topped with crushed toasted almonds.",
       "ingredients": [
         "mango",
         "chickpeas",
@@ -533,6 +545,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Crisp whole-grain rye spread with roasted almond butter and layered with silky mango slices, zesty lime, chia seeds, honey, and a tiny pinch of cayenne.",
+      "image": "mango/mango-breakfast-rye-almond-butter-mango-cayenne-lime-toast.webp",
+      "image_alt": "Toasted rye spread with almond butter holds thin mango slices, chia seeds, lime zest, and cayenne.",
       "ingredients": [
         "mango",
         "rye bread",
@@ -620,6 +634,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Fluffy almond-milk quinoa perfumed with Ceylon cinnamon and topped with golden mango cubes, sweet blueberries, toasted pecans, and ground flaxseed.",
+      "image": "mango/mango-breakfast-cinnamon-quinoa-mango-blueberry-pecan-bowl.webp",
+      "image_alt": "A warm cinnamon quinoa bowl is topped with diced mango, fresh blueberries, and chopped toasted pecans.",
       "ingredients": [
         "mango",
         "quinoa",
@@ -706,6 +722,8 @@
       "cook_minutes": 24,
       "servings": 6,
       "summary": "Make-ahead egg-free baked oatmeal studded with sweet mango cubes, mashed banana, ground flaxseed, toasted walnuts, vanilla, and cinnamon.",
+      "image": "mango/mango-breakfast-baked-mango-banana-walnut-oat-squares.webp",
+      "image_alt": "Two golden mango and banana oat squares have baked mango pieces and toasted walnut bits on top.",
       "ingredients": [
         "mango",
         "oats",
@@ -800,6 +818,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Creamy slow-simmered pearl barley infused with golden saffron and green cardamom, garnished with sweet mango, soft dates, and slivered almonds.",
+      "image": "mango/mango-breakfast-saffron-barley-mango-date-almond-bowl.webp",
+      "image_alt": "Golden saffron barley porridge with soft dates is topped with diced mango and toasted slivered almonds.",
       "ingredients": [
         "mango",
         "barley",
@@ -888,6 +908,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Protein-rich black beans, ripe golden mango, buttery avocado, sweet bell pepper, fresh cilantro, and toasted pumpkin seeds tossed in lime olive oil.",
+      "image": "mango/mango-lunch-black-bean-mango-avocado-cilantro-lime-salad.webp",
+      "image_alt": "Black beans, diced mango, avocado, and red pepper are tossed with cilantro and sprinkled with pumpkin seeds.",
       "ingredients": [
         "mango",
         "black beans",
@@ -984,6 +1006,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Chilled 100% buckwheat noodles tossed with ribbons of sweet mango, carrot, cucumber, sweet basil, cilantro, roasted cashews, and sesame-lime dressing.",
+      "image": "mango/mango-lunch-southeast-asian-mango-carrot-cashew-buckwheat-noodles.webp",
+      "image_alt": "Chilled buckwheat noodles hold mango matchsticks, carrot, cucumber, and fresh herbs beneath chopped toasted cashews.",
       "ingredients": [
         "mango",
         "buckwheat groats",
@@ -1088,6 +1112,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Tender chickpeas warmed briefly with fragrant toasted cumin, turmeric, and crispy curry leaves, then tossed cool with sweet mango, cucumber, lemon, and cilantro.",
+      "image": "mango/mango-lunch-indian-chickpea-mango-curry-leaf-salad.webp",
+      "image_alt": "Chickpeas, diced mango, and cucumber are tossed with toasted curry leaves and fresh cilantro.",
       "ingredients": [
         "mango",
         "chickpeas",
@@ -1188,6 +1214,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Tender ginger-sesame seared tuna plated over crisp romaine hearts with ripe golden mango, creamy avocado, scallions, lime, and toasted sesame seeds.",
+      "image": "mango/mango-lunch-seared-tuna-mango-avocado-sesame-romaine-bowl.webp",
+      "image_alt": "Thin slices of seared tuna sit over romaine with diced mango, sliced avocado, scallions, and sesame.",
       "ingredients": [
         "mango",
         "tuna",
@@ -1291,6 +1319,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Egg-free golden turmeric-yogurt chicken salad studded with juicy diced mango, crisp celery, toasted almonds, and fresh cilantro in tender romaine boats.",
+      "image": "mango/mango-lunch-curried-poached-chicken-mango-celery-romaine-boats.webp",
+      "image_alt": "Three romaine leaves hold curried poached chicken, diced mango, celery, cilantro, and crushed toasted almonds.",
       "ingredients": [
         "mango",
         "chicken",
@@ -1388,6 +1418,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Warm caramelized sweet potato, bright green shelled edamame, and fluffy quinoa crowned with golden mango, fresh cilantro, and silky lime-sesame tahini.",
+      "image": "mango/mango-lunch-sweet-potato-edamame-mango-quinoa-tahini-bowl.webp",
+      "image_alt": "Quinoa, roasted sweet potato, and shelled edamame are topped with diced mango, cilantro, and lime tahini.",
       "ingredients": [
         "mango",
         "sweet potato",
@@ -1483,6 +1515,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Satin-smooth warm-weather soup blending tender steamed carrots, sweet ripe mango, fresh ginger, light coconut milk, lime juice, and toasted pepitas.",
+      "image": "mango/mango-lunch-chilled-golden-mango-carrot-ginger-soup.webp",
+      "image_alt": "Smooth golden mango and carrot soup is finished with an olive oil swirl, pepitas, and chopped cilantro.",
       "ingredients": [
         "mango",
         "carrot",
@@ -1575,6 +1609,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-toned lunch salad combining tender cooked beetroot, ripe golden mango, baby arugula, pomegranate arils, toasted walnuts, and cold-pressed walnut oil.",
+      "image": "mango/mango-lunch-arugula-mango-beetroot-walnut-oil-salad.webp",
+      "image_alt": "Mango and beetroot wedges sit on arugula with toasted walnuts and bright red pomegranate arils.",
       "ingredients": [
         "mango",
         "arugula",
@@ -1669,6 +1705,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Golden cumin-seared tofu cubes and sweet red bell pepper served over warm brown rice with juicy mango, creamy avocado, lime, and cilantro.",
+      "image": "mango/mango-lunch-smoky-tofu-mango-bell-pepper-brown-rice-bowl.webp",
+      "image_alt": "Brown rice holds seared cumin tofu, bell pepper, diced mango, sliced avocado, and chopped fresh cilantro.",
       "ingredients": [
         "mango",
         "tofu",
@@ -1772,6 +1810,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Nutty pearl barley tossed with crisp cucumber, juicy tomato, sweet mango, tangy ruby sumac, abundant spearmint, pistachios, and lemon-olive oil.",
+      "image": "mango/mango-lunch-mediterranean-barley-mango-cucumber-sumac-mint-bowl.webp",
+      "image_alt": "Pearl barley is tossed with diced mango, cucumber, tomato, chopped spearmint, and roasted pistachios.",
       "ingredients": [
         "mango",
         "barley",
@@ -1874,6 +1914,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Golden annatto-and-garlic rubbed salmon baked alongside tender broccoli florets, crowned with a cool relish of sweet mango, avocado, lime, and cilantro.",
+      "image": "mango/mango-dinner-annatto-lime-baked-salmon-mango-avocado-salsa.webp",
+      "image_alt": "Annatto roasted salmon is topped with diced mango and avocado salsa and plated alongside roasted broccoli.",
       "ingredients": [
         "mango",
         "salmon",
@@ -1979,6 +2021,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Tender chicken thigh pieces simmered gently in golden turmeric-coconut sauce perfumed with fresh curry leaves, ginger, and melting sweet mango over brown rice.",
+      "image": "mango/mango-dinner-coconut-curry-leaf-mango-chicken-brown-rice.webp",
+      "image_alt": "Golden coconut chicken curry with tender mango pieces and cooked curry leaves is spooned over brown rice.",
       "ingredients": [
         "mango",
         "chicken",
@@ -2081,6 +2125,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Comforting spoon-soft red lentils simmered with turmeric, ginger, garlic, and sweet mango chunks, finished with wilted baby spinach, toasted cumin, and cilantro.",
+      "image": "mango/mango-dinner-south-indian-red-lentil-mango-spinach-dal.webp",
+      "image_alt": "A bowl of golden red lentil dal holds softened mango, wilted spinach, and chopped fresh cilantro.",
       "ingredients": [
         "mango",
         "lentils",
@@ -2184,6 +2230,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Golden seared tofu and bright green asparagus tossed in a glossy pureed mango, fresh ginger, and lime glaze over warm toasted buckwheat groats.",
+      "image": "mango/mango-dinner-mango-ginger-glazed-tofu-asparagus-buckwheat.webp",
+      "image_alt": "Glazed tofu and tender asparagus sit over buckwheat groats with diced mango and chopped cashews.",
       "ingredients": [
         "mango",
         "tofu",
@@ -2288,6 +2336,8 @@
       "cook_minutes": 16,
       "servings": 4,
       "summary": "Thinly sliced lean sirloin seared with fresh thyme, garlic, sweet bell peppers, scallions, lime, and golden mango chunks served over fluffy quinoa.",
+      "image": "mango/mango-dinner-caribbean-spiced-beef-mango-bell-pepper-skillet.webp",
+      "image_alt": "Seared beef strips, colorful bell peppers, warm mango chunks, and scallions sit over cooked quinoa.",
       "ingredients": [
         "mango",
         "beef",
@@ -2391,6 +2441,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Golden coriander-and-cumin roasted cauliflower and chickpeas plated over cool probiotic yogurt with a quick homemade ginger-mango skillet chutney.",
+      "image": "mango/mango-dinner-roasted-cauliflower-chickpea-mango-chutney-platter.webp",
+      "image_alt": "Roasted cauliflower and chickpeas sit on white yogurt beneath warm mango chutney and chopped cilantro.",
       "ingredients": [
         "mango",
         "cauliflower",
@@ -2492,6 +2544,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Aromatic chicken and meaty shiitake mushrooms seared with lightly toasted Sichuan pepper, ginger, baby bok choy, and sweet golden mango over brown rice.",
+      "image": "mango/mango-dinner-sichuan-pepper-mango-shiitake-chicken-rice.webp",
+      "image_alt": "Chicken strips, shiitake mushrooms, bok choy, and diced mango are served over warm brown rice.",
       "ingredients": [
         "mango",
         "chicken",
@@ -2595,6 +2649,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Silky lemon-baked wild salmon resting on warm sauteed fennel and tender pearl barley, brightened with cool diced mango and torn spearmint.",
+      "image": "mango/mango-dinner-baked-salmon-warm-fennel-barley-mango-mint-relish.webp",
+      "image_alt": "Baked salmon rests on fennel barley and is topped with finely diced mango and spearmint relish.",
       "ingredients": [
         "mango",
         "salmon",
@@ -2694,6 +2750,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Cozy plant-forward stew uniting tender cubed butternut squash, creamy black beans, cumin, garlic, and diced mango, finished with lime, cilantro, and pumpkin seeds.",
+      "image": "mango/mango-dinner-butternut-squash-black-bean-mango-lime-stew.webp",
+      "image_alt": "Butternut squash and black bean stew holds warm mango cubes and a topping of cilantro and pepitas.",
       "ingredients": [
         "mango",
         "butternut squash",
@@ -2796,6 +2854,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender littleneck clams steamed in an aromatic broth of fresh ginger, garlic, sweet cherry tomatoes, lime, and olive oil, finished with diced mango and sweet basil.",
+      "image": "mango/mango-dinner-steamed-clams-ginger-tomato-mango-basil-broth.webp",
+      "image_alt": "Open steamed clams sit in tomato and mango broth with fresh basil and toasted rye bread.",
       "ingredients": [
         "mango",
         "clams",
@@ -2900,6 +2960,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Plush traditional-inspired mango lassi whipped from sweet ripe mango, live-culture Greek yogurt, oat milk, chia seeds, green cardamom, and golden saffron.",
+      "image": "mango/mango-smoothies-classic-cardamom-saffron-mango-yogurt-lassi.webp",
+      "image_alt": "A short clear glass holds a smooth golden mango, cardamom, and saffron yogurt lassi.",
       "ingredients": [
         "mango",
         "yogurt",
@@ -2984,6 +3046,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Radiant anti-inflammatory blend uniting sweet mango, banana, light coconut milk, fresh ginger, ground flaxseed, turmeric, and a pinch of black pepper.",
+      "image": "mango/mango-smoothies-golden-mango-turmeric-ginger-black-pepper.webp",
+      "image_alt": "A glass of bright golden mango, turmeric, and coconut smoothie shows a fine ring of bubbles.",
       "ingredients": [
         "mango",
         "banana",
@@ -3067,6 +3131,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy emerald green smoothie disguising two full cups of baby spinach behind sweet tropical mango, silky avocado, hemp hearts, spearmint, and lime.",
+      "image": "mango/mango-smoothies-lush-green-mango-spinach-avocado-lime-hemp.webp",
+      "image_alt": "A plain clear tumbler holds a smooth vivid green spinach, avocado, lime, and mango smoothie.",
       "ingredients": [
         "mango",
         "spinach",
@@ -3150,6 +3216,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Polyphenol-rich breakfast smoothie pairing golden mango, frozen wild blueberries, tangy kefir, rolled oats, banana, vanilla, and ground flaxseed.",
+      "image": "mango/mango-smoothies-mango-wild-blueberry-kefir-flax.webp",
+      "image_alt": "A glass holds a creamy lavender violet mango, wild blueberry, and kefir smoothie with fine flecks.",
       "ingredients": [
         "mango",
         "blueberry",
@@ -3233,6 +3301,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Rosy-gold smoothie blending frozen mango, juicy strawberries, omega-3 walnuts, rolled oats, bright lime, oat milk, and cold-pressed flaxseed oil.",
+      "image": "mango/mango-smoothies-mango-strawberry-walnut-oat.webp",
+      "image_alt": "A clear tumbler holds a smooth pale pink mango, strawberry, and oat smoothie with light foam.",
       "ingredients": [
         "mango",
         "strawberry",
@@ -3316,6 +3386,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright beta-carotene smoothie combining sweet mango, cooled steamed carrots, peeled navel orange, plain yogurt, chia seeds, fresh ginger, and turmeric.",
+      "image": "mango/mango-smoothies-mango-steamed-carrot-orange-ginger-sunshine.webp",
+      "image_alt": "A clear glass holds a thick luminous orange smoothie of mango, steamed carrot, and ginger.",
       "ingredients": [
         "mango",
         "carrot",
@@ -3400,6 +3472,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Rich ruby-gold blend pairing sweet mango, tart raspberries, fresh pomegranate arils, smooth roasted almond butter, chia seeds, vanilla, and almond milk.",
+      "image": "mango/mango-smoothies-sunset-mango-raspberry-pomegranate-almond.webp",
+      "image_alt": "A glass of opaque deep rose mango, raspberry, and pomegranate smoothie sits on neutral stone.",
       "ingredients": [
         "mango",
         "raspberry",
@@ -3483,6 +3557,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light, energizing catechin smoothie blending chilled brewed green tea with frozen mango, pineapple, tender baby spinach, hemp hearts, spearmint, and lime.",
+      "image": "mango/mango-smoothies-chilled-green-tea-mango-pineapple-mint.webp",
+      "image_alt": "A pale golden green mango, pineapple, and green tea smoothie has fine spearmint flecks and bubbles.",
       "ingredients": [
         "mango",
         "green tea",
@@ -3567,6 +3643,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Indulgent yet whole-food blend pairing sweet mango and frozen banana with unsweetened dark cocoa, creamy roasted cashews, Ceylon cinnamon, vanilla, and oat milk.",
+      "image": "mango/mango-smoothies-mango-dark-cocoa-cashew-cinnamon.webp",
+      "image_alt": "A short clear glass holds a thick chocolate brown mango, cocoa, cashew, and cinnamon smoothie.",
       "ingredients": [
         "mango",
         "dark chocolate",
@@ -3650,6 +3728,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Gentle caffeine-free smoothie uniting chilled chamomile tea, juicy cantaloupe, sweet mango, probiotic yogurt, unsalted pistachios, lemon balm, and honey.",
+      "image": "mango/mango-smoothies-chamomile-mango-cantaloupe-pistachio.webp",
+      "image_alt": "A glass of creamy golden orange mango and cantaloupe smoothie has a smooth blended surface.",
       "ingredients": [
         "mango",
         "cantaloupe",
@@ -3734,6 +3814,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous golden morning press combining freshly juiced sweet carrots, navel orange, ginger, and turmeric blended silky with ripe mango and lemon.",
+      "image": "mango/mango-juices-mango-carrot-orange-ginger-sunrise.webp",
+      "image_alt": "A clear glass holds thin strained orange mango, carrot, and ginger juice with a fine foam ring.",
       "ingredients": [
         "mango",
         "carrot",
@@ -3815,6 +3897,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light garden-tropical cooler uniting pressed cucumber, celery, crisp apple, and cool spearmint with sweet mango nectar and fresh lime.",
+      "image": "mango/mango-juices-mango-cucumber-celery-spearmint-cooler.webp",
+      "image_alt": "A pale green mango and cucumber cooler is served over ice and garnished with one spearmint leaf.",
       "ingredients": [
         "mango",
         "cucumber",
@@ -3894,6 +3978,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fragrant strained tropical nectar marrying juicy pineapple, ripe mango, chilled coconut water, fresh sweet basil, lime, and a touch of ginger.",
+      "image": "mango/mango-juices-mango-pineapple-sweet-basil-coconut-nectar.webp",
+      "image_alt": "Golden strained mango, pineapple, and coconut water nectar fills a clear tumbler over a few ice cubes.",
       "ingredients": [
         "mango",
         "pineapple",
@@ -3971,6 +4057,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-red vitality juice balancing earthy raw beetroot and sweet carrot with crisp apple, lush mango nectar, ginger, and bright lemon.",
+      "image": "mango/mango-juices-mango-ruby-beetroot-apple-lemon-elixir.webp",
+      "image_alt": "A clear glass of mango, beetroot, and apple juice has a deep ruby color and subtle foam.",
       "ingredients": [
         "mango",
         "beetroot",
@@ -4052,6 +4140,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Polyphenol-rich coral-red juice combining fresh pomegranate arils, sweet strawberries, crisp apple, golden mango, lime, and cool spearmint.",
+      "image": "mango/mango-juices-mango-pomegranate-strawberry-lime-press.webp",
+      "image_alt": "Bright red mango, pomegranate, and strawberry juice fills a plain glass with a fine pink froth.",
       "ingredients": [
         "mango",
         "pomegranate arils",
@@ -4130,6 +4220,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp aromatic press blending juicy green apple, soothing fennel bulb, hydrating cucumber, cooling peppermint, sweet mango, and lemon.",
+      "image": "mango/mango-juices-mango-green-apple-fennel-peppermint-tonic.webp",
+      "image_alt": "A short clear tumbler holds pale yellow green strained mango, green apple, and fennel juice.",
       "ingredients": [
         "mango",
         "apple",
@@ -4209,6 +4301,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Effortless blender-pressed melon cooler uniting fragrant cantaloupe, sweet golden mango, crisp cucumber, fresh lemon balm, lime, and a touch of honey.",
+      "image": "mango/mango-juices-mango-cantaloupe-lemon-balm-lime-cooler.webp",
+      "image_alt": "Golden orange mango and cantaloupe juice fills a clear glass with a narrow ring of foam.",
       "ingredients": [
         "mango",
         "cantaloupe",
@@ -4286,6 +4380,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Caffeine-free amber tea-nectar blending chilled red rooibos tea with juicy mango, ripe apricots, fresh orange, ginger, and Ceylon cinnamon.",
+      "image": "mango/mango-juices-iced-rooibos-mango-apricot-cinnamon-nectar.webp",
+      "image_alt": "A clear glass holds amber red rooibos, mango, and apricot nectar over clear ice cubes.",
       "ingredients": [
         "mango",
         "rooibos",
@@ -4366,6 +4462,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright ruby-gold press where sweet mango and crisp seedless grapes effortlessly balance tart raw cranberries, fresh ginger, basil, and lime.",
+      "image": "mango/mango-juices-cranberry-mango-grape-ginger-basil-press.webp",
+      "image_alt": "A clear tumbler holds strained bright ruby cranberry, mango, and green grape juice with a smooth surface.",
       "ingredients": [
         "mango",
         "cranberry",
@@ -4445,6 +4543,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Aromatic tea-house press blending chilled brewed black tea, sweet mango, pitted dark cherries, fragrant green cardamom, lemon, and spearmint.",
+      "image": "mango/mango-juices-iced-black-tea-mango-cherry-cardamom-cooler.webp",
+      "image_alt": "A tall glass of deep red black tea, mango, and tart cherry cooler holds clear ice.",
       "ingredients": [
         "mango",
         "black tea",

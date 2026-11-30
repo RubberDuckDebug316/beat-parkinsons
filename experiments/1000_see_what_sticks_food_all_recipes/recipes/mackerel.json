@@ -11,6 +11,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Toasted seeded rye bread layered with crisp lemon-dressed cucumber ribbons, tender flakes of hot-smoked mackerel, fresh dill weed, caraway, and olive oil.",
+      "image": "mackerel/mackerel-breakfast-nordic-smoked-rye-dill-tartine.webp",
+      "image_alt": "Flaked hot-smoked mackerel, cucumber ribbons, and fresh dill are layered on a slice of toasted seeded rye.",
       "ingredients": [
         "mackerel",
         "rye bread",
@@ -107,6 +109,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Hydrating Japanese comfort breakfast pouring freshly steeped green tea over warm brown rice, tender flaked mackerel, grated ginger, aromatic shiso, and toasted sesame seeds.",
+      "image": "mackerel/mackerel-breakfast-japanese-shioyaki-ochazuke.webp",
+      "image_alt": "Green tea surrounds warm brown rice topped with broiled mackerel flakes, grated ginger, shiso, and sesame seeds.",
       "ingredients": [
         "mackerel",
         "brown rice",
@@ -196,6 +200,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Earthy toasted buckwheat groats simmered into a cozy porridge with sweet softened leek, fresh ginger, tender flaked mackerel, cilantro, and toasted sesame oil.",
+      "image": "mackerel/mackerel-breakfast-warm-ginger-buckwheat-porridge.webp",
+      "image_alt": "A bowl of buckwheat porridge holds softened leek slices and flaked mackerel beneath a scattering of cilantro.",
       "ingredients": [
         "mackerel",
         "buckwheat groats",
@@ -285,6 +291,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Crisp garlic-rubbed rye toast topped with juicy grated ripe tomato, silky olive-oil mackerel fillets, torn fresh basil, lemon zest, and cracked black pepper.",
+      "image": "mackerel/mackerel-breakfast-mediterranean-tomato-olive-oil-toast.webp",
+      "image_alt": "Tender mackerel flakes and torn basil top garlic-rubbed rye spread with grated tomato and lemon zest.",
       "ingredients": [
         "mackerel",
         "rye bread",
@@ -383,6 +391,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Creamy stove-top savory rolled oats infused with sautéed leek, fresh thyme, and celery leaf, topped with warm flaked smoked mackerel and bright lemon.",
+      "image": "mackerel/mackerel-breakfast-scottish-smoked-oat-skillet.webp",
+      "image_alt": "Creamy savory oats are topped with warm smoked mackerel flakes, celery leaves, and cracked pepper.",
       "ingredients": [
         "mackerel",
         "oats",
@@ -477,6 +487,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Open-faced Nordic rye sandwiches pairing ruby vacuum-packed beetroot, finely diced crisp apple, moist flaked mackerel, dill weed, caraway, and nutty walnut oil.",
+      "image": "mackerel/mackerel-breakfast-danish-beetroot-apple-smorrebrod.webp",
+      "image_alt": "Ruby beetroot, diced apple, flaked mackerel, and fresh dill are layered on an open-faced rye sandwich.",
       "ingredients": [
         "mackerel",
         "rye bread",
@@ -573,6 +585,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Nourishing warm cooked barley layered with garlic-wilted baby spinach, ginger-warmed flaky mackerel, sliced scallions, toasted sesame oil, and sesame seeds.",
+      "image": "mackerel/mackerel-breakfast-korean-barley-spinach-morning-bowl.webp",
+      "image_alt": "Flaked ginger mackerel and garlicky spinach top barley with sliced scallions and toasted sesame seeds.",
       "ingredients": [
         "mackerel",
         "barley",
@@ -667,6 +681,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Cool lemon-and-mint cultured yogurt swirled onto plates beside warm rye toast, moist olive-oil mackerel, crisp cucumber, fresh dill weed, and tangy ruby sumac.",
+      "image": "mackerel/mackerel-breakfast-turkish-sumac-yogurt-flatbread.webp",
+      "image_alt": "Cool cucumber and herb yogurt with flaked mackerel and ruby sumac is served beside toasted rye strips.",
       "ingredients": [
         "mackerel",
         "yogurt",
@@ -769,6 +785,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Rustic Lisbon-style breakfast skillet gently smashing chickpeas with sweet onion, garlic, bay leaf, juicy tomatoes, cilantro, and silky tinned mackerel fillets.",
+      "image": "mackerel/mackerel-breakfast-portuguese-tinned-tomato-chickpea-skillet.webp",
+      "image_alt": "Tinned mackerel chunks are nestled in warm tomato and smashed chickpeas with chopped cilantro and cracked pepper.",
       "ingredients": [
         "mackerel",
         "chickpeas",
@@ -871,6 +889,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender diced sweet potato steamed and lightly browned with sweet bell pepper, onion, and fragrant rosemary, finished with moist flaked mackerel and fresh lemon.",
+      "image": "mackerel/mackerel-breakfast-savory-sweet-potato-rosemary-hash.webp",
+      "image_alt": "Flaked mackerel is folded through a warm hash of diced sweet potato, peppers, onion, and rosemary.",
       "ingredients": [
         "mackerel",
         "sweet potato",
@@ -964,6 +984,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Steaming ginger-and-garlic broth simmered with tender sliced shiitake mushrooms, silky flakes of poached mackerel, warm brown rice, shiso, and toasted sesame oil.",
+      "image": "mackerel/mackerel-breakfast-japanese-miso-shiitake-morning-soup.webp",
+      "image_alt": "Poached mackerel flakes and sliced shiitakes sit in ginger broth over brown rice with shiso and scallions.",
       "ingredients": [
         "mackerel",
         "shiitake mushroom",
@@ -1061,6 +1083,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Velvety warm mashed fava beans swirled with lemony extra-virgin olive oil and crowned with sweet diced tomato, finely minced onion, tender mackerel flakes, and fresh dill weed.",
+      "image": "mackerel/mackerel-breakfast-greek-warm-fava-lemon-bowl.webp",
+      "image_alt": "Flaked mackerel, diced tomato, minced onion, and fresh dill top a bowl of creamy mashed fava beans.",
       "ingredients": [
         "mackerel",
         "fava beans",
@@ -1156,6 +1180,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soothing Northern European grain porridge simmering cooked barley with finely grated sweet carrot, tender celery stalk, aromatic caraway, dill weed, and warm smoked mackerel.",
+      "image": "mackerel/mackerel-breakfast-baltic-caraway-barley-congee.webp",
+      "image_alt": "Creamy barley and carrot congee is topped with flakes of smoked mackerel and chopped fresh dill.",
       "ingredients": [
         "mackerel",
         "barley",
@@ -1250,6 +1276,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Creamy lemon-mashed avocado spread generously over toasted rye bread and finished with moist olive-oil mackerel, earthy nigella seeds, ruby sumac, and fresh cilantro.",
+      "image": "mackerel/mackerel-breakfast-levantine-avocado-nigella-rye.webp",
+      "image_alt": "Two rye toasts hold mashed avocado and mackerel beneath a scattering of nigella, sumac, and cilantro.",
       "ingredients": [
         "mackerel",
         "rye bread",
@@ -1345,6 +1373,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Velvety Vietnamese morning rice porridge infused with ginger and cracked black pepper, folded with tender flaked mackerel, scallions, fresh cilantro, and bright lime.",
+      "image": "mackerel/mackerel-breakfast-vietnamese-ginger-rice-chao.webp",
+      "image_alt": "Silky rice porridge with flaked mackerel is topped with grated ginger, sliced scallions, and fresh cilantro.",
       "ingredients": [
         "mackerel",
         "brown rice",
@@ -1439,6 +1469,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Jammy olive-oil-braised leeks infused with garlic, thyme, and fresh tarragon spooned warm onto rye toast with silky flaked mackerel and bright lemon zest.",
+      "image": "mackerel/mackerel-breakfast-provencal-tarragon-leek-tartine.webp",
+      "image_alt": "Braised leek ribbons and flaky mackerel top a slice of rye toast with tarragon and lemon zest.",
       "ingredients": [
         "mackerel",
         "rye bread",
@@ -1536,6 +1568,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp chopped romaine tossed with tender chickpeas, juicy tomato, diced cucumber, sweet bell pepper, silky olive-oil mackerel, fresh basil, and lemon.",
+      "image": "mackerel/mackerel-lunch-mediterranean-chickpea-romaine-salad.webp",
+      "image_alt": "Glossy mackerel chunks sit over chopped romaine, chickpeas, cherry tomatoes, cucumber, and diced sweet pepper.",
       "ingredients": [
         "mackerel",
         "chickpeas",
@@ -1636,6 +1670,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Sicilian coastal lunch combining juicy sweet orange segments, peppery baby arugula, lightly toasted fennel seed, walnuts, red onion, and rich mackerel fillets.",
+      "image": "mackerel/mackerel-lunch-sicilian-fennel-orange-arugula-plate.webp",
+      "image_alt": "Flaked mackerel tops arugula, orange rounds, and wispy red onion with toasted walnuts and fennel dressing.",
       "ingredients": [
         "mackerel",
         "orange",
@@ -1731,6 +1767,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Refreshing Japanese-inspired lunch bowl pairing nutty cooled buckwheat groats, crisp cucumber, fragrant shiso, ginger, sesame oil, and tender flaked mackerel.",
+      "image": "mackerel/mackerel-lunch-japanese-buckwheat-shiso-cucumber-bowl.webp",
+      "image_alt": "Flaked mackerel tops chilled buckwheat groats and sliced cucumber with shiso ribbons, scallions, and sesame seeds.",
       "ingredients": [
         "mackerel",
         "buckwheat groats",
@@ -1827,6 +1865,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Warm tender pearled barley tossed with cumin-and-coriander-braised sweet carrots, sparkling pomegranate arils, fresh cilantro, lemon, and moist flaked mackerel.",
+      "image": "mackerel/mackerel-lunch-moroccan-cumin-carrot-barley-salad.webp",
+      "image_alt": "Flaked mackerel crowns cumin-spiced carrots and pearl barley scattered with cilantro and ruby pomegranate arils.",
       "ingredients": [
         "mackerel",
         "barley",
@@ -1926,6 +1966,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Aromatic golden broth brimming with tender sweet potato, celery stalk, sweet carrot, garlic, ginger, turmeric, thyme, and velvety flakes of poached mackerel.",
+      "image": "mackerel/mackerel-lunch-golden-turmeric-celery-mackerel-soup.webp",
+      "image_alt": "Mackerel flakes, diced sweet potato, carrots, and celery fill a bowl of golden turmeric broth.",
       "ingredients": [
         "mackerel",
         "sweet potato",
@@ -2034,6 +2076,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-toned Nordic plate pairing sweet steamed beetroot, baby arugula, crisp apple slices, toasted walnuts, cold-pressed walnut oil, fresh dill weed, and smoked mackerel.",
+      "image": "mackerel/mackerel-lunch-scandinavian-beet-walnut-dill-salad.webp",
+      "image_alt": "Smoked mackerel flakes and beetroot wedges top arugula with apple slices, toasted walnuts, and fresh dill.",
       "ingredients": [
         "mackerel",
         "beetroot",
@@ -2129,6 +2173,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Sweet sautéed bell pepper, onion, garlic, bay leaf, and juicy tomato spooned over warm brown rice with olive-oil mackerel fillets and fresh cilantro.",
+      "image": "mackerel/mackerel-lunch-portuguese-escabeche-pepper-brown-rice.webp",
+      "image_alt": "Tender mackerel flakes, sautéed peppers, and tomato sauce are spooned over brown rice with chopped cilantro.",
       "ingredients": [
         "mackerel",
         "brown rice",
@@ -2231,6 +2277,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp romaine boats filled with garlicky lemon yogurt, finely diced cucumber, fresh spearmint, moist flaked smoked mackerel, olive oil, and tangy sumac.",
+      "image": "mackerel/mackerel-lunch-levantine-yogurt-mint-cucumber-cups.webp",
+      "image_alt": "Three romaine cups hold creamy smoked mackerel and cucumber filling dotted with spearmint and ruby sumac.",
       "ingredients": [
         "mackerel",
         "yogurt",
@@ -2332,6 +2380,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Zesty, warming tomato-pepper rasam tempered with fragrant curry leaves, cumin, turmeric, garlic, and ginger, ladled over warm brown rice and tender mackerel.",
+      "image": "mackerel/mackerel-lunch-kerala-curry-leaf-tomato-rasam-bowl.webp",
+      "image_alt": "Tender mackerel chunks and curry leaves sit in spiced tomato rasam ladled over brown rice.",
       "ingredients": [
         "mackerel",
         "tomato",
@@ -2440,6 +2490,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Tender garlic-warmed artichoke hearts and sweet cherry tomatoes tossed with fresh tarragon, lemon, crisp romaine, and glossy olive-oil mackerel fillets.",
+      "image": "mackerel/mackerel-lunch-bistro-warm-artichoke-tarragon-salad.webp",
+      "image_alt": "Tender pieces of olive-oil mackerel top romaine, warm artichoke hearts, cherry tomatoes, and chopped tarragon.",
       "ingredients": [
         "mackerel",
         "artichoke",
@@ -2542,6 +2594,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Balanced warm brown rice lunch box topped with shelled edamame, quick ginger-garlic cucumbers, moist flaked mackerel, scallions, and toasted sesame oil.",
+      "image": "mackerel/mackerel-lunch-korean-edamame-sesame-rice-bento.webp",
+      "image_alt": "Flaked mackerel, shelled edamame, and ginger cucumbers top brown rice with scallions and toasted sesame seeds.",
       "ingredients": [
         "mackerel",
         "brown rice",
@@ -2644,6 +2698,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Fragrant Spanish stew simmering shelled fava beans, sweet bell pepper, onion, garlic, tomato, bay leaf, and golden saffron threads, finished with olive-oil mackerel.",
+      "image": "mackerel/mackerel-lunch-spanish-saffron-fava-bean-pot.webp",
+      "image_alt": "Tender mackerel chunks and shelled fava beans sit in golden saffron stew with peppers and tomatoes.",
       "ingredients": [
         "mackerel",
         "fava beans",
@@ -2747,6 +2803,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Quick Italian skillet tossing crisp-tender broccoli florets with garlic, thyme, warm buckwheat groats, olive-oil mackerel, lemon zest, and toasted pumpkin seeds.",
+      "image": "mackerel/mackerel-lunch-tuscan-broccoli-lemon-buckwheat-skillet.webp",
+      "image_alt": "Broccoli florets, buckwheat groats, and flaked mackerel are tossed with lemon zest and toasted pumpkin seeds.",
       "ingredients": [
         "mackerel",
         "broccoli",
@@ -2848,6 +2906,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fragrant sabzi herb platter of fresh cilantro, dill weed, and spearmint paired with crisp cucumber, toasted walnuts, jewel-like pomegranate arils, lemon, and mackerel.",
+      "image": "mackerel/mackerel-lunch-persian-herbed-walnut-pomegranate-plate.webp",
+      "image_alt": "Flaked mackerel tops a fresh herb and cucumber platter with toasted walnuts and bright pomegranate arils.",
       "ingredients": [
         "mackerel",
         "pomegranate arils",
@@ -2947,6 +3007,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Coastal British-style mackerel pâté gently mashed with cultured yogurt, crisp grated apple, lemon juice, fresh dill weed, and celery leaf, served with warm rye toast.",
+      "image": "mackerel/mackerel-lunch-english-smoked-mackerel-apple-rye-pate.webp",
+      "image_alt": "A small bowl of creamy smoked mackerel and apple pâté is served with warm dark rye toast dippers.",
       "ingredients": [
         "mackerel",
         "yogurt",
@@ -3042,6 +3104,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized garlic-and-sage-roasted butternut squash folded with warm pearled barley, tender baby arugula, pumpkin seeds, lemon, and moist flaked mackerel.",
+      "image": "mackerel/mackerel-lunch-roasted-butternut-sage-barley-bowl.webp",
+      "image_alt": "Flaked mackerel, roasted squash cubes, and wilted arugula top warm barley with sage and pumpkin seeds.",
       "ingredients": [
         "mackerel",
         "butternut squash",
@@ -3144,6 +3208,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Classic tender Japanese simmered mackerel (saba-style) gently poached in aromatic ginger, garlic, and scallion broth, served alongside crisp-tender broccoli and warm brown rice.",
+      "image": "mackerel/mackerel-dinner-japanese-saba-ginger-simmer.webp",
+      "image_alt": "Ginger-simmered mackerel rests on brown rice with broccoli and a topping of scallions and sesame seeds.",
       "ingredients": [
         "mackerel",
         "brown rice",
@@ -3238,6 +3304,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Fragrant southern Italian braise simmering fresh mackerel fillets in golden saffron, toasted fennel seed, sweet stewed tomato, onion, garlic, bay leaf, and fresh basil.",
+      "image": "mackerel/mackerel-dinner-sicilian-saffron-fennel-tomato-braise.webp",
+      "image_alt": "Two mackerel fillets sit in a saffron and tomato braise with cooked onions and torn basil.",
       "ingredients": [
         "mackerel",
         "tomato",
@@ -3340,6 +3408,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Sheet-pan dinner roasting thin sweet potato rounds until caramelized, then baking herb-and-cumin chermoula-rubbed mackerel fillets right on top until tender and flaky.",
+      "image": "mackerel/mackerel-dinner-moroccan-chermoula-baked-sweet-potato.webp",
+      "image_alt": "A chermoula-coated baked mackerel fillet rests on caramelized orange sweet potato coins.",
       "ingredients": [
         "mackerel",
         "sweet potato",
@@ -3442,6 +3512,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Comforting Korean-style braised mackerel nestled over sweet tender carrot coins and silky leeks in a garlicky ginger-sesame reduction served with warm brown rice.",
+      "image": "mackerel/mackerel-dinner-korean-carrot-leek-ginger-braised-mackerel.webp",
+      "image_alt": "Braised mackerel sits over brown rice with soft carrot coins, leeks, and toasted sesame seeds.",
       "ingredients": [
         "mackerel",
         "carrot",
@@ -3542,6 +3614,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Traditional Aegean baked fish dish tucking boneless mackerel fillets beneath slow-softened sweet onions, celery stalk, garlic, juicy tomatoes, bay leaf, lemon, and fresh dill weed.",
+      "image": "mackerel/mackerel-dinner-greek-plaki-baked-tomato-celery.webp",
+      "image_alt": "Oven-baked mackerel lies in stewed tomato and celery sauce with thin lemon rounds and fresh dill.",
       "ingredients": [
         "mackerel",
         "tomato",
@@ -3643,6 +3717,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Meltingly tender diced eggplant, sweet bell pepper, juicy tomato, garlic, rosemary, and thyme simmered into a silky Provençal bed beneath gently baked mackerel fillets.",
+      "image": "mackerel/mackerel-dinner-provencal-ratatouille-eggplant-mackerel.webp",
+      "image_alt": "Baked mackerel fillets lie over softened eggplant, peppers, and tomatoes with scattered pieces of torn basil.",
       "ingredients": [
         "mackerel",
         "eggplant",
@@ -3742,6 +3818,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Cloud-tender steamed mackerel fillets draped with fragrant ginger, scallions, cilantro, and a gentle warm infusion of crushed Sichuan pepper and toasted sesame oil over brown rice.",
+      "image": "mackerel/mackerel-dinner-sichuan-pepper-ginger-steamed-fillets.webp",
+      "image_alt": "Steamed mackerel is topped with shredded ginger, scallions, and cilantro beside broccoli and brown rice.",
       "ingredients": [
         "mackerel",
         "brown rice",
@@ -3834,6 +3912,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Aromatic Malabar-style tomato-and-onion curry perfumed with fresh curry leaves, turmeric, coriander seed, ginger, and garlic, gently simmering tender mackerel fillets over brown rice.",
+      "image": "mackerel/mackerel-dinner-kerala-turmeric-curry-leaf-mackerel-curry.webp",
+      "image_alt": "Mackerel chunks rest on brown rice in golden tomato and onion curry with cooked curry leaves.",
       "ingredients": [
         "mackerel",
         "tomato",
@@ -3942,6 +4022,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Cozy Scandinavian bake layering warm caraway-scented pearled barley, sweet sautéed leek, and tender carrot beneath lemon-and-dill-crusted boneless mackerel fillets.",
+      "image": "mackerel/mackerel-dinner-nordic-baked-dill-barley-casserole.webp",
+      "image_alt": "Two baked mackerel fillets with dill and lemon zest rest on barley with leeks and carrots.",
       "ingredients": [
         "mackerel",
         "barley",
@@ -4041,6 +4123,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Crisp-skinned seared mackerel served atop Andalusian-inspired chickpeas gently braised with sweet onion, golden garlic, bay leaf, baby spinach, lemon, and warm cayenne.",
+      "image": "mackerel/mackerel-dinner-spanish-garlic-chickpea-spinach-skillet.webp",
+      "image_alt": "Crisp-skinned seared mackerel fillets top warm braised chickpeas and wilted spinach with sliced garlic.",
       "ingredients": [
         "mackerel",
         "chickpeas",
@@ -4142,6 +4226,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Effortless Tuscan weeknight roast baking boneless mackerel fillets alongside trimmed asparagus spears, bursting cherry tomatoes, minced rosemary, garlic, lemon, and walnuts.",
+      "image": "mackerel/mackerel-dinner-tuscan-rosemary-asparagus-sheet-pan.webp",
+      "image_alt": "Roasted mackerel, asparagus, and burst cherry tomatoes are topped with chopped walnuts and fine lemon zest.",
       "ingredients": [
         "mackerel",
         "asparagus",
@@ -4243,6 +4329,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Coastal Algarve-style covered pot steaming tender sweet potato cubes, colorful bell peppers, onion, garlic, ripe tomato, bay leaf, and fresh mackerel fillets in aromatic olive-oil broth.",
+      "image": "mackerel/mackerel-dinner-portuguese-cataplana-bell-pepper-pot.webp",
+      "image_alt": "Steamed mackerel pieces sit in a light broth with sweet potato slices, peppers, and chopped cilantro.",
       "ingredients": [
         "mackerel",
         "sweet potato",
@@ -4344,6 +4432,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Savory umami-packed Japanese bowl pairing tender seared mackerel with ginger-and-garlic sautéed shiitake mushrooms, warm nutty buckwheat groats, scallions, and fragrant shiso.",
+      "image": "mackerel/mackerel-dinner-japanese-shiitake-buckwheat-donburi.webp",
+      "image_alt": "Seared mackerel rests over shiitake and buckwheat groats with sliced scallions and ribbons of fresh shiso.",
       "ingredients": [
         "mackerel",
         "shiitake mushroom",
@@ -4440,6 +4530,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized garlic-roasted Brussels sprouts and tangy sumac-dusted mackerel fillets baked together on one pan, showered with chopped pistachios, lemon, and ruby pomegranate arils.",
+      "image": "mackerel/mackerel-dinner-levantine-sumac-roasted-brussels-mackerel.webp",
+      "image_alt": "Sumac-roasted mackerel and Brussels sprouts are scattered with chopped pistachios and ruby pomegranate arils.",
       "ingredients": [
         "mackerel",
         "brussels sprouts",
@@ -4533,6 +4625,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Golden Caribbean-inspired stew infusing olive oil with earthy annatto, sweet onion, bell pepper, garlic, thyme, velvety sliced okra, juicy tomatoes, and flaky mackerel over brown rice.",
+      "image": "mackerel/mackerel-dinner-caribbean-annatto-okra-tomato-stew.webp",
+      "image_alt": "Tender mackerel chunks, sliced okra, and sweet peppers are served in annatto tomato stew over brown rice.",
       "ingredients": [
         "mackerel",
         "okra",
@@ -4641,6 +4735,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Refined coastal French skillet slowly braising tender leeks, sweet carrot, garlic, and artichoke hearts in lemony thyme broth before poaching silky mackerel fillets with fresh tarragon.",
+      "image": "mackerel/mackerel-dinner-french-tarragon-artichoke-poached-fillets.webp",
+      "image_alt": "Poached mackerel fillets sit in lemony broth with artichoke hearts, softened leeks, carrots, and fresh tarragon.",
       "ingredients": [
         "mackerel",
         "artichoke",
@@ -4743,6 +4839,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Festive Iranian coastal classic pairing golden saffron-brushed mackerel fillets with warm brown rice folded with generous fresh dill weed, cilantro, garlic, lemon, and walnuts.",
+      "image": "mackerel/mackerel-dinner-persian-saffron-herb-rice-mackerel.webp",
+      "image_alt": "Golden saffron mackerel rests on herbed brown rice scattered with chopped dill, cilantro, and toasted walnuts.",
       "ingredients": [
         "mackerel",
         "brown rice",
@@ -4844,6 +4942,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Golden turmeric-and-black-pepper baked mackerel fillets served over velvety garlic-mashed butternut squash swirled with crispy sage, olive oil, lemon, and toasted pumpkin seeds.",
+      "image": "mackerel/mackerel-dinner-autumn-butternut-turmeric-sage-mackerel.webp",
+      "image_alt": "A turmeric-rubbed mackerel fillet tops mashed butternut squash with sage and toasted pumpkin seeds.",
       "ingredients": [
         "mackerel",
         "butternut squash",
