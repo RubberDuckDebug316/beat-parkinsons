@@ -91,6 +91,8 @@ function IngredientPreparations(AOptions: TJSObject; const AIngredient: String):
 function ResearchIngredientURL(const AInfo: TResearchIngredientInfo): String;
 function ResearchIngredientTrendText(const ATrend: String): String;
 function ReadOracleURLParam(const AKey: String): String;
+function OracleBasePath: String;
+function ReadOracleMeta(const AName: String): String;
 
 implementation
 
@@ -194,11 +196,30 @@ begin
     Result := ExtractQueryParam(window.location.hash, LTarget);
 end;
 
+function ReadOracleMeta(const AName: String): String;
+var
+  LEl: TJSElement;
+begin
+  Result := '';
+  LEl := document.querySelector('meta[name="' + AName + '"]');
+  if LEl <> nil then
+    Result := Trim(LEl.getAttribute('content'));
+end;
+
+function OracleBasePath: String;
+begin
+  Result := ReadOracleMeta('oracle-base');
+  if Result = '' then
+    Result := './'
+  else if Result[Length(Result)] <> '/' then
+    Result := Result + '/';
+end;
+
 function ResearchIngredientURL(const AInfo: TResearchIngredientInfo): String;
 begin
   if (not AInfo.InPool) or (AInfo.Canonical = '') then
     Exit('');
-  Result := './?ingredient=' + EncodeURIComponentVocab(AInfo.Canonical);
+  Result := OracleBasePath + '?ingredient=' + EncodeURIComponentVocab(AInfo.Canonical);
   if (AInfo.Trend = 'eases') or (AInfo.Trend = 'worsens') then
     Result := Result + '&trend=' + EncodeURIComponentVocab(AInfo.Trend)
   else if AInfo.Trend = 'mixed' then

@@ -252,7 +252,7 @@ begin
         end;
       end);
 
-  GetOracleAsset('./recipes.json',
+  GetOracleAsset(OracleBasePath + 'recipes.json',
     procedure(AData: TJSObject; const AError: String)
     var
       LLoaded: TRecipeCatalog;

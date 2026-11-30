@@ -71,10 +71,11 @@ end;
 constructor TStaticOracle.Create(const ARevision: String);
 begin
   inherited Create;
-  FAssetPath := './model/' + EncodePathSegment(ARevision) + '/';
+  FAssetPath := OracleBasePath + 'model/' + EncodePathSegment(ARevision) + '/';
 end;
 
-procedure GetOracleAsset(const APath: String; AJson: TOracleReply; ABuffer: TBufferReply);
+procedure GetOracleAssetAttempt(const APath: String; AJson: TOracleReply;
+  ABuffer: TBufferReply; ARetriesLeft: Integer);
 var
   LRequest: TJSXMLHttpRequest;
 begin
@@ -91,6 +92,15 @@ begin
     begin
       if LRequest.readyState <> TJSXMLHttpRequest.DONE then
         Exit;
+      if (LRequest.Status = 0) and (ARetriesLeft > 0) then
+      begin
+        window.setTimeout(
+          procedure
+          begin
+            GetOracleAssetAttempt(APath, AJson, ABuffer, ARetriesLeft - 1);
+          end, 250);
+        Exit;
+      end;
       LError := '';
       if LRequest.Status <> 200 then
         LError := 'Unable to load the saved model file ' + APath + '.';
@@ -109,6 +119,11 @@ begin
       AJson(LData, LError);
     end;
   LRequest.send;
+end;
+
+procedure GetOracleAsset(const APath: String; AJson: TOracleReply; ABuffer: TBufferReply);
+begin
+  GetOracleAssetAttempt(APath, AJson, ABuffer, 2);
 end;
 
 procedure TStaticOracle.GetAsset(const APath: String; AJson: TOracleReply; ABuffer: TBufferReply);

@@ -227,7 +227,8 @@ if [[ "${RUN_TESTS}" -eq 1 ]]; then
       selection.tests.lpr \
       rubric.tests.lpr \
       ingredients.tests.lpr \
-      recipes.tests.lpr; do
+      recipes.tests.lpr \
+      news.tests.lpr; do
       echo "  -> ${test_src}"
       "${FPC_BIN}" -Mdelphi -Sa -Cr -Co -Ci -gl \
         -Fuexperiments/tools/parkinsons-oracle \
@@ -262,6 +263,11 @@ if [[ "${SKIP_WEB}" -eq 0 && "${SKIP_PAS2JS}" -eq 0 ]]; then
       "-Fu${ORACLE_DIR}" "-Fu${WFC_SRC}" \
       "-FU${TOOLS_OUT}/units" "-FE${TOOLS_OUT}/bin" "${ORACLE_DIR}/recipes.embed.lpr"
     "${TOOLS_OUT}/bin/recipes.embed" "${REPO_ROOT}" "${WEB_OUT}/recipes.json"
+
+    "${FPC_BIN}" -Mdelphi -Sa -Cr -Co -Ci -gl \
+      "-Fu${ORACLE_DIR}" "-Fu${WFC_SRC}" \
+      "-FU${TOOLS_OUT}/units" "-FE${TOOLS_OUT}/bin" "${ORACLE_DIR}/news.embed.lpr"
+    "${TOOLS_OUT}/bin/news.embed" "${REPO_ROOT}" "${WEB_OUT}"
 
     "${PAS2JS_BIN}" -Mdelphi -Tbrowser -Jc \
       "-Fu${NYX_SRC}" "-Fi${NYX_SRC}" "-Fu${WFC_SRC}" "-Fu${ORACLE_DIR}" \

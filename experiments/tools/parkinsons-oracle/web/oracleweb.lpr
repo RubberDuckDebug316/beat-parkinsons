@@ -9,7 +9,8 @@ uses
   SysUtils, StrUtils, Types, JS, Web, nyx.model, nyx.types, nyx.render.browser, oraclevocab,
   oraclestatic, parkinsonsoracle.trend, parkinsonsoracle.presentation,
   parkinsonsoracle.selection, parkinsonsoracle.graph, oraclemulti, oraclegraph,
-  oraclegraphmodel, oraclegallery, oraclepopover, oraclerecipes, oraclerecipepage, oraclereader;
+  oraclegraphmodel, oraclegallery, oraclepopover, oraclerecipes, oraclerecipepage,
+  oraclereader, oraclenews;
 
 type
   TOracleView = (ovClaims, ovCatalog);
@@ -73,6 +74,7 @@ var
   GRecipesModal: TOracleRecipesModal;
   GReaderModal: TOracleReaderModal;
   GRecipePage: TOracleRecipePage;
+  GNewsPage: TOracleNewsPage;
   GMainRequest: TJSXMLHttpRequest;
   GRelatedRequest: TJSXMLHttpRequest;
   GMainGeneration: Integer;
@@ -3245,6 +3247,8 @@ var
   LPage: TNyxNode;
   LHeader: TNyxNode;
   LBrandGroup: TNyxNode;
+  LMastheadRight: TNyxNode;
+  LMastheadNav: TNyxNode;
   LBrandEl: TJSHTMLElement;
   LHatSpan: TJSHTMLElement;
   LWorkspace: TNyxNode;
@@ -3269,7 +3273,15 @@ begin
   LBrandGroup.Add(Caption(nkHeading, 'brand', 'The Parkinson’s Cookbook'));
   LBrandGroup.Add(Caption(nkLabel, 'brand-subtitle', 'Everyday food notes, recipes & research'));
   LHeader.Add(LBrandGroup);
-  LHeader.Add(Caption(nkLabel, 'index-status', 'Loading the research catalog…'));
+  LMastheadRight := Section(nkColumn, 'masthead-right');
+  LMastheadNav := Section(nkRow, 'masthead-nav').Configure.AccessibleName('Primary navigation').Done;
+  LMastheadNav.Add(Section(nkLink, 'nav-research').Configure.Text('Research & Recipes')
+    .LinkTo(OracleBasePath).Done);
+  LMastheadNav.Add(Section(nkLink, 'nav-news').Configure.Text('News')
+    .LinkTo(OracleBasePath + 'news/').Done);
+  LMastheadRight.Add(LMastheadNav);
+  LMastheadRight.Add(Caption(nkLabel, 'index-status', 'Loading the research catalog…'));
+  LHeader.Add(LMastheadRight);
   LPage.Add(LHeader);
 
   LWorkspace := Section(nkGrid, 'workspace');
@@ -3349,6 +3361,7 @@ begin
   GResultsRenderer := TNyxBrowserRenderer.Create;
   GRelatedRenderer := TNyxBrowserRenderer.Create;
   GRenderer.Render(GDocument, LPage, TJSHTMLElement(document.getElementById('oracle')));
+  GRenderer.ElementFor('nav-research').setAttribute('aria-current', 'page');
   LBrandEl := GRenderer.ElementFor('brand');
   LBrandEl.setAttribute('aria-level', '1');
   LBrandEl.setAttribute('aria-label', 'The Parkinson’s Cookbook');
@@ -3475,6 +3488,8 @@ procedure Start;
 var
   LModel: TJSElement;
   LRecipeId: String;
+  LIsNews: Boolean;
+  LNewsSlug: String;
 begin
   LModel := document.querySelector('meta[name="oracle-revision"]');
   if LModel <> nil then
@@ -3488,6 +3503,16 @@ begin
       begin
         Request('oracle_filter_options', TJSObject.new, AReply);
       end);
+    Exit;
+  end;
+  if ReadRequestedNewsRoute(LIsNews, LNewsSlug) and LIsNews then
+  begin
+    GNewsPage := TOracleNewsPage.Create(
+      procedure(const ATool: String; AArguments: TJSObject; AReply: TOracleReply)
+      begin
+        Request(ATool, AArguments, AReply);
+      end);
+    GNewsPage.Mount(LNewsSlug);
     Exit;
   end;
   Mount;
