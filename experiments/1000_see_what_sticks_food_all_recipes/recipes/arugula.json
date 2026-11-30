@@ -11,6 +11,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Warm whole-grain toast layered with creamy ricotta, peppery baby arugula, sweet orange segments, toasted almonds, cracked black pepper, and a nutty drizzle of walnut oil.",
+      "image": "arugula/arugula-breakfast-ricotta-orange-honey-toast.webp",
+      "image_alt": "Blood orange segments, arugula, and sliced almonds top a slice of toast spread with whipped ricotta.",
       "ingredients": [
         "arugula",
         "whole grain bread",
@@ -96,6 +98,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Silky olive-oil scrambled eggs folded gently with tender flakes of smoked salmon, peppery baby arugula, fragrant dill seed, and snipped fresh tarragon.",
+      "image": "arugula/arugula-breakfast-smoked-salmon-dill-scramble.webp",
+      "image_alt": "Soft scrambled eggs are folded with smoked salmon flakes, wilted arugula, and chopped fresh herbs.",
       "ingredients": [
         "arugula",
         "egg",
@@ -182,6 +186,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Cozy spiced chickpeas simmered in olive oil with golden turmeric, warm cumin, juicy cherry tomatoes, fresh cilantro, and handfuls of peppery wilted arugula.",
+      "image": "arugula/arugula-breakfast-turmeric-chickpea-skillet.webp",
+      "image_alt": "Golden chickpeas and wilted arugula sit with softened cherry tomatoes in a warm turmeric skillet dish.",
       "ingredients": [
         "arugula",
         "chickpeas",
@@ -274,6 +280,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender golden-brown button mushrooms and aromatic fresh thyme folded into a custardy covered skillet frittata crowned with peppery baby arugula.",
+      "image": "arugula/arugula-breakfast-mushroom-thyme-frittata.webp",
+      "image_alt": "A golden mushroom and arugula frittata is cut into wedges and topped with fresh leaves.",
       "ingredients": [
         "arugula",
         "button mushroom",
@@ -365,6 +373,8 @@
       "cook_minutes": 14,
       "servings": 1,
       "summary": "Nutty simmered buckwheat groats tossed with grated fresh ginger, toasted sesame oil, finely grated carrot, wilted baby arugula, and a runny soft-cooked egg.",
+      "image": "arugula/arugula-breakfast-buckwheat-poached-egg-bowl.webp",
+      "image_alt": "A soft poached egg with a runny yolk tops buckwheat groats, carrots, and wilted arugula.",
       "ingredients": [
         "arugula",
         "buckwheat groats",
@@ -456,6 +466,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Creamy mashed avocado folded with snipped baby arugula, lemony ruby sumac, crunchy nigella seeds, toasted almonds, and cold-pressed flaxseed oil on warm toast.",
+      "image": "arugula/arugula-breakfast-avocado-sumac-pesto-toast.webp",
+      "image_alt": "Mashed avocado and arugula are spread over toast with chopped almonds, sumac, and black nigella seeds.",
       "ingredients": [
         "arugula",
         "avocado",
@@ -548,6 +560,8 @@
       "cook_minutes": 10,
       "servings": 1,
       "summary": "Warm precooked pearl barley gently reheated in broth with tender diced sweet apple, fragrant rosemary, peppery wilted baby arugula, and a finish of walnut oil.",
+      "image": "arugula/arugula-breakfast-barley-rosemary-apple-porridge.webp",
+      "image_alt": "Cooked pearl barley is folded with diced apple and wilted arugula in a warm savory porridge.",
       "ingredients": [
         "arugula",
         "barley",
@@ -632,6 +646,8 @@
       "cook_minutes": 6,
       "servings": 1,
       "summary": "Fluffy olive-oil omelet filled with tender diced sweet red bell pepper, aromatic crushed fennel seed, torn sweet basil, and a fresh nest of baby arugula.",
+      "image": "arugula/arugula-breakfast-fennel-bell-pepper-omelet.webp",
+      "image_alt": "A golden folded omelet shows a filling of diced bell pepper, baby arugula, and basil.",
       "ingredients": [
         "arugula",
         "egg",
@@ -718,6 +734,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool creamy Greek yogurt topped with tender diced apricots, finely snipped baby arugula, fresh spearmint, slivered almonds, honey, black pepper, and silky almond oil.",
+      "image": "arugula/arugula-breakfast-apricot-almond-yogurt-parfait.webp",
+      "image_alt": "Diced apricots, sliced almonds, and tender arugula sit over Greek yogurt with a golden drizzle.",
       "ingredients": [
         "arugula",
         "greek yogurt",
@@ -811,6 +829,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Pre-cubed sweet butternut squash browned in olive oil with fragrant sage and rosemary, finished with wilted baby arugula and two gently steam-basted eggs.",
+      "image": "arugula/arugula-breakfast-butternut-sage-breakfast-hash.webp",
+      "image_alt": "Two gently cooked eggs sit on a hash of cubed butternut squash, sage, and wilted arugula.",
       "ingredients": [
         "arugula",
         "butternut squash",
@@ -903,6 +923,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Mediterranean lunch salad tossing tender baby arugula with juicy orange segments, peeled cucumber ribbons, crushed toasted fennel seed, spearmint, almonds, and fruity olive oil.",
+      "image": "arugula/arugula-lunch-citrus-fennel-almond-salad.webp",
+      "image_alt": "Orange segments, shaved cucumber, and toasted sliced almonds are tossed with bright arugula leaves.",
       "ingredients": [
         "arugula",
         "orange",
@@ -996,6 +1018,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Short whole-grain penne cloaked in a vibrant emerald pesto blitzed from baby arugula, sweet basil, toasted almonds, lemon, garlic, olive oil, and fragrant walnut oil.",
+      "image": "arugula/arugula-lunch-walnut-basil-arugula-pesto-pasta.webp",
+      "image_alt": "Whole wheat penne is coated in glossy green arugula and basil pesto in a shallow bowl.",
       "ingredients": [
         "arugula",
         "pasta",
@@ -1093,6 +1117,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Earthly tender pre-cooked beetroot and warm pearl barley tossed with baby arugula, sweet orange segments, fresh tarragon, creamy goat cheese, and cold-pressed walnut oil.",
+      "image": "arugula/arugula-lunch-roasted-beet-orange-goat-cheese-bowl.webp",
+      "image_alt": "Roasted beetroot wedges and orange pieces top brown rice and arugula with crumbled goat cheese.",
       "ingredients": [
         "arugula",
         "beetroot",
@@ -1188,6 +1214,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soft whole-wheat wraps filled with tender shredded chicken, finely chopped apricots, crisp cucumber, fragrant cilantro, ruby sumac, olive oil, and generous handfuls of baby arugula.",
+      "image": "arugula/arugula-lunch-chicken-apricot-sumac-wrap.webp",
+      "image_alt": "Two soft wrap halves reveal shredded chicken, dried apricots, and baby arugula dusted with sumac.",
       "ingredients": [
         "arugula",
         "chicken",
@@ -1281,6 +1309,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Cozy Italian pantry bowl warming chickpeas, quartered artichoke hearts, sweet bell pepper, and fresh rosemary in olive oil before tossing with peppery baby arugula and lemon.",
+      "image": "arugula/arugula-lunch-chickpea-artichoke-rosemary-salad.webp",
+      "image_alt": "Tender artichoke quarters and golden chickpeas are spooned over baby arugula with a glossy rosemary dressing.",
       "ingredients": [
         "arugula",
         "chickpeas",
@@ -1374,6 +1404,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Velvety golden carrot soup scented with fresh ginger, turmeric, and toasted coriander seed, finished with a vivid swirl of olive-oil baby arugula puree.",
+      "image": "arugula/arugula-lunch-ginger-carrot-arugula-veloute.webp",
+      "image_alt": "Smooth golden carrot soup is finished with a vivid green swirl of arugula purée.",
       "ingredients": [
         "arugula",
         "carrot",
@@ -1465,6 +1497,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Nutty cooked brown rice folded with baby arugula, plump sweet blackberries, creamy cashews, fresh thyme leaves, cold-pressed walnut oil, and gentle apple cider vinegar.",
+      "image": "arugula/arugula-lunch-blackberry-walnut-brown-rice-salad.webp",
+      "image_alt": "Blackberries, chopped cashews, and brown rice are tossed with peppery baby arugula and thyme.",
       "ingredients": [
         "arugula",
         "brown rice",
@@ -1558,6 +1592,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Japanese-inspired warm brown rice bowl layered with gently poached salmon, crisp cucumber, snipped aromatic shiso, baby arugula, fresh ginger, and toasted sesame oil.",
+      "image": "arugula/arugula-lunch-salmon-cucumber-shiso-rice-bowl.webp",
+      "image_alt": "Flaked salmon, cucumber rounds, and finely sliced shiso sit over brown rice and arugula.",
       "ingredients": [
         "arugula",
         "salmon",
@@ -1651,6 +1687,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing no-cook plate pairing cool sweet cantaloupe cubes and creamy mozzarella pearls with peppery baby arugula, torn basil, spearmint, toasted almonds, and fruity olive oil.",
+      "image": "arugula/arugula-lunch-cantaloupe-basil-mozzarella-plate.webp",
+      "image_alt": "Cantaloupe cubes and fresh mozzarella pearls are scattered over arugula with basil and toasted almonds.",
       "ingredients": [
         "arugula",
         "cantaloupe",
@@ -1744,6 +1782,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Rustic Tuscan open-face toast topped with creamy mashed cannellini beans warmed with fresh sage, rosemary, juicy diced tomato, olive oil, and tender wilted baby arugula.",
+      "image": "arugula/arugula-lunch-white-bean-sage-tomato-tartine.webp",
+      "image_alt": "Mashed white beans, diced tomato, and wilted arugula are spread on a slice of toasted sourdough.",
       "ingredients": [
         "arugula",
         "white bean",
@@ -1844,6 +1884,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender baked salmon brushed with olive oil, thyme, rosemary, and lemon resting over roasted asparagus spears and a warm pillow of gently wilted baby arugula.",
+      "image": "arugula/arugula-dinner-lemon-herb-salmon-wilted-arugula.webp",
+      "image_alt": "Two baked salmon portions with lemon slices lie over wilted arugula and asparagus spears.",
       "ingredients": [
         "arugula",
         "salmon",
@@ -1936,6 +1978,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Juicy thin-cut chicken breasts glazed in a glossy dark cherry, balsamic, rosemary, and thyme pan sauce served over warm wilted peppery baby arugula.",
+      "image": "arugula/arugula-dinner-chicken-cherry-balsamic-skillet.webp",
+      "image_alt": "Sliced seared chicken breast is served over wilted arugula with a glossy dark cherry glaze.",
       "ingredients": [
         "arugula",
         "chicken",
@@ -2033,6 +2077,8 @@
       "cook_minutes": 28,
       "servings": 3,
       "summary": "Velvety no-stir oven-or-pot pearl barley risotto simmered with pre-cubed sweet butternut squash, fragrant fresh sage, nutty walnut oil, parmesan, and peppery wilted arugula.",
+      "image": "arugula/arugula-dinner-butternut-barley-arugula-risotto.webp",
+      "image_alt": "Creamy pearl barley risotto is dotted with butternut squash cubes and wilted arugula under shaved Parmesan.",
       "ingredients": [
         "arugula",
         "barley",
@@ -2132,6 +2178,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender pasta tossed in a garlicky olive-oil clam broth perfumed with toasted fennel seed, lemon, sweet basil, and generous handfuls of wilted baby arugula.",
+      "image": "arugula/arugula-dinner-garlic-clams-fennel-pasta.webp",
+      "image_alt": "Linguine is tossed with tender clam meat, wilted arugula, and green basil in a shallow bowl.",
       "ingredients": [
         "arugula",
         "clams",
@@ -2231,6 +2279,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Thinly sliced seared beef sirloin and golden button mushrooms simmered briefly with carrots, fresh thyme, and rosemary, tossed off the heat with vibrant baby arugula.",
+      "image": "arugula/arugula-dinner-mushroom-beef-thyme-skillet.webp",
+      "image_alt": "Tender seared beef, sliced mushrooms, and carrot rounds are folded through wilted arugula.",
       "ingredients": [
         "arugula",
         "beef",
@@ -2329,6 +2379,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Golden sheet-pan carrots and chickpeas brushed with olive oil, warm saffron threads, and cumin, served warm over baby arugula with fresh cilantro and bright lemon.",
+      "image": "arugula/arugula-dinner-roasted-carrot-chickpea-saffron-platter.webp",
+      "image_alt": "Golden saffron carrots and roasted chickpeas are served over arugula with fresh chopped cilantro.",
       "ingredients": [
         "arugula",
         "carrot",
@@ -2429,6 +2481,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Gentle steamed broccoli florets and cubes of soft tofu over warm brown rice tossed in sesame oil, fresh ginger, coriander seed, tamari, and myrosinase-rich baby arugula.",
+      "image": "arugula/arugula-dinner-sesame-ginger-broccoli-arugula-tofu.webp",
+      "image_alt": "Tofu cubes and broccoli florets sit over warm brown rice mixed with wilted arugula.",
       "ingredients": [
         "arugula",
         "broccoli",
@@ -2527,6 +2581,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "French-style one-pot braise of tender artichoke hearts, creamy white beans, fennel seed, garlic, lemon, and fresh tarragon finished with a bright fold of baby arugula.",
+      "image": "arugula/arugula-dinner-artichoke-white-bean-tarragon-stew.webp",
+      "image_alt": "White beans and artichoke quarters are served in a pale tarragon broth with wilted arugula.",
       "ingredients": [
         "arugula",
         "artichoke",
@@ -2633,6 +2689,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Cozy autumn sheet-pan dinner pairing tender chicken thighs, shaved Brussels sprouts, sweet diced apple, thyme, and Dijon roasted golden and tossed with baby arugula and walnut oil.",
+      "image": "arugula/arugula-dinner-brussels-apple-walnut-oil-sheet-pan.webp",
+      "image_alt": "Roasted chicken pieces, diced apple, and shaved Brussels sprouts are piled over fresh arugula.",
       "ingredients": [
         "arugula",
         "chicken",
@@ -2732,6 +2790,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Earthy toasted buckwheat groats and warm tender beetroot dressed in a silky lemon-dill cashew crema over generous beds of peppery baby arugula.",
+      "image": "arugula/arugula-dinner-buckwheat-beet-cashew-crema-bowl.webp",
+      "image_alt": "Ruby beetroot cubes and buckwheat sit over fresh arugula with a creamy cashew and dill drizzle.",
       "ingredients": [
         "arugula",
         "beetroot",
@@ -2831,6 +2891,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky everyday green smoothie balancing peppery baby arugula with sweet crisp apple, creamy ripe banana, zingy fresh ginger, chia seed, and cold-pressed flaxseed oil.",
+      "image": "arugula/arugula-smoothie-apple-banana-ginger-green.webp",
+      "image_alt": "A vivid green apple, ginger, and arugula smoothie fills a clear glass with a smooth top.",
       "ingredients": [
         "arugula",
         "apple",
@@ -2914,6 +2976,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep purple antioxidant smoothie blending sweet wild blueberries, ripe banana, creamy almond butter, warm Ceylon cinnamon, chia seed, and baby arugula in unsweetened almond milk.",
+      "image": "arugula/arugula-smoothie-blueberry-almond-cinnamon-velvet.webp",
+      "image_alt": "A deep purple blueberry and almond butter smoothie fills a short clear glass on pale stone.",
       "ingredients": [
         "arugula",
         "blueberry",
@@ -2996,6 +3060,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous golden-green smoothie uniting sweet chilled cantaloupe and juicy orange with peppery baby arugula, warm turmeric, fresh ginger, cracked black pepper, and flaxseed oil.",
+      "image": "arugula/arugula-smoothie-orange-cantaloupe-turmeric-glow.webp",
+      "image_alt": "A yellow-green orange, cantaloupe, and turmeric smoothie sits in a plain clear glass.",
       "ingredients": [
         "arugula",
         "cantaloupe",
@@ -3086,6 +3152,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Decadent yet wholesome smoothie pairing sweet frozen dark cherries, finely grated dark chocolate, creamy cashews, ripe banana, cinnamon, and tender baby arugula.",
+      "image": "arugula/arugula-smoothie-cherry-dark-chocolate-arugula-shake.webp",
+      "image_alt": "A smooth reddish brown dark cherry and cacao arugula shake fills a low glass.",
       "ingredients": [
         "arugula",
         "cherry",
@@ -3168,6 +3236,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright berry-herb smoothie blending sweet-tart raspberries, Medjool date, cooling fresh spearmint, creamy cashews, baby arugula, and cold-pressed flaxseed oil.",
+      "image": "arugula/arugula-smoothie-raspberry-cashew-spearmint-blend.webp",
+      "image_alt": "A bright raspberry-pink cashew and arugula smoothie sits in a clear tumbler on warm stone.",
       "ingredients": [
         "arugula",
         "raspberry",
@@ -3252,6 +3322,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Nectar-smooth apricot and sweet orange blend layered with baby carrots, peppery baby arugula, fresh ginger, and delicate sweet almond oil.",
+      "image": "arugula/arugula-smoothie-apricot-carrot-ginger-sunshine.webp",
+      "image_alt": "A tall glass holds a smooth golden apricot, carrot, and arugula smoothie beside pale linen.",
       "ingredients": [
         "arugula",
         "apricot",
@@ -3335,6 +3407,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp spa-like green smoothie blending frozen seedless green grapes, peeled cucumber, sweet apple, garden lemon balm, chia seed, and baby arugula with coconut water.",
+      "image": "arugula/arugula-smoothie-grape-cucumber-lemon-balm-cooler.webp",
+      "image_alt": "A vivid green grape, cucumber, and arugula smoothie fills a clear glass with fine foam.",
       "ingredients": [
         "arugula",
         "grape",
@@ -3419,6 +3493,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush purple oat-milk smoothie uniting ripe blackberries, sweet banana, one mineral-rich Brazil nut, Ceylon cinnamon, flaxseed oil, and baby arugula.",
+      "image": "arugula/arugula-smoothie-blackberry-banana-brazil-nut-cream.webp",
+      "image_alt": "A creamy purple blackberry, banana, and arugula smoothie fills a short clear glass.",
       "ingredients": [
         "arugula",
         "blackberry",
@@ -3502,6 +3578,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Comforting caramel-spiced morning smoothie pairing soft rolled oats, sweet Medjool dates, smooth almond butter, banana, Ceylon cinnamon, flaxseed oil, and baby arugula.",
+      "image": "arugula/arugula-smoothie-date-cinnamon-oat-arugula-sipper.webp",
+      "image_alt": "A muted green date, oat, cinnamon, and arugula smoothie fills a tumbler on pale stone.",
       "ingredients": [
         "arugula",
         "date",
@@ -3591,6 +3669,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lively jewel-toned smoothie blending tart cranberries with juicy sweet orange, honeycrisp apple, grated fresh ginger, chia seed, a touch of honey, and peppery baby arugula.",
+      "image": "arugula/arugula-smoothie-cranberry-orange-apple-zing.webp",
+      "image_alt": "A bright cranberry-red orange and apple smoothie has a fine foamy surface in a clear glass.",
       "ingredients": [
         "arugula",
         "cranberry",
@@ -3682,6 +3762,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ultra-crisp emerald garden juice pressing peppery baby arugula with cool cucumber, sweet apple, zesty fresh ginger, fragrant spearmint, and bright lemon.",
+      "image": "arugula/arugula-juice-apple-cucumber-lemon-press.webp",
+      "image_alt": "A dark green apple, cucumber, and arugula press fills a short glass with a light foam rim.",
       "ingredients": [
         "arugula",
         "apple",
@@ -3759,6 +3841,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Invigorating sunrise pressed juice combining sweet carrots and juicy orange with peppery baby arugula, fresh ginger, golden turmeric, and a tiny whisper of black pepper.",
+      "image": "arugula/arugula-juice-orange-carrot-ginger-tonic.webp",
+      "image_alt": "A vivid orange carrot, Valencia orange, and arugula tonic is served in a clear glass over ice.",
       "ingredients": [
         "arugula",
         "carrot",
@@ -3837,6 +3921,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cooling translucent green press pairing crisp celery stalk, peeled cucumber, and sweet seedless green grapes with tender baby arugula, fresh spearmint, and lemon.",
+      "image": "arugula/arugula-juice-celery-grape-spearmint-refresh.webp",
+      "image_alt": "A bright green celery, grape, and arugula juice is poured over ice in a low tumbler.",
       "ingredients": [
         "arugula",
         "celery stalk",
@@ -3914,6 +4000,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep crimson pressed tonic balancing sweet beetroot, crisp apple, and orange with peppery baby arugula, zesty fresh ginger, and subtly sweet crushed fennel seed.",
+      "image": "arugula/arugula-juice-beetroot-apple-fennel-elixir.webp",
+      "image_alt": "A smooth deep ruby beetroot, apple, and arugula press fills a short clear glass.",
       "ingredients": [
         "arugula",
         "beetroot",
@@ -3991,6 +4079,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky summer refresher blending sweet chilled cantaloupe and cool cucumber with garden sweet basil, lemon balm, baby arugula, and a squeeze of fresh lime.",
+      "image": "arugula/arugula-juice-cantaloupe-cucumber-basil-cooler.webp",
+      "image_alt": "A yellow-green cantaloupe, cucumber, and arugula press sits in a clear tumbler on pale stone.",
       "ingredients": [
         "arugula",
         "cantaloupe",
@@ -4068,6 +4158,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-red pressed refresher pairing 100% pure cherry juice and ripe raspberries with peppery baby arugula, fresh ginger, citrusy ground sumac, and chilled water.",
+      "image": "arugula/arugula-juice-cherry-raspberry-sumac-spritz.webp",
+      "image_alt": "A deep red cherry, raspberry, and arugula press fills a low transparent glass to near its rim.",
       "ingredients": [
         "arugula",
         "cherry",
@@ -4144,6 +4236,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Aromatic iced botanical press uniting smoothly brewed black tea, sweet blueberries, crisp apple, fresh shiso leaves, navel orange juice, and baby arugula.",
+      "image": "arugula/arugula-juice-blueberry-black-tea-shiso-press.webp",
+      "image_alt": "A dark crimson blueberry, black tea, and arugula press sits in a clear glass.",
       "ingredients": [
         "arugula",
         "black tea",
@@ -4221,6 +4315,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright savory gazpacho-style press blending sweet red bell pepper, low-sodium tomato juice, crisp celery stalk, baby arugula, sweet basil, cracked black pepper, and olive oil.",
+      "image": "arugula/arugula-juice-bell-pepper-tomato-olive-savory.webp",
+      "image_alt": "A smooth red savory tomato, bell pepper, and arugula drink fills a plain glass.",
       "ingredients": [
         "arugula",
         "bell pepper",
@@ -4306,6 +4402,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Orchard-fresh spiced press pairing crisp honeycrisp apple, sweet orange, and tart cranberries with peppery baby arugula, fresh ginger, and a warming pinch of cinnamon.",
+      "image": "arugula/arugula-juice-cranberry-apple-cinnamon-spiced.webp",
+      "image_alt": "A bright cranberry-red apple and arugula press has a smooth surface in a clear tumbler.",
       "ingredients": [
         "arugula",
         "apple",
@@ -4390,6 +4488,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Tropical-meets-garden green press uniting sweet golden pineapple, crisp cucumber, celery stalk, fresh cilantro, baby arugula, fresh ginger, and a squeeze of lime.",
+      "image": "arugula/arugula-juice-pineapple-cucumber-cilantro-zing.webp",
+      "image_alt": "A vivid green pineapple, cucumber, and arugula press fills a short glass with a faint foam ring.",
       "ingredients": [
         "arugula",
         "pineapple",

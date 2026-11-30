@@ -11,6 +11,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Custardy low-heat eggs folded gently with steamed tender asparagus tips, fragrant French tarragon, a pinch of golden turmeric, olive oil, and cracked black pepper.",
+      "image": "asparagus/asparagus-breakfast-soft-curd-tarragon-scramble.webp",
+      "image_alt": "Golden soft scrambled eggs are folded with asparagus pieces and scattered with snipped fresh tarragon.",
       "ingredients": [
         "asparagus",
         "egg",
@@ -89,6 +91,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Warm whole-grain sourdough spread with silky dairy-free cashew cream, layered with fork-tender steamed asparagus spears, fresh basil, dill seed, and fruity olive oil.",
+      "image": "asparagus/asparagus-breakfast-lemon-cashew-basil-toast.webp",
+      "image_alt": "Steamed asparagus spears and fresh basil rest on whole grain toast spread with whipped cashew cream.",
       "ingredients": [
         "asparagus",
         "cashew",
@@ -183,6 +187,8 @@
       "cook_minutes": 16,
       "servings": 4,
       "summary": "Golden, tender stovetop-to-oven frittata filled with pre-sliced button mushrooms, spring asparagus tips, fresh thyme, creamy oat milk, and olive oil.",
+      "image": "asparagus/asparagus-breakfast-mushroom-thyme-frittata.webp",
+      "image_alt": "A golden skillet frittata shows sliced button mushrooms, short asparagus pieces, and fine flecks of thyme.",
       "ingredients": [
         "asparagus",
         "button mushroom",
@@ -275,6 +281,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Warm nutty buckwheat groats tossed with steamed asparagus tips, peppery baby arugula, toasted walnut oil, fresh celery leaf, and softly poached eggs.",
+      "image": "asparagus/asparagus-breakfast-buckwheat-poached-egg-bowl.webp",
+      "image_alt": "A soft poached egg tops toasted buckwheat groats tossed with tender asparagus and greens.",
       "ingredients": [
         "asparagus",
         "buckwheat groats",
@@ -361,6 +369,8 @@
       "cook_minutes": 6,
       "servings": 1,
       "summary": "Tender French-style folded omelet filled with flaked poached salmon, lightly steamed asparagus tips, aromatic dill seed, olive oil, and fresh chives.",
+      "image": "asparagus/asparagus-breakfast-salmon-dill-omelet-fold.webp",
+      "image_alt": "A folded golden omelet holds poached salmon flakes, bright asparagus tips, and finely chopped chives.",
       "ingredients": [
         "asparagus",
         "salmon",
@@ -445,6 +455,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Comforting golden brown-rice porridge simmered with fresh ginger, turmeric, tender diced asparagus, carrot ribbons, and toasted sesame oil.",
+      "image": "asparagus/asparagus-breakfast-golden-turmeric-brown-rice-congee.webp",
+      "image_alt": "Golden turmeric rice congee is dotted with short asparagus pieces and finely grated carrot.",
       "ingredients": [
         "asparagus",
         "brown rice",
@@ -537,6 +549,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Golden pan-seared pre-cooked baby potatoes tossed with crisp-tender asparagus pieces, red bell pepper, rosemary, olive oil, and basted eggs.",
+      "image": "asparagus/asparagus-breakfast-bell-pepper-rosemary-potato-hash.webp",
+      "image_alt": "Two cooked eggs sit over golden potatoes, asparagus pieces, and diced red peppers in a rosemary hash.",
       "ingredients": [
         "asparagus",
         "potato",
@@ -622,6 +636,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Pliable, naturally gluten-free chickpea crepes folded around tender steamed asparagus spears, fragrant celery leaf, cumin, olive oil, and warm cashew cream.",
+      "image": "asparagus/asparagus-breakfast-chickpea-flour-celery-crepes.webp",
+      "image_alt": "Two thin chickpea crepes are folded around steamed asparagus, celery leaves, and creamy cashew spread.",
       "ingredients": [
         "asparagus",
         "chickpeas",
@@ -708,6 +724,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Velvety cornmeal polenta gently whisked with oat milk and broth, topped with olive-oil-sauteed asparagus tips, fragrant sage, toasted almonds, and black pepper.",
+      "image": "asparagus/asparagus-breakfast-creamy-oat-polenta-sage.webp",
+      "image_alt": "Golden polenta is topped with asparagus, crispy sage, toasted sliced almonds, and cracked black pepper.",
       "ingredients": [
         "asparagus",
         "polenta",
@@ -800,6 +818,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Japanese-inspired morning bowl pairing warm brown rice with tender sesame-ginger asparagus, sweet carrot shreds, fresh shiso or scallions, and jammy soft-boiled eggs.",
+      "image": "asparagus/asparagus-breakfast-ginger-sesame-rice-bowl.webp",
+      "image_alt": "Asparagus, carrot strips, and halved soft-boiled eggs sit on warm rice with bright shiso ribbons.",
       "ingredients": [
         "asparagus",
         "brown rice",
@@ -893,6 +913,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Portable crustless mini frittatas baked in a silicone muffin pan with finely chopped asparagus, tender artichoke hearts, fresh basil, thyme, and olive oil.",
+      "image": "asparagus/asparagus-breakfast-artichoke-basil-egg-cups.webp",
+      "image_alt": "Six baked egg cups show tender asparagus and artichoke pieces flecked with basil.",
       "ingredients": [
         "asparagus",
         "artichoke",
@@ -987,6 +1009,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Soothing warm bowl of pearl barley simmered in herb broth with tender asparagus tips, celery stalk, thyme, sliced almonds, and cold-pressed walnut oil.",
+      "image": "asparagus/asparagus-breakfast-warm-barley-almond-porridge.webp",
+      "image_alt": "A bowl of creamy pearl barley and asparagus porridge is topped with toasted sliced almonds.",
       "ingredients": [
         "asparagus",
         "barley",
@@ -1078,6 +1102,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Velvety lemon-mashed avocado spread thickly on toasted rye or whole-grain bread, topped with finely chopped steamed asparagus, crisp bell pepper, and ruby sumac.",
+      "image": "asparagus/asparagus-breakfast-avocado-sumac-rye-toast.webp",
+      "image_alt": "Warm toast is spread with smashed avocado and topped with asparagus, diced peppers, and ground sumac.",
       "ingredients": [
         "asparagus",
         "avocado",
@@ -1164,6 +1190,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Light, fragrant breakfast skillet warming shredded poached chicken, crisp-tender asparagus tips, diced carrot, fresh lemon balm, and olive oil.",
+      "image": "asparagus/asparagus-breakfast-chicken-lemon-balm-skillet.webp",
+      "image_alt": "Shredded chicken and tender pieces of asparagus are tossed with carrot and fresh lemon balm.",
       "ingredients": [
         "asparagus",
         "chicken",
@@ -1249,6 +1277,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "A lively emerald twist on shakshuka simmering asparagus, chickpeas, baby arugula, sweet bell pepper, cumin, and coriander seed under softly steamed eggs.",
+      "image": "asparagus/asparagus-breakfast-cumin-chickpea-shakshuka.webp",
+      "image_alt": "Four softly cooked eggs sit among tender chickpeas and asparagus in a skillet alongside toast.",
       "ingredients": [
         "asparagus",
         "chickpeas",
@@ -1348,6 +1378,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Sipping-smooth morning soup pureeing tender steamed asparagus, baby spinach, soaked cashews, fresh ginger, and olive oil into a warm restorative mug.",
+      "image": "asparagus/asparagus-breakfast-velvety-spinach-cashew-morning-soup.webp",
+      "image_alt": "A wide ceramic mug holds smooth green asparagus and spinach soup with a light oil swirl.",
       "ingredients": [
         "asparagus",
         "spinach",
@@ -1434,6 +1466,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Silky restaurant-style spring bisque simmering roasted asparagus spears, sweet celery stalk, soaked cashews, fresh tarragon, olive oil, and vegetable broth.",
+      "image": "asparagus/asparagus-lunch-velvety-roasted-tarragon-bisque.webp",
+      "image_alt": "A pale green roasted asparagus and cashew bisque fills a stoneware bowl with a gentle swirl.",
       "ingredients": [
         "asparagus",
         "cashew",
@@ -1527,6 +1561,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Silky blanched asparagus ribbons tossed with baby arugula, sweet orange segments, toasted sliced almonds, fresh basil, and bright olive-oil vinaigrette.",
+      "image": "asparagus/asparagus-lunch-shaved-arugula-orange-almond-salad.webp",
+      "image_alt": "Orange segments, thin asparagus ribbons, and toasted sliced almonds are scattered over peppery baby arugula.",
       "ingredients": [
         "asparagus",
         "arugula",
@@ -1613,6 +1649,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Nourishing Nordic-inspired grain bowl combining warm pearl barley, bright steamed asparagus pieces, tender flaked salmon, peeled cucumber, dill seed, and walnut oil.",
+      "image": "asparagus/asparagus-lunch-warm-salmon-dill-barley-bowl.webp",
+      "image_alt": "Salmon flakes, steamed asparagus pieces, and diced cucumber are arranged over warm pearl barley.",
       "ingredients": [
         "asparagus",
         "salmon",
@@ -1705,6 +1743,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Fresh Mediterranean midday bowl pairing crisp-tender seared asparagus and warm chickpeas with torn spearmint, sumac, baby arugula, and lemon olive oil.",
+      "image": "asparagus/asparagus-lunch-chickpea-spearmint-lemon-salad.webp",
+      "image_alt": "Warm asparagus and chickpeas sit over arugula with fresh mint and cracked black pepper.",
       "ingredients": [
         "asparagus",
         "chickpeas",
@@ -1798,6 +1838,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Vibrant warm or chilled lunch bowl tossing tender steamed asparagus and carrot ribbons in toasted sesame-ginger tamari glaze over fluffy brown rice and cilantro.",
+      "image": "asparagus/asparagus-lunch-sesame-ginger-carrot-bento-bowl.webp",
+      "image_alt": "Steamed asparagus and grated carrots top brown rice with chopped cashews and fresh cilantro.",
       "ingredients": [
         "asparagus",
         "brown rice",
@@ -1889,6 +1931,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Light, clean-tasting emerald soup simmering tender asparagus, diced celery stalk, sweet potato, bay leaf, thyme, and fruity olive oil into a naturally creamy puree.",
+      "image": "asparagus/asparagus-lunch-celery-bay-leaf-green-soup.webp",
+      "image_alt": "A bowl of smooth green asparagus and celery soup is finished with an olive oil swirl.",
       "ingredients": [
         "asparagus",
         "celery stalk",
@@ -1981,6 +2025,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Soft whole-grain tortillas layered with dairy-free basil-almond pesto, shredded poached chicken, steamed tender asparagus spears, and baby spinach.",
+      "image": "asparagus/asparagus-lunch-chicken-basil-pesto-wraps.webp",
+      "image_alt": "Two wrap halves reveal shredded poached chicken, asparagus, and baby spinach spread with green walnut pesto.",
       "ingredients": [
         "asparagus",
         "chicken",
@@ -2074,6 +2120,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Colorful jewel-toned lunch combining earthy buckwheat groats, tender roasted asparagus, sweet pre-cooked beetroot, sage, and rich toasted walnut oil.",
+      "image": "asparagus/asparagus-lunch-buckwheat-beetroot-walnut-salad.webp",
+      "image_alt": "Roasted asparagus and diced beetroot are folded into cooked buckwheat with a walnut oil dressing.",
       "ingredients": [
         "asparagus",
         "buckwheat groats",
@@ -2167,6 +2215,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Cozy Italian skillet meal gently warming creamy cannellini beans, halved artichoke hearts, tender asparagus pieces, fragrant rosemary, and lemon olive oil.",
+      "image": "asparagus/asparagus-lunch-artichoke-white-bean-rosemary-skillet.webp",
+      "image_alt": "Asparagus pieces, quartered artichokes, and creamy white beans are tossed with wilted arugula.",
       "ingredients": [
         "asparagus",
         "artichoke",
@@ -2260,6 +2310,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Refreshing rice-noodle lunch tossing soft steamed asparagus, peeled cucumber, fresh cilantro, toasted sesame oil, ginger, and a warm whisper of cumin.",
+      "image": "asparagus/asparagus-lunch-chilled-cucumber-cilantro-noodle-bowl.webp",
+      "image_alt": "Thin noodles are tossed with chilled asparagus, diced cucumber, and chopped cilantro in a shallow bowl.",
       "ingredients": [
         "asparagus",
         "rice noodles",
@@ -2353,6 +2405,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Fragrant golden red-lentil stew enriched with saffron threads, coriander seed, carrot, olive oil, and bright tender asparagus pieces folded in at the finish.",
+      "image": "asparagus/asparagus-lunch-saffron-red-lentil-stew.webp",
+      "image_alt": "A bowl of golden red lentil stew shows pieces of bright green asparagus beneath the surface.",
       "ingredients": [
         "asparagus",
         "red lentils",
@@ -2445,6 +2499,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Hearty open-faced cafe tartine pairing warm cumin-olive-oil smashed chickpeas with soft steamed asparagus tips, fresh basil, and ruby sumac.",
+      "image": "asparagus/asparagus-lunch-smashed-chickpea-sumac-tartine.webp",
+      "image_alt": "Smashed chickpeas top a slice of sourdough toast with tender asparagus, torn basil, and scattered sumac.",
       "ingredients": [
         "asparagus",
         "chickpeas",
@@ -2539,6 +2595,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Deep-green roasted asparagus and tender broccoli florets tossed warm with baby arugula, toasted almonds, lemon zest, and rich Austrian-style pumpkin seed oil.",
+      "image": "asparagus/asparagus-lunch-broccoli-pumpkin-seed-oil-salad.webp",
+      "image_alt": "Roasted asparagus and broccoli are tossed with fresh arugula and topped with toasted sliced almonds.",
       "ingredients": [
         "asparagus",
         "broccoli",
@@ -2633,6 +2691,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Steaming bowl of white-miso ginger broth filled with pre-sliced button mushrooms, crisp-tender asparagus pieces, silky soft tofu cubes, celery leaf, and sesame oil.",
+      "image": "asparagus/asparagus-lunch-mushroom-ginger-miso-broth-bowl.webp",
+      "image_alt": "Sliced mushrooms, tofu cubes, and asparagus pieces are served in a warm miso and ginger broth.",
       "ingredients": [
         "asparagus",
         "button mushroom",
@@ -2726,6 +2786,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Crisp-tender cooled asparagus paired with peeled diced honeycrisp apple, baby arugula, finely chopped Brazil nuts, tarragon, and bright almond-oil vinaigrette.",
+      "image": "asparagus/asparagus-lunch-apple-brazil-nut-arugula-salad.webp",
+      "image_alt": "Diced apple and cooked asparagus are tossed with baby arugula and finely chopped Brazil nuts.",
       "ingredients": [
         "asparagus",
         "apple",
@@ -2818,6 +2880,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Fluffy cooked quinoa tossed warm with tender asparagus pieces, sweet red bell pepper, fresh thyme, fresh parsley, toasted almonds, and lemon olive oil.",
+      "image": "asparagus/asparagus-lunch-bell-pepper-quinoa-thyme-salad.webp",
+      "image_alt": "Quinoa is tossed with asparagus, diced red bell pepper, and toasted sliced almonds in a bowl.",
       "ingredients": [
         "asparagus",
         "quinoa",
@@ -2909,6 +2973,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Complete single-pan dinner pairing flaky thyme-and-dill roasted salmon fillets with tender halved baby potatoes and olive-oil-glazed spring asparagus.",
+      "image": "asparagus/asparagus-dinner-sheet-pan-lemon-salmon-potatoes.webp",
+      "image_alt": "Two baked salmon fillets are served with roasted asparagus spears and golden baby potatoes.",
       "ingredients": [
         "asparagus",
         "salmon",
@@ -3002,6 +3068,8 @@
       "cook_minutes": 14,
       "servings": 4,
       "summary": "Velvety weeknight pasta twirling tender whole-grain shells and bright steamed asparagus coins in a glossy lemon-tarragon cashew cream sauce.",
+      "image": "asparagus/asparagus-dinner-creamy-cashew-tarragon-pasta.webp",
+      "image_alt": "Short pasta and asparagus pieces are coated in a creamy cashew sauce speckled with tarragon.",
       "ingredients": [
         "asparagus",
         "cashew",
@@ -3095,6 +3163,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Plush, comforting no-fuss pearl barley risotto enriched with bright asparagus, sweet diced carrot, silky cashew butter, fresh basil, and extra-virgin olive oil.",
+      "image": "asparagus/asparagus-dinner-barley-risotto-basil.webp",
+      "image_alt": "Creamy pearl barley risotto holds tender asparagus and fresh chopped basil in a shallow bowl.",
       "ingredients": [
         "asparagus",
         "barley",
@@ -3188,6 +3258,8 @@
       "cook_minutes": 12,
       "servings": 3,
       "summary": "Juicy bite-sized chicken thighs and tender spring asparagus glazed in warm fresh ginger, toasted sesame oil, sweet bell pepper, and tamari over brown rice.",
+      "image": "asparagus/asparagus-dinner-ginger-sesame-chicken-brown-rice.webp",
+      "image_alt": "Pan-seared chicken, asparagus pieces, and red pepper strips are served over brown rice.",
       "ingredients": [
         "asparagus",
         "chicken",
@@ -3281,6 +3353,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Coastal Italian pasta tossing tender short pasta, bright asparagus tips, sweet baby clams, golden saffron broth, fennel seed, and extra-virgin olive oil.",
+      "image": "asparagus/asparagus-dinner-clams-saffron-olive-oil-linguine.webp",
+      "image_alt": "A bowl of short saffron pasta is tossed with baby clams and tender asparagus pieces.",
       "ingredients": [
         "asparagus",
         "clams",
@@ -3373,6 +3447,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Savory bistro skillet gently searing thinly sliced tender beef with pre-sliced button mushrooms, crisp-tender asparagus, ginger, sesame oil, and bold black pepper.",
+      "image": "asparagus/asparagus-dinner-braised-beef-mushroom-black-pepper.webp",
+      "image_alt": "Seared strips of beef are tossed with sliced mushrooms and tender asparagus in a glossy sauce.",
       "ingredients": [
         "asparagus",
         "beef",
@@ -3465,6 +3541,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Sweet caramelized pre-cubed butternut squash and chickpeas roasted alongside late-added spring asparagus, crispy sage, olive oil, and toasted walnut oil.",
+      "image": "asparagus/asparagus-dinner-butternut-sage-sheet-pan.webp",
+      "image_alt": "Roasted butternut squash cubes, asparagus, and chickpeas fill a shallow dish with scattered sage.",
       "ingredients": [
         "asparagus",
         "butternut squash",
@@ -3551,6 +3629,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Juicy oven-braised chicken tucked into a ceramic baking dish with plump artichoke hearts, spring asparagus, thyme, rosemary, lemon juice, and olive oil.",
+      "image": "asparagus/asparagus-dinner-mediterranean-baked-chicken-artichoke.webp",
+      "image_alt": "Baked chicken is arranged beside artichoke quarters and tender asparagus in a white ceramic baking dish.",
       "ingredients": [
         "asparagus",
         "chicken",
@@ -3643,6 +3723,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Spoonable comfort dinner simmering tiny orzo pasta, tender asparagus, chickpeas, fresh dill seed, basil, and creamy cashew butter in one bright lemony skillet.",
+      "image": "asparagus/asparagus-dinner-cashew-lemon-chickpea-orzo-skillet.webp",
+      "image_alt": "A bowl of creamy orzo holds chickpeas and bright asparagus pieces in a light cashew lemon sauce.",
       "ingredients": [
         "asparagus",
         "orzo",
@@ -3742,6 +3824,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Nutty Central-European-style pilaf tossing cooked buckwheat groats with sweet glazed carrots, tender asparagus, toasted caraway seeds, celery leaf, and walnut oil.",
+      "image": "asparagus/asparagus-dinner-buckwheat-carrot-caraway-pilaf.webp",
+      "image_alt": "Charred asparagus and roasted carrot rounds are tossed through warm buckwheat groats with caraway.",
       "ingredients": [
         "asparagus",
         "buckwheat groats",
@@ -3840,6 +3924,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist, fragrant skillet supper steaming tender salmon and spring asparagus in bright orange juice, crushed fennel seed, thyme, and extra-virgin olive oil.",
+      "image": "asparagus/asparagus-dinner-pan-roasted-salmon-orange-fennel.webp",
+      "image_alt": "Two cooked salmon portions sit among tender asparagus spears in a golden orange and fennel glaze.",
       "ingredients": [
         "asparagus",
         "salmon",
@@ -3924,6 +4010,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Fragrant dairy-free weeknight curry simmering bite-sized chicken, sweet bell pepper, and late-added asparagus in ginger, turmeric, cumin, coriander, and silky cashew cream.",
+      "image": "asparagus/asparagus-dinner-turmeric-cumin-chicken-curry.webp",
+      "image_alt": "Chicken pieces, tender asparagus, and diced bell peppers sit in golden turmeric curry topped with cilantro.",
       "ingredients": [
         "asparagus",
         "chicken",
@@ -4032,6 +4120,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Comforting Italian supper soup simmering tender asparagus, sweet carrots, celery stalk, white beans, tiny pasta, rosemary, bay leaf, and fruity olive oil.",
+      "image": "asparagus/asparagus-dinner-spring-minestrone-celery-rosemary.webp",
+      "image_alt": "Asparagus, carrot pieces, white beans, and short pasta are visible in a bowl of vegetable minestrone.",
       "ingredients": [
         "asparagus",
         "carrot",
@@ -4138,6 +4228,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fragrant weeknight stir-fry glazing tender asparagus, delicate seared tofu cubes, ginger, toasted sesame oil, and a gentle floral tingle of crushed Sichuan pepper.",
+      "image": "asparagus/asparagus-dinner-tofu-sichuan-sesame-stir-fry.webp",
+      "image_alt": "Golden tofu cubes and asparagus sit on brown rice beneath chopped cilantro and dark pepper flecks.",
       "ingredients": [
         "asparagus",
         "tofu",
@@ -4231,6 +4323,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Vibrant green sheet-pan supper pairing caramelized pre-shaved Brussels sprouts and roasted asparagus with rosemary, thyme, toasted almonds, and cold-pressed almond oil.",
+      "image": "asparagus/asparagus-dinner-brussels-almond-herb-bake.webp",
+      "image_alt": "Roasted asparagus and shaved Brussels sprouts cover an oval platter with toasted sliced almonds.",
       "ingredients": [
         "asparagus",
         "brussels sprouts",
@@ -4322,6 +4416,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Soft cornmeal polenta bowls crowned with olive-oil-braised asparagus, sweet red bell pepper, aromatic summer savory, basil, and warm chickpeas.",
+      "image": "asparagus/asparagus-dinner-polenta-bell-pepper-summer-savory.webp",
+      "image_alt": "Braised asparagus and colorful bell peppers are spooned over a bowl of soft golden polenta.",
       "ingredients": [
         "asparagus",
         "bell pepper",
@@ -4423,6 +4519,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Velvety coastal chowder simmering baby potatoes, sweet celery stalk, and asparagus in broth thickened smoothly with cashew cream, flaky salmon, and dill seed.",
+      "image": "asparagus/asparagus-dinner-salmon-asparagus-cashew-chowder.webp",
+      "image_alt": "Salmon chunks, diced potatoes, and green asparagus pieces sit in a creamy cashew and dill chowder.",
       "ingredients": [
         "asparagus",
         "salmon",
@@ -4525,6 +4623,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Cozy bistro casserole baking tender asparagus pieces and golden pre-sliced button mushrooms under a silky thyme-sage cashew cream and toasted almond crumb.",
+      "image": "asparagus/asparagus-dinner-baked-cashew-mushroom-asparagus-gratin.webp",
+      "image_alt": "A golden baked gratin of asparagus and sliced mushrooms is topped with toasted sliced almonds.",
       "ingredients": [
         "asparagus",
         "button mushroom",
@@ -4617,6 +4717,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Whole-grain toast with lemon ricotta and tender roasted asparagus.",
+      "image": "asparagus/asparagus-breakfast-roasted-asparagus-ricotta-toast.webp",
+      "image_alt": "Roasted asparagus spears sit on lemon ricotta spread over a slice of whole grain toast.",
       "ingredients": [
         "asparagus",
         "bread",
@@ -4694,6 +4796,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Warm roasted asparagus with cooked farro, cucumber and chickpeas.",
+      "image": "asparagus/asparagus-lunch-roasted-asparagus-farro-bowl.webp",
+      "image_alt": "Roasted asparagus, cooked farro, chickpeas, and diced cucumber are tossed in a warm grain bowl.",
       "ingredients": [
         "asparagus",
         "farro",
@@ -4780,6 +4884,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "A lemony sheet-pan dinner with roasted asparagus, browned mushrooms and creamy beans.",
+      "image": "asparagus/asparagus-dinner-roasted-asparagus-mushroom-beans.webp",
+      "image_alt": "Roasted asparagus and browned button mushrooms are tossed with white beans in a shallow bowl.",
       "ingredients": [
         "asparagus",
         "mushroom",
@@ -4868,6 +4974,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "A savory cucumber and yogurt smoothie with cooled roasted asparagus.",
+      "image": "asparagus/asparagus-smoothies-roasted-asparagus-cucumber-yogurt.webp",
+      "image_alt": "A smooth pale green roasted asparagus and cucumber yogurt smoothie fills a clear tumbler.",
       "ingredients": [
         "asparagus",
         "cucumber",
@@ -4946,6 +5054,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "A chilled strained vegetable juice with tomato, cucumber and roasted asparagus.",
+      "image": "asparagus/asparagus-juices-roasted-asparagus-tomato-cucumber.webp",
+      "image_alt": "A clear glass holds smooth red-orange strained roasted asparagus, tomato, and cucumber sipping juice.",
       "ingredients": [
         "asparagus",
         "tomato",
