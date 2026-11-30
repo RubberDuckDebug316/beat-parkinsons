@@ -11,6 +11,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Plush stovetop rolled oats swirled with smooth roasted almond butter, ripe banana, Ceylon cinnamon, bursting blueberries, chia seeds, and cold-pressed flaxseed oil.",
+      "image": "almond/almond-breakfast-almond-butter-blueberry-cinnamon-oats.webp",
+      "image_alt": "Soft blueberry oats are topped with banana slices, toasted sliced almonds, and a ribbon of almond butter.",
       "ingredients": [
         "almond",
         "oats",
@@ -104,6 +106,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Naturally gluten-free, pillow-soft breakfast pancakes made with fine blanched almond flour, ripe banana, eggs, grated ginger, and cinnamon, crowned with fresh raspberries.",
+      "image": "almond/almond-breakfast-almond-flour-banana-ginger-pancakes.webp",
+      "image_alt": "Four browned almond flour pancakes are topped with spoonfuls of lightly crushed bright red raspberries.",
       "ingredients": [
         "almond",
         "banana",
@@ -192,6 +196,8 @@
       "cook_minutes": 28,
       "servings": 3,
       "summary": "Aromatic golden morning barley simmered with saffron threads, diced apricots, sweet Medjool dates, and cinnamon, finished with flaky toasted sliced almonds and sweet almond oil.",
+      "image": "almond/almond-breakfast-toasted-sliced-almond-apricot-barley.webp",
+      "image_alt": "Saffron pearl barley porridge is dotted with apricot pieces and topped with toasted sliced almonds.",
       "ingredients": [
         "almond",
         "barley",
@@ -288,6 +294,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Deeply comforting breakfast porridge simmering toasted buckwheat groats with pitted dark cherries, cinnamon, and oat milk, finished with melted dark chocolate and almond butter.",
+      "image": "almond/almond-breakfast-dark-chocolate-almond-cherry-buckwheat.webp",
+      "image_alt": "Dark chocolate buckwheat porridge holds sweet cherries beneath chocolate shavings and ribbons of almond butter.",
       "ingredients": [
         "almond",
         "buckwheat groats",
@@ -375,6 +383,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Inspired by Sicilian almond confections, folding finely ground blanched almonds into chilled coconut yogurt with sweet orange segments, blackberries, dates, lavender, and flaxseed oil.",
+      "image": "almond/almond-breakfast-sicilian-almond-orange-lavender-yogurt.webp",
+      "image_alt": "Orange segments, halved blackberries, and chopped dates sit over creamy almond coconut yogurt with orange zest.",
       "ingredients": [
         "almond",
         "coconut yogurt",
@@ -463,6 +473,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Warm whole-grain toast spread generously with creamy almond butter, layered with ripe banana slices, chia seeds, cinnamon, shaved dark chocolate, and a tiny dusting of finely ground coffee.",
+      "image": "almond/almond-breakfast-espresso-almond-butter-banana-toast.webp",
+      "image_alt": "Banana slices and dark chocolate shavings cover almond butter spread on a slice of toasted bread.",
       "ingredients": [
         "almond",
         "whole grain bread",
@@ -550,6 +562,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Cozy stovetop breakfast apple crumble cooked in one small skillet with tender diced apples, ginger, cinnamon, clove, rolled oats, almond flour, and toasted walnut oil.",
+      "image": "almond/almond-breakfast-cinnamon-apple-almond-skillet-crumble.webp",
+      "image_alt": "A dark skillet holds tender diced apples under a golden toasted almond and oat crumble.",
       "ingredients": [
         "almond",
         "apple",
@@ -645,6 +659,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Savory Middle Eastern morning toast brushed with fruity extra-virgin olive oil and toasted sesame oil, topped with soft poached eggs and fragrant crushed almond-coriander-cumin dukkah.",
+      "image": "almond/almond-breakfast-egyptian-almond-dukkah-soft-egg-toast.webp",
+      "image_alt": "Two soft poached eggs sit on whole grain toast under a scattering of crushed almond dukkah.",
       "ingredients": [
         "almond",
         "egg",
@@ -739,6 +755,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Calming make-ahead morning parfait pairing oat-milk and chamomile chia pudding with ribbons of creamy almond butter, ripe cantaloupe cubes, chopped dates, and cinnamon.",
+      "image": "almond/almond-breakfast-chamomile-almond-chia-cantaloupe-parfait.webp",
+      "image_alt": "A glass jar holds layers of chia pudding and cantaloupe topped with chopped dates and almond butter.",
       "ingredients": [
         "almond",
         "chamomile",
@@ -824,6 +842,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Warm bakery-fragrant mini breakfast cake baked in two ramekins with superfine almond flour, finely grated sweet carrot, chopped dates, cinnamon, crushed anise seed, and olive oil.",
+      "image": "almond/almond-breakfast-carrot-almond-anise-breakfast-bake.webp",
+      "image_alt": "Two ceramic ramekins hold golden, softly puffed carrot and almond bakes with browned edges.",
       "ingredients": [
         "almond",
         "carrot",
@@ -910,6 +930,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Vibrant Spanish-inspired grain bowl draping warm brown rice, plump chickpeas, and tender baby arugula in a velvety blended red bell pepper and toasted almond romesco sauce.",
+      "image": "almond/almond-lunch-catalan-almond-romesco-chickpea-bowl.webp",
+      "image_alt": "Chickpeas in a smooth red pepper romesco are served over brown rice beside bright baby arugula.",
       "ingredients": [
         "almond",
         "bell pepper",
@@ -1010,6 +1032,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Beloved Andalusian chilled white gazpacho blending blanched almonds, peeled cucumber, fruity extra-virgin olive oil, and a touch of garlic, garnished with sweet halved grapes and basil.",
+      "image": "almond/almond-lunch-spanish-ajoblanco-almond-cucumber-grape-soup.webp",
+      "image_alt": "Chilled white almond soup is topped with halved red grapes, torn basil, and a faint golden drizzle.",
       "ingredients": [
         "almond",
         "cucumber",
@@ -1105,6 +1129,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fragrant warm or room-temperature grain salad combining tender diced chicken, cooked pearl barley, sweet apricots, peeled celery stalk, cinnamon, cilantro, olive oil, and toasted sliced almonds.",
+      "image": "almond/almond-lunch-moroccan-chicken-almond-apricot-barley-salad.webp",
+      "image_alt": "Chopped chicken, diced apricots, and celery are folded through barley topped with toasted sliced almonds.",
       "ingredients": [
         "almond",
         "chicken",
@@ -1208,6 +1234,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Nutty Italian-inspired lunch bowl folding fluffy cooked buckwheat groats and quartered tender artichokes into a bright dairy-free blanched almond and sweet basil pesto.",
+      "image": "almond/almond-lunch-almond-basil-pesto-artichoke-buckwheat.webp",
+      "image_alt": "Glossy green almond-basil pesto coats cooked buckwheat, quartered artichoke hearts, and wilted arugula.",
       "ingredients": [
         "almond",
         "basil",
@@ -1301,6 +1329,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Earthy sweet diced beetroot, orange segments, and tender cooked barley finished with a silky rosemary, olive oil, and smooth almond butter dressing.",
+      "image": "almond/almond-lunch-beetroot-barley-rosemary-almond-drizzle.webp",
+      "image_alt": "Diced beetroot, orange segments, and sliced almonds top pearl barley with a creamy rosemary almond drizzle.",
       "ingredients": [
         "almond",
         "beetroot",
@@ -1388,6 +1418,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety Asian-style lunch bowl pairing warm brown rice, peeled diced cucumber, finely shredded sweet carrot, cilantro, and a savory ginger-sesame almond butter sauce.",
+      "image": "almond/almond-lunch-ginger-almond-butter-cucumber-rice-bowl.webp",
+      "image_alt": "Brown rice is topped with diced cucumber, shredded carrot, creamy ginger almond sauce, and chopped cilantro.",
       "ingredients": [
         "almond",
         "brown rice",
@@ -1483,6 +1515,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy mashed chickpea and finely chopped sliced-almond salad brightened with sweet diced apple, peeled celery stalk, golden turmeric, black pepper, and olive oil in soft pita.",
+      "image": "almond/almond-lunch-turmeric-almond-chickpea-apple-wrap.webp",
+      "image_alt": "Two whole wheat pita halves hold a golden mashed chickpea filling with diced apple and celery.",
       "ingredients": [
         "almond",
         "chickpeas",
@@ -1585,6 +1619,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Rich dairy-free autumn bisque that blends simmered butternut squash directly with blanched almonds, fresh sage, ginger, and black pepper for naturally thick velvet creaminess.",
+      "image": "almond/almond-lunch-butternut-blanched-almond-sage-soup.webp",
+      "image_alt": "Smooth golden butternut squash soup fills a ceramic bowl with a narrow dark green oil swirl.",
       "ingredients": [
         "almond",
         "butternut squash",
@@ -1671,6 +1707,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Tender briefly steamed chopped broccoli tossed with warm chickpeas, flaky toasted sliced almonds, finely minced dates, fresh spearmint, tangy sumac, lemon, and fruity olive oil.",
+      "image": "almond/almond-lunch-sumac-broccoli-almond-date-chickpea-salad.webp",
+      "image_alt": "Chopped broccoli and chickpeas are tossed with sliced toasted almonds, diced dates, and chopped mint.",
       "ingredients": [
         "almond",
         "broccoli",
@@ -1767,6 +1805,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Bistro-style lunch plate combining gently steamed asparagus spears, cool peeled cucumber, tender flaked salmon, fresh tarragon, lemon olive oil, and finely crushed toasted almonds.",
+      "image": "almond/almond-lunch-salmon-almond-tarragon-asparagus-plate.webp",
+      "image_alt": "Flaked salmon rests over asparagus spears and cucumber slices beneath tarragon dressing and crushed toasted almonds.",
       "ingredients": [
         "almond",
         "salmon",
@@ -1862,6 +1902,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Golden oven-baked salmon crowned with a delicate olive-oil and blanched almond-flour thyme crust alongside tender roasted broccoli florets and warm brown rice.",
+      "image": "almond/almond-dinner-almond-meal-thyme-crusted-salmon-broccoli.webp",
+      "image_alt": "A golden almond-crusted salmon fillet is plated with tender roasted broccoli, brown rice, and lemon.",
       "ingredients": [
         "almond",
         "salmon",
@@ -1956,6 +1998,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Classic southern Spanish pollo en salsa de almendras simplified for weeknights: tender chicken thighs braised with sweet carrots, saffron, bay leaf, and blanched almonds blended silky.",
+      "image": "almond/almond-dinner-andalusian-chicken-almond-saffron-braise.webp",
+      "image_alt": "Tender chicken pieces and sliced carrots sit in a shallow bowl of golden almond saffron sauce.",
       "ingredients": [
         "almond",
         "chicken",
@@ -2051,6 +2095,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky sheet-pan salmon and crisp-tender asparagus plated over warm pearl barley with a smoky-sweet roasted red bell pepper, cumin, and toasted almond romesco sauce.",
+      "image": "almond/almond-dinner-catalan-romesco-salmon-asparagus-barley.webp",
+      "image_alt": "Roasted salmon is draped in red pepper romesco beside roasted asparagus and cooked pearl barley.",
       "ingredients": [
         "almond",
         "salmon",
@@ -2145,6 +2191,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Royal North Indian badam korma made dairy-free and approachable: tender chicken simmered in a lush blended blanched almond sauce scented with coriander seed, cumin, turmeric, ginger, and cinnamon.",
+      "image": "almond/almond-dinner-mughlai-badam-chicken-coriander-korma.webp",
+      "image_alt": "Chicken pieces in a creamy golden almond and coriander sauce are topped with chopped fresh cilantro.",
       "ingredients": [
         "almond",
         "chicken",
@@ -2254,6 +2302,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Sheet-pan autumn dinner featuring juicy chicken tenderloins coated in sage-scented almond flour baked beside thinly sliced Brussels sprouts and sweet cubed butternut squash.",
+      "image": "almond/almond-dinner-almond-crusted-chicken-brussels-squash.webp",
+      "image_alt": "Golden almond-crusted chicken strips are served with roasted Brussels sprouts and butternut squash cubes.",
       "ingredients": [
         "almond",
         "chicken",
@@ -2341,6 +2391,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Fragrant one-skillet dinner pairing lean ground beef simmered with warm cinnamon, cumin, and sweet Medjool dates over tender pearl barley, crowned with flaky toasted sliced almonds and cilantro.",
+      "image": "almond/almond-dinner-moroccan-beef-almond-date-barley-skillet.webp",
+      "image_alt": "Crumbled beef and soft dates top warm barley with toasted sliced almonds and fresh cilantro.",
       "ingredients": [
         "almond",
         "beef",
@@ -2442,6 +2494,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Woodland-style velvety buckwheat skillet blending tender sauteed button mushrooms, fresh thyme, and tarragon with a lush blended blanched-almond cream sauce.",
+      "image": "almond/almond-dinner-creamy-almond-mushroom-tarragon-buckwheat.webp",
+      "image_alt": "Sliced button mushrooms and chopped tarragon are folded into creamy buckwheat groats in a stoneware bowl.",
       "ingredients": [
         "almond",
         "button mushroom",
@@ -2537,6 +2591,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Aromatic South Indian-inspired plant-based stew thickening tender chickpeas and sweet red bell pepper in velvety ground almond sauce scented with fresh curry leaves, turmeric, and ginger.",
+      "image": "almond/almond-dinner-chickpea-bell-pepper-almond-curry-leaf-stew.webp",
+      "image_alt": "Chickpeas, diced bell pepper, and curry leaves sit in golden almond sauce over brown rice.",
       "ingredients": [
         "almond",
         "chickpeas",
@@ -2639,6 +2695,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Quick weeknight takeout-inspired skillet combining finely crumbled lean beef, small tender broccoli florets, shredded carrot, ginger, and toasted sesame oil over brown rice, topped with flaky sliced almonds.",
+      "image": "almond/almond-dinner-sesame-ginger-beef-broccoli-toasted-almonds.webp",
+      "image_alt": "Ground beef, broccoli, carrot, and toasted sliced almonds are piled over brown rice with cilantro.",
       "ingredients": [
         "almond",
         "beef",
@@ -2741,6 +2799,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Coastal Italian-inspired bowl pairing sweet steamed clams, tender diced celery stalk, rosemary, and olive oil over warm barley, finished with fragrant crushed toasted almonds.",
+      "image": "almond/almond-dinner-ligurian-almond-rosemary-clams-barley.webp",
+      "image_alt": "Steamed clams in their opened shells are served over barley with crushed almonds and rosemary broth.",
       "ingredients": [
         "almond",
         "clams",
@@ -2836,6 +2896,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy classic shake blending roasted almond butter, frozen banana, soft Medjool dates, Ceylon cinnamon, chia seeds, oat milk, and a finishing ribbon of sweet almond oil.",
+      "image": "almond/almond-smoothies-toasted-almond-banana-cinnamon-shake.webp",
+      "image_alt": "A pale tan almond butter and banana cinnamon shake fills a clear glass with fine bubbles.",
       "ingredients": [
         "almond",
         "banana",
@@ -2921,6 +2983,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich ruby-cacao blend pairing whole blanched almonds, frozen dark cherries, finely chopped 70% dark chocolate, frozen banana, cinnamon, and a splash of chilled coffee.",
+      "image": "almond/almond-smoothies-dark-chocolate-almond-cherry-truffle.webp",
+      "image_alt": "A deep cherry-red chocolate and almond smoothie fills a straight-sided glass on a pale tabletop.",
       "ingredients": [
         "almond",
         "cherry",
@@ -3005,6 +3069,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Satin-violet smoothie uniting creamy almond butter, frozen wild blueberries, ripe banana, grated fresh ginger, chia seeds, and cold-pressed flaxseed oil.",
+      "image": "almond/almond-smoothies-wild-blueberry-almond-flax-velvet.webp",
+      "image_alt": "A deep purple blueberry and almond butter smoothie fills a clear tumbler on pale oak.",
       "ingredients": [
         "almond",
         "blueberry",
@@ -3089,6 +3155,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny South Asian-inspired dairy-free lassi blending blanched almonds, sweet apricots, Medjool dates, golden turmeric, fresh ginger, and cracked black pepper.",
+      "image": "almond/almond-smoothies-golden-almond-turmeric-apricot-lassi.webp",
+      "image_alt": "A golden apricot and almond turmeric lassi fills a tumbler with fine bubbles across the top.",
       "ingredients": [
         "almond",
         "apricot",
@@ -3175,6 +3243,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Fragrant purple smoothie uniting smooth almond butter, sweet blackberries, frozen banana, soft date, a gentle pinch of culinary lavender, and toasted walnut oil.",
+      "image": "almond/almond-smoothies-blackberry-almond-lavender-cream.webp",
+      "image_alt": "A dark blackberry and almond butter smoothie has a soft violet swirl in a clear glass.",
       "ingredients": [
         "almond",
         "blackberry",
@@ -3259,6 +3329,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety rose-pink blend pairing blanched almonds, frozen raspberries, fragrant shiso leaves, plump Medjool dates, and chia seeds.",
+      "image": "almond/almond-smoothies-raspberry-almond-shiso-date-bliss.webp",
+      "image_alt": "A vivid pink raspberry, almond, and date smoothie fills a clear glass with a smooth surface.",
       "ingredients": [
         "almond",
         "raspberry",
@@ -3336,6 +3408,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy orange-gold smoothie blending chilled steamed carrot, sweet orange segments, smooth almond butter, plump dates, grated ginger, and warm cinnamon.",
+      "image": "almond/almond-smoothies-carrot-orange-almond-ginger-sunshine.webp",
+      "image_alt": "A bright orange carrot, ginger, and almond smoothie fills a clear tumbler with a faint swirl.",
       "ingredients": [
         "almond",
         "carrot",
@@ -3423,6 +3497,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Gentle evening smoothie combining chilled chamomile tea, creamy almond butter, peeled sweet apple, frozen banana, soft date, and warm cinnamon.",
+      "image": "almond/almond-smoothies-chamomile-almond-apple-evening-shake.webp",
+      "image_alt": "A pale beige chamomile, almond, and apple smoothie fills a low glass on warm matte stone.",
       "ingredients": [
         "almond",
         "chamomile",
@@ -3501,6 +3577,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cooling summer smoothie blending blanched almonds directly into chilled water with ripe cantaloupe, garden spearmint, grated ginger, and a soft Medjool date.",
+      "image": "almond/almond-smoothies-cantaloupe-almond-spearmint-sherbet.webp",
+      "image_alt": "A peach-colored cantaloupe and almond smoothie fills a clear glass with a thin layer of foam.",
       "ingredients": [
         "almond",
         "cantaloupe",
@@ -3579,6 +3657,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Powerhouse velvet smoothie blending cooked sweet beetroot, wild blueberries, smooth almond butter, chopped dark chocolate, frozen banana, and cold-pressed flaxseed oil.",
+      "image": "almond/almond-smoothies-beetroot-almond-blueberry-cacao-shake.webp",
+      "image_alt": "A deep ruby beetroot and almond smoothie is served in a low glass with a smooth swirl.",
       "ingredients": [
         "almond",
         "beetroot",
@@ -3664,6 +3744,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool, silky traditional Mediterranean almond horchata blending soaked blanched almonds with sweet Medjool dates, Ceylon cinnamon, bright orange zest, and a whisper of anise seed.",
+      "image": "almond/almond-juices-spanish-cinnamon-almond-date-horchata.webp",
+      "image_alt": "A pale creamy almond and date horchata fills a clear tumbler with ice at the surface.",
       "ingredients": [
         "almond",
         "date",
@@ -3744,6 +3826,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Festive North Indian chilled almond tonic steeping saffron threads with soaked blanched almonds, digestive fennel seed, cinnamon, a pinch of black pepper, and sweet dates.",
+      "image": "almond/almond-juices-indian-badam-thandai-saffron-fennel-cooler.webp",
+      "image_alt": "A golden saffron and almond thandai is served cold over ice in a plain clear glass.",
       "ingredients": [
         "almond",
         "saffron",
@@ -3831,6 +3915,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright creamsicle-like strained cooler pairing blanched almonds with freshly squeezed orange juice, lively ginger, golden turmeric, and two sweet Medjool dates.",
+      "image": "almond/almond-juices-almond-orange-ginger-agua-fresca.webp",
+      "image_alt": "A bright golden orange and almond agua fresca fills a short glass with clear ice cubes.",
       "ingredients": [
         "almond",
         "orange",
@@ -3911,6 +3997,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Pastel-lavender horchata blending soaked blanched almonds, fresh blueberries, calming lemon balm leaves, sweet dates, and a hint of Ceylon cinnamon.",
+      "image": "almond/almond-juices-almond-blueberry-lemon-balm-horchata.webp",
+      "image_alt": "A clear tumbler holds smooth lavender-colored blueberry almond horchata with a fine pale rim.",
       "ingredients": [
         "almond",
         "blueberry",
@@ -3990,6 +4078,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky pale-peach melon nectar blending blanched almonds, ripe cantaloupe, peeled cucumber, fresh sweet basil leaves, and a soft date, then strained crisp.",
+      "image": "almond/almond-juices-almond-cantaloupe-basil-chilled-nectar.webp",
+      "image_alt": "A peach-colored cantaloupe, basil, and almond drink is served over ice in a short clear glass.",
       "ingredients": [
         "almond",
         "cantaloupe",
@@ -4070,6 +4160,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Chilled spice-house iced chai steeping mild black tea with whole cloves, fresh ginger, and cinnamon, then blended and strained silky with blanched almonds and dates.",
+      "image": "almond/almond-juices-almond-black-tea-clove-chai-cooler.webp",
+      "image_alt": "A plain clear tumbler holds tan black tea and almond chai with several ice cubes.",
       "ingredients": [
         "almond",
         "black tea",
@@ -4158,6 +4250,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tranquil amber-cream evening tonic blending chilled chamomile tea with soaked blanched almonds, sweet apricots, fresh ginger, and Medjool dates before fine-straining.",
+      "image": "almond/almond-juices-almond-apricot-chamomile-silk-tonic.webp",
+      "image_alt": "A smooth pale golden apricot and almond tonic fills a short glass on warm stone.",
       "ingredients": [
         "almond",
         "chamomile",
@@ -4239,6 +4333,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ruby-tinted dessert-worthy horchata blending soaked blanched almonds, sweet dark cherries, finely grated 70% dark chocolate, cinnamon, and Medjool dates.",
+      "image": "almond/almond-juices-almond-cherry-dark-cacao-horchata.webp",
+      "image_alt": "A light cocoa-colored cherry and almond horchata fills a clear glass with ice across the top.",
       "ingredients": [
         "almond",
         "cherry",
@@ -4319,6 +4415,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Autumn-inspired silky orchard tonic blending soaked blanched almonds, crisp sweet apple, fresh ginger, cinnamon, and a subtle whisper of fresh rosemary.",
+      "image": "almond/almond-juices-almond-apple-rosemary-orchard-cooler.webp",
+      "image_alt": "A pale beige apple and almond cooler is served over ice in a rounded clear tumbler.",
       "ingredients": [
         "almond",
         "apple",
@@ -4400,6 +4498,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Unexpectedly crisp pastel-jade summer horchata combining soaked blanched almonds, cooling peeled cucumber, sweet seedless green grapes, spearmint leaves, and bright lime.",
+      "image": "almond/almond-juices-almond-cucumber-spearmint-grape-tonic.webp",
+      "image_alt": "A pale green cucumber and almond tonic fills a short glass with ice at the surface.",
       "ingredients": [
         "almond",
         "cucumber",
