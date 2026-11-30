@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Creamy rolled oats topped with raw blueberries, bright lemon zest, chopped walnuts, and a light drizzle of honey.",
+      "image": "blueberry/blueberry-breakfast-warm-oat-bowl.webp",
+      "image_alt": "A bowl of creamy blueberry oatmeal is topped with whole berries, chopped walnuts, and bright lemon zest.",
       "ingredients": [
         "blueberry",
         "oats",
@@ -89,6 +91,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool thick Greek yogurt heaped with fresh raw blueberries, chia seeds, cinnamon, almond slivers, and honey.",
+      "image": "blueberry/blueberry-breakfast-greek-yogurt-bowl.webp",
+      "image_alt": "Blueberries and sliced almonds sit on thick Greek yogurt dusted with cinnamon and drizzled with honey.",
       "ingredients": [
         "blueberry",
         "greek yogurt",
@@ -164,6 +168,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp whole-grain toast spread with lemon-scented ricotta and topped with raw blueberries, fresh mint, and cracked black pepper.",
+      "image": "blueberry/blueberry-breakfast-ricotta-lemon-toast.webp",
+      "image_alt": "Whole grain toast is spread with ricotta and topped with fresh blueberries, lemon zest, and fine mint ribbons.",
       "ingredients": [
         "blueberry",
         "ricotta",
@@ -242,6 +248,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy make-ahead soaked rolled oats layered with fresh raw blueberries, chia seeds, vanilla, cinnamon, and almond milk.",
+      "image": "blueberry/blueberry-breakfast-overnight-oats.webp",
+      "image_alt": "A clear jar of chilled almond overnight oats is topped with a heap of fresh blueberries.",
       "ingredients": [
         "blueberry",
         "oats",
@@ -317,6 +325,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender high-protein oat-and-cottage-cheese griddle cakes studded with sweet blueberries and served with fresh berries on top.",
+      "image": "blueberry/blueberry-breakfast-cottage-pancakes.webp",
+      "image_alt": "Golden cottage cheese blueberry pancakes are served on a pale plate with fresh blueberries.",
       "ingredients": [
         "blueberry",
         "cottage cheese",
@@ -395,6 +405,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender baby spinach tossed with juicy raw blueberries, toasted walnuts, creamy avocado, olive oil, lemon, and black pepper.",
+      "image": "blueberry/blueberry-lunch-spinach-walnut-salad.webp",
+      "image_alt": "Glossy spinach leaves are tossed with fresh blueberries, avocado cubes, and walnuts in a shallow bowl.",
       "ingredients": [
         "blueberry",
         "spinach",
@@ -480,6 +492,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool fluffy quinoa folded with fresh raw blueberries, crisp cucumber, parsley, mint, lemon juice, olive oil, and black pepper.",
+      "image": "blueberry/blueberry-lunch-quinoa-mint-tabbouleh.webp",
+      "image_alt": "Blueberries, diced cucumber, and chopped mint are folded through quinoa in a shallow ceramic bowl.",
       "ingredients": [
         "blueberry",
         "quinoa",
@@ -574,6 +588,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender shredded chicken tossed in lemon-yogurt dressing with crisp celery stalk, sweet raw blueberries, and black pepper.",
+      "image": "blueberry/blueberry-lunch-chicken-blueberry-salad.webp",
+      "image_alt": "Shredded chicken, chopped celery, and blueberries in creamy dressing are spooned over leafy greens.",
       "ingredients": [
         "blueberry",
         "chicken",
@@ -660,6 +676,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hearty no-cook salad combining creamy chickpeas, fresh raw blueberries, crisp cucumber, olive oil, lemon, and fresh basil.",
+      "image": "blueberry/blueberry-lunch-chickpea-feta-greens.webp",
+      "image_alt": "Chickpeas, blueberries, diced cucumber, and chopped green herbs fill a shallow bowl of lemon-dressed salad.",
       "ingredients": [
         "blueberry",
         "chickpea",
@@ -746,6 +764,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Savory-sweet toasted tartine with mashed avocado, fresh raw blueberries, torn basil, lemon juice, olive oil, and cracked black pepper.",
+      "image": "blueberry/blueberry-lunch-avocado-berry-tartine.webp",
+      "image_alt": "Mashed avocado and crushed blueberries cover a slice of whole grain toast finished with torn basil.",
       "ingredients": [
         "blueberry",
         "avocado",
@@ -832,6 +852,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky oven-baked salmon fillets crowned with a vibrant raw relish of blueberries, cucumber, red onion, mint, and fresh lime.",
+      "image": "blueberry/blueberry-dinner-salmon-blueberry-salsa.webp",
+      "image_alt": "A baked salmon fillet is topped with fresh blueberry and lime relish with diced cucumber and onion.",
       "ingredients": [
         "blueberry",
         "salmon",
@@ -926,6 +948,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Golden seared chicken cutlets glazed in a quick savory pan sauce of sweet onion, fresh thyme, lemon, black pepper, and blueberries.",
+      "image": "blueberry/blueberry-dinner-thyme-chicken-skillet.webp",
+      "image_alt": "Seared chicken sits on a pale plate beneath a glossy warm blueberry and thyme pan sauce.",
       "ingredients": [
         "blueberry",
         "chicken",
@@ -1019,6 +1043,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Warm roasted sweet potato and chickpeas layered over tender spinach with fresh raw blueberries, walnuts, lemon, and olive oil.",
+      "image": "blueberry/blueberry-dinner-roasted-sweet-potato-bowl.webp",
+      "image_alt": "Roasted sweet potato cubes and chickpeas sit over spinach with fresh blueberries and chopped walnuts.",
       "ingredients": [
         "blueberry",
         "sweet potato",
@@ -1112,6 +1138,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Golden garlic-thyme tofu resting on warm cooked barley and tender greens tossed with raw blueberries, olive oil, and lemon.",
+      "image": "blueberry/blueberry-dinner-balsamic-tofu-greens.webp",
+      "image_alt": "Golden seared tofu is served over cooked barley and wilted greens scattered with fresh blueberries.",
       "ingredients": [
         "blueberry",
         "tofu",
@@ -1205,6 +1233,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Mild flaky baked cod brightened with a cool raw topping of blueberries, thinly shaved celery stalk, parsley, lemon, and olive oil.",
+      "image": "blueberry/blueberry-dinner-baked-cod-fennel.webp",
+      "image_alt": "Flaky baked cod is topped with thinly sliced celery, halved blueberries, and green herbs.",
       "ingredients": [
         "blueberry",
         "cod",
@@ -1291,6 +1321,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Thick, velvety purple smoothie blending raw blueberries, plain Greek yogurt, a squeeze of lemon, honey, and chilled milk.",
+      "image": "blueberry/blueberry-smoothie-classic-yogurt.webp",
+      "image_alt": "A creamy purple blueberry yogurt smoothie fills a clear glass with ice visible on top.",
       "ingredients": [
         "blueberry",
         "greek yogurt",
@@ -1359,6 +1391,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush, spoon-smooth berry blend combining raw blueberries, ripe avocado, baby spinach, cinnamon, and chilled almond milk.",
+      "image": "blueberry/blueberry-smoothie-spinach-avocado.webp",
+      "image_alt": "A purple blueberry, avocado, and spinach smoothie fills a straight-sided clear glass with a soft swirl.",
       "ingredients": [
         "blueberry",
         "avocado",
@@ -1427,6 +1461,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright, naturally sweet smoothie blending raw blueberries, juicy ripe pear, fresh grated ginger, lime, and chilled water.",
+      "image": "blueberry/blueberry-smoothie-ginger-pear.webp",
+      "image_alt": "A vivid magenta blueberry, pear, and ginger smoothie fills a glass with fine dark berry flecks.",
       "ingredients": [
         "blueberry",
         "pear",
@@ -1497,6 +1533,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep chocolate-berry smoothie blending raw blueberries, walnuts, unsweetened cocoa, rolled oats, and oat milk.",
+      "image": "blueberry/blueberry-smoothie-walnut-cacao.webp",
+      "image_alt": "A deep reddish brown blueberry and dark cocoa smoothie fills a clear glass on pale wood.",
       "ingredients": [
         "blueberry",
         "walnut",
@@ -1565,6 +1603,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing purple blend of raw blueberries, half a ripe banana, fresh mint leaves, lemon juice, and chilled coconut water.",
+      "image": "blueberry/blueberry-smoothie-lavender-banana.webp",
+      "image_alt": "A purple blueberry and banana smoothie with dark berry flecks is served over ice in a clear tumbler.",
       "ingredients": [
         "blueberry",
         "banana",
@@ -1633,6 +1673,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-toned strained blueberry juice brightened with fresh lemon, cooling mint leaves, and chilled water.",
+      "image": "blueberry/blueberry-juice-lemon-mint-press.webp",
+      "image_alt": "A ruby blueberry and lemon agua fresca is served over ice with a small mint garnish.",
       "ingredients": [
         "blueberry",
         "lemon",
@@ -1702,6 +1744,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp freshly pressed apple and ginger juice swirled with pureed raw blueberries and a squeeze of lemon.",
+      "image": "blueberry/blueberry-juice-apple-ginger-tonic.webp",
+      "image_alt": "A clear glass holds ruby blueberry and apple juice with small bubbles across the surface.",
       "ingredients": [
         "blueberry",
         "apple",
@@ -1772,6 +1816,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ultra-hydrating violet-tinted cooler combining crisp cucumber, fresh raw blueberries, bright lime, and cold coconut water.",
+      "image": "blueberry/blueberry-juice-cucumber-lime-cooler.webp",
+      "image_alt": "A deep purple blueberry, cucumber, and lime juice fills a glass with floating ice cubes.",
       "ingredients": [
         "blueberry",
         "cucumber",
@@ -1835,6 +1881,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Freshly pressed celery stalk and lemon juice softened with sweet raw blueberries for a crisp, mineral-rich glass.",
+      "image": "blueberry/blueberry-juice-celery-lemon-spritz.webp",
+      "image_alt": "A deep red blueberry and celery tonic fills a short glass with a light layer of foam.",
       "ingredients": [
         "blueberry",
         "celery stalk",
@@ -1905,6 +1953,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fresh-squeezed orange juice blended with raw blueberries, aromatic sweet basil leaves, and chilled sparkling or still water.",
+      "image": "blueberry/blueberry-juice-orange-basil-cooler.webp",
+      "image_alt": "Two pink-red blueberry and orange coolers in clear tumblers show ice and fine green basil flecks.",
       "ingredients": [
         "blueberry",
         "orange",
@@ -1968,6 +2018,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Warm purple-swirled quick barley cooked with mashed banana, wild blueberries, ground cinnamon, ginger, and cold-pressed walnut oil.",
+      "image": "blueberry/blueberry-syn-breakfast-banana-barley-cinnamon-walnut-porridge.webp",
+      "image_alt": "Soft purple-streaked pearl barley is dotted with blueberries and finished with a glossy drizzle of walnut oil.",
       "ingredients": [
         "blueberry",
         "banana",
@@ -2052,6 +2104,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Zero-cook chilled morning oats brimming with blueberries, halved dark cherries, shaved dark chocolate, cinnamon, and cold-pressed flaxseed oil.",
+      "image": "blueberry/blueberry-syn-breakfast-dark-choc-cherry-flax-overnight-oats.webp",
+      "image_alt": "Blueberries, dark cherries, and chocolate shavings are scattered over a bowl of creamy overnight oats.",
       "ingredients": [
         "blueberry",
         "cherry",
@@ -2136,6 +2190,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Juicy blueberries gently simmered in mild black tea with orange zest, fresh ginger, and a pinch of clove, served warm over cool yogurt.",
+      "image": "blueberry/blueberry-syn-breakfast-black-tea-orange-clove-compote-yogurt.webp",
+      "image_alt": "Glossy dark blueberry compote with fine orange zest is spooned over thick white Greek yogurt.",
       "ingredients": [
         "blueberry",
         "black tea",
@@ -2212,6 +2268,8 @@
       "cook_minutes": 16,
       "servings": 4,
       "summary": "Moist, lightly sweet single-pan oat breakfast cake studded with blueberries and raspberries, mashed banana, cinnamon, and fruity olive oil.",
+      "image": "blueberry/blueberry-syn-breakfast-raspberry-banana-olive-oil-skillet-cake.webp",
+      "image_alt": "A round golden breakfast cake studded with berries is cut to show its soft crumb.",
       "ingredients": [
         "blueberry",
         "raspberry",
@@ -2296,6 +2354,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cloud-soft whipped ricotta crowned with fresh blueberries, saffron-infused orange drizzle, chopped lemon balm, and pumpkin seed oil.",
+      "image": "blueberry/blueberry-syn-breakfast-saffron-lemon-balm-blueberry-ricotta.webp",
+      "image_alt": "Blueberries, orange zest, and chopped lemon balm top whipped ricotta with a glossy saffron syrup.",
       "ingredients": [
         "blueberry",
         "saffron",
@@ -2374,6 +2434,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender shredded chicken tossed with fresh blueberries, finely diced celery stalk, aromatic tarragon, black pepper, and cold-pressed walnut oil.",
+      "image": "blueberry/blueberry-syn-lunch-chicken-blueberry-celery-tarragon-salad.webp",
+      "image_alt": "Shredded chicken, blueberries, and diced celery are tossed and served over a bed of baby spinach.",
       "ingredients": [
         "blueberry",
         "chicken",
@@ -2458,6 +2520,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-toned midday grain salad tossing tender barley with sweet blueberries, crisp celery stalk, fresh spearmint, tangy sumac, and olive oil.",
+      "image": "blueberry/blueberry-syn-lunch-barley-blueberry-sumac-spearmint-tabbouleh.webp",
+      "image_alt": "Pearl barley, whole blueberries, diced celery, and chopped mint are tossed together with a dusting of sumac.",
       "ingredients": [
         "blueberry",
         "barley",
@@ -2542,6 +2606,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fresh coastal lunch bowl layering flaky poached salmon, fresh blueberries, torn sweet basil, grated ginger, diced celery stalk, and olive oil over tender greens.",
+      "image": "blueberry/blueberry-syn-lunch-salmon-blueberry-basil-olive-oil-plate.webp",
+      "image_alt": "Flakes of salmon and fresh blueberries sit over dark green spinach with chopped celery and torn basil.",
       "ingredients": [
         "blueberry",
         "salmon",
@@ -2625,6 +2691,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Savory-sweet warm barley lunch featuring blistered blueberries and red grapes, fresh thyme, black pepper, and nutty roasted pumpkin seed oil.",
+      "image": "blueberry/blueberry-syn-lunch-grape-blueberry-thyme-pumpkin-oil-barley.webp",
+      "image_alt": "Soft red grape halves and blueberries are folded through pearl barley with finely chopped thyme.",
       "ingredients": [
         "blueberry",
         "grape",
@@ -2701,6 +2769,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky chilled soft tofu topped with crushed blueberries, julienned fresh shiso, grated ginger, orange zest, and toasted sesame oil.",
+      "image": "blueberry/blueberry-syn-lunch-blueberry-shiso-sesame-tofu-bowl.webp",
+      "image_alt": "Silken tofu is topped with glazed blueberries, fresh ginger, and a mound of finely sliced shiso.",
       "ingredients": [
         "blueberry",
         "shiso",
@@ -2780,6 +2850,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender baked salmon fillets spooned with a glossy savory-sweet reduction of blueberries, minced rosemary, thyme, black pepper, and olive oil.",
+      "image": "blueberry/blueberry-syn-dinner-salmon-blueberry-rosemary-thyme-glaze.webp",
+      "image_alt": "A baked salmon fillet is coated with glossy whole blueberry glaze and finely chopped herbs.",
       "ingredients": [
         "blueberry",
         "salmon",
@@ -2863,6 +2935,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "One-pan comforting dinner pairing tender diced chicken, pearl barley, diced celery stalk, earthy sage leaves, juicy blueberries, and olive oil.",
+      "image": "blueberry/blueberry-syn-dinner-chicken-blueberry-sage-barley-skillet.webp",
+      "image_alt": "Tender chicken pieces and blueberries are mixed with chopped celery and warm pearl barley in a shallow bowl.",
       "ingredients": [
         "blueberry",
         "chicken",
@@ -2948,6 +3022,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Cozy plant-forward dinner uniting warm spiced chickpeas, tender barley, sautéed celery stalk, bursting blueberries, sumac, cumin, cilantro, and olive oil.",
+      "image": "blueberry/blueberry-syn-dinner-blueberry-sumac-cumin-roasted-chickpeas.webp",
+      "image_alt": "Cooked pearl barley and roasted chickpeas are tossed with blueberries, celery, and fresh cilantro.",
       "ingredients": [
         "blueberry",
         "barley",
@@ -3038,6 +3114,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender pan-simmered turkey patties or medallions served in a fragrant blueberry, crushed fennel seed, orange juice, thyme, and olive oil pan sauce.",
+      "image": "blueberry/blueberry-syn-dinner-blueberry-fennel-seed-orange-turkey-medallions.webp",
+      "image_alt": "Four browned turkey patties sit in a dark glossy blueberry sauce dotted with tender whole berries.",
       "ingredients": [
         "blueberry",
         "fennel seed",
@@ -3121,6 +3199,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fork-tender steamed or microwaved sweet potatoes topped with warm cinnamon blueberries, shaved dark chocolate, ginger, and cold-pressed walnut oil.",
+      "image": "blueberry/blueberry-syn-dinner-blueberry-dark-choc-cinnamon-sweet-potato.webp",
+      "image_alt": "A baked sweet potato is split open and filled with warm blueberries and shaved dark chocolate.",
       "ingredients": [
         "blueberry",
         "dark chocolate",
@@ -3198,6 +3278,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep-purple antioxidant smoothie combining wild blueberries, ripe banana, raspberries, ground cinnamon, and cold-pressed flaxseed oil.",
+      "image": "blueberry/blueberry-syn-smoothie-banana-flax-cinnamon-blueberry-smoothie.webp",
+      "image_alt": "A thick crimson blueberry and raspberry smoothie fills a clear glass on a pale oak tabletop.",
       "ingredients": [
         "blueberry",
         "banana",
@@ -3273,6 +3355,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep jewel-toned smoothie blending blueberries, dark sweet cherries, fresh ginger, golden turmeric, a pinch of black pepper, and walnut oil.",
+      "image": "blueberry/blueberry-syn-smoothie-cherry-ginger-turmeric-blueberry-smoothie.webp",
+      "image_alt": "A dark burgundy blueberry and cherry smoothie fills a clear glass with a softly swirled surface.",
       "ingredients": [
         "blueberry",
         "cherry",
@@ -3355,6 +3439,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich morning mocha-berry blend combining blueberries, frozen banana, chilled coffee, 70% dark chocolate, and a hint of cinnamon.",
+      "image": "blueberry/blueberry-syn-smoothie-coffee-dark-choc-banana-blueberry-smoothie.webp",
+      "image_alt": "Fine bubbles top a cocoa-brown blueberry and coffee smoothie served in a plain clear glass.",
       "ingredients": [
         "blueberry",
         "banana",
@@ -3430,6 +3516,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Light, cooling purple-melon smoothie uniting blueberries, ripe cantaloupe, crisp celery stalk, fresh spearmint, and flaxseed oil.",
+      "image": "blueberry/blueberry-syn-smoothie-spearmint-cantaloupe-celery-blueberry-smoothie.webp",
+      "image_alt": "A purple blueberry and cantaloupe smoothie shows fine dark berry flecks in a clear tumbler.",
       "ingredients": [
         "blueberry",
         "cantaloupe",
@@ -3506,6 +3594,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Soothing berry-grain smoothie pairing blueberries, sweet purple grapes, fresh lemon balm, soft cooked barley, and mild sunflower oil.",
+      "image": "blueberry/blueberry-syn-smoothie-lemon-balm-grape-barley-blueberry-smoothie.webp",
+      "image_alt": "A muted purple blueberry and grape barley smoothie fills a glass with a light layer of bubbles.",
       "ingredients": [
         "blueberry",
         "grape",
@@ -3581,6 +3671,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright ruby-amber juice pressing blueberries with freshly squeezed orange juice, fresh ginger, turmeric, and a tiny crack of black pepper.",
+      "image": "blueberry/blueberry-syn-juice-blueberry-orange-ginger-turmeric-press.webp",
+      "image_alt": "Bright red blueberry and orange juice fills a clear glass with a narrow rim of foam.",
       "ingredients": [
         "blueberry",
         "orange",
@@ -3650,6 +3742,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating garden juice combining sweet red grapes, blueberries, crisp celery stalk, and cooling spearmint leaves.",
+      "image": "blueberry/blueberry-syn-juice-blueberry-celery-grape-spearmint-juice.webp",
+      "image_alt": "A dark magenta blueberry, celery, and grape juice is served over ice in a clear tumbler.",
       "ingredients": [
         "blueberry",
         "celery stalk",
@@ -3720,6 +3814,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing chilled antioxidant tea infusion blending strained blueberry nectar with mild black tea, cinnamon, and fragrant lemon balm.",
+      "image": "blueberry/blueberry-syn-juice-blueberry-black-tea-cinnamon-lemon-balm-iced.webp",
+      "image_alt": "A dark red blueberry and black tea infusion is served in a low glass with ice.",
       "ingredients": [
         "blueberry",
         "black tea",
@@ -3789,6 +3885,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-dark pressed juice uniting blueberries, sweet dark cherries, aromatic shiso leaves, and a hint of fresh ginger.",
+      "image": "blueberry/blueberry-syn-juice-blueberry-cherry-shiso-ginger-tonic.webp",
+      "image_alt": "A clear glass holds dark ruby cherry and blueberry tonic with tiny bubbles along the edge.",
       "ingredients": [
         "blueberry",
         "cherry",
@@ -3858,6 +3956,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sun-bright cooling juice uniting sweet cantaloupe, blueberries, fresh sweet basil, orange juice, and a tiny drizzle of flaxseed oil.",
+      "image": "blueberry/blueberry-syn-juice-blueberry-cantaloupe-basil-orange-cooler.webp",
+      "image_alt": "A clear glass of red-purple blueberry and cantaloupe press has a lightly frothy surface.",
       "ingredients": [
         "blueberry",
         "cantaloupe",
