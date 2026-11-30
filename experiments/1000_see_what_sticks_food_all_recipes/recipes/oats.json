@@ -11,6 +11,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Classic comforting stovetop rolled oats simmered creamy in oat milk with juicy wild blueberries, Ceylon cinnamon, chia seeds, finely crushed walnuts, and flaxseed oil.",
+      "image": "oats/oats-breakfast-warm-blueberry-walnut-cinnamon-rolled-oats.webp",
+      "image_alt": "Jammy blueberries streak a bowl of creamy rolled oats topped with finely crushed toasted walnuts.",
       "ingredients": [
         "oats",
         "blueberry",
@@ -96,6 +98,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook chilled marigold-hued rolled oats steeped in almond milk with turmeric, cracked black pepper, grated ginger, diced sweet mango, vanilla, and hemp hearts.",
+      "image": "oats/oats-breakfast-golden-turmeric-ginger-mango-overnight-oats.webp",
+      "image_alt": "A glass jar of golden overnight oats is topped with ripe mango cubes and hemp hearts.",
       "ingredients": [
         "oats",
         "mango",
@@ -188,6 +192,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Aromatic Indian morning masala oats gently sautéed with onion, finely grated carrot, ginger, cumin, turmeric, black pepper, wilted spinach, cilantro, and lemon.",
+      "image": "oats/oats-breakfast-indian-masala-savory-oats-carrot-spinach.webp",
+      "image_alt": "Golden savory oats with grated carrot and wilted spinach are scattered with chopped fresh cilantro.",
       "ingredients": [
         "oats",
         "carrot",
@@ -294,6 +300,8 @@
       "cook_minutes": 26,
       "servings": 4,
       "summary": "Tender egg-free baked oatmeal studded with finely diced sweet apple, ground flaxseed, pure maple syrup, green cardamom, Ceylon cinnamon, and crushed pecans.",
+      "image": "oats/oats-breakfast-baked-apple-pecan-cardamom-oatmeal-squares.webp",
+      "image_alt": "A square ceramic dish holds golden baked apple oats scattered with chopped toasted pecans.",
       "ingredients": [
         "oats",
         "apple",
@@ -394,6 +402,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Lush stovetop rolled oats melted directly with ripe mashed banana, 70% dark chocolate, smooth unsweetened almond butter, vanilla, and chia seeds.",
+      "image": "oats/oats-breakfast-silky-banana-dark-chocolate-almond-oats.webp",
+      "image_alt": "A bowl of creamy chocolate oats is topped with a row of thin banana slices.",
       "ingredients": [
         "oats",
         "banana",
@@ -480,6 +490,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Deeply savory Japanese-inspired rolled oats simmered in vegetable broth with golden sautéed shiitake mushrooms, garlic, mellow white miso, wilted spinach, and sesame oil.",
+      "image": "oats/oats-breakfast-savory-shiitake-garlic-miso-breakfast-oats.webp",
+      "image_alt": "Sliced shiitakes, wilted spinach, and chopped scallions sit in a bowl of creamy miso oats.",
       "ingredients": [
         "oats",
         "shiitake mushroom",
@@ -574,6 +586,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic chilled Swiss Bircher muesli soaking rolled oats overnight with tangy plain kefir, finely grated sweet apple, macerated strawberries, lemon zest, and ground flaxseed.",
+      "image": "oats/oats-breakfast-creamy-strawberry-kefir-bircher-muesli.webp",
+      "image_alt": "Diced ripe strawberries crown a bowl of creamy chilled kefir and grated apple Bircher oats.",
       "ingredients": [
         "oats",
         "kefir",
@@ -661,6 +675,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Nutty slow-simmered steel-cut oats enriched with silky cooked butternut squash purée, fresh grated ginger, Ceylon cinnamon, pure maple syrup, and toasted pumpkin seeds.",
+      "image": "oats/oats-breakfast-roasted-butternut-maple-ginger-steel-cut-oats.webp",
+      "image_alt": "Cooked butternut squash gives steel-cut oats a golden color beneath chopped toasted pumpkin seeds.",
       "ingredients": [
         "oats",
         "butternut squash",
@@ -753,6 +769,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Serene pale-green stovetop rolled oats simmered with diced sweet pear and pure vanilla, whisked off-heat with ceremonial matcha green tea and topped with hemp hearts.",
+      "image": "oats/oats-breakfast-matcha-pear-vanilla-creamy-rolled-oats.webp",
+      "image_alt": "A bowl of pale green matcha oats holds small pear pieces and a topping of hemp hearts.",
       "ingredients": [
         "oats",
         "pear",
@@ -839,6 +857,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Plush stovetop rolled oats simmered with ruby pitted sweet cherries and finely chopped Medjool date, finished with smooth almond butter, Ceylon cinnamon, and walnut oil.",
+      "image": "oats/oats-breakfast-warm-cherry-almond-date-stovetop-oat-porridge.webp",
+      "image_alt": "Soft dark cherries and a glossy ribbon of almond butter sit among creamy pink-tinted oats.",
       "ingredients": [
         "oats",
         "cherry",
@@ -925,6 +945,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Naturally dairy-free creamy tomato soup using simmered rolled oats blended satin-smooth with crushed ripe tomatoes, onion, garlic, extra-virgin olive oil, black pepper, and fresh basil.",
+      "image": "oats/oats-lunch-velvet-oat-thickened-tomato-basil-garlic-soup.webp",
+      "image_alt": "A stoneware bowl holds velvety red tomato and oat soup with a smooth spiral on top.",
       "ingredients": [
         "oats",
         "tomato",
@@ -1017,6 +1039,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Soft egg-free Mediterranean chickpea and oat patties seasoned with garlic, cumin, lemon zest, and parsley, pan-seared golden in olive oil and served with cool cucumber yogurt.",
+      "image": "oats/oats-lunch-savory-oat-chickpea-herb-skillet-patties.webp",
+      "image_alt": "Four golden chickpea and oat patties are plated beside a small bowl of cucumber yogurt dip.",
       "ingredients": [
         "oats",
         "chickpeas",
@@ -1121,6 +1145,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Luminous autumn soup simmering sweet potato, carrot, onion, fresh rosemary, and lightly toasted rolled oats in vegetable broth before puréeing to golden dairy-free cream.",
+      "image": "oats/oats-lunch-scottish-style-oats-sweet-potato-rosemary-bisque.webp",
+      "image_alt": "A bowl of smooth orange sweet potato and oat bisque is speckled with rosemary and pepper.",
       "ingredients": [
         "oats",
         "sweet potato",
@@ -1213,6 +1239,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Nutty, distinct toasted steel-cut oats simmered tender like farro and tossed chilled or warm with chickpeas, peeled cucumber, ripe tomato, spearmint, parsley, lemon, and olive oil.",
+      "image": "oats/oats-lunch-mediterranean-steel-cut-oat-pilaf-cucumber-herb-salad.webp",
+      "image_alt": "Toasted steel-cut oats are tossed with chickpeas, diced cucumber, ripe tomato, and chopped green herbs.",
       "ingredients": [
         "oats",
         "chickpeas",
@@ -1311,6 +1339,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Velvety one-pot steel-cut 'oatotto' gently simmered in vegetable broth with golden sautéed shiitake and button mushrooms, garlic, fresh thyme, black pepper, and olive oil.",
+      "image": "oats/oats-lunch-creamy-shiitake-button-mushroom-thyme-oatotto.webp",
+      "image_alt": "Sliced mushrooms, fresh thyme, and cracked pepper are visible in a creamy steel-cut oat risotto.",
       "ingredients": [
         "oats",
         "shiitake mushroom",
@@ -1410,6 +1440,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Gentle, restorative Indian-inspired one-pot khichdi simmering split red lentils and rolled oats with finely diced carrot, ginger, cumin, turmeric, black pepper, and fresh cilantro.",
+      "image": "oats/oats-lunch-turmeric-ginger-red-lentil-oat-khichdi-bowl.webp",
+      "image_alt": "A bowl of soft golden lentil and oat khichdi holds diced carrots and chopped fresh cilantro.",
       "ingredients": [
         "oats",
         "lentils",
@@ -1517,6 +1549,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Soft whole-grain wraps generously spread with silky Syrian-inspired muhammara blended from roasted sweet red bell peppers, lightly toasted rolled oats, walnuts, cumin, lemon, and baby spinach.",
+      "image": "oats/oats-lunch-roasted-bell-pepper-oat-walnut-muhammara-wrap.webp",
+      "image_alt": "Four whole grain wrap halves show red pepper muhammara and bright baby spinach at their cut ends.",
       "ingredients": [
         "oats",
         "bell pepper",
@@ -1617,6 +1651,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Bright dairy-free cream of broccoli soup thickening tender broccoli florets, garlic, onion, and wilted baby spinach naturally with simmered rolled oats and fresh lemon.",
+      "image": "oats/oats-lunch-broccoli-spinach-lemon-oat-cream-soup.webp",
+      "image_alt": "A bowl of silky green broccoli and spinach oat soup has a softly swirled surface.",
       "ingredients": [
         "oats",
         "broccoli",
@@ -1717,6 +1753,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Soothing Asian-inspired savory rolled oat congee simmering gently with fresh ginger and vegetable broth, topped with golden seared tofu cubes, tamari, green onion, and sesame oil.",
+      "image": "oats/oats-lunch-ginger-sesame-tofu-scallion-savory-oat-congee.webp",
+      "image_alt": "Golden seared tofu cubes, chopped scallions, and cilantro top a bowl of savory ginger oat congee.",
       "ingredients": [
         "oats",
         "tofu",
@@ -1812,6 +1850,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Cozy autumn stovetop steel-cut oats simmered creamy with small-cubed butternut squash, sweet onion, fragrant fresh sage, olive oil, and toasted pumpkin seeds.",
+      "image": "oats/oats-lunch-warm-butternut-sage-oat-risotto-pumpkin-seed.webp",
+      "image_alt": "Soft cubes of butternut squash sit in creamy oat risotto topped with crushed toasted pumpkin seeds.",
       "ingredients": [
         "oats",
         "butternut squash",
@@ -1906,6 +1946,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky wild salmon fillets baked beneath a delicate finely pulsed rolled oat, fresh rosemary, lemon zest, garlic, and extra-virgin olive oil crust alongside tender asparagus spears.",
+      "image": "oats/oats-dinner-golden-oat-rosemary-crusted-baked-salmon-asparagus.webp",
+      "image_alt": "Two baked salmon portions are covered with a golden oat crust beside tender asparagus spears.",
       "ingredients": [
         "oats",
         "salmon",
@@ -2004,6 +2046,8 @@
       "cook_minutes": 26,
       "servings": 3,
       "summary": "Fragrant North African one-pot dinner gently braising bite-size chicken, steel-cut oats, finely diced dried apricots, cumin, Ceylon cinnamon, garlic, and chicken broth.",
+      "image": "oats/oats-dinner-moroccan-spiced-chicken-apricot-steel-cut-oat-pilaf.webp",
+      "image_alt": "Tender chicken pieces and diced apricots sit in a spiced steel-cut oat pilaf topped with cilantro.",
       "ingredients": [
         "oats",
         "chicken",
@@ -2113,6 +2157,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender egg-free mashed black bean, roasted sweet potato, and rolled oat dinner cakes seared golden in olive oil and crowned with creamy cilantro-lime avocado mash.",
+      "image": "oats/oats-dinner-savory-black-bean-oat-sweet-potato-skillet-cakes.webp",
+      "image_alt": "Four browned black bean and oat cakes each hold a spoonful of green avocado lime mash.",
       "ingredients": [
         "oats",
         "black beans",
@@ -2215,6 +2261,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Rustic British-inspired one-pot comfort stew gently simmering meltingly soft sliced leeks, garlic, fresh thyme, chickpeas, and rolled oats in vegetable broth until creamy-thick.",
+      "image": "oats/oats-dinner-creamy-oat-garlic-leek-chickpea-stew.webp",
+      "image_alt": "A bowl of thick chickpea and oat stew holds tender leeks, carrot rounds, and chopped parsley.",
       "ingredients": [
         "oats",
         "leek",
@@ -2324,6 +2372,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Juicy oven-baked chicken tenders dipped in olive oil and pressed with golden pulsed rolled oats, fresh thyme, sweet paprika, and garlic alongside tender honey-glazed carrots.",
+      "image": "oats/oats-dinner-herb-oat-crusted-baked-chicken-roasted-carrots.webp",
+      "image_alt": "Three golden oat-crusted chicken strips sit beside roasted carrot slices on an ivory ceramic plate.",
       "ingredients": [
         "oats",
         "chicken",
@@ -2426,6 +2476,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Mild luminous curry simmering small cauliflower florets, chickpeas, ginger, turmeric, saffron, and freshly blended oat-milk cream before folding in tender baby spinach.",
+      "image": "oats/oats-dinner-velvet-cauliflower-saffron-oat-cream-curry.webp",
+      "image_alt": "Cauliflower florets, chickpeas, and wilted spinach sit in creamy golden saffron oat curry.",
       "ingredients": [
         "oats",
         "cauliflower",
@@ -2533,6 +2585,8 @@
       "cook_minutes": 30,
       "servings": 2,
       "summary": "Tender halved red and yellow sweet bell peppers baked around a cozy Italian-inspired filling of soft red lentils, rolled oats, crushed tomato, garlic, olive oil, and fresh basil.",
+      "image": "oats/oats-dinner-italian-stuffed-bell-peppers-oat-lentil-basil.webp",
+      "image_alt": "Baked pepper halves are filled with red lentils, oats, and tomato and finished with torn basil.",
       "ingredients": [
         "oats",
         "bell pepper",
@@ -2635,6 +2689,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Nourishing Japanese-inspired supper layering warm velvety ginger-miso rolled oats with flaky baked wild salmon, tender steamed broccoli florets, sesame oil, and sliced green onion.",
+      "image": "oats/oats-dinner-savory-salmon-ginger-miso-oat-porridge-broccoli.webp",
+      "image_alt": "Baked salmon flakes, steamed broccoli, and sliced scallions are served over creamy miso oat porridge.",
       "ingredients": [
         "oats",
         "salmon",
@@ -2729,6 +2785,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Meltingly soft olive-oil braised peeled eggplant and garlicky thyme-tomato ragù baked beneath a fragrant golden crumble of rolled oats, crushed walnuts, and lemon zest.",
+      "image": "oats/oats-dinner-mediterranean-eggplant-tomato-oat-walnut-crumble-bake.webp",
+      "image_alt": "A round dish of eggplant and tomato ragù is covered with golden toasted oat and walnut crumble.",
       "ingredients": [
         "oats",
         "eggplant",
@@ -2832,6 +2890,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Cozy plant-based weeknight dinner pairing fragrant ginger-simmered steel-cut oats with golden seared tofu, tender red bell pepper, steamed broccoli, cilantro, and lime-peanut glaze.",
+      "image": "oats/oats-dinner-ginger-broth-steel-cut-oats-seared-tofu-peanut-lime.webp",
+      "image_alt": "Golden tofu cubes, broccoli, and diced red pepper top ginger oats with a pale peanut drizzle.",
       "ingredients": [
         "oats",
         "tofu",
@@ -2941,6 +3001,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bakery-inspired velvet smoothie blending soaked rolled oats, frozen wild blueberries, ripe banana, Ceylon cinnamon, pure vanilla, cold-pressed flaxseed oil, and oat milk.",
+      "image": "oats/oats-smoothies-blueberry-muffin-rolled-oat-vanilla-smoothie.webp",
+      "image_alt": "A thick purple blueberry and oat smoothie fills a clear glass with a soft swirl on top.",
       "ingredients": [
         "oats",
         "blueberry",
@@ -3024,6 +3086,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Golden probiotic smoothie blending sweet ripe apricots, plain yogurt, soaked rolled oats, fresh ginger, golden turmeric, cracked black pepper, and a touch of honey.",
+      "image": "oats/oats-smoothies-creamy-apricot-ginger-turmeric-oat-lassi.webp",
+      "image_alt": "An apricot orange oat and yogurt lassi fills a clear glass with plain ice.",
       "ingredients": [
         "oats",
         "apricot",
@@ -3115,6 +3179,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Decadent dairy-free smoothie uniting frozen sweet dark cherries, finely blended rolled oats, 70% dark chocolate, smooth almond butter, Medjool date, and cold almond milk.",
+      "image": "oats/oats-smoothies-chocolate-cherry-almond-oat-velvet.webp",
+      "image_alt": "A dark burgundy cherry and chocolate oat smoothie fills a clear tumbler on pale stone.",
       "ingredients": [
         "oats",
         "cherry",
@@ -3199,6 +3265,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp, fresh green smoothie blending peeled sweet apple, tender baby spinach, rolled oats, bright lemon juice, Ceylon cinnamon, chia seeds, and chilled filtered water.",
+      "image": "oats/oats-smoothies-green-apple-spinach-cinnamon-oat-shake.webp",
+      "image_alt": "A vivid green apple and spinach oat smoothie fills a plain glass with a smooth surface.",
       "ingredients": [
         "oats",
         "apple",
@@ -3291,6 +3359,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Beloved everyday breakfast smoothie whirling frozen strawberries, ripe banana, rolled oats, shelled hemp hearts, pure vanilla, and cold oat milk into rosy silk.",
+      "image": "oats/oats-smoothies-strawberry-banana-hemp-oat-breakfast-shake.webp",
+      "image_alt": "A pale pink strawberry, banana, and oat shake fills a glass with a softly swirled top.",
       "ingredients": [
         "oats",
         "strawberry",
@@ -3367,6 +3437,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Radiant island-inspired smoothie blending frozen sweet mango, pineapple, soaked rolled oats, golden turmeric, cracked black pepper, lime zest, and chilled coconut water.",
+      "image": "oats/oats-smoothies-mango-pineapple-turmeric-oat-sunshine.webp",
+      "image_alt": "A bright yellow mango, pineapple, and oat smoothie fills a clear glass with a creamy swirl.",
       "ingredients": [
         "oats",
         "mango",
@@ -3451,6 +3523,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Chilled café breakfast shake combining cold brewed coffee, rolled oats, frozen banana, 70% dark chocolate, sweet Medjool date, Ceylon cinnamon, and cold oat milk.",
+      "image": "oats/oats-smoothies-iced-mocha-banana-date-oat-smoothie.webp",
+      "image_alt": "A frothy brown coffee and cacao oat smoothie stands in a clear tumbler on warm stone.",
       "ingredients": [
         "oats",
         "coffee",
@@ -3542,6 +3616,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Fragrant autumn velvet blend uniting ripe sweet pear, rolled oats, omega-3 walnut butter, green cardamom, Ceylon cinnamon, vanilla, and chilled almond milk.",
+      "image": "oats/oats-smoothies-spiced-pear-cardamom-walnut-oat-smoothie.webp",
+      "image_alt": "A smooth ivory pear, cardamom, and oat smoothie sits in a clear glass on pale stone.",
       "ingredients": [
         "oats",
         "pear",
@@ -3628,6 +3704,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant purple gut-friendly smoothie combining frozen blackberries, plain tangy kefir, rolled oats, ground golden flaxseed, pure vanilla, and raw honey.",
+      "image": "oats/oats-smoothies-blackberry-kefir-flax-oat-probiotic-swirl.webp",
+      "image_alt": "A deep purple blackberry and kefir oat smoothie fills a clean tumbler on a pale wooden table.",
       "ingredients": [
         "oats",
         "blackberry",
@@ -3705,6 +3783,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Custard-thick autumn smoothie blending chilled cooked sweet potato, finely pulsed rolled oats, roasted pecan butter, Medjool date, Ceylon cinnamon, ginger, and oat milk.",
+      "image": "oats/oats-smoothies-roasted-sweet-potato-cinnamon-pecan-oat-pie.webp",
+      "image_alt": "A thick amber orange sweet potato and oat smoothie has a soft swirl in a clear glass.",
       "ingredients": [
         "oats",
         "sweet potato",
@@ -3788,6 +3868,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Traditional Latin chilled oat horchata blending rinsed rolled oats briefly with ice-cold water, Ceylon cinnamon, pitted Medjool dates, and pure vanilla, strained feather-light.",
+      "image": "oats/oats-juices-mexican-agua-de-avena-cinnamon-vanilla-horchata.webp",
+      "image_alt": "A glass and clear pitcher hold pale cinnamon oat horchata, with ice visible in the glass.",
       "ingredients": [
         "oats",
         "date",
@@ -3859,6 +3941,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Classic comforting citrus-grain cooler gently simmering rolled oats with wide strips of lemon zest and sliced ginger, strained clear-silky and finished with fresh lemon juice and honey.",
+      "image": "oats/oats-juices-simmered-lemon-ginger-oat-water-soothing-tonic.webp",
+      "image_alt": "A low clear glass holds a pale yellow lemon and ginger oat water tonic over ice.",
       "ingredients": [
         "oats",
         "lemon",
@@ -3933,6 +4017,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing blush-pink agua de avena con fresa blending ripe hulled strawberries, rinsed rolled oats, sweet Medjool dates, fresh lime zest, and ice-cold water, strained silky.",
+      "image": "oats/oats-juices-strained-strawberry-lime-oat-milk-agua-fresca.webp",
+      "image_alt": "A pale pink strawberry and lime oat drink is served over ice beside a clear pitcher.",
       "ingredients": [
         "oats",
         "strawberry",
@@ -4013,6 +4099,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Aromatic simmered oat-water refresher infused with lightly cracked green cardamom pods and orange peel strips, strained silky and brightened with fresh sweet orange juice.",
+      "image": "oats/oats-juices-simmered-sweet-orange-cardamom-oat-water-cooler.webp",
+      "image_alt": "A short glass holds amber orange and cardamom oat water under floating plain ice cubes.",
       "ingredients": [
         "oats",
         "orange",
@@ -4087,6 +4175,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lush chilled tropical agua de avena blending ripe sweet mango, rinsed rolled oats, fresh spearmint leaves, lime juice, and ice-cold water before fine-straining silky.",
+      "image": "oats/oats-juices-strained-mango-spearmint-oat-horchata-refresher.webp",
+      "image_alt": "Smooth golden mango oat horchata is served over ice in a clear tumbler on pale stone.",
       "ingredients": [
         "oats",
         "mango",
@@ -4165,6 +4255,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light autumn orchard cooler blending crisp sweet apples, rinsed rolled oats, Ceylon cinnamon, peeled fresh ginger, lemon juice, and cold water, strained velvet-smooth without a juicer.",
+      "image": "oats/oats-juices-apple-cinnamon-ginger-strained-oat-orchard-tonic.webp",
+      "image_alt": "Pale golden apple and ginger oat tonic is served over ice beside a matching glass pitcher.",
       "ingredients": [
         "oats",
         "apple",
@@ -4244,6 +4336,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Caffeine-free chilled red rooibos tea blended briefly with rinsed rolled oats, Medjool date, pure vanilla, and bright sweet orange zest, strained silky over ice.",
+      "image": "oats/oats-juices-rooibos-vanilla-orange-strained-oat-creamsicle-cooler.webp",
+      "image_alt": "A tall glass holds red rooibos and orange oat cooler with clear ice at the top.",
       "ingredients": [
         "oats",
         "rooibos",
@@ -4324,6 +4418,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Gentle simmered pear and steel-cut oat water steeped off-heat with whole chamomile blossoms, strained crystal-silky and lightly brightened with lemon and honey.",
+      "image": "oats/oats-juices-simmered-chamomile-pear-honey-oat-water-elixir.webp",
+      "image_alt": "A short clear glass holds pale straw-colored chamomile and pear oat water with floating ice.",
       "ingredients": [
         "oats",
         "pear",
@@ -4404,6 +4500,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp, silky iced Mexican-inspired chocolate oat horchata blending rinsed rolled oats briefly with ice-cold water, shaved dark chocolate, Ceylon cinnamon, vanilla, and dates before straining.",
+      "image": "oats/oats-juices-strained-cacao-date-cinnamon-iced-oat-horchata.webp",
+      "image_alt": "Chilled chocolate oat horchata fills a clear tumbler with several ice cubes at the top.",
       "ingredients": [
         "oats",
         "dark chocolate",
@@ -4483,6 +4581,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous orange-gold citrus cooler blending sweet sliced carrots, juicy navel orange, rinsed rolled oats, fresh ginger, golden turmeric, cracked black pepper, and ice-cold water, strained silky.",
+      "image": "oats/oats-juices-golden-turmeric-carrot-orange-strained-oat-tonic.webp",
+      "image_alt": "A bright orange carrot, turmeric, and oat tonic fills a glass beside a clear pitcher.",
       "ingredients": [
         "oats",
         "carrot",

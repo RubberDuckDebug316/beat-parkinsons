@@ -11,6 +11,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Beloved Mediterranean morning toast rubbed lightly with garlic, spooned with sweet grated ripe tomato, and drenched in fruity extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-breakfast-pan-con-tomate.webp",
+      "image_alt": "Two slices of golden toast carry grated ripe tomato, fresh basil, and a glossy olive oil drizzle.",
       "ingredients": [
         "olive oil",
         "whole grain bread",
@@ -91,6 +93,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Classic Aegean breakfast bowl combining thick plain Greek yogurt, fruity extra-virgin olive oil, warm honey, sliced figs, and walnuts.",
+      "image": "olive-oil/olive-oil-breakfast-yogurt-honey-walnut.webp",
+      "image_alt": "Quartered figs, chopped walnuts, and ribbons of honey and olive oil top creamy Greek yogurt.",
       "ingredients": [
         "olive oil",
         "greek yogurt",
@@ -168,6 +172,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Warm, comforting savory oatmeal cooked in broth with wilted spinach, crowned with a soft-cooked egg and fruity extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-breakfast-savory-oats-egg.webp",
+      "image_alt": "A soft cooked egg crowns savory oats with wilted spinach, grated Parmesan, and cracked pepper.",
       "ingredients": [
         "olive oil",
         "oats",
@@ -252,6 +258,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Creamy cannellini beans warmed in extra-virgin olive oil, garlic, and rosemary, nestled under gently poached eggs.",
+      "image": "olive-oil/olive-oil-breakfast-poached-egg-white-bean.webp",
+      "image_alt": "Two poached eggs sit over warm white beans and dark wilted greens with cracked pepper.",
       "ingredients": [
         "olive oil",
         "cannellini beans",
@@ -337,6 +345,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Cloud-light Italian-style ricotta pancakes made moist with fruity extra-virgin olive oil and fragrant fresh lemon zest.",
+      "image": "olive-oil/olive-oil-breakfast-lemon-olive-oil-skillet-cake.webp",
+      "image_alt": "Four small ricotta pancakes with golden browned tops sit on a pale ceramic plate.",
       "ingredients": [
         "olive oil",
         "ricotta",
@@ -422,6 +432,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic Italian lunch pairing flaky olive-oil-packed tuna, creamy cannellini beans, red onion, parsley, lemon, and fruity extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-lunch-mediterranean-white-bean-salad.webp",
+      "image_alt": "Cannellini beans, flakes of tuna, diced red onion, and fresh parsley fill a ceramic bowl.",
       "ingredients": [
         "olive oil",
         "cannellini beans",
@@ -506,6 +518,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sun-ripened tomatoes, crisp cucumber, olives, oregano, and creamy feta dressed the authentic Greek way in abundant extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-lunch-greek-village-salad.webp",
+      "image_alt": "Tomato wedges, cucumber slices, and olives surround a block of feta drizzled with olive oil.",
       "ingredients": [
         "olive oil",
         "tomato",
@@ -590,6 +604,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Hearty green lentils simmered briefly with garlic, lemon zest, leafy greens, and a generous swirl of fruity extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-lunch-garlic-lentil-greens.webp",
+      "image_alt": "Cooked green lentils and soft escarole leaves sit in a glossy olive oil broth.",
       "ingredients": [
         "olive oil",
         "lentils",
@@ -674,6 +690,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Silky, dairy-free Mediterranean tomato soup blended with extra-virgin olive oil until naturally creamy and rich without heavy cream.",
+      "image": "olive-oil/olive-oil-lunch-tomato-basil-soup.webp",
+      "image_alt": "Glossy smooth red tomato and basil soup fills a stoneware bowl with a spiral on the surface.",
       "ingredients": [
         "olive oil",
         "tomato",
@@ -752,6 +770,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-mayo Mediterranean chickpea salad smashed creamy with extra-virgin olive oil, lemon, parsley, and sweet roasted red peppers.",
+      "image": "olive-oil/olive-oil-lunch-chickpea-roasted-pepper-wrap.webp",
+      "image_alt": "Two whole wheat wrap halves reveal smashed chickpeas, diced roasted red pepper, and baby spinach.",
       "ingredients": [
         "olive oil",
         "chickpea",
@@ -836,6 +856,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Silky, melt-in-your-mouth white fish gently baked in fragrant extra-virgin olive oil with sweet cherry tomatoes, lemon slices, and thyme.",
+      "image": "olive-oil/olive-oil-dinner-poached-cod-fennel.webp",
+      "image_alt": "A poached cod fillet sits among softened cherry tomatoes and lemon slices in fragrant olive oil.",
       "ingredients": [
         "olive oil",
         "cod",
@@ -920,6 +942,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Tender chicken thighs roasted alongside baby potatoes and zucchini in classic Greek extra-virgin olive oil, lemon juice, garlic, and oregano.",
+      "image": "olive-oil/olive-oil-dinner-lemon-oregano-chicken.webp",
+      "image_alt": "Golden chicken thighs sit among roasted baby potato halves and zucchini rounds on a pale platter.",
       "ingredients": [
         "olive oil",
         "chicken",
@@ -1006,6 +1030,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Timeless Italian pantry supper emulsifying golden garlic-infused extra-virgin olive oil with pasta water, tender broccoli florets, and lemon.",
+      "image": "olive-oil/olive-oil-dinner-aglio-e-olio-broccoli.webp",
+      "image_alt": "Spaghetti and broccoli florets glisten with garlic olive oil beneath grated Parmesan and lemon zest.",
       "ingredients": [
         "olive oil",
         "pasta",
@@ -1090,6 +1116,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Classic Provencal ratatouille gently stewed in fragrant extra-virgin olive oil until spoon-soft, served over warm polenta or white beans.",
+      "image": "olive-oil/olive-oil-dinner-mediterranean-ratatouille.webp",
+      "image_alt": "Braised eggplant, zucchini, red pepper, and tomatoes are spooned onto a bed of golden polenta.",
       "ingredients": [
         "olive oil",
         "zucchini",
@@ -1174,6 +1202,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Butter-free creamy Yukon Gold potatoes whipped with fruity extra-virgin olive oil and roasted garlic alongside flaky herb-baked salmon.",
+      "image": "olive-oil/olive-oil-dinner-rosemary-olive-oil-mash-salmon.webp",
+      "image_alt": "A herb-baked salmon fillet is plated beside fluffy golden mashed potatoes and wilted spinach.",
       "ingredients": [
         "olive oil",
         "potato",
@@ -1262,6 +1292,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush antioxidant smoothie blending frozen blueberries, Greek yogurt, fresh orange, and a silky spoonful of fruity extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-smoothie-citrus-blueberry.webp",
+      "image_alt": "A thick purple blueberry and orange smoothie fills a clear glass with a smooth swirl on top.",
       "ingredients": [
         "olive oil",
         "blueberry",
@@ -1338,6 +1370,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright, ultra-creamy green smoothie pairing avocado, baby spinach, banana, fresh lemon, oat milk, and cold-pressed extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-smoothie-avocado-lemon-green.webp",
+      "image_alt": "A pale green avocado and spinach smoothie fills a clear glass with a softly swirled surface.",
       "ingredients": [
         "olive oil",
         "avocado",
@@ -1413,6 +1447,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing Italian summer flavor combining frozen strawberries, fresh basil leaves, Greek yogurt, almond milk, and fruity extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-smoothie-strawberry-basil.webp",
+      "image_alt": "A rose pink strawberry and basil smoothie shows fine surface bubbles in a clear glass.",
       "ingredients": [
         "olive oil",
         "strawberry",
@@ -1488,6 +1524,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Decadent-tasting yet wholesome smoothie pairing frozen banana, cocoa, oat milk, and fruity extra-virgin olive oil inspired by Spanish chocolate con aceite.",
+      "image": "olive-oil/olive-oil-smoothie-dark-chocolate-banana.webp",
+      "image_alt": "A creamy dark chocolate and banana shake shows a soft swirl in a clear glass.",
       "ingredients": [
         "olive oil",
         "banana",
@@ -1564,6 +1602,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny golden smoothie blending frozen peaches, rolled oats, milk, vanilla, and a velvety tablespoon of extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-smoothie-peach-rosemary.webp",
+      "image_alt": "A pale peach and oat smoothie with fine bubbles fills a plain glass on warm linen.",
       "ingredients": [
         "olive oil",
         "peach",
@@ -1639,6 +1679,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Traditional Southern Spanish chilled sipping gazpacho blended thin and strained smooth with ripe tomato, cucumber, vinegar, and extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-juice-andalusian-gazpacho-glass.webp",
+      "image_alt": "Smooth red sipping gazpacho sits in a clear glass with fine bubbles along the surface.",
       "ingredients": [
         "olive oil",
         "tomato",
@@ -1718,6 +1760,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright Sicilian citrus-carrot juice shaken smooth with a fruity teaspoon of cold-pressed extra-virgin olive oil and a hint of rosemary.",
+      "image": "olive-oil/olive-oil-juice-carrot-blood-orange.webp",
+      "image_alt": "Vivid carrot and orange juice is served over ice with a sprig of rosemary.",
       "ingredients": [
         "olive oil",
         "carrot",
@@ -1787,6 +1831,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Traditional Mediterranean morning citrus tonic shaking freshly squeezed lemon, sweet apple juice, ginger, and extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-juice-lemon-ginger-morning-tonic.webp",
+      "image_alt": "A yellow lemon and ginger olive oil press fills a low glass with a faintly frothy rim.",
       "ingredients": [
         "olive oil",
         "lemon",
@@ -1856,6 +1902,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean green garden press uniting celery juice, crisp green apple juice, lime, and a grassy teaspoon of extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-juice-green-apple-celery-olive.webp",
+      "image_alt": "A bright green apple and celery drink fills a tumbler topped with fresh parsley.",
       "ingredients": [
         "olive oil",
         "celery stalk",
@@ -1924,6 +1972,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-bright pomegranate and fresh orange juice shaken smooth with a silky teaspoon of polyphenol-rich extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-juice-pomegranate-orange-drizzle.webp",
+      "image_alt": "A tall glass holds ruby pomegranate and orange juice over ice with fresh spearmint on top.",
       "ingredients": [
         "olive oil",
         "pomegranate",
@@ -1992,6 +2042,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mediterranean whipped ricotta drenched in fruity extra-virgin olive oil, sweet orange segments, fresh blueberries, and a whisper of minced rosemary.",
+      "image": "olive-oil/olive-oil-syn-breakfast-olive-oil-orange-rosemary-soft-ricotta.webp",
+      "image_alt": "Orange segments and blueberries top whipped ricotta streaked with olive oil and finely chopped rosemary.",
       "ingredients": [
         "olive oil",
         "orange",
@@ -2069,6 +2121,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Creamy quick-cooking pearl barley gently cooked with mashed banana, cinnamon, halved sweet cherries, and fruity extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-syn-breakfast-olive-oil-banana-cinnamon-barley-cake-oats.webp",
+      "image_alt": "A bowl of creamy barley holds halved cherries and banana with a glossy cinnamon-speckled surface.",
       "ingredients": [
         "olive oil",
         "barley",
@@ -2147,6 +2201,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Silky gentle-heat scrambled eggs cooked in extra-virgin olive oil with finely diced celery stalk, flaked poached salmon, fresh thyme, and black pepper.",
+      "image": "olive-oil/olive-oil-syn-breakfast-olive-oil-salmon-thyme-celery-eggs.webp",
+      "image_alt": "Soft scrambled eggs are folded around flaked salmon and diced celery with small green thyme leaves.",
       "ingredients": [
         "olive oil",
         "salmon",
@@ -2224,6 +2280,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Spanish-inspired morning Greek yogurt crowned with halved red grapes, finely shaved 70% dark chocolate, ground anise seed, and fruity extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-syn-breakfast-olive-oil-dark-choc-grape-yogurt-bowl.webp",
+      "image_alt": "Halved red grapes and dark chocolate shavings sit on Greek yogurt with a drizzle of olive oil.",
       "ingredients": [
         "olive oil",
         "dark chocolate",
@@ -2294,6 +2352,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Tender sunlit banana-oat cakes scented with orange zest, saffron, golden turmeric, grated ginger, and extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-syn-breakfast-olive-oil-turmeric-ginger-saffron-oat-cakes.webp",
+      "image_alt": "Golden oat cakes sit beside a spoonful of yogurt and fresh raspberries and blueberries.",
       "ingredients": [
         "olive oil",
         "banana",
@@ -2393,6 +2453,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Silky low-temperature salmon fillets softly poached in extra-virgin olive oil with crushed fennel seed and orange zest, served over thinly sliced celery stalk.",
+      "image": "olive-oil/olive-oil-syn-lunch-olive-oil-poached-salmon-fennel-orange-plate.webp",
+      "image_alt": "A poached salmon fillet lies over sliced celery and juicy orange segments with a glossy oil finish.",
       "ingredients": [
         "olive oil",
         "salmon",
@@ -2470,6 +2532,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright midday grain salad tossing cooled cooked pearl barley, shredded poached chicken, diced celery stalk, fresh sweet basil, tangy sumac, and olive oil.",
+      "image": "olive-oil/olive-oil-syn-lunch-olive-oil-chicken-barley-basil-sumac-salad.webp",
+      "image_alt": "Shredded chicken, diced celery, and torn basil are tossed with pearl barley and dusted with sumac.",
       "ingredients": [
         "olive oil",
         "chicken",
@@ -2553,6 +2617,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Smooth warm white bean puree whipped with extra-virgin olive oil, golden turmeric, cumin, minced rosemary, black pepper, and finely diced celery stalk.",
+      "image": "olive-oil/olive-oil-syn-lunch-olive-oil-turmeric-cumin-white-bean-dip-bowl.webp",
+      "image_alt": "Golden white bean purée is topped with diced celery and served beside pieces of soft pita.",
       "ingredients": [
         "olive oil",
         "turmeric",
@@ -2643,6 +2709,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing no-cook lunch pairing ripe cantaloupe, halved red grapes, soft chickpeas, fresh tarragon, spearmint, black pepper, and extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-syn-lunch-olive-oil-cantaloupe-spearmint-tarragon-salad.webp",
+      "image_alt": "Orange cantaloupe cubes, halved red grapes, and chickpeas are tossed with chopped fresh herbs.",
       "ingredients": [
         "olive oil",
         "cantaloupe",
@@ -2726,6 +2794,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Velvety dairy-free puree simmering celery stalk and yellow potato with fresh sage, thyme, black pepper, and fruity extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-syn-lunch-olive-oil-celery-sage-potato-veloute.webp",
+      "image_alt": "Pale green celery and potato soup with tiny herb flecks sits in a simple ceramic bowl.",
       "ingredients": [
         "olive oil",
         "celery stalk",
@@ -2811,6 +2881,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Tender diced chicken gently braised in extra-virgin olive oil and broth with celery stalk, pearl barley, summer savory, rosemary, and black pepper.",
+      "image": "olive-oil/olive-oil-syn-dinner-olive-oil-braised-chicken-summer-savory-barley.webp",
+      "image_alt": "Tender chicken pieces and chopped celery are folded into pearl barley in a shallow stoneware bowl.",
       "ingredients": [
         "olive oil",
         "chicken",
@@ -2901,6 +2973,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky salmon fillets baked with sweet dark cherries, fresh thyme, orange juice, black pepper, and rich extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-syn-dinner-olive-oil-baked-salmon-cherry-thyme-skillet.webp",
+      "image_alt": "Roasted salmon fillets sit in a glossy pan sauce with soft dark cherries and thyme.",
       "ingredients": [
         "olive oil",
         "salmon",
@@ -2977,6 +3051,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Delicate cod gently simmered in golden olive oil and saffron broth with celery stalk, crushed fennel seed, thyme, and sweet orange zest.",
+      "image": "olive-oil/olive-oil-syn-dinner-olive-oil-saffron-cod-celery-fennel-pot.webp",
+      "image_alt": "White cod portions and sliced celery sit in a golden saffron braise topped with orange zest.",
       "ingredients": [
         "olive oil",
         "saffron",
@@ -3067,6 +3143,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Cozy Mediterranean-Spiced chickpeas simmered in olive oil and broth with diced celery stalk, turmeric, cumin, black pepper, toasted nigella seed, and cilantro.",
+      "image": "olive-oil/olive-oil-syn-dinner-olive-oil-turmeric-nigella-chickpea-stew.webp",
+      "image_alt": "Golden braised chickpeas and diced celery are topped with fresh cilantro and black nigella seeds.",
       "ingredients": [
         "olive oil",
         "celery stalk",
@@ -3164,6 +3242,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Tender roasted butternut squash and juicy red grapes tossed with extra-virgin olive oil, minced sage, cinnamon, black pepper, and warm pearl barley.",
+      "image": "olive-oil/olive-oil-syn-dinner-olive-oil-sage-grape-roasted-butternut-barley.webp",
+      "image_alt": "Roasted butternut squash cubes and blistered red grapes are folded into cooked pearl barley with sage.",
       "ingredients": [
         "olive oil",
         "grape",
@@ -3248,6 +3328,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy golden Mediterranean smoothie uniting fruity olive oil, peeled sweet orange, frozen banana, golden turmeric, grated ginger, and a pinch of black pepper.",
+      "image": "olive-oil/olive-oil-syn-smoothie-olive-oil-orange-banana-turmeric-smoothie.webp",
+      "image_alt": "A golden orange and banana turmeric smoothie fills a straight-sided glass with a lightly frothy surface.",
       "ingredients": [
         "olive oil",
         "orange",
@@ -3330,6 +3412,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety violet smoothie blending wild blueberries, ripe banana, tender sweet basil, Greek yogurt, and fruity extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-syn-smoothie-olive-oil-blueberry-basil-yogurt-smoothie.webp",
+      "image_alt": "A velvety violet blueberry, banana, and basil smoothie fills a straight-sided glass on warm linen.",
       "ingredients": [
         "olive oil",
         "blueberry",
@@ -3405,6 +3489,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich silky smoothie pairing finely chopped 70% dark chocolate, frozen dark cherries, ground cinnamon, oat milk, and fruity extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-syn-smoothie-olive-oil-dark-choc-cherry-cinnamon-smoothie.webp",
+      "image_alt": "A smooth dark cherry and chocolate shake fills a clear tumbler on a warm linen tabletop.",
       "ingredients": [
         "olive oil",
         "dark chocolate",
@@ -3474,6 +3560,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety cafe-style iced coffee shake blending chilled coffee, soft cooked barley, frozen banana, a whisper of anise seed, and extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-syn-smoothie-olive-oil-coffee-barley-anise-smoothie.webp",
+      "image_alt": "A tan coffee and barley smoothie fills a clear glass with a thin layer of fine foam.",
       "ingredients": [
         "olive oil",
         "coffee",
@@ -3549,6 +3637,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cooling Mediterranean melon smoothie blending sweet cantaloupe, fresh spearmint, lemon balm, peeled celery stalk, and fruity olive oil.",
+      "image": "olive-oil/olive-oil-syn-smoothie-olive-oil-cantaloupe-spearmint-lemon-balm-smoothie.webp",
+      "image_alt": "A peach orange cantaloupe smoothie with finely blended herb flecks stands in a straight-sided glass.",
       "ingredients": [
         "olive oil",
         "cantaloupe",
@@ -3625,6 +3715,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright golden wellness press whisking fruity extra-virgin olive oil into strained fresh orange juice, grated ginger, turmeric, and a tiny crack of black pepper.",
+      "image": "olive-oil/olive-oil-syn-juice-olive-oil-orange-turmeric-ginger-shot-press.webp",
+      "image_alt": "A vivid golden orange, turmeric, and ginger press fills a low glass with small pepper flecks.",
       "ingredients": [
         "olive oil",
         "orange",
@@ -3694,6 +3786,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Mediterranean melon press combining sweet cantaloupe, green grapes, and sweet basil, whisked lightly with fruity extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-syn-juice-olive-oil-cantaloupe-basil-grape-press.webp",
+      "image_alt": "A cloudy pale orange melon and grape press shows small basil flecks in a clear glass.",
       "ingredients": [
         "olive oil",
         "cantaloupe",
@@ -3756,6 +3850,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ruby-crisp pressed garden tonic combining celery stalk, raspberries, orange juice, and spearmint with a delicate whisk of fruity olive oil.",
+      "image": "olive-oil/olive-oil-syn-juice-olive-oil-celery-raspberry-spearmint-tonic.webp",
+      "image_alt": "A bright red raspberry and celery tonic fills a clear glass with a thin layer of foam.",
       "ingredients": [
         "olive oil",
         "celery stalk",
@@ -3826,6 +3922,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Botanical Mediterranean iced tea uniting mild black tea, strained blueberries, a whisper of steeped rosemary, orange juice, and fruity olive oil.",
+      "image": "olive-oil/olive-oil-syn-juice-olive-oil-blueberry-rosemary-black-tea-press.webp",
+      "image_alt": "Deep violet blueberry and rosemary tea fills a rounded glass with a rim of pink foam.",
       "ingredients": [
         "olive oil",
         "blueberry",
@@ -3896,6 +3994,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky ruby tonic pairing strained dark cherries, fragrant shiso, and chilled barley water emulsified gently with extra-virgin olive oil.",
+      "image": "olive-oil/olive-oil-syn-juice-olive-oil-cherry-shiso-barley-water-press.webp",
+      "image_alt": "A dark cherry and barley water press fills a rounded glass with fine pale bubbles.",
       "ingredients": [
         "olive oil",
         "cherry",
