@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Beloved western Indian morning bowl uniting sweet olive-oil softened onions, fluffy soaked flattened rice, golden turmeric, curry leaves, cumin, lemon, and cilantro.",
+      "image": "onion/onion-breakfast-maharashtrian-kanda-poha-onion-curry-leaf.webp",
+      "image_alt": "Golden flattened rice is tossed with softened onions, curry leaves, and chopped fresh cilantro.",
       "ingredients": [
         "onion",
         "flattened rice",
@@ -104,6 +106,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Crisp-edged savory egg-free chickpea-flour flatbread folded with jammy olive-oil caramelized yellow onions, fresh thyme, and coarsely cracked black pepper.",
+      "image": "onion/onion-breakfast-caramelized-onion-thyme-chickpea-socca.webp",
+      "image_alt": "Chickpea flatbread wedges are topped with caramelized onions, thyme, and a handful of baby arugula.",
       "ingredients": [
         "onion",
         "chickpea flour",
@@ -191,6 +195,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Inspired by Niçoise pissaladière, piling glossy slow-sweated sweet onions, minced rosemary, black olives, and thyme onto warm crisp whole-grain rye toast.",
+      "image": "onion/onion-breakfast-provencal-caramelized-onion-olive-rye-tartine.webp",
+      "image_alt": "Crisp rye toast is topped with glossy caramelized onions and pieces of black olive.",
       "ingredients": [
         "onion",
         "rye bread",
@@ -284,6 +290,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Traditional Central European morning comfort tossing fluffy toasted buckwheat groats with deeply golden olive-oil sweated yellow onions, browned button mushrooms, and fresh dill.",
+      "image": "onion/onion-breakfast-polish-golden-onion-kasha-mushroom-bowl.webp",
+      "image_alt": "Toasted buckwheat groats are tossed with golden onions, browned sliced mushrooms, and fresh dill.",
       "ingredients": [
         "onion",
         "buckwheat groats",
@@ -369,6 +377,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Creamy morning rolled oats steeped with sweet olive-oil caramelized yellow onion, fragrant sage leaves, cracked black pepper, and nutty toasted walnuts.",
+      "image": "onion/onion-breakfast-caramelized-onion-sage-savory-oatmeal.webp",
+      "image_alt": "Savory oats with caramelized onions and cooked sage are topped with chopped toasted walnuts.",
       "ingredients": [
         "onion",
         "oats",
@@ -456,6 +466,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Levantine morning bowl layering ruby sumac-and-lemon softened red onion ribbons over warm cumin chickpeas, silky tahini sauce, diced tomato, and fresh cilantro.",
+      "image": "onion/onion-breakfast-sumac-red-onion-warm-chickpea-tahini-bowl.webp",
+      "image_alt": "Warm chickpeas and diced tomato are topped with tahini, cilantro, and bright pink sumac onions.",
       "ingredients": [
         "onion",
         "chickpeas",
@@ -557,6 +569,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Bright golden egg-free morning scramble uniting slow-sweated sweet yellow onions, diced orange bell pepper, medium-soft tofu, turmeric, cumin, and cracked pepper.",
+      "image": "onion/onion-breakfast-sweet-onion-turmeric-tofu-bell-pepper-skillet.webp",
+      "image_alt": "Golden crumbled tofu is tossed with softened onions, diced orange pepper, and fresh cilantro.",
       "ingredients": [
         "onion",
         "tofu",
@@ -650,6 +664,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Hearty breakfast tartine spreading rosemary-and-lemon mashed white beans over toasted rye and crowning them with glossy golden caramelized sweet onions.",
+      "image": "onion/onion-breakfast-caramelized-onion-cannellini-rosemary-rye-toast.webp",
+      "image_alt": "Rye toast spread with creamy white bean mash is topped with glossy caramelized rosemary onions.",
       "ingredients": [
         "onion",
         "cannellini beans",
@@ -736,6 +752,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Restorative Japanese-style breakfast rice porridge steeped with sweet slivered yellow onion and grated ginger, finished with floral white miso, scallions, and toasted sesame oil.",
+      "image": "onion/onion-breakfast-onion-ginger-miso-morning-brown-rice-congee.webp",
+      "image_alt": "A warm brown rice congee holds softened onion, grated carrot, and sliced green scallions.",
       "ingredients": [
         "onion",
         "brown rice",
@@ -822,6 +840,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Traditional rustic Tuscan braised onion and tomato breakfast dish sweetened with red onions, crushed fennel seed, chickpeas, fresh basil, and fruity olive oil.",
+      "image": "onion/onion-breakfast-sweet-onion-fennel-seed-tomato-breakfast-pan.webp",
+      "image_alt": "Braised red onions, tomatoes, and chickpeas are topped with torn basil beside toasted rye.",
       "ingredients": [
         "onion",
         "tomato",
@@ -917,6 +937,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Golden savory millet porridge folded with olive-oil caramelized yellow onions, tender diced sweet-tart apple, fresh thyme, black pepper, and toasted pumpkin seeds.",
+      "image": "onion/onion-breakfast-caramelized-onion-apple-thyme-millet-porridge.webp",
+      "image_alt": "Golden millet porridge with diced apple and caramelized onions is topped with toasted pumpkin seeds.",
       "ingredients": [
         "onion",
         "millet",
@@ -1003,6 +1025,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Cool thick plain yogurt swirled with fresh dill and lemon zest, crowned with warm balsamic-glazed caramelized red onions, toasted walnuts, and rye bread soldiers.",
+      "image": "onion/onion-breakfast-red-onion-yogurt-walnut-rye-breakfast-plate.webp",
+      "image_alt": "Jammy balsamic red onions and toasted walnuts top dill yogurt beside crisp rye toast strips.",
       "ingredients": [
         "onion",
         "yogurt",
@@ -1097,6 +1121,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Warm savory pearl barley breakfast bowl folded with golden olive-oil sweated yellow onions, thoroughly browned shiitake caps, fresh ginger, tamari, and sesame oil.",
+      "image": "onion/onion-breakfast-onion-shiitake-sesame-barley-breakfast-bowl.webp",
+      "image_alt": "Pearl barley is tossed with softened golden onions, browned shiitake mushrooms, and sliced scallions.",
       "ingredients": [
         "onion",
         "barley",
@@ -1191,6 +1217,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Zesty savory breakfast rye toasts spread with warm cumin-and-olive-oil smashed fava beans, crowned with bright lemon-pickled red onion ribbons and fresh cilantro.",
+      "image": "onion/onion-breakfast-quick-pickled-red-onion-fava-bean-rye-tartine.webp",
+      "image_alt": "Pink pickled red onions and fresh cilantro top creamy smashed fava beans on rye toast.",
       "ingredients": [
         "onion",
         "fava beans",
@@ -1285,6 +1313,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Satisfying one-skillet breakfast hash pairing sweet caramelized yellow onions, tender small-diced sweet potato, ribboned lacinato kale, toasted cumin, and pumpkin seeds.",
+      "image": "onion/onion-breakfast-onion-sweet-potato-kale-cumin-breakfast-hash.webp",
+      "image_alt": "Sweet potato cubes, caramelized onions, and wilted kale form a hash topped with pumpkin seeds.",
       "ingredients": [
         "onion",
         "sweet potato",
@@ -1379,6 +1409,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Light, soothing bistro-inspired morning onion soup made dairy-free with olive-oil sweated sweet onions, thyme, bay leaf, ginger-warmth black pepper, and crisp rye cubes.",
+      "image": "onion/onion-breakfast-caramelized-onion-bay-leaf-morning-broth.webp",
+      "image_alt": "Crisp rye croutons float on a warm bowl of translucent caramelized onion broth.",
       "ingredients": [
         "onion",
         "thyme",
@@ -1465,6 +1497,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Iconic Middle Eastern comfort bowl layering deeply bronzed crisp-sweet yellow onion ribbons over warm cumin-scented brown lentils, brown rice, and cooling plain yogurt.",
+      "image": "onion/onion-lunch-levantine-mujaddara-crispy-onion-lentil-rice.webp",
+      "image_alt": "Crisp caramelized onions top brown lentils and rice beside a cool spoonful of yogurt.",
       "ingredients": [
         "onion",
         "lentils",
@@ -1558,6 +1592,8 @@
       "cook_minutes": 35,
       "servings": 2,
       "summary": "Rich, amber bistro onion soup built slowly from three sweet yellow onions sweated in olive oil with thyme, bay leaf, tamari depth, balsamic glaze, and garlic-rubbed rye.",
+      "image": "onion/onion-lunch-dairy-free-french-onion-thyme-rye-soup.webp",
+      "image_alt": "A garlic-rubbed rye toast floats on rich amber French onion soup with cracked black pepper.",
       "ingredients": [
         "onion",
         "thyme",
@@ -1658,6 +1694,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp, vibrant Anatolian piyaz-inspired lunch salad centering tart sumac-massaged red onion ribbons with ripe tomatoes, Persian cucumber, chickpeas, spearmint, and olive oil.",
+      "image": "onion/onion-lunch-turkish-sumac-red-onion-tomato-chickpea-salad.webp",
+      "image_alt": "Sumac-dusted red onion ribbons, tomato wedges, cucumber, and chickpeas fill a ceramic bowl.",
       "ingredients": [
         "onion",
         "chickpeas",
@@ -1753,6 +1791,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Jewel-toned lunch bowl layering glossy balsamic-caramelized red onions over warm quinoa, tender beetroot wedges, peppery arugula, toasted walnuts, and walnut oil.",
+      "image": "onion/onion-lunch-caramelized-red-onion-roasted-beetroot-walnut-bowl.webp",
+      "image_alt": "Glossy red onions and beet wedges sit over quinoa with arugula and toasted walnuts.",
       "ingredients": [
         "onion",
         "beetroot",
@@ -1854,6 +1894,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Fragrant, mild golden Ethiopian alicha stewing abundant finely diced onions with grated ginger, garlic, turmeric, sweet carrot, green lentils, and brown rice.",
+      "image": "onion/onion-lunch-ethiopian-alicha-mild-onion-turmeric-carrot-lentils.webp",
+      "image_alt": "Mild turmeric lentils with diced carrot and softened onion are spooned over warm brown rice.",
       "ingredients": [
         "onion",
         "lentils",
@@ -1953,6 +1995,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Bright Scandinavian lunch bowl crowning warm pearl barley, flaky cooked salmon, and crisp cucumber with pink lemon-pickled red onion ribbons and fresh dill weed.",
+      "image": "onion/onion-lunch-quick-pickled-red-onion-flaked-salmon-barley-bowl.webp",
+      "image_alt": "Flaked salmon, cucumber rounds, and pink pickled red onions sit over pearl barley with fresh dill.",
       "ingredients": [
         "onion",
         "salmon",
@@ -2046,6 +2090,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Deeply comforting golden soup blending two slow-caramelized sweet yellow onions with cubed butternut squash, fragrant fresh sage, oat milk, and crunchy pumpkin seeds.",
+      "image": "onion/onion-lunch-caramelized-onion-butternut-squash-sage-soup.webp",
+      "image_alt": "Caramelized onions and toasted pumpkin seeds crown a bowl of smooth golden butternut squash soup.",
       "ingredients": [
         "onion",
         "butternut squash",
@@ -2138,6 +2184,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic Italian tonno e fagioli lunch tossing cold-rinsed sweet red onion rings, creamy cannellini beans, olive-oil tuna, fresh basil, lemon, and crunchy romaine.",
+      "image": "onion/onion-lunch-red-onion-olive-oil-tuna-white-bean-romaine-salad.webp",
+      "image_alt": "Flaked tuna, sliced red onion, and cannellini beans sit on chopped romaine with fresh basil.",
       "ingredients": [
         "onion",
         "tuna",
@@ -2233,6 +2281,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Savory-sweet 100% buckwheat soba tossed with golden pan-browned sweet onion petals, crisp-tender broccoli, shelled edamame, grated ginger, tamari, and toasted sesame oil.",
+      "image": "onion/onion-lunch-sweet-onion-broccoli-sesame-buckwheat-noodle-bowl.webp",
+      "image_alt": "Soba noodles are tossed with browned onion petals, broccoli florets, and shelled edamame.",
       "ingredients": [
         "onion",
         "buckwheat noodles",
@@ -2325,6 +2375,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Bistro open-faced sandwiches spreading velvety lemon-white bean puree over toasted rye and crowning with golden caramelized onions, crisp oyster mushrooms, and fresh tarragon.",
+      "image": "onion/onion-lunch-caramelized-onion-oyster-mushroom-tarragon-rye-melt.webp",
+      "image_alt": "A white bean spread on rye toast holds caramelized onions, oyster mushrooms, and tarragon.",
       "ingredients": [
         "onion",
         "oyster mushroom",
@@ -2419,6 +2471,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Dopyaza-inspired Indian lunch simmered with soft sweet diced onion inside velvety red lentil dal and finished with crisp-golden caramelized onion petals, cauliflower, and cumin.",
+      "image": "onion/onion-lunch-onion-dopyaza-spiced-cauliflower-red-lentil-dal.webp",
+      "image_alt": "Spiced cauliflower and caramelized onion petals top a golden red lentil dal with chopped cilantro.",
       "ingredients": [
         "onion",
         "red lentils",
@@ -2520,6 +2574,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Golden midday chicken-barley pot built on deeply softened sweet yellow onions, tender celery stalk and leaf, carrot, rosemary, lemon juice, and black pepper.",
+      "image": "onion/onion-lunch-sweet-onion-celery-rosemary-chicken-barley-soup.webp",
+      "image_alt": "Shredded chicken, pearl barley, carrot, and softened onions fill a golden soup topped with celery leaves.",
       "ingredients": [
         "onion",
         "chicken",
@@ -2619,6 +2675,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Inspired by festive Moroccan tfaya, simmering silky golden onions with diced dried apricots, warm chickpeas, Ceylon cinnamon, ginger, toasted almonds, and fluffy quinoa.",
+      "image": "onion/onion-lunch-moroccan-tfaya-caramelized-onion-chickpea-quinoa.webp",
+      "image_alt": "Caramelized onions, chickpeas, and diced apricots sit over fluffy quinoa with almonds and cilantro.",
       "ingredients": [
         "onion",
         "chickpeas",
@@ -2720,6 +2778,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Warm Mediterranean platter pairing pan-roasted red onion petals and golden artichoke hearts with French green lentils, baby arugula, lemon zest, basil, and olive oil.",
+      "image": "onion/onion-lunch-charred-red-onion-artichoke-arugula-warm-lentil-plate.webp",
+      "image_alt": "Charred red onion petals and golden artichokes sit on green lentils and baby arugula.",
       "ingredients": [
         "onion",
         "artichoke",
@@ -2814,6 +2874,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Lush caramelized red onion, sweet red bell pepper, and toasted walnut spread whipped with cumin, lemon, and olive oil, served with crisp cucumber, carrots, and toasted rye.",
+      "image": "onion/onion-lunch-roasted-onion-bell-pepper-walnut-dip-rye-platter.webp",
+      "image_alt": "A roasted onion and red pepper dip is swirled beside toasted rye and crisp cucumber spears.",
       "ingredients": [
         "onion",
         "bell pepper",
@@ -2909,6 +2971,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Comforting Japanese donburi bowl simmering silky yellow onion ribbons with crisp pan-seared tofu, baby bok choy, freshly grated ginger, tamari, and sesame oil over brown rice.",
+      "image": "onion/onion-lunch-japanese-onion-ginger-glazed-tofu-bok-choy-rice.webp",
+      "image_alt": "Golden tofu, baby bok choy, and soft onion ribbons sit over a bowl of brown rice.",
       "ingredients": [
         "onion",
         "tofu",
@@ -3003,6 +3067,8 @@
       "cook_minutes": 40,
       "servings": 2,
       "summary": "Classic Greek taverna stew slow-braising tender lean beef and sweet peeled pearl onions in ripe tomato, bay leaf, Ceylon cinnamon, clove, and balsamic depth.",
+      "image": "onion/onion-dinner-greek-stifado-pearl-onion-cinnamon-beef-stew.webp",
+      "image_alt": "Tender beef cubes and whole pearl onions sit in a rich red tomato braising sauce.",
       "ingredients": [
         "onion",
         "beef",
@@ -3103,6 +3169,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Aromatic Indian curry cooking juicy chicken thighs first in a velvety caramelized onion-tomato masala and finishing with sweet crisp-tender roasted onion petals and cilantro.",
+      "image": "onion/onion-dinner-indian-chicken-dopyaza-double-onion-coriander.webp",
+      "image_alt": "Chicken pieces in a caramelized onion and tomato curry are topped with roasted onion petals and cilantro.",
       "ingredients": [
         "onion",
         "chicken",
@@ -3210,6 +3278,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Omega-3-rich roasted salmon nestled atop olive-oil caramelized yellow onions, lemon zest, fresh thyme, and crisp-tender green asparagus spears.",
+      "image": "onion/onion-dinner-caramelized-onion-thyme-roasted-salmon-asparagus.webp",
+      "image_alt": "Baked salmon sits on caramelized onions beside roasted asparagus with lemon zest and thyme.",
       "ingredients": [
         "onion",
         "salmon",
@@ -3298,6 +3368,8 @@
       "cook_minutes": 30,
       "servings": 2,
       "summary": "Fragrant Maghrebi chicken braise turning mountains of sweet yellow onions into a silky turmeric-ginger sauce dotted with green olives, lemon strips, and fresh cilantro.",
+      "image": "onion/onion-dinner-moroccan-caramelized-onion-olive-lemon-chicken-tagine.webp",
+      "image_alt": "Golden braised chicken and green olives sit in silky onions with lemon strips and chopped cilantro.",
       "ingredients": [
         "onion",
         "chicken",
@@ -3399,6 +3471,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Deeply aromatic vegetarian Greek stifado braising whole pearl onions and plump chickpeas in ripe tomato, Ceylon cinnamon, bay leaf, rosemary, and aged balsamic over barley.",
+      "image": "onion/onion-dinner-greek-chickpea-pearl-onion-stifado-barley.webp",
+      "image_alt": "Whole pearl onions and chickpeas in a glossy tomato stew sit over pearled barley.",
       "ingredients": [
         "onion",
         "chickpeas",
@@ -3498,6 +3572,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Classic Sicilian agrodolce braise melting sweet onions, custardy eggplant, celery stalk, ripe tomatoes, capers, basil, and creamy cannellini beans with balsamic balance.",
+      "image": "onion/onion-dinner-italian-cipollini-eggplant-basil-caponata-beans.webp",
+      "image_alt": "Jammy eggplant, softened onions, and cannellini beans make a caponata topped with torn sweet basil.",
       "ingredients": [
         "onion",
         "eggplant",
@@ -3600,6 +3676,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Omega-3-rich mackerel fillets gently braised over a thick cushion of sweet sliced yellow onions, fresh ginger, garlic, tamari, sesame oil, and scallions with brown rice.",
+      "image": "onion/onion-dinner-korean-sweet-onion-ginger-mackerel-braise.webp",
+      "image_alt": "Braised mackerel fillets rest on soft onions and brown rice, topped with sliced scallions.",
       "ingredients": [
         "onion",
         "mackerel",
@@ -3694,6 +3772,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Coastal Mediterranean mussel pot built on melting sweet yellow onions, crushed fennel seed, burst cherry tomatoes, garlic, thyme, lemon, and crusty whole-grain rye.",
+      "image": "onion/onion-dinner-caramelized-onion-mussels-fennel-tomato-pot.webp",
+      "image_alt": "Open mussels sit in a broth of soft onions and burst tomatoes with toasted rye.",
       "ingredients": [
         "onion",
         "mussels",
@@ -3794,6 +3874,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Luminous Iberian-inspired skillet steaming littleneck clams over slow-sweated sweet yellow onions infused with fragrant saffron threads, garlic, bell pepper, and pearl barley.",
+      "image": "onion/onion-dinner-sweet-onion-saffron-clams-barley-skillet.webp",
+      "image_alt": "Open clams sit over pearled barley with saffron-yellow onions and diced red pepper.",
       "ingredients": [
         "onion",
         "clams",
@@ -3888,6 +3970,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Lively wok skillet pairing crisp-edged sweet onion petals, thoroughly browned shiitake caps, tender broccoli florets, golden firm tofu, ginger, tamari, and sesame oil.",
+      "image": "onion/onion-dinner-onion-shiitake-broccoli-tamari-tofu-wok.webp",
+      "image_alt": "Golden tofu, shiitake caps, broccoli, and charred onion petals fill a shallow bowl.",
       "ingredients": [
         "onion",
         "shiitake mushroom",
@@ -3983,6 +4067,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Aromatic one-pan supper uniting caramelized sweet yellow onion ribbons, lean ground lamb, turmeric, tart sumac, custardy eggplant cubes, chickpeas, and fresh spearmint.",
+      "image": "onion/onion-dinner-lamb-caramelized-onion-sumac-eggplant-skillet.webp",
+      "image_alt": "Golden onion ribbons, yogurt, and mint top spiced ground lamb, eggplant, and chickpeas.",
       "ingredients": [
         "onion",
         "lamb",
@@ -4085,6 +4171,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Hearty autumn sheet-pan dinner roasting halved brussels sprouts and thick red onion wedges with thyme, aged balsamic, fluffy toasted buckwheat groats, and walnuts.",
+      "image": "onion/onion-dinner-caramelized-onion-brussels-sprouts-walnut-kasha.webp",
+      "image_alt": "Roasted Brussels sprouts, red onion wedges, and walnuts top a bowl of toasted buckwheat.",
       "ingredients": [
         "onion",
         "brussels sprouts",
@@ -4179,6 +4267,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Beloved North Indian bhindi dopyaza pairing dry-seared non-sticky okra with golden diced onions, crisp-tender red onion petals, ripe tomato, cumin, coriander, and chickpeas.",
+      "image": "onion/onion-dinner-indian-bhindi-dopyaza-double-onion-okra-masala.webp",
+      "image_alt": "Pan-charred okra, red onion petals, diced tomatoes, and chickpeas fill a shallow plate.",
       "ingredients": [
         "onion",
         "okra",
@@ -4281,6 +4371,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Bistro-inspired one-pan French supper braising golden chicken thighs with ribbons of olive-oil caramelized onion, diced sweet potato, apple cider vinegar, thyme, and kale.",
+      "image": "onion/onion-dinner-french-lyonnaise-sweet-onion-sweet-potato-kale-chicken.webp",
+      "image_alt": "Golden chicken thighs sit atop melting onion ribbons, sweet potato cubes, and dark kale.",
       "ingredients": [
         "onion",
         "chicken",
@@ -4375,6 +4467,8 @@
       "cook_minutes": 30,
       "servings": 2,
       "summary": "Cozy oven casserole layering slow-caramelized sweet yellow onions, tender cubed butternut squash, pearl barley, fragrant sage, and velvety garlic-cashew cream.",
+      "image": "onion/onion-dinner-caramelized-onion-butternut-sage-cashew-barley-bake.webp",
+      "image_alt": "A browned barley bake shows golden onion ribbons, squash cubes, and bits of sage.",
       "ingredients": [
         "onion",
         "butternut squash",
@@ -4476,6 +4570,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Shogayaki-inspired pork-free supper pairing tender lean beef strips with mounds of sweet sautéed yellow onion ribbons, freshly grated ginger, tamari, shredded cabbage, and brown rice.",
+      "image": "onion/onion-dinner-japanese-shogayaki-onion-ginger-seared-beef-rice.webp",
+      "image_alt": "Seared beef and sweet onion ribbons share a plate with shredded cabbage and brown rice.",
       "ingredients": [
         "onion",
         "beef",
@@ -4570,6 +4666,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Rustic Mediterranean skillet marrying olive-oil caramelized yellow and red onions with sweet roasted carrot coins, French green lentils, fresh rosemary, walnut oil, and lemon.",
+      "image": "onion/onion-dinner-caramelized-onion-roasted-carrot-lentil-rosemary-pan.webp",
+      "image_alt": "Roasted carrots and caramelized onions top green lentils with toasted walnuts and rosemary.",
       "ingredients": [
         "onion",
         "carrot",
@@ -4671,6 +4769,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Earthy bistro supper tossing slow-caramelized sweet yellow onions with deeply browned button and shiitake mushrooms, nutty buckwheat groats, fresh tarragon, and lemon.",
+      "image": "onion/onion-dinner-sweet-onion-mixed-mushroom-tarragon-buckwheat-pilaf.webp",
+      "image_alt": "Browned mushrooms, caramelized onions, lemon zest, and chopped tarragon top a bowl of buckwheat.",
       "ingredients": [
         "onion",
         "button mushroom",

@@ -11,6 +11,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Crisp garlic-kissed rye toast topped with juicy grated tomato, plump pull-tab olive-oil mussels, torn sweet basil, lemon zest, and cracked black pepper.",
+      "image": "mussels/mussels-breakfast-galician-olive-oil-rye-tartine.webp",
+      "image_alt": "Olive-oil mussels, grated tomato, torn basil, and lemon zest top two slices of garlic-rubbed rye toast.",
       "ingredients": [
         "mussels",
         "rye bread",
@@ -108,6 +110,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Creamy stove-top savory rolled oats simmered with garlicky softened leek and fresh thyme, folded gently with tender pre-cooked mussels, olive oil, and lemon.",
+      "image": "mussels/mussels-breakfast-savory-leek-thyme-oat-porridge.webp",
+      "image_alt": "Creamy savory oatmeal holds tender shelled mussels, softened leek slices, and flecks of fresh thyme.",
       "ingredients": [
         "mussels",
         "oats",
@@ -202,6 +206,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Restorative coastal morning rice congee simmering cooked brown rice with grated ginger and sweet carrot, finished with silky shelled mussels, scallions, cilantro, and sesame oil.",
+      "image": "mussels/mussels-breakfast-ginger-scallion-mussel-congee.webp",
+      "image_alt": "A bowl of ginger and carrot congee holds shelled mussels beneath sliced scallions and fresh cilantro.",
       "ingredients": [
         "mussels",
         "brown rice",
@@ -296,6 +302,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Lightly toasted rye bread spread with lemony mashed avocado and topped with tender smoked mussels, fragrant fresh tarragon, bright celery leaves, and olive oil.",
+      "image": "mussels/mussels-breakfast-breton-avocado-tarragon-rye-toast.webp",
+      "image_alt": "Smoked mussels, tarragon, and celery leaves top a slice of toasted rye spread with mashed avocado.",
       "ingredients": [
         "mussels",
         "rye bread",
@@ -393,6 +401,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Clean, mineral-rich Nordic morning bowl steaming live or shelled mussels with leek, sweet carrot, bay leaf, and lemon, served over warm pearled barley and fresh dill weed.",
+      "image": "mussels/mussels-breakfast-nordic-dill-barley-broth-bowl.webp",
+      "image_alt": "Opened steamed mussels sit in leek and carrot broth over warm pearl barley with fresh dill.",
       "ingredients": [
         "mussels",
         "barley",
@@ -486,6 +496,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Cool dill-and-spearmint cultured yogurt swirled beneath crisp cucumber, savory smoked mussels, ruby sumac, lemon, olive oil, and warm rye bread dippers.",
+      "image": "mussels/mussels-breakfast-aegean-yogurt-smoked-mussel-plate.webp",
+      "image_alt": "Smoked mussels and diced cucumber top herbed yogurt with sumac and spearmint beside toasted rye strips.",
       "ingredients": [
         "mussels",
         "yogurt",
@@ -586,6 +598,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Steaming green tea poured over warm brown rice topped with gently sautéed shiitake mushrooms, plump shelled mussels, grated ginger, aromatic shiso, and toasted sesame seeds.",
+      "image": "mussels/mussels-breakfast-japanese-shiso-shiitake-ochazuke.webp",
+      "image_alt": "Green tea surrounds a mound of brown rice topped with shelled mussels, shiitakes, shiso, and sesame seeds.",
       "ingredients": [
         "mussels",
         "brown rice",
@@ -674,6 +688,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Golden saffron-infused skillet gently crushing chickpeas with garlic, diced ripe tomato, lemon, cilantro, and plump olive-oil mussels for a coastal Iberian start.",
+      "image": "mussels/mussels-breakfast-portuguese-saffron-chickpea-skillet.webp",
+      "image_alt": "Plump mussels nestle in saffron chickpeas and softened tomatoes with a scattering of chopped fresh cilantro.",
       "ingredients": [
         "mussels",
         "chickpeas",
@@ -768,6 +784,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Earthy warm buckwheat groats tossed with garlic-wilted baby spinach, lemon zest, olive oil, plump shelled mussels, black pepper, and toasted pumpkin seeds.",
+      "image": "mussels/mussels-breakfast-buckwheat-spinach-garlic-mussel-bowl.webp",
+      "image_alt": "Garlic-wilted spinach and shelled mussels sit over warm buckwheat groats with toasted pumpkin seeds and lemon zest.",
       "ingredients": [
         "mussels",
         "buckwheat groats",
@@ -862,6 +880,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Light, aromatic southern French breakfast mug simmering sweet onion, garlic, crushed fennel seed, thyme, bay leaf, and juicy tomato with tender shelled mussels.",
+      "image": "mussels/mussels-breakfast-provencal-fennel-tomato-mussel-soup.webp",
+      "image_alt": "A warm stoneware mug holds shelled mussels in rosy tomato and fennel broth with tender diced onions.",
       "ingredients": [
         "mussels",
         "tomato",
@@ -956,6 +976,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Nourishing warm brown rice topped with ginger-garlic warmed shelled mussels, sweet shelled edamame, scallions, toasted sesame oil, and nutty sesame seeds.",
+      "image": "mussels/mussels-breakfast-korean-sesame-edamame-mussel-bowl.webp",
+      "image_alt": "Shelled mussels and edamame top warm brown rice with sliced scallions and toasted sesame seeds.",
       "ingredients": [
         "mussels",
         "brown rice",
@@ -1049,6 +1071,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender lid-steamed sweet potato cubes, crisp-soft celery stalk, sweet onion, and thyme finished off the heat with savory smoked mussels, lemon juice, and black pepper.",
+      "image": "mussels/mussels-breakfast-scottish-sweet-potato-celery-hash.webp",
+      "image_alt": "Smoked mussels, tender sweet potato cubes, and sliced celery are tossed together in a warm hash.",
       "ingredients": [
         "mussels",
         "sweet potato",
@@ -1142,6 +1166,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Creamy garlicky fava bean puree drizzled with lemon-bright olive oil and crowned with diced ripe tomato, tender olive-oil mussels, fresh dill weed, and warm rye toast.",
+      "image": "mussels/mussels-breakfast-greek-warm-fava-dill-mussel-plate.webp",
+      "image_alt": "Warm fava bean puree is topped with shelled mussels, diced tomato, and dill beside toasted rye.",
       "ingredients": [
         "mussels",
         "fava beans",
@@ -1236,6 +1262,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Glowing turmeric-and-ginger coastal morning soup with warm brown rice, garlicky celery leaves, sliced scallions, tender shelled mussels, and toasted sesame oil.",
+      "image": "mussels/mussels-breakfast-turmeric-ginger-mussel-morning-broth.webp",
+      "image_alt": "Shelled mussels and brown rice sit in a golden turmeric broth topped with sliced scallions.",
       "ingredients": [
         "mussels",
         "brown rice",
@@ -1337,6 +1365,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Polenta-smooth porridge of rolled oats and cooked barley topped with a quick Tuscan skillet of sweet garlic, juicy tomato, rosemary, olive oil, and plump mussels.",
+      "image": "mussels/mussels-breakfast-italian-rosemary-barley-oat-grits.webp",
+      "image_alt": "Shelled mussels in warm garlicky tomato sauce top a bowl of creamy rosemary barley and oat porridge.",
       "ingredients": [
         "mussels",
         "oats",
@@ -1430,6 +1460,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Toasted rye slices layered with crisp cucumber, finely chopped toasted walnuts, delicate olive-oil mussels, bright lemon balm leaves, lemon juice, and cracked black pepper.",
+      "image": "mussels/mussels-breakfast-levantine-walnut-lemon-balm-tartine.webp",
+      "image_alt": "Two rye toasts hold sliced cucumber, olive-oil mussels, chopped toasted walnuts, and fresh lemon balm.",
       "ingredients": [
         "mussels",
         "rye bread",
@@ -1526,6 +1558,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Bright Iberian chickpea salad tossed with quickly softened bell pepper, sweet onion, garlic, bay leaf, plump escabeche or olive-oil mussels, lemon juice, and fresh cilantro.",
+      "image": "mussels/mussels-lunch-spanish-escabeche-chickpea-salad.webp",
+      "image_alt": "Whole shelled mussels top a chickpea salad of sweet peppers, softened onions, and chopped cilantro.",
       "ingredients": [
         "mussels",
         "chickpeas",
@@ -1627,6 +1661,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Classic Brussels-inspired lunch soup simmering sweet leeks, celery stalk, garlic, thyme, and bay leaf before steaming fresh mussels right in the fragrant broth.",
+      "image": "mussels/mussels-lunch-belgian-leek-celery-mussel-potage.webp",
+      "image_alt": "Opened mussels sit in aromatic leek and celery broth with slices of warm toasted rye.",
       "ingredients": [
         "mussels",
         "leek",
@@ -1728,6 +1764,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Coastal Italian grain salad tossing warm pearled barley with garlic-warmed ripe tomatoes, tender shelled mussels, peppery baby arugula, fresh sweet basil, olive oil, and lemon.",
+      "image": "mussels/mussels-lunch-ligurian-barley-tomato-basil-salad.webp",
+      "image_alt": "Shelled mussels, softened tomatoes, and baby arugula are tossed with warm pearl barley and torn basil.",
       "ingredients": [
         "mussels",
         "barley",
@@ -1820,6 +1858,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Caramelized cumin-and-coriander-roasted butternut squash tossed with tender chickpeas, fresh cilantro, bright lemon, olive oil, and plump olive-oil mussels.",
+      "image": "mussels/mussels-lunch-moroccan-cumin-butternut-chickpea-mussels.webp",
+      "image_alt": "Plump shelled mussels nestle among cumin-roasted butternut squash and chickpeas with a scattering of cilantro.",
       "ingredients": [
         "mussels",
         "butternut squash",
@@ -1913,6 +1953,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp coastal bistro plate arranging tender artichoke hearts, diced cucumber, torn romaine, chilled olive-oil mussels, fresh tarragon, lemon juice, and cracked black pepper.",
+      "image": "mussels/mussels-lunch-french-artichoke-tarragon-romaine-plate.webp",
+      "image_alt": "Chilled mussels top artichoke hearts, diced cucumber, and crisp romaine scattered with fresh tarragon leaves.",
       "ingredients": [
         "mussels",
         "artichoke",
@@ -2005,6 +2047,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Cool nutty buckwheat groats dressed with ginger and toasted sesame oil, layered with crisp half-mooned cucumber, aromatic shiso, scallions, toasted sesame seeds, and mussels.",
+      "image": "mussels/mussels-lunch-korean-cucumber-sesame-buckwheat-bowl.webp",
+      "image_alt": "Shelled mussels and cucumber half-moons top chilled buckwheat groats with shiso, scallions, and toasted sesame seeds.",
       "ingredients": [
         "mussels",
         "buckwheat groats",
@@ -2100,6 +2144,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Quick Mediterranean skillet warming pearled barley with fragrant garlic, silky baby spinach, generous fresh dill weed, bright lemon juice, olive oil, and plump shelled mussels.",
+      "image": "mussels/mussels-lunch-greek-lemon-garlic-barley-spinach-skillet.webp",
+      "image_alt": "Pearl barley, wilted spinach, and shelled mussels are tossed together with chopped dill and lemon zest.",
       "ingredients": [
         "mussels",
         "barley",
@@ -2193,6 +2239,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Kerala coastal skillet tempering fragrant curry leaves, golden turmeric, cracked black pepper, sweet onion, ginger, and garlic with tender shelled mussels over warm brown rice.",
+      "image": "mussels/mussels-lunch-malabar-curry-leaf-pepper-mussel-rice.webp",
+      "image_alt": "Golden turmeric-coated mussels, sweet onions, and curry leaves sit over warm brown rice with cracked pepper.",
       "ingredients": [
         "mussels",
         "brown rice",
@@ -2293,6 +2341,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Earthy sweet steamed beetroot, crisp diced apple, peppery baby arugula, toasted walnuts, fresh dill weed, nutty walnut oil, and savory smoked mussels.",
+      "image": "mussels/mussels-lunch-nordic-beetroot-apple-walnut-mussel-salad.webp",
+      "image_alt": "Smoked mussels, beetroot, diced apple, and toasted walnuts sit on arugula with fresh dill fronds.",
       "ingredients": [
         "mussels",
         "beetroot",
@@ -2388,6 +2438,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Rustic central Italian lunch simmering peeled fava beans, celery stalk, garlic, rosemary, and sweet ripe tomatoes into a glossy sauce finished with tender shelled mussels.",
+      "image": "mussels/mussels-lunch-tuscan-fava-rosemary-tomato-mussel-stew.webp",
+      "image_alt": "Shelled mussels and tender fava beans fill a shallow bowl with rosemary-scented tomatoes and celery.",
       "ingredients": [
         "mussels",
         "fava beans",
@@ -2480,6 +2532,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Lively Southeast Asian-inspired steamed mussel pot perfumed with fresh ginger, garlic, sweet red bell pepper, torn basil, cilantro, lemon, and toasted sesame oil over brown rice.",
+      "image": "mussels/mussels-lunch-fragrant-basil-ginger-pepper-mussel-bowl.webp",
+      "image_alt": "Opened steamed mussels and sweet red pepper strips rest over brown rice with basil and cilantro.",
       "ingredients": [
         "mussels",
         "brown rice",
@@ -2581,6 +2635,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Deconstructed Turkish street-food favorite pairing warm onion-and-cinnamon-scented brown rice with chopped pistachios, fresh dill weed, bright lemon, olive oil, and plump mussels.",
+      "image": "mussels/mussels-lunch-istanbul-midye-spiced-rice-mussel-bowl.webp",
+      "image_alt": "Warm cinnamon-spiced brown rice is folded with shelled mussels and dill beneath chopped toasted pistachios.",
       "ingredients": [
         "mussels",
         "brown rice",
@@ -2681,6 +2737,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant no-cook lunch pairing buttery sliced avocado, peppery baby arugula, crunchy toasted pumpkin seeds, tart pomegranate arils, lemon-olive oil, and smoky mussels.",
+      "image": "mussels/mussels-lunch-coastal-avocado-pomegranate-arugula-plate.webp",
+      "image_alt": "Smoked mussels and diced avocado top arugula scattered with pomegranate arils and toasted pumpkin seeds.",
       "ingredients": [
         "mussels",
         "avocado",
@@ -2774,6 +2832,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Quick Portuguese skillet tossing tender steamed broccoli florets with golden sliced garlic, bay leaf, mild cayenne, plump shelled mussels, lemon, and warm toasted rye cubes.",
+      "image": "mussels/mussels-lunch-lisbon-garlicky-broccoli-rye-crouton-skillet.webp",
+      "image_alt": "Shelled mussels, steamed broccoli, and toasted rye cubes are tossed with golden garlic slices and lemon zest.",
       "ingredients": [
         "mussels",
         "broccoli",
@@ -2868,6 +2928,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Dairy-free golden coastal chowder blending tender sweet potato, sautéed leek, celery stalk, garlic, thyme, and floral saffron into a creamy broth studded with plump mussels.",
+      "image": "mussels/mussels-lunch-velvety-saffron-sweet-potato-mussel-chowder.webp",
+      "image_alt": "A golden saffron chowder holds chunks of tender sweet potato, softened leeks, and plump shelled mussels.",
       "ingredients": [
         "mussels",
         "sweet potato",
@@ -2969,6 +3031,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp romaine boats filled with cooling garlicky cultured yogurt, finely diced cucumber, fresh spearmint, plump olive-oil mussels, bright lemon, and tangy ruby sumac.",
+      "image": "mussels/mussels-lunch-mediterranean-yogurt-sumac-romaine-cups.webp",
+      "image_alt": "Crisp romaine boats hold yogurt, diced cucumber, and shelled mussels topped with sumac and spearmint.",
       "ingredients": [
         "mussels",
         "yogurt",
@@ -3069,6 +3133,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Iconic coastal French pot steaming fresh mussels in aromatic leek, celery stalk, garlic, thyme, bay leaf, lemon, and olive-oil broth, served with warm rye bread for dipping.",
+      "image": "mussels/mussels-dinner-classic-mariniere-leek-thyme-pot.webp",
+      "image_alt": "Opened black mussels sit in leek, celery, and garlic broth with toasted rye and lemon wedges.",
       "ingredients": [
         "mussels",
         "leek",
@@ -3171,6 +3237,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Bouillabaisse-inspired golden broth infusing ripe tomato, sweet onion, garlic, crushed fennel seed, bright orange peel, bay leaf, and saffron threads with steamed mussels.",
+      "image": "mussels/mussels-dinner-provencal-saffron-fennel-orange-pot.webp",
+      "image_alt": "Opened mussels sit in golden saffron and tomato broth with tender sliced onions and fennel seed.",
       "ingredients": [
         "mussels",
         "tomato",
@@ -3274,6 +3342,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Weeknight coastal paella warming saffron-infused brown rice with sweet bell pepper, onion, garlic, juicy tomatoes, shelled edamame, and tender steamed mussels.",
+      "image": "mussels/mussels-dinner-spanish-saffron-brown-rice-paella-skillet.webp",
+      "image_alt": "Opened mussels nestle in golden saffron brown rice with diced red peppers, tomatoes, and shelled edamame.",
       "ingredients": [
         "mussels",
         "brown rice",
@@ -3376,6 +3446,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Southern Italian coastal stew steaming plump mussels in a garlicky ripe tomato sauce infused with sweet basil, cracked black pepper, a whisper of cayenne, and toasted rye.",
+      "image": "mussels/mussels-dinner-neapolitan-tomato-basil-mussel-brodetto.webp",
+      "image_alt": "Opened mussels sit in a garlicky tomato and basil stew with thick slices of toasted rye.",
       "ingredients": [
         "mussels",
         "tomato",
@@ -3469,6 +3541,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Fragrant South Indian coastal dinner simmering sweet sliced onions, fresh curry leaves, ginger, garlic, turmeric, and coriander seed with tender shelled mussels over warm brown rice.",
+      "image": "mussels/mussels-dinner-kerala-turmeric-curry-leaf-mussel-roast.webp",
+      "image_alt": "Turmeric-coated shelled mussels, sweet sliced onions, and curry leaves are spooned over warm brown rice.",
       "ingredients": [
         "mussels",
         "brown rice",
@@ -3569,6 +3643,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Northern French coastal pot steaming mussels with tender diced apple, silky leeks, celery stalk, garlic, thyme, and fresh tarragon in lightly sweet apple-infused broth.",
+      "image": "mussels/mussels-dinner-normandy-apple-tarragon-leek-mussels.webp",
+      "image_alt": "Opened steamed mussels sit in apple broth with diced apple, softened leek slices, and fresh tarragon.",
       "ingredients": [
         "mussels",
         "apple",
@@ -3669,6 +3745,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "North African coastal braise simmering chickpeas, ripe tomatoes, garlic, cumin, and coriander seed into a fragrant stew finished with plump mussels, lemon, and fresh cilantro.",
+      "image": "mussels/mussels-dinner-moroccan-chickpea-coriander-mussel-tagine.webp",
+      "image_alt": "A shallow bowl of spiced tomato and chickpea stew holds opened mussels beneath chopped fresh cilantro.",
       "ingredients": [
         "mussels",
         "chickpeas",
@@ -3771,6 +3849,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Steaming ginger-and-garlic mussel pot finished with crisp-tender broccoli florets, scallions, cilantro, toasted sesame oil, and a delicate whisper of floral Sichuan pepper over brown rice.",
+      "image": "mussels/mussels-dinner-ginger-scallion-sichuan-pepper-steamed-mussels.webp",
+      "image_alt": "Opened mussels and steamed broccoli sit on brown rice topped with cilantro and sliced green scallions.",
       "ingredients": [
         "mussels",
         "brown rice",
@@ -3872,6 +3952,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Sun-bright Greek island mussel skillet combining sweet bell pepper, onion, garlic, crushed fennel seed, ripe tomato, bright lemon, olive oil, and generous fresh dill weed.",
+      "image": "mussels/mussels-dinner-aegean-tomato-bell-pepper-dill-mussels.webp",
+      "image_alt": "Opened steamed mussels are nestled in stewed tomato and sliced bell pepper with fresh dill.",
       "ingredients": [
         "mussels",
         "tomato",
@@ -3973,6 +4055,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Risotto-soft pearled barley gently simmered with sweet onion, garlic, thyme, and tender artichoke hearts, finished off the heat with plump shelled mussels, lemon, and olive oil.",
+      "image": "mussels/mussels-dinner-venetian-artichoke-garlic-barley-risotto.webp",
+      "image_alt": "Creamy pearl barley is folded with quartered artichoke hearts and tender shelled mussels with lemon zest.",
       "ingredients": [
         "mussels",
         "barley",
@@ -4075,6 +4159,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Portuguese covered coastal pot layering thin sweet potato slices, colorful bell peppers, sweet onion, garlic, bay leaf, and ripe tomato beneath steaming mussels and fresh cilantro.",
+      "image": "mussels/mussels-dinner-algarve-cataplana-sweet-potato-mussels.webp",
+      "image_alt": "Opened mussels rest over thin sweet potato slices and sliced peppers in golden broth with cilantro.",
       "ingredients": [
         "mussels",
         "sweet potato",
@@ -4176,6 +4262,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Soothing Japanese hot pot simmering fragrant shiitake mushrooms, ginger, garlic, and scallions before steaming tender mussels and silky baby spinach alongside warm brown rice and shiso.",
+      "image": "mussels/mussels-dinner-japanese-shiitake-spinach-mussel-nabe.webp",
+      "image_alt": "Opened mussels and shiitake slices sit in spinach broth with shiso ribbons and warm brown rice.",
       "ingredients": [
         "mussels",
         "shiitake mushroom",
@@ -4279,6 +4367,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caponata-inspired dinner slowly softening peeled eggplant, celery stalk, sweet onion, garlic, and ripe tomatoes into a glossy sauce folded with tender mussels, basil, and walnuts.",
+      "image": "mussels/mussels-dinner-sicilian-eggplant-basil-mussel-caponata-skillet.webp",
+      "image_alt": "Shelled mussels are folded into soft eggplant and tomatoes with torn basil and toasted chopped walnuts.",
       "ingredients": [
         "mussels",
         "eggplant",
@@ -4379,6 +4469,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Hearty Scandinavian skillet braising thinly shaved Brussels sprouts, sweet carrot, leek, caraway, and warm pearled barley, finished with steamed mussels, lemon, and fresh dill weed.",
+      "image": "mussels/mussels-dinner-nordic-caraway-carrot-brussels-mussel-braise.webp",
+      "image_alt": "Shelled mussels are tossed with pearl barley, shaved Brussels sprouts, sliced carrots, leeks, and fresh dill.",
       "ingredients": [
         "mussels",
         "barley",
@@ -4477,6 +4569,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Golden island-inspired stew simmering silky sliced okra, sweet bell pepper, onion, garlic, thyme, annatto, and ripe tomato before steaming plump mussels over warm brown rice.",
+      "image": "mussels/mussels-dinner-caribbean-annatto-okra-mussel-stew.webp",
+      "image_alt": "Opened mussels, sliced okra, and sweet peppers sit in golden annatto stew over warm brown rice.",
       "ingredients": [
         "mussels",
         "okra",
@@ -4585,6 +4679,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Woodland-meets-sea Italian skillet browning tender torn oyster mushrooms with garlic, finely minced rosemary, juicy tomatoes, and plump shelled mussels over warm buckwheat groats.",
+      "image": "mussels/mussels-dinner-tuscan-oyster-mushroom-rosemary-mussels.webp",
+      "image_alt": "Shelled mussels and browned oyster mushrooms in garlicky tomato ragout are spooned over warm buckwheat groats.",
       "ingredients": [
         "mussels",
         "oyster mushroom",
@@ -4678,6 +4774,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Bright spring dinner tossing bite-sized tender asparagus with sweet garlic, warm buckwheat groats, fresh tarragon, lemon zest, toasted pumpkin seeds, and silky shelled mussels.",
+      "image": "mussels/mussels-dinner-spring-asparagus-tarragon-buckwheat-mussels.webp",
+      "image_alt": "Shelled mussels, asparagus bites, and buckwheat groats are tossed with fresh tarragon and toasted pumpkin seeds.",
       "ingredients": [
         "mussels",
         "asparagus",
@@ -4779,6 +4877,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Jewel-bright evening pilaf folding bloomed saffron, fresh dill weed, cilantro, and sweet garlic into warm pearled barley topped with plump mussels, pistachios, and pomegranate arils.",
+      "image": "mussels/mussels-dinner-persian-saffron-herb-barley-mussel-pilaf.webp",
+      "image_alt": "Golden saffron barley pilaf holds plump shelled mussels, pomegranate arils, chopped pistachios, and fresh herbs.",
       "ingredients": [
         "mussels",
         "barley",

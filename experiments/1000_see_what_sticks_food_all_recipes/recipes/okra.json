@@ -11,6 +11,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Crisp-tender skillet-blistered okra halves tossed with jammy cherry tomatoes, cumin-warmed chickpeas, garlic, bright lemon juice, and toasted rye bread.",
+      "image": "okra/okra-breakfast-roasted-okra-tomato-chickpea-skillet.webp",
+      "image_alt": "Blistered okra halves, burst cherry tomatoes, and spiced chickpeas are served with toasted rye bread.",
       "ingredients": [
         "okra",
         "tomato",
@@ -107,6 +109,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Velvety dairy-free morning cornmeal grits enriched with fruity olive oil and topped with high-heat blistered okra, sweet red bell pepper, garlic, thyme, and cracked black pepper.",
+      "image": "okra/okra-breakfast-southern-savory-cornmeal-grits-charred-okra.webp",
+      "image_alt": "Creamy cornmeal grits are topped with charred okra rounds, sweet red bell pepper, and thyme.",
       "ingredients": [
         "okra",
         "cornmeal",
@@ -202,6 +206,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fluffy turmeric-and-black-pepper soft tofu crumble tossed with dry-seared crisp okra coins, sweet onion, scallions, garlic, and extra-virgin olive oil.",
+      "image": "okra/okra-breakfast-turmeric-tofu-crisp-okra-scramble.webp",
+      "image_alt": "Golden crumbled tofu is scrambled with seared okra coins and finished with sliced scallions.",
       "ingredients": [
         "okra",
         "tofu",
@@ -298,6 +304,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Golden Indian chickpea-flour pancakes studded with crisp dry-seared coriander-cumin okra slices, grated fresh ginger, turmeric, and bright fresh cilantro.",
+      "image": "okra/okra-breakfast-indian-bhindi-chickpea-flour-chilla.webp",
+      "image_alt": "Golden chickpea flour griddle cakes are studded with thin okra slices and chopped fresh herbs.",
       "ingredients": [
         "okra",
         "chickpeas",
@@ -392,6 +400,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Hands-off sheet-pan morning hash roasting caramelized sweet potato cubes, crisp halved okra, sweet onion, fragrant rosemary, olive oil, and crunchy pumpkin seeds.",
+      "image": "okra/okra-breakfast-smoky-okra-sweet-potato-rosemary-hash.webp",
+      "image_alt": "Blistered okra halves and roasted sweet potato cubes are tossed with toasted pumpkin seeds and lemon zest.",
       "ingredients": [
         "okra",
         "sweet potato",
@@ -488,6 +498,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Cozy South Indian-inspired savory steel-cut oat bowl crowned with dry-roasted curry-leaf okra, tangy diced tomato, turmeric, ginger, and toasted sesame oil.",
+      "image": "okra/okra-breakfast-savory-oat-porridge-spiced-okra-tomato.webp",
+      "image_alt": "Roasted okra halves and curry leaves top savory steel-cut oats simmered with diced tomato.",
       "ingredients": [
         "okra",
         "oats",
@@ -580,6 +592,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Crisp toasted rye slices layered with creamy lemon-garlic chickpea hummus and piled with hot sumac-roasted okra halves, toasted sesame seeds, and extra-virgin olive oil.",
+      "image": "okra/okra-breakfast-levantine-sumac-okra-hummus-rye-toast.webp",
+      "image_alt": "A slice of rye toast with creamy hummus is topped with sumac-roasted okra and sesame seeds.",
       "ingredients": [
         "okra",
         "chickpeas",
@@ -674,6 +688,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Nutty warm toasted buckwheat groats topped with high-heat ginger-garlic seared okra, a bright tamari-rice-vinegar splash, toasted sesame seeds, and fresh cilantro.",
+      "image": "okra/okra-breakfast-buckwheat-groats-ginger-okra-sesame-bowl.webp",
+      "image_alt": "Diagonally sliced ginger-seared okra sits over toasted buckwheat with scallions, cilantro, and sesame seeds.",
       "ingredients": [
         "okra",
         "buckwheat groats",
@@ -769,6 +785,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Comforting Louisiana-inspired morning bowl pairing creamy thyme-simmered white beans, celery stalk, sweet bell pepper, bright tomato, and blistered green okra over warm brown rice.",
+      "image": "okra/okra-breakfast-creole-herbed-white-bean-okra-breakfast-bowl.webp",
+      "image_alt": "Brown rice is topped with herbed white beans, diced vegetables, and blistered okra rounds.",
       "ingredients": [
         "okra",
         "white beans",
@@ -864,6 +882,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Crisp warm flatbread swiped with cooling garlic-mint plain yogurt and piled with lemon-blistered whole okra, toasted crushed walnuts, ruby pomegranate arils, and olive oil.",
+      "image": "okra/okra-breakfast-garlic-yogurt-charred-okra-flatbread.webp",
+      "image_alt": "Whole blistered okra, crushed walnuts, and pomegranate arils top flatbread spread with garlic and mint yogurt.",
       "ingredients": [
         "okra",
         "yogurt",
@@ -959,6 +979,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Gentle turmeric-ginger simmered millet porridge crowned with high-heat roasted okra, sweet shredded carrot, toasted crushed cashews, fresh cilantro, and bright lemon.",
+      "image": "okra/okra-breakfast-turmeric-millet-porridge-okra-carrot.webp",
+      "image_alt": "Roasted okra halves and chopped toasted cashews top a bowl of golden carrot and millet porridge.",
       "ingredients": [
         "okra",
         "millet",
@@ -1053,6 +1075,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Zesty Mediterranean morning skillet bubbling with crushed tomatoes, sumac, garlic, tender peeled fava beans, crisp-seared okra, and torn sweet basil.",
+      "image": "okra/okra-breakfast-shakshuka-style-tomato-okra-fava-skillet.webp",
+      "image_alt": "Whole seared okra and peeled fava beans sit in a tomato skillet stew beside toasted rye.",
       "ingredients": [
         "okra",
         "tomato",
@@ -1147,6 +1171,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soothing velvety morning brown rice congee enriched with white miso and freshly grated ginger, topped with high-heat blistered green okra, scallions, and toasted sesame oil.",
+      "image": "okra/okra-breakfast-miso-sesame-blistered-okra-congee.webp",
+      "image_alt": "Blistered okra halves, sliced scallions, and toasted sesame seeds top a soft miso brown rice congee.",
       "ingredients": [
         "okra",
         "brown rice",
@@ -1233,6 +1259,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Hearty savory morning bowl warming nutty pearl barley with olive oil, tender baby kale, bright lemon-roasted okra halves, cracked black pepper, and toasted walnuts.",
+      "image": "okra/okra-breakfast-barley-breakfast-pilaf-okra-walnut-lemon.webp",
+      "image_alt": "Lemon-roasted okra halves and chopped walnuts top warm pearl barley tossed with wilted baby kale.",
       "ingredients": [
         "okra",
         "barley",
@@ -1327,6 +1355,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Lowcountry-inspired savory breakfast tossing briskly seared green okra with sweet yellow onion, diced red bell pepper, vine tomatoes, fresh thyme, and warm brown rice.",
+      "image": "okra/okra-breakfast-gullah-style-tomato-okra-brown-rice-bowl.webp",
+      "image_alt": "Seared okra rounds, stewed tomatoes, and diced bell peppers are spooned over warm brown rice.",
       "ingredients": [
         "okra",
         "tomato",
@@ -1422,6 +1452,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Oven-crisped olive-oil chickpea flatbread topped with high-heat roasted okra halves, jammy blistered cherry tomatoes, fragrant fresh basil, and cracked black pepper.",
+      "image": "okra/okra-breakfast-herbed-socca-okra-basil-tomato-fold.webp",
+      "image_alt": "Golden chickpea socca wedges are topped with roasted okra halves, blistered cherry tomatoes, and fresh basil.",
       "ingredients": [
         "okra",
         "chickpeas",
@@ -1518,6 +1550,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Beloved everyday North Indian bhindi masala dry-searing tender okra with caramelized onion, coriander seed, cumin, turmeric, ginger, bright tomato, cilantro, and warm brown rice.",
+      "image": "okra/okra-lunch-punjabi-dry-bhindi-masala-whole-grain-bowl.webp",
+      "image_alt": "Seared okra, caramelized onions, and tender tomatoes form a warm masala served over brown rice.",
       "ingredients": [
         "okra",
         "onion",
@@ -1611,6 +1645,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Classic meatless Levantine bamya bil zayt searing whole baby okra before gently simmering it with garlic, coriander seed, crushed tomatoes, abundant lemon juice, and warm chickpeas.",
+      "image": "okra/okra-lunch-levantine-bamya-bil-zayt-chickpea-bowl.webp",
+      "image_alt": "Tender whole baby okra pods sit in braised tomato and chickpea sauce scattered with cilantro.",
       "ingredients": [
         "okra",
         "chickpeas",
@@ -1706,6 +1742,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Inspired by Greek bamies laderes, whole vinegar-brightened okra braises gently in fruity olive oil with sweet potato cubes, vine tomatoes, onion, parsley, and warm pearl barley.",
+      "image": "okra/okra-lunch-greek-bamies-laderes-barley-plate.webp",
+      "image_alt": "Whole braised okra and tender sweet potato in tomato sauce sit on warm pearl barley.",
       "ingredients": [
         "okra",
         "sweet potato",
@@ -1801,6 +1839,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Inspired by crispy kurkuri bhindi without deep-frying, quartered okra dusted in spiced chickpea flour bakes irresistibly crunchy over warm green lentils, peppery baby arugula, and lemon.",
+      "image": "okra/okra-lunch-sheet-pan-kurkuri-spiced-okra-lentil-salad.webp",
+      "image_alt": "Thin crispy strips of spiced okra sit over warm lentils and peppery baby arugula.",
       "ingredients": [
         "okra",
         "chickpeas",
@@ -1894,6 +1934,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Fragrant Tamil-style dry-sautéed okra tossed with sizzling curry leaves, fresh ginger, cumin, turmeric, toasted sesame seeds, bright lemon, and warm fluffy millet.",
+      "image": "okra/okra-lunch-south-indian-vendakkai-poriyal-millet-bowl.webp",
+      "image_alt": "Sautéed okra rounds with curry leaves and toasted sesame seeds sit beside fluffy cooked millet.",
       "ingredients": [
         "okra",
         "millet",
@@ -1986,6 +2028,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Cozy plant-based Creole gumbo simmering the aromatic trinity of onion, celery stalk, and bell pepper with thyme, bright tomatoes, creamy white beans, and silky okra over brown rice.",
+      "image": "okra/okra-lunch-creole-vegetable-okra-gumbo-brown-rice.webp",
+      "image_alt": "Silky okra rounds, white beans, and tomatoes fill vegetable gumbo ladled over warm brown rice.",
       "ingredients": [
         "okra",
         "celery stalk",
@@ -2082,6 +2126,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Cool refreshing 100% buckwheat soba noodles tossed with crisp cucumber, bright shelled edamame, ginger-sesame dressing, and blistered star-cut green okra.",
+      "image": "okra/okra-lunch-japanese-sesame-ginger-okra-soba-bowl.webp",
+      "image_alt": "Chilled buckwheat soba with cucumber and shelled edamame is topped with charred okra and sesame seeds.",
       "ingredients": [
         "okra",
         "buckwheat groats",
@@ -2175,6 +2221,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Autumn-bright sheet-pan grain bowl pairing roasted okra halves and sweet caramelized butternut squash with lemon-wilted baby kale, warm quinoa, sage, and toasted pumpkin seeds.",
+      "image": "okra/okra-lunch-roasted-okra-butternut-squash-kale-quinoa-bowl.webp",
+      "image_alt": "Crispy okra halves, roasted butternut squash, and pumpkin seeds top a bowl of quinoa and wilted kale.",
       "ingredients": [
         "okra",
         "butternut squash",
@@ -2269,6 +2317,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Lively parsley-mint buckwheat tabbouleh studded with juicy tomato, cucumber, and warm chickpeas, crowned with smoky blistered sumac-lemon okra halves.",
+      "image": "okra/okra-lunch-mediterranean-charred-okra-tabbouleh-chickpea-plate.webp",
+      "image_alt": "Blistered sumac okra halves sit over buckwheat tabbouleh with chickpeas, tomato, cucumber, and chopped herbs.",
       "ingredients": [
         "okra",
         "buckwheat groats",
@@ -2365,6 +2415,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Warming West African-style tomato, sweet onion, and fresh ginger stew gently thickened with tender sliced okra, sweet potato, split red lentils, and wilted kale over brown rice.",
+      "image": "okra/okra-lunch-west-african-tomato-ginger-okra-sweet-potato-bowl.webp",
+      "image_alt": "Tender okra rounds, sweet potatoes, red lentils, and wilted kale are spooned over brown rice.",
       "ingredients": [
         "okra",
         "tomato",
@@ -2459,6 +2511,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Traditional Turkish zeytinyağlı bamya braising intact baby okra in fruity olive oil, sweet onion, ripe tomato, and abundant fresh lemon juice, served beside cool garlic yogurt and warm rye bread.",
+      "image": "okra/okra-lunch-turkish-zeytinyagli-bamya-yogurt-rye-plate.webp",
+      "image_alt": "Whole lemon-braised okra in tomato and onion sauce is served with garlic yogurt and warm rye bread.",
       "ingredients": [
         "okra",
         "tomato",
@@ -2553,6 +2607,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Lively wok-style lunch tossing dry-blistered green okra, crisp-edged tofu cubes, sweet red bell pepper, fresh ginger, garlic, and sweet basil in sesame-tamari glaze over brown rice.",
+      "image": "okra/okra-lunch-spiced-okra-tofu-bell-pepper-stir-fry.webp",
+      "image_alt": "Seared tofu, diagonal-cut okra, red bell pepper, and basil are served over brown rice.",
       "ingredients": [
         "okra",
         "tofu",
@@ -2648,6 +2704,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Aromatic South Indian lentil stew pairing silky split red lentils, sweet carrots, bright tomato-lemon tang, crackling curry leaves, coriander seed, and seared crisp-tender okra.",
+      "image": "okra/okra-lunch-south-indian-okra-red-lentil-sambar-bowl.webp",
+      "image_alt": "A golden red lentil sambar holds chunks of okra, carrots, and curry leaves beside brown rice.",
       "ingredients": [
         "okra",
         "lentils",
@@ -2742,6 +2800,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Warm whole-grain flatbread spread with creamy rosemary-garlic smashed white beans and topped with sheet-pan blistered okra, jammy cherry tomatoes, lemon zest, and olive oil.",
+      "image": "okra/okra-lunch-grilled-okra-white-bean-rosemary-flatbread.webp",
+      "image_alt": "Blistered okra halves and roasted tomatoes top rosemary white bean mash spread across whole-grain flatbread.",
       "ingredients": [
         "okra",
         "white beans",
@@ -2839,6 +2899,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Golden island-inspired soup simmering sweet potato, fragrant fresh thyme, garlic, onion, tender baby kale, bright lime, and crisp-added green okra in light savory broth.",
+      "image": "okra/okra-lunch-caribbean-thyme-okra-sweet-potato-soup.webp",
+      "image_alt": "A bowl of clear golden thyme broth holds sliced okra, sweet potato, and wilted kale.",
       "ingredients": [
         "okra",
         "sweet potato",
@@ -2933,6 +2995,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Deeply savory midday grain bowl uniting crisp-tender roasted okra halves, thoroughly browned shiitake caps, toasted sesame seeds, garlic, bright lemon, and warm pearl barley.",
+      "image": "okra/okra-lunch-roasted-okra-shiitake-garlic-barley-bowl.webp",
+      "image_alt": "Roasted okra halves and seared shiitake mushrooms sit over pearl barley with lemon zest and sesame seeds.",
       "ingredients": [
         "okra",
         "shiitake mushroom",
@@ -3027,6 +3091,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Beloved Levantine bamia stew simmering tender browned lamb, garlic, coriander seed, warm cinnamon, crushed tomatoes, and seared whole baby okra bright with lemon over warm brown rice.",
+      "image": "okra/okra-dinner-levantine-lamb-okra-tomato-cinnamon-stew.webp",
+      "image_alt": "Tender chunks of lamb and whole baby okra pods sit in tomato stew over brown rice.",
       "ingredients": [
         "okra",
         "lamb",
@@ -3121,6 +3187,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Juicy boneless chicken thighs braised with celery stalk, sweet bell pepper, onion, fresh thyme, and crushed tomatoes, finished with dry-blistered green okra over brown rice.",
+      "image": "okra/okra-dinner-creole-chicken-okra-tomato-skillet.webp",
+      "image_alt": "Tomato-braised chicken with bell pepper, celery, and blistered okra rounds is ladled over brown rice.",
       "ingredients": [
         "okra",
         "chicken",
@@ -3217,6 +3285,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Single-tray evening meal roasting omega-3 salmon under a savory ginger-miso glaze alongside golden sweet potato coins, crisp-tender sesame okra, and scallions.",
+      "image": "okra/okra-dinner-sheet-pan-miso-salmon-charred-okra-sweet-potato.webp",
+      "image_alt": "Miso-glazed salmon is plated with roasted sweet potato rounds, charred okra halves, scallions, and sesame.",
       "ingredients": [
         "okra",
         "salmon",
@@ -3312,6 +3382,8 @@
       "cook_minutes": 30,
       "servings": 2,
       "summary": "Inspired by Egyptian ta'sheya bamia, tender thinly sliced beef simmers in a bright tomato broth crowned with whole seared okra, lemon juice, and sizzling garlic-coriander ta'sheya oil.",
+      "image": "okra/okra-dinner-egyptian-beef-bamia-garlic-coriander-braise.webp",
+      "image_alt": "Tender sliced beef and whole okra pods sit in garlic and coriander tomato sauce beside rice.",
       "ingredients": [
         "okra",
         "beef",
@@ -3408,6 +3480,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Quick Mediterranean-meets-Southern supper folding flaky olive-oil tuna with crisp-tender charred okra, burst cherry tomatoes, garlic, fresh basil, lemon, and warm pearl barley.",
+      "image": "okra/okra-dinner-southern-skillet-tuna-okra-tomato-basil-barley.webp",
+      "image_alt": "Flaked tuna, blistered okra halves, and sweet tomatoes are tossed with lemon barley and basil.",
       "ingredients": [
         "okra",
         "tuna",
@@ -3504,6 +3578,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Classic North Indian bhindi do pyaza marrying caramelized onion base with sweet crisp onion petals, dry-seared okra, ginger, cumin, coriander seed, and warm spiced chickpeas over brown rice.",
+      "image": "okra/okra-dinner-indian-bhindi-do-pyaza-chickpea-dinner-bowl.webp",
+      "image_alt": "Seared okra chunks, caramelized onion petals, and spiced chickpeas are served over warm brown rice.",
       "ingredients": [
         "okra",
         "onion",
@@ -3598,6 +3674,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Savory coastal West African-inspired supper folding omega-3 mackerel fillets into a fragrant tomato-onion-ginger stew lightly thickened with sliced okra and bright thyme over brown rice.",
+      "image": "okra/okra-dinner-west-african-mackerel-tomato-okra-stew.webp",
+      "image_alt": "Poached mackerel chunks and sliced okra sit in a glossy tomato stew over brown rice.",
       "ingredients": [
         "okra",
         "mackerel",
@@ -3693,6 +3771,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "One-tray Mediterranean roast uniting lemon-garlic chicken thighs, sweet olive-oil carrot medallions, and crisp-tender whole roasted okra bright with Greek oregano.",
+      "image": "okra/okra-dinner-greek-baked-chicken-okra-lemon-oregano-pan.webp",
+      "image_alt": "Lemon and oregano roasted chicken is plated with whole roasted okra, carrot rounds, and chopped parsley.",
       "ingredients": [
         "okra",
         "chicken",
@@ -3789,6 +3869,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Fragrant Moroccan stew simmering tender lamb, bloomed saffron, ginger, cumin, sweet dried apricots, whole seared okra, fresh cilantro, and toasted sliced almonds.",
+      "image": "okra/okra-dinner-moroccan-lamb-okra-apricot-saffron-tagine.webp",
+      "image_alt": "Whole seared okra, apricots, toasted almond slices, and cilantro top a bowl of golden lamb tagine.",
       "ingredients": [
         "okra",
         "lamb",
@@ -3884,6 +3966,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Aromatic plant-based wok supper tossing blistered diagonal-cut okra, thoroughly browned shiitake caps, and golden tofu in toasted Sichuan peppercorn, ginger, garlic, and sesame oil over brown rice.",
+      "image": "okra/okra-dinner-sichuan-garlic-okra-shiitake-tofu-skillet.webp",
+      "image_alt": "Blistered okra, browned shiitakes, and golden tofu cubes sit over brown rice.",
       "ingredients": [
         "okra",
         "shiitake mushroom",
@@ -3979,6 +4063,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Lowcountry-inspired tomato-infused red brown rice paired with juicy thyme-paprika seared chicken thighs, sweet red bell pepper, onion, and crisp-tender oven-blistered okra.",
+      "image": "okra/okra-dinner-gullah-red-rice-roasted-okra-chicken-bowl.webp",
+      "image_alt": "Blistered okra crowns seared chicken thighs and tomato-red brown rice with diced bell pepper.",
       "ingredients": [
         "okra",
         "chicken",
@@ -4075,6 +4161,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Sweet briny mussels steamed open in a golden saffron, garlic, and vine-tomato broth studded with blistered green okra halves and served with crusty toasted rye bread.",
+      "image": "okra/okra-dinner-mediterranean-mussels-okra-saffron-tomato-broth.webp",
+      "image_alt": "Open mussels and blistered okra halves sit in saffron tomato broth beside toasted rye.",
       "ingredients": [
         "okra",
         "mussels",
@@ -4170,6 +4258,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Inspired by bharwa bhindi flavors made simple, roasted coriander-fennel-cumin split okra crowns a velvety bowl of ginger-turmeric red lentil dal and warm brown rice.",
+      "image": "okra/okra-dinner-punjabi-spiced-split-okra-lentil-dal-plate.webp",
+      "image_alt": "Spiced split okra crowns a bowl of golden red lentil dal with brown rice.",
       "ingredients": [
         "okra",
         "lentils",
@@ -4264,6 +4354,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Jewel-bright Levantine dinner plate pairing tender lemon-olive-oil baked salmon with high-heat sumac-roasted okra, toasted walnuts, pomegranate arils, and fluffy quinoa.",
+      "image": "okra/okra-dinner-grilled-salmon-sumac-okra-pomegranate-plate.webp",
+      "image_alt": "A salmon fillet shares a plate with sumac-roasted okra and quinoa tossed with walnuts and pomegranate.",
       "ingredients": [
         "okra",
         "salmon",
@@ -4358,6 +4450,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Cozy rustic Italian supper combining thinly sliced tender lean beef, sweet red bell peppers, fresh rosemary, crushed tomatoes, and crisp-blistered okra over silky olive-oil polenta.",
+      "image": "okra/okra-dinner-italian-herb-beef-okra-bell-pepper-ragout.webp",
+      "image_alt": "Beef strips, red bell peppers, and blistered okra rest over a bowl of creamy polenta.",
       "ingredients": [
         "okra",
         "beef",
@@ -4455,6 +4549,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Lively Southeast Asian-inspired wok bowl pairing savory minced chicken, crisp-seared green okra, sweet red bell pepper, fresh ginger, garlic, and fragrant basil over warm brown rice.",
+      "image": "okra/okra-dinner-thai-basil-chicken-blistered-okra-ginger-bowl.webp",
+      "image_alt": "Blistered okra and glossy basil are tossed with minced chicken and red pepper over brown rice.",
       "ingredients": [
         "okra",
         "chicken",
@@ -4549,6 +4645,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Fragrant Caribbean-style golden stew simmering tender chickpeas, velvety butternut squash, fresh thyme, turmeric, cumin, and lime-brightened roasted okra.",
+      "image": "okra/okra-dinner-caribbean-curried-chickpea-okra-butternut-stew.webp",
+      "image_alt": "Crisp roasted okra tops a golden stew of chickpeas and cubed butternut squash.",
       "ingredients": [
         "okra",
         "chickpeas",
@@ -4645,6 +4743,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Sun-drenched single-pan Mediterranean supper uniting crisp-tender roasted okra, velvety eggplant cubes, burst cherry tomatoes, warm chickpeas, garlic, and torn basil over pearl barley.",
+      "image": "okra/okra-dinner-roasted-okra-eggplant-garlic-tomato-bake.webp",
+      "image_alt": "Roasted okra, eggplant, burst cherry tomatoes, and chickpeas top pearl barley with torn basil.",
       "ingredients": [
         "okra",
         "eggplant",

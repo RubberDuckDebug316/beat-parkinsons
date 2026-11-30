@@ -11,6 +11,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Traditional Middle Eastern morning pairing combining thick plain Greek yogurt, warm honey stirred with toasted ground nigella seeds, berries, and toasted oats.",
+      "image": "nigella-seed/nigella-seed-breakfast-honey-yogurt-berry-bowl.webp",
+      "image_alt": "A bowl of Greek yogurt is topped with blueberries, toasted oats, and honey flecked with ground nigella.",
       "ingredients": [
         "nigella seed",
         "greek yogurt",
@@ -81,6 +83,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp whole-grain toast layered with creamy mashed avocado, lemon juice, olive oil, cherry tomatoes, and nutty toasted ground nigella seeds.",
+      "image": "nigella-seed/nigella-seed-breakfast-avocado-labneh-toast.webp",
+      "image_alt": "Warm whole grain toast holds mashed avocado, halved cherry tomatoes, olive oil, and toasted black nigella.",
       "ingredients": [
         "nigella seed",
         "avocado",
@@ -159,6 +163,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Tender low-heat scrambled eggs brightened with wilted baby spinach, olive oil, creamy feta, and aromatic toasted ground nigella seeds.",
+      "image": "nigella-seed/nigella-seed-breakfast-savory-egg-spinach-scramble.webp",
+      "image_alt": "Soft scrambled eggs are folded with wilted baby spinach, crumbled feta, and fine black nigella specks.",
       "ingredients": [
         "nigella seed",
         "egg",
@@ -227,6 +233,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Comforting South Asian-inspired savory oatmeal simmered in light broth with grated carrot, olive oil, lemon, and toasted ground nigella seeds.",
+      "image": "nigella-seed/nigella-seed-breakfast-warm-savory-oats.webp",
+      "image_alt": "A stoneware bowl holds creamy savory rolled oats with grated carrot and finely ground toasted nigella.",
       "ingredients": [
         "nigella seed",
         "oats",
@@ -302,6 +310,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Golden diced baby potatoes seasoned the classic Bengali way with toasted ground nigella seeds (kalonji), turmeric, olive oil, and soft eggs.",
+      "image": "nigella-seed/nigella-seed-breakfast-spiced-potato-kalonji-hash.webp",
+      "image_alt": "Two softly set eggs nestle among diced golden potatoes, wilted spinach, and toasted black nigella.",
       "ingredients": [
         "nigella seed",
         "potato",
@@ -378,6 +388,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Soothing Bengali-inspired red lentil soup simmered with turmeric and tomato, finished with warm olive oil infused with toasted ground nigella seeds.",
+      "image": "nigella-seed/nigella-seed-lunch-bengali-red-lentil-dal.webp",
+      "image_alt": "Warm flatbread accompanies golden red lentil dal swirled with toasted nigella and sliced garlic in oil.",
       "ingredients": [
         "nigella seed",
         "red lentils",
@@ -463,6 +475,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Sweet velvety squash and carrot soup brightened with lemon and infused warmly with toasted ground nigella seeds and olive oil.",
+      "image": "nigella-seed/nigella-seed-lunch-roasted-squash-nigella-soup.webp",
+      "image_alt": "A plain ceramic bowl holds completely smooth orange butternut squash and carrot soup with blended nigella.",
       "ingredients": [
         "nigella seed",
         "butternut squash",
@@ -548,6 +562,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook Levantine bowl layering smooth hummus swirled with olive oil and toasted ground nigella seeds alongside quinoa, cucumber, and tomatoes.",
+      "image": "nigella-seed/nigella-seed-lunch-hummus-nigella-chickpea-bowl.webp",
+      "image_alt": "Creamy hummus, cooked quinoa, diced cucumber, and halved cherry tomatoes fill a bowl sprinkled with toasted nigella.",
       "ingredients": [
         "nigella seed",
         "hummus",
@@ -630,6 +646,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing high-protein lunch folding chickpeas and crisp cucumber into lemon-olive oil Greek yogurt scented with toasted ground nigella seeds.",
+      "image": "nigella-seed/nigella-seed-lunch-cucumber-yogurt-nigella-salad.webp",
+      "image_alt": "A shallow bowl holds diced cucumber and whole chickpeas in creamy yogurt speckled with toasted black nigella.",
       "ingredients": [
         "nigella seed",
         "greek yogurt",
@@ -713,6 +731,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Golden cauliflower florets and chickpeas roasted in olive oil, cumin, and toasted ground nigella seeds, piled warm over baby spinach and brown rice.",
+      "image": "nigella-seed/nigella-seed-lunch-warm-cauliflower-chickpea-bowl.webp",
+      "image_alt": "Deeply golden roasted cauliflower and chickpeas with nigella are served over brown rice and baby spinach.",
       "ingredients": [
         "nigella seed",
         "cauliflower",
@@ -797,6 +817,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist baked salmon fillets glazed with extra-virgin olive oil, honey, lemon zest, garlic, and nutty toasted ground nigella seeds beside roasted green beans.",
+      "image": "nigella-seed/nigella-seed-dinner-nigella-lemon-baked-salmon.webp",
+      "image_alt": "A honey lemon glazed salmon fillet speckled with black nigella sits beside tender roasted green beans.",
       "ingredients": [
         "nigella seed",
         "salmon",
@@ -882,6 +904,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Tender oven-roasted chicken thighs and cubed butternut squash coated in olive oil, garlic, honey, lemon, and aromatic toasted ground nigella seeds.",
+      "image": "nigella-seed/nigella-seed-dinner-braised-nigella-chicken-squash.webp",
+      "image_alt": "Golden roasted chicken thighs and diced butternut squash are lightly speckled with toasted ground black nigella.",
       "ingredients": [
         "nigella seed",
         "chicken",
@@ -966,6 +990,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Velvety peeled eggplant and chickpeas gently stewed in crushed tomatoes, garlic, olive oil, and warm South Asian toasted ground nigella seeds.",
+      "image": "nigella-seed/nigella-seed-dinner-eggplant-tomato-nigella-braise.webp",
+      "image_alt": "Tender eggplant, chickpeas, and wilted spinach in nigella tomato sauce are spooned over white basmati rice.",
       "ingredients": [
         "nigella seed",
         "eggplant",
@@ -1051,6 +1077,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky lemon-baked cod plated over velvety Yukon Gold potato and sweet pea mash infused with extra-virgin olive oil and toasted ground nigella seeds.",
+      "image": "nigella-seed/nigella-seed-dinner-pan-seared-cod-nigella-peas.webp",
+      "image_alt": "A flaky baked cod fillet speckled with nigella sits atop creamy green pea and potato mash.",
       "ingredients": [
         "nigella seed",
         "cod",
@@ -1131,6 +1159,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Fast one-skillet lean ground turkey sautéed with sweet onion, diced zucchini, diced tomatoes, and toasted ground nigella seeds over warm rice.",
+      "image": "nigella-seed/nigella-seed-dinner-turkey-nigella-flatbread-bowl.webp",
+      "image_alt": "Warm ground turkey, zucchini, and tomato sit over rice alongside a dollop of plain Greek yogurt.",
       "ingredients": [
         "nigella seed",
         "ground turkey",
@@ -1215,6 +1245,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Traditional Middle Eastern black-seed-and-honey wellness blend made creamy with frozen banana, Medjool date, oat milk, and toasted ground nigella.",
+      "image": "nigella-seed/nigella-seed-smoothie-honey-banana-date.webp",
+      "image_alt": "A tall clear glass holds a creamy tan date, honey, and nigella smoothie with fine dark flecks.",
       "ingredients": [
         "nigella seed",
         "banana",
@@ -1291,6 +1323,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Lush sunny smoothie uniting frozen sweet mango, plain Greek yogurt, milk, honey, and a delicate nutty pinch of toasted ground nigella seeds.",
+      "image": "nigella-seed/nigella-seed-smoothie-mango-yogurt-kalonji.webp",
+      "image_alt": "A clear glass holds a smooth golden mango yogurt lassi with tiny blended ground nigella flecks.",
       "ingredients": [
         "nigella seed",
         "mango",
@@ -1359,6 +1393,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Deep violet probiotic smoothie blending plain kefir, frozen blueberries, ripe banana, honey, and toasted finely ground nigella seeds.",
+      "image": "nigella-seed/nigella-seed-smoothie-blueberry-kefir-nigella.webp",
+      "image_alt": "A short clear glass holds a creamy purple wild blueberry and kefir smoothie with fine flecks.",
       "ingredients": [
         "nigella seed",
         "blueberry",
@@ -1427,6 +1463,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Velvety dairy-free smoothie pairing frozen dark cherries, unsweetened cocoa, frozen banana, almond milk, and toasted finely ground nigella.",
+      "image": "nigella-seed/nigella-seed-smoothie-cherry-cocoa-nigella.webp",
+      "image_alt": "A short clear glass holds a smooth dark red brown cherry, cocoa, and ground nigella shake.",
       "ingredients": [
         "nigella seed",
         "cherry",
@@ -1495,6 +1533,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Fresh tropical green smoothie uniting sweet frozen pineapple, baby spinach, banana, ginger, coconut water, and toasted ground nigella.",
+      "image": "nigella-seed/nigella-seed-smoothie-pineapple-ginger-spinach.webp",
+      "image_alt": "A tall clear glass of bright green pineapple, spinach, and ginger smoothie has a gently foamy top.",
       "ingredients": [
         "nigella seed",
         "pineapple",
@@ -1570,6 +1610,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Classic soothing black-seed infusion steeping toasted crushed nigella seeds with honey and freshly squeezed lemon juice, strained clean over ice.",
+      "image": "nigella-seed/nigella-seed-juice-traditional-lemon-honey-tonic.webp",
+      "image_alt": "A tall clear glass holds golden lemon, honey, and strained nigella tonic over ice cubes.",
       "ingredients": [
         "nigella seed",
         "lemon",
@@ -1639,6 +1681,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Bright freshly squeezed sweet orange juice lifted with a chilled strained toasted nigella infusion and a crisp drop of lemon.",
+      "image": "nigella-seed/nigella-seed-juice-orange-nigella-citrus-press.webp",
+      "image_alt": "A clear tumbler holds bright orange citrus juice infused with strained nigella over a few ice cubes.",
       "ingredients": [
         "nigella seed",
         "orange",
@@ -1708,6 +1752,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Crisp unfiltered apple juice warmed briefly with toasted nigella seeds and sliced ginger, strained clear, brightened with lemon, and poured over ice.",
+      "image": "nigella-seed/nigella-seed-juice-apple-ginger-nigella-cooler.webp",
+      "image_alt": "A tall plain glass holds pale golden apple and ginger cooler with nigella infusion and visible ice.",
       "ingredients": [
         "nigella seed",
         "apple",
@@ -1777,6 +1823,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Jewel-toned Middle Eastern spritzer blending 100% pomegranate juice, chilled steeped nigella infusion, spearmint, and sparkling water.",
+      "image": "nigella-seed/nigella-seed-juice-pomegranate-nigella-spritz.webp",
+      "image_alt": "A sparkling ruby pomegranate nigella press is served with fresh spearmint leaves and clear ice.",
       "ingredients": [
         "nigella seed",
         "pomegranate",
@@ -1853,6 +1901,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Sunny tropical juice pairing pure pineapple juice, bright lime juice, and a cool strained infusion of toasted nigella seeds over ice.",
+      "image": "nigella-seed/nigella-seed-juice-pineapple-lime-nigella-press.webp",
+      "image_alt": "A short clear glass holds golden pineapple and lime cooler with strained toasted nigella over ice.",
       "ingredients": [
         "nigella seed",
         "pineapple",
@@ -1922,6 +1972,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Warm rolled oats cooked with mashed banana and cinnamon, crowned with sweet blueberries, lightly toasted nigella seeds, and cold-pressed flaxseed oil.",
+      "image": "nigella-seed/nigella-seed-syn-breakfast-nigella-banana-blueberry-cinnamon-oats.webp",
+      "image_alt": "Creamy banana cinnamon oats are topped with fresh blueberries and scattered black nigella seeds.",
       "ingredients": [
         "nigella seed",
         "banana",
@@ -2006,6 +2058,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Custard-soft morning eggs gently folded with softened celery stalk, flaked cooked salmon, black pepper, extra-virgin olive oil, and toasted nigella seed.",
+      "image": "nigella-seed/nigella-seed-syn-breakfast-nigella-salmon-celery-olive-oil-scramble.webp",
+      "image_alt": "Soft scrambled eggs with flaked salmon and finely diced celery are topped with toasted black nigella seeds.",
       "ingredients": [
         "nigella seed",
         "salmon",
@@ -2083,6 +2137,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Whipped ricotta dusted with toasted nigella seed and ruby sumac, topped with sweet orange segments, torn spearmint, and fruity extra-virgin olive oil.",
+      "image": "nigella-seed/nigella-seed-syn-breakfast-nigella-orange-sumac-ricotta-flatbread.webp",
+      "image_alt": "Creamy ricotta is topped with orange segments, torn spearmint, ruby sumac, and scattered toasted black nigella.",
       "ingredients": [
         "nigella seed",
         "sumac",
@@ -2159,6 +2215,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Warm soothing quick barley simmered with celery stalk, golden turmeric, cumin, black pepper, and olive oil, garnished with toasted nigella seed and cilantro.",
+      "image": "nigella-seed/nigella-seed-syn-breakfast-nigella-barley-turmeric-cumin-savory-porridge.webp",
+      "image_alt": "Warm golden pearl barley with diced celery is topped with chopped cilantro and toasted black nigella.",
       "ingredients": [
         "nigella seed",
         "barley",
@@ -2256,6 +2314,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Thick Greek yogurt layered with quartered dark cherries, halved red grapes, lightly crushed toasted nigella seed, cinnamon, and roasted pumpkin seed oil.",
+      "image": "nigella-seed/nigella-seed-syn-breakfast-nigella-cherry-grape-pumpkin-oil-yogurt.webp",
+      "image_alt": "Quartered dark cherries and grape halves sit over cinnamon yogurt with nigella and pumpkin seed oil.",
       "ingredients": [
         "nigella seed",
         "cherry",
@@ -2333,6 +2393,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Velvety red lentils tempered in sunflower oil with toasted nigella seed, finely crushed fennel seed, turmeric, cumin, grated ginger, black pepper, and cilantro.",
+      "image": "nigella-seed/nigella-seed-syn-lunch-nigella-fennel-turmeric-red-lentil-dal.webp",
+      "image_alt": "A stoneware bowl holds creamy golden red lentil dal topped with cilantro and toasted black nigella.",
       "ingredients": [
         "nigella seed",
         "fennel seed",
@@ -2437,6 +2499,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Mediterranean grain lunch pairing cooked pearl barley, shredded poached chicken, finely diced celery stalk, spearmint, tangy sumac, nigella seed, and olive oil.",
+      "image": "nigella-seed/nigella-seed-syn-lunch-nigella-chicken-barley-sumac-spearmint-bowl.webp",
+      "image_alt": "A bowl of cooked barley and shredded chicken with diced celery is speckled with sumac and black nigella.",
       "ingredients": [
         "nigella seed",
         "chicken",
@@ -2527,6 +2591,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Flaky baked salmon fillets brushed with olive oil, lightly crushed nigella seed, cumin, and black pepper over thinly sliced celery stalk and sweet orange.",
+      "image": "nigella-seed/nigella-seed-syn-lunch-nigella-salmon-orange-cilantro-celery-plate.webp",
+      "image_alt": "A nigella coated baked salmon fillet sits over sweet orange segments, sliced celery, and fresh cilantro.",
       "ingredients": [
         "nigella seed",
         "salmon",
@@ -2618,6 +2684,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool midday plant bowl tossing tender chickpeas, ripe cantaloupe, torn sweet basil, toasted nigella seed, black pepper, and cold-pressed walnut oil.",
+      "image": "nigella-seed/nigella-seed-syn-lunch-nigella-chickpea-cantaloupe-basil-walnut-salad.webp",
+      "image_alt": "Cooked chickpeas, diced cantaloupe, and torn basil fill a bowl flecked with toasted black nigella.",
       "ingredients": [
         "nigella seed",
         "cantaloupe",
@@ -2700,6 +2768,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Creamy dairy-free yellow potato and celery puree gently seasoned with grated ginger, turmeric, black pepper, and olive oil, crowned with toasted nigella seed.",
+      "image": "nigella-seed/nigella-seed-syn-lunch-nigella-potato-celery-ginger-veloute.webp",
+      "image_alt": "A smooth golden potato and celery soup is finished with an olive oil swirl and toasted black nigella.",
       "ingredients": [
         "nigella seed",
         "celery stalk",
@@ -2790,6 +2860,8 @@
       "cook_minutes": 17,
       "servings": 2,
       "summary": "Tender diced chicken and small-diced butternut squash gently simmered with saffron, cumin, turmeric, toasted nigella seed, cilantro, and olive oil.",
+      "image": "nigella-seed/nigella-seed-syn-dinner-nigella-chicken-saffron-butternut-skillet.webp",
+      "image_alt": "Golden saffron chicken and diced butternut squash sit on pearl barley with cilantro and toasted nigella.",
       "ingredients": [
         "nigella seed",
         "chicken",
@@ -2887,6 +2959,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Moist oven-baked salmon seasoned gently with toasted nigella seed, turmeric, and black pepper, served over warm barley finished with walnut oil and cilantro.",
+      "image": "nigella-seed/nigella-seed-syn-dinner-nigella-salmon-turmeric-barley-walnut-bake.webp",
+      "image_alt": "Golden turmeric and nigella baked salmon tops warm pearl barley with scattered fresh cilantro and walnut oil.",
       "ingredients": [
         "nigella seed",
         "salmon",
@@ -2976,6 +3050,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Delicate coastal fish stew gently poaching white cod in bright orange broth infused with nigella seed, crushed fennel seed, celery stalk, and rice bran oil.",
+      "image": "nigella-seed/nigella-seed-syn-dinner-nigella-cod-fennel-orange-rice-bran-stew.webp",
+      "image_alt": "Flaky poached cod sits in orange broth with sliced celery, fine orange zest, and toasted nigella seeds.",
       "ingredients": [
         "nigella seed",
         "fennel seed",
@@ -3059,6 +3135,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender crumbled lean turkey gently simmered with celery stalk, halved dark cherries, cinnamon, toasted nigella seed, black pepper, and sunflower oil.",
+      "image": "nigella-seed/nigella-seed-syn-dinner-nigella-turkey-cinnamon-cherry-skillet.webp",
+      "image_alt": "Ground turkey with tender dark cherries and diced celery sits over warm barley with toasted nigella.",
       "ingredients": [
         "nigella seed",
         "cherry",
@@ -3150,6 +3228,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Velvety plant-forward skillet simmering small-diced sweet potato and cubed soft tofu with grated ginger, turmeric, toasted nigella seed, cilantro, and sesame oil.",
+      "image": "nigella-seed/nigella-seed-syn-dinner-nigella-tofu-ginger-sweet-potato-sesame-braise.webp",
+      "image_alt": "A warm bowl holds braised tofu and sweet potato with cilantro and scattered black nigella seeds.",
       "ingredients": [
         "nigella seed",
         "ginger",
@@ -3240,6 +3320,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety violet morning shake blending finely ground toasted nigella seed, frozen banana, wild blueberries, cinnamon, oat milk, and cold-pressed flaxseed oil.",
+      "image": "nigella-seed/nigella-seed-syn-smoothie-nigella-banana-blueberry-cinnamon-flax-smoothie.webp",
+      "image_alt": "A tall clear glass holds a thick purple blueberry and banana smoothie with blended toasted nigella.",
       "ingredients": [
         "nigella seed",
         "banana",
@@ -3315,6 +3397,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich dark-berry cacao blend pairing finely ground toasted nigella seed, frozen dark cherries, 70% dark chocolate, oat milk, and cold-pressed walnut oil.",
+      "image": "nigella-seed/nigella-seed-syn-smoothie-nigella-dark-choc-cherry-walnut-smoothie.webp",
+      "image_alt": "A short clear glass holds a smooth dark burgundy chocolate cherry smoothie with blended nigella.",
       "ingredients": [
         "nigella seed",
         "dark chocolate",
@@ -3384,6 +3468,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunlit spice smoothie blending peeled sweet orange, chilled cantaloupe, turmeric, finely ground nigella seed, a pinch of black pepper, yogurt, and olive oil.",
+      "image": "nigella-seed/nigella-seed-syn-smoothie-nigella-orange-turmeric-cantaloupe-smoothie.webp",
+      "image_alt": "A glass of bright golden orange, cantaloupe, and turmeric smoothie shows tiny blended nigella flecks.",
       "ingredients": [
         "nigella seed",
         "orange",
@@ -3466,6 +3552,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Aromatic cafe shake uniting chilled coffee, soft cooked barley, frozen banana, a whisper of clove, finely ground nigella seed, and pumpkin seed oil.",
+      "image": "nigella-seed/nigella-seed-syn-smoothie-nigella-coffee-barley-clove-smoothie.webp",
+      "image_alt": "A tall clear glass holds a smooth tan coffee, barley, and nigella smoothie with fine bubbles.",
       "ingredients": [
         "nigella seed",
         "coffee",
@@ -3548,6 +3636,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing ruby berry shake combining frozen raspberries, red grapes, cooling spearmint, finely ground toasted nigella seed, yogurt, and sunflower oil.",
+      "image": "nigella-seed/nigella-seed-syn-smoothie-nigella-raspberry-spearmint-grape-smoothie.webp",
+      "image_alt": "A clear glass holds a smooth magenta raspberry, grape, and spearmint smoothie with blended nigella.",
       "ingredients": [
         "nigella seed",
         "raspberry",
@@ -3631,6 +3721,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Smooth golden tonic steeping crushed nigella seeds in hot water, chilled and combined with fresh orange juice, grated ginger, and cinnamon.",
+      "image": "nigella-seed/nigella-seed-syn-juice-nigella-orange-ginger-cinnamon-infusion-press.webp",
+      "image_alt": "A short plain glass holds smooth golden orange and ginger tonic with strained nigella infusion.",
       "ingredients": [
         "nigella seed",
         "orange",
@@ -3694,6 +3786,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Ruby botanical iced tea steeping mild black tea with lightly crushed nigella seeds, blended with strained sweet dark cherries and lemon balm.",
+      "image": "nigella-seed/nigella-seed-syn-juice-nigella-black-tea-cherry-lemon-balm-cooler.webp",
+      "image_alt": "A clear tumbler holds deep red chilled black tea and dark cherry press with nigella infusion.",
       "ingredients": [
         "nigella seed",
         "black tea",
@@ -3764,6 +3858,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Crisp cooling press uniting chilled strained nigella infusion with ripe cantaloupe, celery stalk, and fresh spearmint leaves.",
+      "image": "nigella-seed/nigella-seed-syn-juice-nigella-cantaloupe-celery-spearmint-press.webp",
+      "image_alt": "A clear tumbler holds pale golden green cantaloupe and celery juice with strained nigella infusion.",
       "ingredients": [
         "nigella seed",
         "cantaloupe",
@@ -3828,6 +3924,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Polyphenol-rich Levantine press combining chilled nigella infusion, sweet red grapes, fresh blueberries, and a tangy pinch of ruby sumac.",
+      "image": "nigella-seed/nigella-seed-syn-juice-nigella-grape-blueberry-sumac-press.webp",
+      "image_alt": "A plain glass holds deep ruby violet grape, blueberry, and sumac juice with a clean strained surface.",
       "ingredients": [
         "nigella seed",
         "grape",
@@ -3891,6 +3989,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Silky golden press combining chilled strained barley water, steeped nigella tea, orange juice, golden turmeric, black pepper, and fresh cilantro.",
+      "image": "nigella-seed/nigella-seed-syn-juice-nigella-barley-water-turmeric-cilantro-tonic.webp",
+      "image_alt": "A clear glass holds golden yellow turmeric and barley water tonic with a fine ring of bubbles.",
       "ingredients": [
         "nigella seed",
         "barley",
