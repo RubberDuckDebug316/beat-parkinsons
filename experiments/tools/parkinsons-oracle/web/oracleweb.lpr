@@ -174,6 +174,67 @@ begin
   AElement.addEventListener(AEventName, AHandler);
 end;
 
+procedure BindRationaleClamp(ATextEl, AToggleBtn: TJSHTMLElement; ADetailView: Boolean = False);
+var
+  LExpanded: Boolean;
+begin
+  if (ATextEl = nil) or (AToggleBtn = nil) then
+    Exit;
+  if ADetailView then
+    ATextEl.setAttribute('data-clamp-scope', 'detail')
+  else
+    ATextEl.setAttribute('data-clamp-scope', 'card');
+  ATextEl.setAttribute('data-rationale-clamp', 'collapsed');
+  if ATextEl.id = '' then
+    ATextEl.id := 'oracle-rationale-' + ATextEl.getAttribute('data-node');
+  AToggleBtn.setAttribute('aria-controls', ATextEl.id);
+  AToggleBtn.setAttribute('aria-expanded', 'false');
+  AToggleBtn.setAttribute('data-rationale-toggle', 'true');
+
+  // Hide toggle if the full text already fits cleanly within the line cap.
+  if ATextEl.scrollHeight <= ATextEl.clientHeight + 4 then
+  begin
+    ATextEl.removeAttribute('data-rationale-clamp');
+    AToggleBtn.hidden := True;
+    Exit;
+  end;
+
+  AToggleBtn.hidden := False;
+  AToggleBtn.textContent := 'Read more';
+  LExpanded := False;
+  BindEvent(AToggleBtn, 'click',
+    function(AEvent: TEventListenerEvent): Boolean
+    var
+      LCard: TJSElement;
+      LRect: TJSDOMRect;
+    begin
+      LExpanded := not LExpanded;
+      if LExpanded then
+      begin
+        ATextEl.setAttribute('data-rationale-clamp', 'expanded');
+        AToggleBtn.setAttribute('aria-expanded', 'true');
+        AToggleBtn.textContent := 'Show less';
+      end
+      else
+      begin
+        ATextEl.setAttribute('data-rationale-clamp', 'collapsed');
+        AToggleBtn.setAttribute('aria-expanded', 'false');
+        AToggleBtn.textContent := 'Read more';
+        LCard := ATextEl.closest('[data-node^="match-"]');
+        if LCard = nil then
+          LCard := ATextEl;
+        LRect := LCard.getBoundingClientRect;
+        if LRect.top < 12 then
+        begin
+          asm
+            try { LCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch (e) {}
+          end;
+        end;
+      end;
+      Result := True;
+    end);
+end;
+
 procedure SetExternalLink(const ANodeId: String);
 var
   LLink: TJSHTMLElement;
@@ -1164,7 +1225,10 @@ begin
       LPage.Add(Caption(nkLabel, 'claim-statement-heading', 'Original claim under review'));
       LPage.Add(Caption(nkLabel, 'claim-statement', TextOf(AData, 'statement')));
       if TextOf(AData, 'rationale') <> '' then
+      begin
         LPage.Add(Caption(nkLabel, 'claim-rationale', TextOf(AData, 'rationale')));
+        LPage.Add(Button('claim-read-more', 'Read more', nvSecondary));
+      end;
 
       LPage.Add(Button('claim-audit-toggle', 'Research & audit details', nvSecondary));
       LAuditPanel := Section(nkColumn, 'claim-audit-panel');
@@ -1318,6 +1382,11 @@ begin
           end;
           Result := True;
         end);
+      if TextOf(AData, 'rationale') <> '' then
+        BindRationaleClamp(
+          GResultsRenderer.ElementFor('claim-rationale'),
+          GResultsRenderer.ElementFor('claim-read-more'),
+          True);
       FocusResults;
       BindEvent(GResultsRenderer.ElementFor('open-graph'), 'click',
         function(AEvent: TEventListenerEvent): Boolean
@@ -2793,7 +2862,10 @@ begin
       LQuestionBox.Add(Caption(nkLabel, 'hypothesis-' + LTag, ResearchQuestion(LRow)));
       LCard.Add(LQuestionBox);
       if TextOf(LRow, 'rationale') <> '' then
+      begin
         LCard.Add(Caption(nkLabel, 'rationale-' + LTag, TextOf(LRow, 'rationale')));
+        LCard.Add(Button('read-more-' + LTag, 'Read more', nvSecondary));
+      end;
 
       LCardActions := Section(nkColumn, 'claim-actions-' + LTag);
       LCardActions.Add(Button('claim-recipes-' + LTag, 'Recipes', nvSecondary));
@@ -2848,6 +2920,11 @@ begin
       LCultureTags[LIndex] := LTag;
       LCultureIngs[LIndex] := LIngredient;
       BindSearchGallery(LTag, LIngredient);
+      if TextOf(TJSObject(LRecords[LIndex]), 'rationale') <> '' then
+        BindRationaleClamp(
+          GResultsRenderer.ElementFor('rationale-' + LTag),
+          GResultsRenderer.ElementFor('read-more-' + LTag),
+          False);
       BindQuestionPopover(
         GResultsRenderer.ElementFor('hypothesis-box-' + LTag),
         GResultsRenderer.ElementFor('hypothesis-info-' + LTag));
