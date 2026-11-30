@@ -11,6 +11,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Classic smooth breakfast bowl blending creamy cottage cheese with cold-pressed flaxseed oil, sweet blueberries, cinnamon, and sliced banana.",
+      "image": "flaxseed-oil/flaxseed-oil-breakfast-cottage-berry-bowl.webp",
+      "image_alt": "Blueberries and sliced banana top a bowl of smooth cottage cheese with cinnamon and honey.",
       "ingredients": [
         "flaxseed oil",
         "cottage cheese",
@@ -87,6 +89,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Comforting rolled oats simmered with diced apple and cinnamon, then swirled off the heat with nutty cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-breakfast-drizzled-oats.webp",
+      "image_alt": "Diced apple and chopped walnuts sit in warm cinnamon oats with a light sheen of flaxseed oil.",
       "ingredients": [
         "flaxseed oil",
         "oats",
@@ -164,6 +168,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Toasted whole-grain bread spread with lemony smashed avocado, finished with cold-pressed flaxseed oil, cherry tomatoes, and black pepper.",
+      "image": "flaxseed-oil/flaxseed-oil-breakfast-avocado-herb-toast.webp",
+      "image_alt": "Mashed avocado and halved cherry tomatoes top whole-grain toast with cracked black pepper.",
       "ingredients": [
         "flaxseed oil",
         "avocado",
@@ -242,6 +248,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Thick Greek yogurt whisked silky with cold-pressed flaxseed oil, layered with soft chopped apricots, rolled oats, and pumpkin seeds.",
+      "image": "flaxseed-oil/flaxseed-oil-breakfast-yogurt-chia-parfait.webp",
+      "image_alt": "Greek yogurt is layered with chopped apricots, rolled oats, and pumpkin seeds in a clear glass.",
       "ingredients": [
         "flaxseed oil",
         "greek yogurt",
@@ -318,6 +326,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Gentle curds of soft scrambled eggs and wilted baby spinach plated warm and finished off-heat with nutty cold-pressed flaxseed oil and chives.",
+      "image": "flaxseed-oil/flaxseed-oil-breakfast-soft-scramble-finish.webp",
+      "image_alt": "Soft scrambled eggs are folded with wilted spinach and finished with chives and cracked pepper.",
       "ingredients": [
         "flaxseed oil",
         "egg",
@@ -396,6 +406,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp cucumber, tender chickpeas, cherry tomatoes, and fresh dill tossed in a bright cold-pressed flaxseed oil lemon vinaigrette.",
+      "image": "flaxseed-oil/flaxseed-oil-lunch-lemon-herb-chickpea-salad.webp",
+      "image_alt": "Chickpeas, diced cucumber, and halved cherry tomatoes are tossed with a lemon and dill dressing.",
       "ingredients": [
         "flaxseed oil",
         "chickpea",
@@ -481,6 +493,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Traditional Central European pairing of tender steamed baby potatoes tossed off-heat with cold-pressed flaxseed oil, apple cider vinegar, and parsley.",
+      "image": "flaxseed-oil/flaxseed-oil-lunch-warm-potato-herb-salad.webp",
+      "image_alt": "Warm halved baby potatoes are glossed with dressing and scattered with chopped parsley and chives.",
       "ingredients": [
         "flaxseed oil",
         "potato",
@@ -565,6 +579,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Silky ginger-carrot and red lentil soup served piping warm with a golden finishing drizzle of cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-lunch-carrot-lentil-soup-swirl.webp",
+      "image_alt": "Smooth orange carrot and lentil soup is finished with a light swirl of flaxseed oil.",
       "ingredients": [
         "flaxseed oil",
         "carrot",
@@ -652,6 +668,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook Mediterranean lunch bowl with creamy hummus swirled with cold-pressed flaxseed oil, diced beets, fluffy quinoa, and baby spinach.",
+      "image": "flaxseed-oil/flaxseed-oil-lunch-roasted-beet-hummus-bowl.webp",
+      "image_alt": "Smooth hummus drizzled with flaxseed oil sits beside quinoa, diced beetroot, spinach, and pumpkin seeds.",
       "ingredients": [
         "flaxseed oil",
         "hummus",
@@ -734,6 +752,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Tender short pasta tossed off the stove with a bright emerald pesto blended from fresh basil, walnuts, garlic, lemon, and cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-lunch-basil-flax-pesto-pasta.webp",
+      "image_alt": "Warm fusilli is coated evenly in smooth green basil, walnut, and flaxseed oil pesto.",
       "ingredients": [
         "flaxseed oil",
         "basil",
@@ -817,6 +837,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Moist, tender poached salmon fillets plated over steamed broccoli and finished with a bright cold-pressed flaxseed oil, parsley, and lemon drizzle.",
+      "image": "flaxseed-oil/flaxseed-oil-dinner-poached-salmon-herb-drizzle.webp",
+      "image_alt": "Poached salmon and steamed broccoli are dressed with chopped parsley, lemon, and flaxseed oil.",
       "ingredients": [
         "flaxseed oil",
         "salmon",
@@ -902,6 +924,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized butternut squash and creamy cannellini beans finished right out of the oven with nutty cold-pressed flaxseed oil, lemon, and sage.",
+      "image": "flaxseed-oil/flaxseed-oil-dinner-steamed-squash-white-beans.webp",
+      "image_alt": "Roasted golden butternut squash and creamy cannellini beans sit on wilted spinach with bits of sage.",
       "ingredients": [
         "flaxseed oil",
         "butternut squash",
@@ -988,6 +1012,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Juicy oven-baked chicken topped with a vibrant uncooked parsley, cilantro, garlic, red wine vinegar, and cold-pressed flaxseed oil chimichurri.",
+      "image": "flaxseed-oil/flaxseed-oil-dinner-chimichurri-chicken.webp",
+      "image_alt": "Warm sliced chicken breast is topped with a generous spoonful of bright green chimichurri.",
       "ingredients": [
         "flaxseed oil",
         "chicken",
@@ -1072,6 +1098,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Eastern European comfort bowl of fluffy cooked buckwheat groats and sauteed onions and mushrooms finished off-heat with nutty cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-dinner-buckwheat-mushroom-bowl.webp",
+      "image_alt": "Cooked buckwheat is tossed with browned sliced mushrooms, soft onions, and fresh parsley.",
       "ingredients": [
         "flaxseed oil",
         "buckwheat",
@@ -1158,6 +1186,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Flaky lemon-baked cod paired with velvet mashed sweet potatoes enriched off the stove with cold-pressed flaxseed oil and chives.",
+      "image": "flaxseed-oil/flaxseed-oil-dinner-fluffy-mashed-cauliflower-cod.webp",
+      "image_alt": "Flaky baked cod sits beside mashed sweet potato finished with flaxseed oil and chives.",
       "ingredients": [
         "flaxseed oil",
         "cod",
@@ -1244,6 +1274,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Thick purple antioxidant smoothie blending frozen blueberries, Greek yogurt, banana, almond milk, and cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-smoothie-blueberry-yogurt.webp",
+      "image_alt": "A tall clear glass holds a thick violet blueberry and yogurt smoothie with fine foam.",
       "ingredients": [
         "flaxseed oil",
         "blueberry",
@@ -1319,6 +1351,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant green smoothie where cold-pressed flaxseed oil helps absorb plant carotenoids from baby spinach and sweet frozen mango.",
+      "image": "flaxseed-oil/flaxseed-oil-smoothie-mango-spinach-green.webp",
+      "image_alt": "A bright green mango and spinach smoothie fills a plain glass with a smooth surface.",
       "ingredients": [
         "flaxseed oil",
         "mango",
@@ -1394,6 +1428,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Soothing ruby smoothie combining frozen cherries, rolled oats, milk, vanilla, and cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-smoothie-cherry-oat-recovery.webp",
+      "image_alt": "A clear glass holds a rich ruby cherry and oat smoothie with fine pink foam.",
       "ingredients": [
         "flaxseed oil",
         "cherry",
@@ -1469,6 +1505,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Tangy, gut-friendly smoothie blending plain kefir, frozen peach slices, fresh ginger, honey, and cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-smoothie-peach-ginger-kefir.webp",
+      "image_alt": "A clear glass holds a smooth peach and ginger kefir smoothie with a warm golden color.",
       "ingredients": [
         "flaxseed oil",
         "peach",
@@ -1537,6 +1575,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Everyday favorite strawberry-banana smoothie upgraded smoothly with a spoonful of cold-pressed flaxseed oil and creamy oat milk.",
+      "image": "flaxseed-oil/flaxseed-oil-smoothie-strawberry-banana.webp",
+      "image_alt": "A plain clear glass holds a smooth pale pink strawberry and banana smoothie.",
       "ingredients": [
         "flaxseed oil",
         "strawberry",
@@ -1605,6 +1645,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Classic German juice-bar tonic whisking 1 teaspoon of cold-pressed flaxseed oil into fresh carrot, orange, and ginger juice to boost beta-carotene uptake.",
+      "image": "flaxseed-oil/flaxseed-oil-juice-carrot-orange-ginger.webp",
+      "image_alt": "A tall clear glass holds bright orange carrot and citrus juice with light foam.",
       "ingredients": [
         "flaxseed oil",
         "carrot",
@@ -1673,6 +1715,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp garden-style low-sodium tomato and celery juice shaken with fresh lemon, cracked black pepper, and cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-juice-tomato-celery-savory.webp",
+      "image_alt": "A short tumbler holds savory red tomato and celery juice over ice with black pepper.",
       "ingredients": [
         "flaxseed oil",
         "tomato",
@@ -1741,6 +1785,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Earthy crimson beet juice balanced with sweet apple juice, bright lemon, and a nutty shaken teaspoon of cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-juice-beet-apple-lemon.webp",
+      "image_alt": "Deep crimson beetroot and apple juice is served over ice in a tall glass.",
       "ingredients": [
         "flaxseed oil",
         "beet",
@@ -1809,6 +1855,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing strained cucumber and golden pineapple juice shaken bright with lime juice and a silky spoonful of cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-juice-cucumber-pineapple-lime.webp",
+      "image_alt": "A short clear tumbler holds pale green pineapple and cucumber juice topped with fresh spearmint.",
       "ingredients": [
         "flaxseed oil",
         "cucumber",
@@ -1877,6 +1925,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Zesty morning orange and lemon press shaken with grated turmeric, a pinch of black pepper, and cold-pressed flaxseed oil for absorption.",
+      "image": "flaxseed-oil/flaxseed-oil-juice-turmeric-citrus-shot.webp",
+      "image_alt": "A small clear glass holds golden citrus and turmeric juice flecked with cracked black pepper.",
       "ingredients": [
         "flaxseed oil",
         "orange",
@@ -1952,6 +2002,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic creamy cottage cheese whipped smoothly with cold-pressed flaxseed oil, sliced banana, wild blueberries, and warm ground cinnamon.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-breakfast-flax-blueberry-banana-cinnamon-budwig-bowl.webp",
+      "image_alt": "Wild blueberries and ripe banana slices top a smooth cinnamon cottage cheese bowl.",
       "ingredients": [
         "flaxseed oil",
         "blueberry",
@@ -2021,6 +2073,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Soft morning quick-cooking barley simmered with dark sweet cherries, grated ginger, and orange zest, finished off the heat with cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-breakfast-flax-barley-cherry-ginger-porridge.webp",
+      "image_alt": "Creamy barley porridge holds soft pieces of dark cherry and fine strands of orange zest.",
       "ingredients": [
         "flaxseed oil",
         "barley",
@@ -2098,6 +2152,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Thick Greek yogurt gently folded with cold-pressed flaxseed oil, fresh raspberries, shaved 70% dark chocolate, and torn spearmint leaves.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-breakfast-flax-raspberry-dark-choc-yogurt-parfait.webp",
+      "image_alt": "Greek yogurt is topped with fresh raspberries, torn spearmint, and fine shavings of dark chocolate.",
       "ingredients": [
         "flaxseed oil",
         "raspberry",
@@ -2169,6 +2225,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety whole-milk ricotta blended with cold-pressed flaxseed oil and topped with ripe cantaloupe, halved red grapes, and snipped lemon balm.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-breakfast-flax-cantaloupe-lemon-balm-ricotta-bowl.webp",
+      "image_alt": "Ricotta is topped with cantaloupe cubes, halved red grapes, and snipped fresh lemon balm.",
       "ingredients": [
         "flaxseed oil",
         "cantaloupe",
@@ -2240,6 +2298,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Make-ahead creamy overnight oats infused with chilled coffee, mashed banana, cinnamon, a whisper of clove, and cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-breakfast-flax-coffee-banana-clove-overnight-oats.webp",
+      "image_alt": "A small clear jar holds coffee and banana overnight oats finished with a little flaxseed oil.",
       "ingredients": [
         "flaxseed oil",
         "coffee",
@@ -2323,6 +2383,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Double omega-3 midday plate pairing flaky poached salmon, thinly sliced celery stalk, and orange segments dressed in cold-pressed flaxseed oil and tarragon.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-lunch-flax-salmon-celery-tarragon-dressing-salad.webp",
+      "image_alt": "Flaked poached salmon, sliced celery, and orange segments are dressed with tarragon and flaxseed oil.",
       "ingredients": [
         "flaxseed oil",
         "salmon",
@@ -2401,6 +2463,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Mediterranean lunch tossing shredded poached chicken, tender pearl barley, diced celery stalk, spearmint, tangy sumac, and cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-lunch-flax-chicken-barley-sumac-spearmint-bowl.webp",
+      "image_alt": "Shredded chicken and pearl barley are tossed with diced celery, chopped spearmint, and tangy sumac.",
       "ingredients": [
         "flaxseed oil",
         "chicken",
@@ -2484,6 +2548,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy fork-mashed chickpea lunch spread whisked with cold-pressed flaxseed oil, golden turmeric, cumin, black pepper, finely diced celery, and cilantro.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-lunch-flax-turmeric-cumin-chickpea-cilantro-mash.webp",
+      "image_alt": "A warm folded flatbread holds turmeric chickpea mash with cilantro and sliced cucumber alongside.",
       "ingredients": [
         "flaxseed oil",
         "turmeric",
@@ -2574,6 +2640,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Delicate no-cook chilled silken tofu spooned with cold-pressed flaxseed oil, grated fresh ginger, ribboned shiso, diced red grape, and a hint of black pepper.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-lunch-flax-shiso-ginger-silken-tofu-plate.webp",
+      "image_alt": "Chilled silken tofu is topped with finely diced red grapes, ribboned shiso, and grated ginger.",
       "ingredients": [
         "flaxseed oil",
         "shiso",
@@ -2651,6 +2719,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool caprese-inspired grain bowl uniting cooked pearl barley, soft mozzarella pearls, fresh blueberries, torn sweet basil, black pepper, and flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-lunch-flax-basil-blueberry-barley-mozzarella-bowl.webp",
+      "image_alt": "Pearl barley with mozzarella pearls, blueberries, and torn sweet basil is served in a shallow bowl.",
       "ingredients": [
         "flaxseed oil",
         "basil",
@@ -2726,6 +2796,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Flaky oven-baked salmon and fork-tender sweet potato gently seasoned with rosemary, thyme, and black pepper, finished off-heat with cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-dinner-flax-finished-salmon-rosemary-thyme-plate.webp",
+      "image_alt": "Baked salmon with rosemary and thyme sits over tender sweet potato cubes with flaxseed oil.",
       "ingredients": [
         "flaxseed oil",
         "salmon",
@@ -2810,6 +2882,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Warm restorative broth simmering tender chicken, finely diced celery stalk, cooked pearl barley, minced sage, and black pepper, finished with cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-dinner-flax-finished-chicken-celery-sage-broth.webp",
+      "image_alt": "A warm bowl of sage chicken broth holds pieces of chicken, diced celery, and pearl barley.",
       "ingredients": [
         "flaxseed oil",
         "chicken",
@@ -2895,6 +2969,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Creamy stovetop red lentils gently simmered with turmeric, crushed fennel seed, grated ginger, black pepper, and celery stalk, finished with cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-dinner-flax-finished-turmeric-fennel-red-lentils.webp",
+      "image_alt": "A shallow bowl of golden red lentils is finished with a fine flaxseed oil swirl.",
       "ingredients": [
         "flaxseed oil",
         "turmeric",
@@ -2987,6 +3063,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Delicate white cod gently poached over golden saffron pearl barley with diced celery stalk and orange zest, finished off-heat with cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-dinner-flax-finished-saffron-cod-barley-bowl.webp",
+      "image_alt": "Poached white cod sits on golden saffron barley with diced celery and fine orange zest.",
       "ingredients": [
         "flaxseed oil",
         "barley",
@@ -3071,6 +3149,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Cloud-soft steamed butternut squash mashed with warm broth, summer savory, black pepper, toasted nigella seed, and cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-dinner-flax-finished-nigella-summer-savory-squash.webp",
+      "image_alt": "Golden butternut squash mash is topped with toasted black nigella seeds and fresh cilantro.",
       "ingredients": [
         "flaxseed oil",
         "summer savory",
@@ -3153,6 +3233,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky violet morning smoothie blending frozen banana, wild blueberries, ground cinnamon, oat milk, and cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-smoothie-flax-banana-blueberry-cinnamon-smoothie.webp",
+      "image_alt": "A tall clear glass holds a thick purple blueberry and banana smoothie with a bare surface.",
       "ingredients": [
         "flaxseed oil",
         "banana",
@@ -3221,6 +3303,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich berry-cacao blend pairing frozen dark cherries, finely chopped 70% dark chocolate, grated ginger, milk, and cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-smoothie-flax-cherry-dark-choc-ginger-smoothie.webp",
+      "image_alt": "Deep burgundy cherry and dark chocolate smoothie fills a glass with an even surface.",
       "ingredients": [
         "flaxseed oil",
         "cherry",
@@ -3290,6 +3374,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunlit creamsicle smoothie uniting sweet orange, ripe cantaloupe, golden turmeric, a pinch of black pepper, yogurt, and cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-smoothie-flax-orange-cantaloupe-turmeric-smoothie.webp",
+      "image_alt": "A short clear glass holds a smooth golden orange, cantaloupe, and turmeric smoothie.",
       "ingredients": [
         "flaxseed oil",
         "orange",
@@ -3365,6 +3451,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing ruby-herbal smoothie blending frozen raspberries, fresh spearmint, calming lemon balm, soft chilled barley, and cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-smoothie-flax-raspberry-spearmint-lemon-balm-smoothie.webp",
+      "image_alt": "A clear tumbler holds a vivid ruby raspberry and barley smoothie with a smooth surface.",
       "ingredients": [
         "flaxseed oil",
         "raspberry",
@@ -3441,6 +3529,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hydrating emerald smoothie blending frozen green grapes, peeled celery stalk, fresh sweet basil, grated ginger, and cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-smoothie-flax-grape-celery-basil-green-smoothie.webp",
+      "image_alt": "A clear tumbler holds a vivid green grape, celery, and basil smoothie with fine blended speckles.",
       "ingredients": [
         "flaxseed oil",
         "grape",
@@ -3517,6 +3607,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Radiant citrus tonic whisking cold-pressed flaxseed oil gently into strained fresh orange juice, grated ginger, turmeric, and a tiny crack of black pepper.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-juice-flax-orange-ginger-turmeric-emulsion-tonic.webp",
+      "image_alt": "A plain clear glass holds golden orange juice with ginger, turmeric, and fine black pepper flecks.",
       "ingredients": [
         "flaxseed oil",
         "orange",
@@ -3586,6 +3678,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-purple pressed juice uniting fresh blueberries, sweet purple grapes, and fragrant lemon balm finished with a silky whisk of flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-juice-flax-blueberry-grape-lemon-balm-press.webp",
+      "image_alt": "Deep purple blueberry and grape juice fills a short clear tumbler with a light foam rim.",
       "ingredients": [
         "flaxseed oil",
         "blueberry",
@@ -3655,6 +3749,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating pale-gold cooler pressing ripe cantaloupe, crisp celery stalk, and cooling spearmint, gently emulsified with cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-juice-flax-cantaloupe-celery-spearmint-cooler.webp",
+      "image_alt": "A short clear glass holds golden cantaloupe and celery juice with a lightly frothy surface.",
       "ingredients": [
         "flaxseed oil",
         "cantaloupe",
@@ -3725,6 +3821,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky ruby iced tea pressing pitted dark cherries and fresh shiso into mild black tea with a delicate whisk of cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-juice-flax-cherry-shiso-black-tea-cooler.webp",
+      "image_alt": "A clear tumbler holds a rich ruby drink made with dark cherry and black tea.",
       "ingredients": [
         "flaxseed oil",
         "cherry",
@@ -3794,6 +3892,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Smooth coral-pink tonic blending strained fresh raspberries, chilled barley water, and a whisper of cinnamon with cold-pressed flaxseed oil.",
+      "image": "flaxseed-oil/flaxseed-oil-syn-juice-flax-raspberry-barley-water-cinnamon-press.webp",
+      "image_alt": "A clear tumbler holds a coral-red raspberry and barley water press with a thin foam rim.",
       "ingredients": [
         "flaxseed oil",
         "raspberry",
@@ -3863,6 +3963,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Creamy apple oats with cardamom, yogurt and an uncooked flaxseed oil finish.",
+      "image": "flaxseed-oil/flaxseed-oil-breakfast-apple-cardamom-oats.webp",
+      "image_alt": "Diced apple sits in creamy cardamom oats topped with yogurt and a fine sheen of flaxseed oil.",
       "ingredients": [
         "flaxseed oil",
         "oats",
@@ -3941,6 +4043,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A crisp white bean salad with herbs and lemon dressing.",
+      "image": "flaxseed-oil/flaxseed-oil-lunch-white-bean-cucumber-bowl.webp",
+      "image_alt": "White beans, diced cucumber, and chopped herbs fill a shallow bowl topped with pumpkin seeds.",
       "ingredients": [
         "flaxseed oil",
         "white beans",
@@ -4028,6 +4132,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Roasted carrots and tender lentils with spinach in a lemon flaxseed dressing.",
+      "image": "flaxseed-oil/flaxseed-oil-dinner-carrot-lentil-bowls.webp",
+      "image_alt": "Roasted carrot rounds sit over cooked lentils and wilted spinach with a light lemon dressing.",
       "ingredients": [
         "flaxseed oil",
         "carrot",
@@ -4123,6 +4229,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ripe plum, rolled oats and plain yogurt with a cold-pressed flaxseed oil finish.",
+      "image": "flaxseed-oil/flaxseed-oil-smoothies-plum-oat.webp",
+      "image_alt": "A tall clear glass holds a mauve plum, oat, and yogurt smoothie with fine flecks.",
       "ingredients": [
         "flaxseed oil",
         "plum",
@@ -4206,6 +4314,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Pear, cucumber and lemon juice with a small flaxseed oil finish.",
+      "image": "flaxseed-oil/flaxseed-oil-juices-pear-cucumber.webp",
+      "image_alt": "A short clear glass holds pale green pear and cucumber juice with a light foam.",
       "ingredients": [
         "flaxseed oil",
         "pear",

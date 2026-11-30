@@ -11,6 +11,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Toasty buckwheat groats simmered plush in oat milk and topped with soft pan-warmed figs, Ceylon cinnamon, crushed walnuts, and flaxseed oil.",
+      "image": "fig/fig-breakfast-warm-cinnamon-buckwheat-fig-porridge.webp",
+      "image_alt": "Warm buckwheat porridge is topped with quartered figs, toasted walnuts, honey, and flaxseed oil.",
       "ingredients": [
         "fig",
         "buckwheat groats",
@@ -98,6 +100,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Thick live-culture yogurt crowned with warm orange-scented roasted figs, crushed green pistachios, fragrant cardamom, and soaked chia seeds.",
+      "image": "fig/fig-breakfast-yogurt-roasted-fig-pistachio-cardamom-bowl.webp",
+      "image_alt": "Warm honey-roasted fig halves top thick chia yogurt scattered with finely chopped green pistachios.",
       "ingredients": [
         "fig",
         "yogurt",
@@ -185,6 +189,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook rolled oats and chia seeds soaked overnight in chilled brewed black tea and oat milk with chopped figs, smooth almond butter, and vanilla.",
+      "image": "fig/fig-breakfast-black-tea-fig-chia-overnight-oats.webp",
+      "image_alt": "A clear jar of fig and black tea overnight oats is swirled with creamy almond butter.",
       "ingredients": [
         "fig",
         "oats",
@@ -271,6 +277,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Savory-sweet toasted rye slices layered with silky whipped lemon-olive oil tofu, fanned ripe figs, fresh thyme leaves, cracked black pepper, and walnuts.",
+      "image": "fig/fig-breakfast-rye-toast-whipped-tofu-fig-thyme.webp",
+      "image_alt": "Sliced fresh figs, thyme leaves, and chopped walnuts sit on rye toast spread with whipped lemon tofu.",
       "ingredients": [
         "fig",
         "rye bread",
@@ -365,6 +373,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Probiotic plain kefir layered with spoon-soft ginger-stewed figs, toasted rolled oats, nutty hemp hearts, and crisp pumpkin seeds.",
+      "image": "fig/fig-breakfast-stewed-ginger-fig-kefir-hemp-parfait.webp",
+      "image_alt": "Stewed figs top a clear glass kefir parfait finished with toasted oats, hemp hearts, and pumpkin seeds.",
       "ingredients": [
         "fig",
         "kefir",
@@ -450,6 +460,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Fragrant saffron-steeped pearl barley simmered creamy in almond milk with sweet figs, orange zest, Ceylon cinnamon, and slivered almonds.",
+      "image": "fig/fig-breakfast-persian-saffron-barley-fig-almond-bowl.webp",
+      "image_alt": "Chopped figs are folded into saffron pearl barley topped with slivered almonds and bright orange zest.",
       "ingredients": [
         "fig",
         "barley",
@@ -537,6 +549,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Egg-free savory-sweet socca-style chickpea batter seared golden in olive oil and topped with rosemary-caramelized figs, yogurt, and walnuts.",
+      "image": "fig/fig-breakfast-chickpea-flour-caramelized-fig-rosemary-flatbread.webp",
+      "image_alt": "A golden chickpea flatbread supports caramelized fig quarters, cool yogurt, rosemary, and chopped walnuts.",
       "ingredients": [
         "fig",
         "chickpeas",
@@ -625,6 +639,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender diced apples and sweet figs gently stewed with warm clove and cinnamon, plated over plain yogurt with toasted pecans and flaxseed oil.",
+      "image": "fig/fig-breakfast-skillet-stewed-apple-fig-pecan-clove.webp",
+      "image_alt": "Warm stewed apples and figs are spooned over cool yogurt topped with finely chopped pecans.",
       "ingredients": [
         "fig",
         "apple",
@@ -712,6 +728,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Fluffy turmeric-ginger quinoa simmered in light coconut milk with a whisper of black pepper, finished with fresh figs, pumpkin seeds, and maple.",
+      "image": "fig/fig-breakfast-golden-turmeric-quinoa-fig-pumpkin-seed-bowl.webp",
+      "image_alt": "Golden turmeric quinoa is topped with fresh fig quarters, toasted pumpkin seeds, and a maple syrup drizzle.",
       "ingredients": [
         "fig",
         "quinoa",
@@ -806,6 +824,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Custardy egg-free baked rolled oats studded with soft pear, sweet figs, flaxseed, and a whisper of culinary lavender.",
+      "image": "fig/fig-breakfast-lavender-baked-pear-fig-oats.webp",
+      "image_alt": "Baked oatmeal holds soft pear pieces, roasted fig halves, and sliced almonds in a round dish.",
       "ingredients": [
         "fig",
         "oats",
@@ -900,6 +920,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender arugula tossed with warm sumac-dusted chickpeas, jammy roasted figs, toasted walnuts, lemon juice, and cold-pressed walnut oil.",
+      "image": "fig/fig-lunch-arugula-roasted-fig-spiced-chickpea-walnut-salad.webp",
+      "image_alt": "Roasted figs, warm sumac chickpeas, and chopped walnuts sit on arugula in a wide bowl.",
       "ingredients": [
         "fig",
         "arugula",
@@ -994,6 +1016,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Nutty cooked pearl barley tossed with crisp shaved fennel, sweet quartered figs, pomegranate arils, fresh spearmint, pistachios, and lemon-olive oil.",
+      "image": "fig/fig-lunch-mediterranean-barley-fig-fennel-mint-bowl.webp",
+      "image_alt": "Shaved fennel, quartered figs, and pomegranate arils are tossed with pearl barley, mint, and pistachios.",
       "ingredients": [
         "fig",
         "barley",
@@ -1090,6 +1114,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Creamy garlic-rosemary mashed white beans spread over crisp whole-grain rye, topped with warm balsamic-kissed figs and baby arugula.",
+      "image": "fig/fig-lunch-tuscan-white-bean-rosemary-fig-rye-tartine.webp",
+      "image_alt": "Crisp rye toast is piled with rosemary white beans, fresh arugula, and warm figs.",
       "ingredients": [
         "fig",
         "white beans",
@@ -1186,6 +1212,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Sweet tender carrots and plump figs simmered with chickpeas, toasted cumin, warm cinnamon, fresh cilantro, and slivered almonds.",
+      "image": "fig/fig-lunch-moroccan-carrot-fig-chickpea-cumin-skillet.webp",
+      "image_alt": "Cumin-spiced chickpeas, carrot rounds, and softened dried figs are topped with cilantro and slivered almonds.",
       "ingredients": [
         "fig",
         "carrot",
@@ -1281,6 +1309,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Earthy pre-cooked beetroot and tender green lentils tossed with sweet quartered figs, fresh tarragon, apple cider vinaigrette, and toasted walnuts.",
+      "image": "fig/fig-lunch-roasted-beetroot-lentil-fig-tarragon-salad.webp",
+      "image_alt": "Arugula holds dressed beets and green lentils with quartered fresh figs and chopped toasted walnuts.",
       "ingredients": [
         "fig",
         "beetroot",
@@ -1376,6 +1406,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Shredded tender poached chicken folded into creamy lemon-dill yogurt with sweet diced figs, crisp celery, and walnuts, tucked into romaine leaves.",
+      "image": "fig/fig-lunch-poached-chicken-fig-celery-romaine-cups.webp",
+      "image_alt": "Romaine lettuce boats hold creamy poached chicken salad with diced figs, celery, and walnuts.",
       "ingredients": [
         "fig",
         "chicken",
@@ -1472,6 +1504,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Caramelized sweet potato cubes and warm black beans topped with fresh figs, tangy sumac, fresh cilantro, and lemon-sesame tahini drizzle.",
+      "image": "fig/fig-lunch-sweet-potato-black-bean-sumac-fig-tahini-bowl.webp",
+      "image_alt": "Sweet potato and black beans are topped with quartered figs, tahini, fresh cilantro, and sumac.",
       "ingredients": [
         "fig",
         "sweet potato",
@@ -1568,6 +1602,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Silky pureed butternut squash gently sweetened with ripe apple and fresh figs, perfumed with fresh sage and crowned with toasted pumpkin seeds.",
+      "image": "fig/fig-lunch-velvety-butternut-fig-sage-soup.webp",
+      "image_alt": "Velvety butternut squash soup is topped with soft fig slices, sage, and toasted pumpkin seeds.",
       "ingredients": [
         "fig",
         "butternut squash",
@@ -1663,6 +1699,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender cooked buckwheat groats tossed with crisp cucumber, juicy tomato, sweet figs, pomegranate arils, heaps of spearmint, and lemon-olive oil.",
+      "image": "fig/fig-lunch-buckwheat-tabbouleh-fresh-fig-pomegranate.webp",
+      "image_alt": "Buckwheat tabbouleh holds diced cucumber, tomatoes, pomegranate arils, fresh mint, and quartered figs.",
       "ingredients": [
         "fig",
         "buckwheat groats",
@@ -1759,6 +1797,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Flaky olive-oil seared tuna over crisp romaine with segmented orange, quartered figs, thin red onion, toasted pistachios, and oregano dressing.",
+      "image": "fig/fig-lunch-seared-tuna-fig-orange-oregano-salad.webp",
+      "image_alt": "Sliced seared tuna, fresh figs, and orange segments top crisp romaine scattered with chopped pistachios.",
       "ingredients": [
         "fig",
         "tuna",
@@ -1855,6 +1895,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky baked salmon fillets glazed with a quick crushed-fig balsamic reduction, roasted alongside tender broccoli florets, rosemary, and walnuts.",
+      "image": "fig/fig-dinner-balsamic-fig-rosemary-glazed-salmon.webp",
+      "image_alt": "Balsamic fig glazed salmon is plated with roasted broccoli, halved figs, and crushed walnuts.",
       "ingredients": [
         "fig",
         "salmon",
@@ -1951,6 +1993,8 @@
       "cook_minutes": 26,
       "servings": 4,
       "summary": "Golden-seared boneless chicken thighs gently braised with sweet fennel wedges, whole figs, lemon thyme, and garlic over steamed brown rice.",
+      "image": "fig/fig-dinner-braised-chicken-figs-fennel-lemon-thyme.webp",
+      "image_alt": "Braised chicken thighs with tender fennel wedges and jammy fig halves sit over warm brown rice.",
       "ingredients": [
         "fig",
         "chicken",
@@ -2047,6 +2091,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Tender lean beef strips simmered with caramelized onions, saffron, warm cinnamon, and soft figs, plated over fragrant brown rice with pistachios.",
+      "image": "fig/fig-dinner-persian-beef-fig-saffron-rice-skillet.webp",
+      "image_alt": "Beef strips, caramelized onions, and soft fig halves sit on brown rice topped with chopped pistachios.",
       "ingredients": [
         "fig",
         "beef",
@@ -2142,6 +2188,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Halved Brussels sprouts roasted sweet with sage and balsamic figs, tossed over fluffy buckwheat groats with toasted pecans and olive oil.",
+      "image": "fig/fig-dinner-roasted-brussels-fig-pecan-buckwheat.webp",
+      "image_alt": "Roasted Brussels sprouts, quartered figs, and toasted pecans are served over warm buckwheat groats.",
       "ingredients": [
         "fig",
         "brussels sprouts",
@@ -2239,6 +2287,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Golden seared tofu and savory shiitake caps glazed with ginger, toasted sesame oil, and sweet figs, served over fragrant brown rice with bok choy.",
+      "image": "fig/fig-dinner-shiitake-fig-sesame-tofu-ginger-rice.webp",
+      "image_alt": "Golden tofu, shiitake mushrooms, fig quarters, and bok choy are served over ginger brown rice.",
       "ingredients": [
         "fig",
         "tofu",
@@ -2336,6 +2386,8 @@
       "cook_minutes": 26,
       "servings": 4,
       "summary": "Silky roasted-style diced eggplant and creamy chickpeas simmered with cumin, garlic, and sweet figs, topped with cool sumac-swirled yogurt and cilantro.",
+      "image": "fig/fig-dinner-levantine-chickpea-eggplant-fig-stew.webp",
+      "image_alt": "An eggplant, chickpea, and fig stew is topped with sumac yogurt and chopped cilantro.",
       "ingredients": [
         "fig",
         "eggplant",
@@ -2439,6 +2491,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Juicy skillet chicken breasts finished with a glossy fig, celery, and tarragon reduction served alongside comforting pearl barley.",
+      "image": "fig/fig-dinner-herb-chicken-fig-tarragon-creamy-barley.webp",
+      "image_alt": "Sliced chicken and pearl barley are served with syrupy fig halves, celery, and tarragon pan juices.",
       "ingredients": [
         "fig",
         "chicken",
@@ -2536,6 +2590,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Golden coriander-roasted cauliflower florets arranged over creamy saffron-infused yogurt and finished with jammy figs, mint, and green pistachios.",
+      "image": "fig/fig-dinner-roasted-cauliflower-fig-pistachio-saffron-platter.webp",
+      "image_alt": "Roasted cauliflower and jammy figs sit over saffron yogurt scattered with chopped pistachios and mint.",
       "ingredients": [
         "fig",
         "cauliflower",
@@ -2631,6 +2687,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender artichoke hearts and creamy white beans simmered with garlic, lemon, rosemary, and sweet figs, folded with wilted baby arugula.",
+      "image": "fig/fig-dinner-artichoke-white-bean-fig-rosemary-skillet.webp",
+      "image_alt": "Artichoke hearts, white beans, quartered figs, and wilted arugula are tossed together in a warm bowl.",
       "ingredients": [
         "fig",
         "artichoke",
@@ -2727,6 +2785,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Omega-3 rich salmon brushed with a bright grated-ginger fig glaze, baked alongside crisp-tender asparagus over sesame-scented brown rice.",
+      "image": "fig/fig-dinner-ginger-fig-glazed-salmon-asparagus-bowls.webp",
+      "image_alt": "Ginger and fig glazed salmon is served over sesame brown rice with roasted asparagus and sliced scallions.",
       "ingredients": [
         "fig",
         "salmon",
@@ -2825,6 +2885,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy chilled smoothie blending sweet figs, frozen banana, omega-3 walnuts, Ceylon cinnamon, chia seeds, vanilla, and oat milk.",
+      "image": "fig/fig-smoothies-velvet-fig-banana-walnut-cinnamon.webp",
+      "image_alt": "A short clear glass holds a creamy fig, banana, and walnut smoothie with fine blended flecks.",
       "ingredients": [
         "fig",
         "banana",
@@ -2910,6 +2972,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Anthocyanin-rich blackberries and jammy figs blended with tangy live-culture kefir, ground flaxseed, banana, and fresh lemon balm.",
+      "image": "fig/fig-smoothies-blackberry-fig-kefir-flaxseed.webp",
+      "image_alt": "A deep purple blackberry, fig, and kefir smoothie fills a plain clear glass.",
       "ingredients": [
         "fig",
         "blackberry",
@@ -2987,6 +3051,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Rich chilled coffee, unsweetened dark cocoa, ripe figs, smooth almond butter, and frozen banana whipped into a velvety breakfast mocha.",
+      "image": "fig/fig-smoothies-dark-chocolate-fig-almond-coffee.webp",
+      "image_alt": "A short clear glass holds a smooth dark chocolate and fig coffee smoothie with fine foam.",
       "ingredients": [
         "fig",
         "coffee",
@@ -3071,6 +3137,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Caffeine-free brewed rooibos tea blended with plump figs, rolled oats, fresh ginger, cardamom, almond milk, and cold-pressed flaxseed oil.",
+      "image": "fig/fig-smoothies-spiced-rooibos-fig-ginger-oat.webp",
+      "image_alt": "A short clear glass holds a frothy pale tan rooibos, fig, and oat smoothie.",
       "ingredients": [
         "fig",
         "rooibos",
@@ -3157,6 +3225,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lush emerald smoothie uniting honey-sweet figs, tender baby spinach, creamy avocado, hemp hearts, bright lime, and cool spearmint.",
+      "image": "fig/fig-smoothies-green-fig-spinach-avocado-spearmint.webp",
+      "image_alt": "A smooth vivid green fig, spinach, and avocado smoothie fills a plain clear glass.",
       "ingredients": [
         "fig",
         "spinach",
@@ -3241,6 +3311,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety probiotic yogurt blended with frozen wild blueberries, ripe figs, rolled oats, flaxseed, and a soothing whisper of culinary lavender.",
+      "image": "fig/fig-smoothies-blueberry-fig-yogurt-lavender.webp",
+      "image_alt": "A clear glass holds a thick purple blueberry, fig, and yogurt smoothie with fine berry flecks.",
       "ingredients": [
         "fig",
         "blueberry",
@@ -3325,6 +3397,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright frozen tart cherries balanced by honeyed figs, unsweetened dark cocoa, soaked pistachios, chia seeds, vanilla, and almond milk.",
+      "image": "fig/fig-smoothies-tart-cherry-fig-cacao-pistachio.webp",
+      "image_alt": "A thick, dark cherry and fig cacao smoothie fills a plain clear glass.",
       "ingredients": [
         "fig",
         "cherry",
@@ -3409,6 +3483,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunshiny spiced smoothie combining sweet figs, tender cooked carrot, fresh orange, probiotic yogurt, fresh ginger, turmeric, and black pepper.",
+      "image": "fig/fig-smoothies-golden-turmeric-fig-carrot-orange.webp",
+      "image_alt": "A golden orange carrot, fig, and turmeric smoothie fills a clear glass with a silky surface.",
       "ingredients": [
         "fig",
         "carrot",
@@ -3494,6 +3570,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Dessert-worthy breakfast shake blending chilled roasted sweet potato, jammy figs, toasted pecans, Ceylon cinnamon, flaxseed, and oat milk.",
+      "image": "fig/fig-smoothies-sweet-potato-fig-pecan-cinnamon.webp",
+      "image_alt": "A plain glass holds a creamy orange sweet potato, fig, and pecan smoothie.",
       "ingredients": [
         "fig",
         "sweet potato",
@@ -3578,6 +3656,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Gentle floral smoothie uniting chilled brewed chamomile tea, fresh figs, ruby raspberries, pomegranate arils, creamy yogurt, and chia seeds.",
+      "image": "fig/fig-smoothies-chamomile-fig-raspberry-pomegranate.webp",
+      "image_alt": "A clear glass holds a bright pink raspberry, pomegranate, and fig smoothie with fine fruit flecks.",
       "ingredients": [
         "fig",
         "chamomile",
@@ -3664,6 +3744,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp pressed apple, celery, and ginger blended with ripe figs, fresh lemon, and cool spearmint, then strained into a bright amber morning tonic.",
+      "image": "fig/fig-juices-pressed-fig-apple-ginger-spearmint-tonic.webp",
+      "image_alt": "A plain glass holds amber fig, apple, and ginger tonic with clear ice cubes.",
       "ingredients": [
         "fig",
         "apple",
@@ -3745,6 +3827,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep crimson juice pairing earthy beetroot, sweet carrot, juicy orange, and honeyed figs with a crisp lift of ginger and lemon.",
+      "image": "fig/fig-juices-ruby-beetroot-fig-carrot-orange-elixir.webp",
+      "image_alt": "A short clear glass holds deep crimson beetroot, fig, and orange juice with a light foam rim.",
       "ingredients": [
         "fig",
         "beetroot",
@@ -3827,6 +3911,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ultra-refreshing pale green cooler pressed from crisp cucumber, celery, tart apple, and fresh lemon balm, rounded with ripe fig nectar and lime.",
+      "image": "fig/fig-juices-cucumber-fig-celery-lemon-balm-cooler.webp",
+      "image_alt": "A tall glass holds a pale green cucumber and fig cooler topped with one lemon balm leaf.",
       "ingredients": [
         "fig",
         "cucumber",
@@ -3907,6 +3993,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Polyphenol-packed ruby juice blending black grapes, pomegranate arils, sweet figs, fresh lemon, spearmint, and a subtle dust of Ceylon cinnamon.",
+      "image": "fig/fig-juices-pomegranate-black-grape-fig-cinnamon-spritz.webp",
+      "image_alt": "A clear tumbler holds strained ruby pomegranate, black grape, and fig juice with light froth.",
       "ingredients": [
         "fig",
         "grape",
@@ -3985,6 +4073,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soothing orchard press combining juicy pear, aromatic fennel bulb, cooling peppermint, ripe figs, ginger, and bright lemon.",
+      "image": "fig/fig-juices-fig-pear-fennel-peppermint-press.webp",
+      "image_alt": "A short clear glass holds a golden pear, fennel, and fig press with a light foam.",
       "ingredients": [
         "fig",
         "pear",
@@ -4066,6 +4156,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Plush stone-fruit and berry juice combining ripe plums, wild blueberries, honeyed figs, crisp apple, lemon, and fragrant sweet basil.",
+      "image": "fig/fig-juices-blueberry-fig-plum-basil-press.webp",
+      "image_alt": "Deep reddish-purple blueberry, plum, and fig press fills a plain clear tumbler on pale stone.",
       "ingredients": [
         "fig",
         "blueberry",
@@ -4146,6 +4238,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Radiant golden-orange juice uniting sweet carrots, juicy orange, ripe figs, fresh turmeric root, ginger, and a tiny crack of black pepper.",
+      "image": "fig/fig-juices-carrot-fig-turmeric-black-pepper-press.webp",
+      "image_alt": "A short glass holds bright orange carrot and fig juice with a thin ring of foam.",
       "ingredients": [
         "fig",
         "carrot",
@@ -4228,6 +4322,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky melon-fig nectar pressed from fragrant cantaloupe, crisp cucumber, fresh figs, sweet basil, lime juice, and a hint of ginger.",
+      "image": "fig/fig-juices-cantaloupe-fig-lime-basil-nectar.webp",
+      "image_alt": "A clear glass holds coral-orange cantaloupe and fig nectar served over clear ice cubes.",
       "ingredients": [
         "fig",
         "cantaloupe",
@@ -4307,6 +4403,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp jewel-red seasonal juice balancing tart fresh cranberries with sweet apples, ripe figs, orange, cinnamon, and a piney sprig of rosemary.",
+      "image": "fig/fig-juices-cranberry-fig-apple-rosemary-tonic.webp",
+      "image_alt": "A rounded glass holds bright red cranberry, fig, and apple tonic with a light frothy rim.",
       "ingredients": [
         "fig",
         "cranberry",
@@ -4388,6 +4486,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep ruby botanical cooler blending chilled red rooibos tea, pitted cherries, roasted or raw beet juice, sweet figs, lemon, and vanilla.",
+      "image": "fig/fig-juices-cherry-fig-beet-rooibos-cooler.webp",
+      "image_alt": "A plain clear glass holds deep ruby cherry, fig, and beetroot rooibos cooler over ice.",
       "ingredients": [
         "fig",
         "cherry",

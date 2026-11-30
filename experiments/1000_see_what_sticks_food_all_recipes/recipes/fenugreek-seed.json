@@ -11,6 +11,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Plush oat-milk porridge scented with lightly toasted ground fenugreek seed's natural maple warmth, chopped soft Medjool dates, Ceylon cinnamon, walnuts, and flaxseed oil.",
+      "image": "fenugreek-seed/fenugreek-seed-breakfast-maple-warm-fenugreek-date-cinnamon-oats.webp",
+      "image_alt": "A bowl of warm cinnamon oats holds chopped dates and a topping of finely chopped toasted walnuts.",
       "ingredients": ["fenugreek seed", "oats", "oat milk", "date", "cinnamon", "walnut", "flaxseed oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "whole fenugreek seeds", "note": "lightly dry-toasted 35 seconds until pale gold and finely ground"},
@@ -43,6 +45,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soothing Ayurvedic-inspired morning porridge simmering split red lentils and cooked brown rice with golden turmeric, ginger, curry leaves, and gently tempered fenugreek seeds.",
+      "image": "fenugreek-seed/fenugreek-seed-breakfast-south-indian-fenugreek-lentil-khichdi.webp",
+      "image_alt": "A bowl of soft golden brown rice and red lentil khichdi shows cooked curry leaves.",
       "ingredients": ["fenugreek seed", "lentil", "brown rice", "turmeric", "ginger", "curry leaf", "cumin", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "whole fenugreek seeds", "note": "soaked 10 minutes in warm water and drained"},
@@ -76,6 +80,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Savory egg-free chilla crepes whisking chickpea flour, turmeric, finely chopped baby spinach, ginger, cilantro, and lightly toasted ground fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-breakfast-besan-chickpea-fenugreek-crepes.webp",
+      "image_alt": "Two folded golden chickpea flour crepes are flecked with spinach and cilantro on a ceramic plate.",
       "ingredients": ["fenugreek seed", "chickpeas", "spinach", "ginger", "turmeric", "cilantro", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly dry-toasted 35 seconds and finely ground"},
@@ -108,6 +114,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Comforting gluten-free buckwheat groats simmered with diced sweet apple, almond milk, Ceylon cinnamon, toasted walnuts, and a gentle maple-scented whisper of fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-breakfast-buckwheat-apple-walnut-fenugreek-porridge.webp",
+      "image_alt": "Soft buckwheat porridge with stewed red apple and dates is topped with finely crushed toasted walnuts.",
       "ingredients": ["fenugreek seed", "buckwheat groats", "apple", "almond milk", "cinnamon", "walnut", "date"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.375, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly dry-toasted 35 seconds and finely ground"},
@@ -140,6 +148,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Bright savory morning toast inspired by Yemeni hilbeh, whipping soaked fenugreek gel with fresh cilantro, lemon juice, garlic, and ripe avocado over whole-grain bread.",
+      "image": "fenugreek-seed/fenugreek-seed-breakfast-yemeni-hilbeh-whipped-avocado-toast.webp",
+      "image_alt": "A thick layer of pale green whipped fenugreek and avocado covers a slice of whole grain toast.",
       "ingredients": ["fenugreek seed", "avocado", "whole grain bread", "cilantro", "lemon", "garlic", "cumin"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 1, "unit": "tsp", "item": "whole fenugreek seeds", "note": "soaked in 1/4 cup warm water 2 hours or overnight until plump"},
@@ -172,6 +182,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Aromatic South Indian-inspired breakfast skillet tossing tender diced sweet potatoes and plump chickpeas in olive oil tempered with fenugreek seeds, curry leaves, turmeric, and lemon.",
+      "image": "fenugreek-seed/fenugreek-seed-breakfast-sweet-potato-curry-leaf-fenugreek-hash.webp",
+      "image_alt": "Diced sweet potatoes, chickpeas, and cooked curry leaves fill a bowl of golden turmeric hash.",
       "ingredients": ["fenugreek seed", "sweet potato", "chickpeas", "curry leaf", "turmeric", "onion", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "whole fenugreek seeds"},
@@ -205,6 +217,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Cool plain Greek yogurt topped with warm skillet-softened pears glazed in honey, Ceylon cinnamon, toasted sliced almonds, and maple-warm toasted fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-breakfast-spiced-pear-yogurt-toasted-fenugreek.webp",
+      "image_alt": "Warm cinnamon glazed diced pears and toasted sliced almonds sit over creamy white Greek yogurt.",
       "ingredients": ["fenugreek seed", "yogurt", "pear", "almond", "cinnamon", "honey", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.25, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly dry-toasted 35 seconds and finely ground"},
@@ -237,6 +251,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Moist Indian-spiced bhurji-style morning scramble folding soft crumbled tofu, ripe tomato, baby spinach, turmeric, cumin, and lightly toasted fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-breakfast-silken-tofu-fenugreek-turmeric-scramble.webp",
+      "image_alt": "Soft golden tofu curds are folded with diced tomato and wilted spinach on a shallow plate.",
       "ingredients": ["fenugreek seed", "tofu", "spinach", "tomato", "turmeric", "cumin", "black pepper", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.375, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly toasted and finely ground"},
@@ -270,6 +286,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Nourishing East African-inspired breakfast simmering soft cooked pearl barley with oat milk, steeped fenugreek seed liquid, soft Medjool dates, ginger, and sesame seeds.",
+      "image": "fenugreek-seed/fenugreek-seed-breakfast-ethiopian-abish-date-barley-porridge.webp",
+      "image_alt": "Soft pearl barley porridge with chopped dates is topped with toasted white sesame seeds.",
       "ingredients": ["fenugreek seed", "barley", "oat milk", "date", "ginger", "sesame seed", "cinnamon"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 1, "unit": "tsp", "item": "whole fenugreek seeds", "note": "steeped 8 minutes in 1/2 cup hot water and strained (or finely ground soaked seeds)"},
@@ -302,6 +320,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Hearty toasted rye bread layered with warm velvety butternut squash mashed with smooth sesame tahini, cinnamon, pumpkin seeds, olive oil, and toasted fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-breakfast-roasted-squash-tahini-fenugreek-rye-toast.webp",
+      "image_alt": "Warm rye toast is spread with deep orange butternut and tahini mash and topped with pumpkin seeds.",
       "ingredients": ["fenugreek seed", "rye bread", "butternut squash", "sesame seed", "pumpkin seed", "cinnamon", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.375, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly dry-toasted 35 seconds and finely ground"},
@@ -334,6 +354,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Velvety split red lentil dal finished with an aromatic Bengali five-spice tempering of fenugreek seed, nigella seed, fennel seed, cumin, garlic, turmeric, and fresh cilantro.",
+      "image": "fenugreek-seed/fenugreek-seed-lunch-bengali-panch-phoron-red-lentil-dal.webp",
+      "image_alt": "A bowl of golden red lentil dal is swirled with tempered seeds and topped with chopped cilantro.",
       "ingredients": ["fenugreek seed", "lentil", "nigella seed", "fennel seed", "cumin", "turmeric", "garlic", "olive oil", "cilantro"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "whole fenugreek seeds"},
@@ -368,6 +390,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Light, reviving rasam-style tomato and lentil broth infused with cracked black pepper, fresh ginger, garlic, curry leaves, lemon juice, and toasted fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-lunch-south-indian-tomato-tamarind-fenugreek-rasam.webp",
+      "image_alt": "A warm bowl holds red tomato and ginger broth with soft lentils and fragrant cooked curry leaves.",
       "ingredients": ["fenugreek seed", "tomato", "lentil", "ginger", "garlic", "black pepper", "curry leaf", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.375, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly dry-toasted 35 seconds and crushed"},
@@ -402,6 +426,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Sweet cumin-roasted carrots and warm chickpeas over fluffy quinoa drizzled with frothy Yemeni-inspired whipped soaked fenugreek seed, lemon, garlic, and cilantro sauce.",
+      "image": "fenugreek-seed/fenugreek-seed-lunch-yemeni-hilbeh-roasted-carrot-chickpea-bowl.webp",
+      "image_alt": "Roasted carrot coins and chickpeas sit on quinoa under a pale green whipped fenugreek hilbeh sauce.",
       "ingredients": ["fenugreek seed", "carrot", "chickpeas", "quinoa", "cilantro", "lemon", "garlic", "cumin", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 1.5, "unit": "tsp", "item": "whole fenugreek seeds", "note": "soaked 2 hours in 1/3 cup warm water"},
@@ -436,6 +462,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Golden kik alicha-inspired mild stew simmering split lentils with sweet caramelized onion, fresh ginger, garlic, turmeric, and softly toasted fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-lunch-ethiopian-yellow-split-lentil-fenugreek-stew.webp",
+      "image_alt": "Creamy golden split lentils with onion and ginger are ladled over brown rice in a shallow bowl.",
       "ingredients": ["fenugreek seed", "lentil", "onion", "ginger", "garlic", "turmeric", "olive oil", "lemon"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly dry-toasted 35 seconds and finely ground"},
@@ -469,6 +497,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "South Indian-style skillet combining seared non-slimy sliced okra, sweet onion, ripe tomatoes, curry leaves, turmeric, and tempered fenugreek seed over warm brown rice.",
+      "image": "fenugreek-seed/fenugreek-seed-lunch-kerala-okra-tomato-fenugreek-skillet.webp",
+      "image_alt": "Tender okra, diced tomato, and cooked curry leaves are served over warm brown rice.",
       "ingredients": ["fenugreek seed", "okra", "tomato", "onion", "curry leaf", "turmeric", "olive oil", "brown rice"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "whole fenugreek seeds"},
@@ -502,6 +532,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Silky golden autumn soup simmering sweet butternut squash, grated ginger, garlic, light coconut milk, and lightly toasted fenugreek seed for a rich maple-spice finish.",
+      "image": "fenugreek-seed/fenugreek-seed-lunch-velvety-butternut-ginger-fenugreek-soup.webp",
+      "image_alt": "A bare stoneware bowl holds smooth golden butternut squash soup blended with coconut milk and ginger.",
       "ingredients": ["fenugreek seed", "butternut squash", "ginger", "garlic", "onion", "coconut milk", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly dry-toasted 35 seconds and finely ground"},
@@ -534,6 +566,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fragrant North African lunch bowl tossing warm pearl barley and chickpeas with lightly sautéed sweet carrots, chopped apricots, almonds, lemon, olive oil, and toasted fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-lunch-moroccan-carrot-apricot-fenugreek-barley-salad.webp",
+      "image_alt": "Carrot coins, chickpeas, diced apricots, and tender barley are topped with toasted sliced almonds.",
       "ingredients": ["fenugreek seed", "carrot", "apricot", "chickpeas", "barley", "almond", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.375, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly dry-toasted 35 seconds and finely ground"},
@@ -567,6 +601,8 @@
       "cook_minutes": 1,
       "servings": 2,
       "summary": "Mayo-free curried chicken lunch wrap tossing tender shredded chicken, finely diced sweet apple, crisp celery, romaine, and Greek yogurt perfumed with turmeric and toasted fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-lunch-curried-poached-chicken-apple-fenugreek-wrap.webp",
+      "image_alt": "A whole wheat wrap reveals romaine and tender poached chicken salad with diced apple and celery.",
       "ingredients": ["fenugreek seed", "chicken", "apple", "celery stalk", "yogurt", "turmeric", "coriander seed", "romaine lettuce"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.25, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly toasted 35 seconds and finely ground"},
@@ -600,6 +636,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Smoky-sweet baingan-style lunch bowl pairing meltingly roasted eggplant and ripe tomatoes simmered with garlic, ginger, cilantro, and gently tempered fenugreek seed over brown rice.",
+      "image": "fenugreek-seed/fenugreek-seed-lunch-roasted-eggplant-tomato-fenugreek-chutney-bowl.webp",
+      "image_alt": "Soft roasted eggplant in tomato chutney sits over warm brown rice under chopped fresh cilantro.",
       "ingredients": ["fenugreek seed", "eggplant", "tomato", "garlic", "ginger", "cilantro", "olive oil", "brown rice"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "whole fenugreek seeds"},
@@ -633,6 +671,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Balanced South Indian-style midday bowl topping tender green lentils with cool cucumber-mint yogurt raita, ruby pomegranate arils, and a sizzling olive-oil fenugreek tempering.",
+      "image": "fenugreek-seed/fenugreek-seed-lunch-kefir-cucumber-tempered-fenugreek-raita-bowl.webp",
+      "image_alt": "Cooked lentils and cucumber mint yogurt sit side by side under tempered seeds and pomegranate arils.",
       "ingredients": ["fenugreek seed", "yogurt", "lentil", "cucumber", "pomegranate arils", "spearmint", "cumin", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "whole fenugreek seeds", "note": "soaked 15 minutes in warm water and patted dry"},
@@ -666,6 +706,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Beloved South Indian sambar simmering split red lentils, tender butternut squash, carrots, tomato, coriander seed, curry leaves, and lightly toasted fenugreek seed into velvet stew.",
+      "image": "fenugreek-seed/fenugreek-seed-dinner-south-indian-sambar-vegetable-lentil-stew.webp",
+      "image_alt": "A warm bowl of golden red lentil sambar holds diced squash, carrot, tomato, and cooked curry leaves.",
       "ingredients": ["fenugreek seed", "lentil", "butternut squash", "carrot", "tomato", "coriander seed", "turmeric", "curry leaf", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.75, "unit": "tsp", "item": "whole fenugreek seeds", "note": "lightly dry-toasted 35 seconds and finely ground"},
@@ -700,6 +742,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Coastal Kerala-style supper poaching tender salmon fillets in golden ginger, garlic, turmeric, and light coconut broth perfumed with curry leaves and gently bloomed fenugreek seeds.",
+      "image": "fenugreek-seed/fenugreek-seed-dinner-golden-fenugreek-ginger-coconut-salmon-curry.webp",
+      "image_alt": "Poached salmon rests over brown rice in golden coconut and turmeric broth with wilted curry leaves.",
       "ingredients": ["fenugreek seed", "salmon", "coconut milk", "ginger", "garlic", "turmeric", "curry leaf", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "whole fenugreek seeds"},
@@ -734,6 +778,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Comforting weeknight plant-based curry simmering plump chickpeas and wilted baby spinach in a ginger-tomato sauce scented with cumin, coriander, and maple-warm fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-dinner-chickpea-spinach-tomato-fenugreek-curry.webp",
+      "image_alt": "Chickpeas, wilted spinach, and tomato in a warm curry sauce are served over brown rice.",
       "ingredients": ["fenugreek seed", "chickpeas", "spinach", "tomato", "onion", "ginger", "cumin", "coriander seed", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly dry-toasted 35 seconds and finely ground"},
@@ -768,6 +814,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Aromatic skillet braise simmering tender chicken thighs with sweet onions, chopped apricots, ginger, Ceylon cinnamon, toasted almonds, and golden fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-dinner-braised-chicken-apricot-fenugreek-skillet.webp",
+      "image_alt": "Tender braised chicken and apricot halves in a golden sauce top pearl barley with toasted sliced almonds.",
       "ingredients": ["fenugreek seed", "chicken", "apricot", "onion", "ginger", "cinnamon", "almond", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "fenugreek seeds", "note": "soaked 15 minutes in warm water and drained"},
@@ -801,6 +849,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Caramelized sheet-pan supper roasting bite-sized cauliflower florets, diced sweet potatoes, and chickpeas with olive oil, golden turmeric, lemon, cilantro, and ground toasted fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-dinner-roasted-cauliflower-sweet-potato-fenugreek-tray.webp",
+      "image_alt": "Roasted cauliflower, sweet potato, and chickpeas with cilantro are plated alongside a spoonful of plain yogurt.",
       "ingredients": ["fenugreek seed", "cauliflower", "sweet potato", "chickpeas", "turmeric", "olive oil", "lemon", "cilantro"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly dry-toasted 35 seconds and finely ground"},
@@ -834,6 +884,8 @@
       "cook_minutes": 34,
       "servings": 4,
       "summary": "Deeply savory mild Ethiopian-style stew simmering small-diced lean beef with sweet caramelized onions, crushed tomatoes, garlic, ginger, black pepper, and toasted fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-dinner-ethiopian-beef-tomato-fenugreek-stew.webp",
+      "image_alt": "Small pieces of tender beef and sweet onion in tomato sauce are served over brown rice.",
       "ingredients": ["fenugreek seed", "beef", "onion", "tomato", "ginger", "garlic", "black pepper", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly dry-toasted 35 seconds and finely ground"},
@@ -867,6 +919,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Earthy umami supper tossing browned shiitake mushrooms, crisp-tender broccoli florets, garlic, sesame oil, and nutty buckwheat groats with maple-warm toasted fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-dinner-shiitake-broccoli-fenugreek-buckwheat-skillet.webp",
+      "image_alt": "A ceramic bowl holds cooked buckwheat groats mixed with sliced shiitake mushrooms and tender broccoli florets.",
       "ingredients": ["fenugreek seed", "shiitake mushroom", "broccoli", "buckwheat groats", "garlic", "olive oil", "sesame oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.375, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly dry-toasted 35 seconds and finely ground"},
@@ -899,6 +953,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Tagine-style skillet supper simmering lean ground lamb, sweet butternut squash, chickpeas, chopped Medjool dates, cinnamon, coriander, and lightly toasted fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-dinner-moroccan-lamb-butternut-fenugreek-tagine.webp",
+      "image_alt": "Spiced ground lamb, squash, chickpeas, and chopped dates in thick pan juices sit over fluffy quinoa.",
       "ingredients": ["fenugreek seed", "lamb", "butternut squash", "chickpeas", "date", "cinnamon", "coriander seed", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly toasted 35 seconds and finely ground"},
@@ -932,6 +988,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Sri Lankan-inspired coastal supper steaming fresh mussels in fragrant light coconut broth tempered with fenugreek seeds, curry leaves, fresh ginger, turmeric, and lemon.",
+      "image": "fenugreek-seed/fenugreek-seed-dinner-creamy-coconut-mussels-fenugreek-curry-leaf.webp",
+      "image_alt": "Open cooked mussels sit in golden coconut and turmeric broth with wilted curry leaves.",
       "ingredients": ["fenugreek seed", "mussels", "coconut milk", "ginger", "turmeric", "curry leaf", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "whole fenugreek seeds"},
@@ -965,6 +1023,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Jewel-red one-skillet pilaf warming grated sweet beetroot, tender cooked lentils, and brown rice in olive oil tempered with fenugreek seed, fennel seed, ginger, and fresh cilantro.",
+      "image": "fenugreek-seed/fenugreek-seed-dinner-bengali-roasted-beet-lentil-fenugreek-pilaf.webp",
+      "image_alt": "Ruby beetroot, brown rice, and lentil pilaf fills a bowl topped with chopped fresh cilantro.",
       "ingredients": ["fenugreek seed", "beetroot", "brown rice", "lentil", "fennel seed", "ginger", "cilantro", "olive oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "whole fenugreek seeds"},
@@ -998,6 +1058,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety dairy-free morning shake blending soaked plump fenugreek seeds, soft Medjool dates, Ceylon cinnamon, frozen banana, oat milk, and cold-pressed flaxseed oil.",
+      "image": "fenugreek-seed/fenugreek-seed-smoothies-maple-warm-date-cinnamon-oat-smoothie.webp",
+      "image_alt": "A clear glass holds a lightly frothy tan date, cinnamon, and oat smoothie.",
       "ingredients": ["fenugreek seed", "date", "cinnamon", "banana", "oat milk", "flaxseed oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.75, "unit": "tsp", "item": "whole fenugreek seeds", "note": "soaked overnight or 2 hours in 2 tbsp warm water until plump and soft"},
@@ -1029,6 +1091,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Butterscotch-smooth shake blending frozen ripe banana, roasted almond butter, pure vanilla, almond milk, rolled oats, and a warm pinch of lightly toasted ground fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-smoothies-banana-almond-butter-vanilla-fenugreek.webp",
+      "image_alt": "A tall clear glass holds a smooth beige banana and roasted almond butter smoothie.",
       "ingredients": ["fenugreek seed", "banana", "almond", "vanilla", "oats", "almond milk"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.25, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly dry-toasted 35 seconds until pale gold and finely ground"},
@@ -1060,6 +1124,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cozy golden-amber smoothie whipping chilled roasted sweet potato, soaked fenugreek seeds, grated fresh ginger, cinnamon, Medjool date, oat milk, and cold-pressed flaxseed oil.",
+      "image": "fenugreek-seed/fenugreek-seed-smoothies-sweet-potato-ginger-flax-fenugreek.webp",
+      "image_alt": "A creamy orange roasted sweet potato and ginger smoothie is served over two ice cubes.",
       "ingredients": ["fenugreek seed", "sweet potato", "ginger", "cinnamon", "date", "oat milk", "flaxseed oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "whole fenugreek seeds", "note": "soaked 2 hours in warm water and drained"},
@@ -1092,6 +1158,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny probiotic lassi-style smoothie blending chilled cantaloupe, frozen banana, plain Greek yogurt, golden turmeric, fresh ginger, black pepper, and soaked fenugreek seeds.",
+      "image": "fenugreek-seed/fenugreek-seed-smoothies-golden-turmeric-cantaloupe-banana-fenugreek.webp",
+      "image_alt": "A clear glass holds a golden cantaloupe and banana yogurt smoothie with fine bubbles.",
       "ingredients": ["fenugreek seed", "cantaloupe", "banana", "yogurt", "turmeric", "ginger", "black pepper"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "whole fenugreek seeds", "note": "soaked 2 hours in warm water and drained"},
@@ -1124,6 +1192,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Orchard breakfast shake blending sweet crisp apple, rolled oats, soaked fenugreek seeds, Medjool date, Ceylon cinnamon, almond milk, and cold-pressed walnut oil.",
+      "image": "fenugreek-seed/fenugreek-seed-smoothies-spiced-apple-oats-walnut-oil-fenugreek.webp",
+      "image_alt": "A plain tumbler holds a creamy tan apple, rolled oat, and walnut oil smoothie with fine bubbles.",
       "ingredients": ["fenugreek seed", "apple", "oats", "date", "cinnamon", "almond milk", "walnut oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "whole fenugreek seeds", "note": "soaked 2 hours in warm water and drained"},
@@ -1156,6 +1226,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky abish-inspired smoothie uniting soaked fenugreek gel, frozen banana, soft Medjool date, 70% dark chocolate, cinnamon, and chilled almond milk.",
+      "image": "fenugreek-seed/fenugreek-seed-smoothies-ethiopian-abish-date-cacao-almond.webp",
+      "image_alt": "A short glass holds a thick chocolate brown shake of banana, date, and dark chocolate.",
       "ingredients": ["fenugreek seed", "banana", "date", "dark chocolate", "cinnamon", "almond milk"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.75, "unit": "tsp", "item": "whole fenugreek seeds", "note": "soaked overnight in 3 tbsp water, drained lightly"},
@@ -1187,6 +1259,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Deep violet probiotic smoothie combining tangy plain kefir, wild blueberries, juicy ripe pear, Ceylon cinnamon, flaxseed oil, and a maple-warm pinch of toasted fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-smoothies-blueberry-pear-kefir-cinnamon-fenugreek.webp",
+      "image_alt": "A thick violet blueberry, pear, and kefir smoothie fills a clear glass on a warm stone surface.",
       "ingredients": ["fenugreek seed", "kefir", "blueberry", "pear", "cinnamon", "flaxseed oil"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.25, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly dry-toasted 35 seconds and finely ground"},
@@ -1218,6 +1292,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Middle Eastern halva-inspired smoothie blending smooth sesame tahini, frozen banana, 70% dark chocolate, oat milk, and lightly toasted maple-warm fenugreek seed.",
+      "image": "fenugreek-seed/fenugreek-seed-smoothies-dark-chocolate-tahini-banana-fenugreek.webp",
+      "image_alt": "A plain tumbler holds a smooth chocolate brown tahini, banana, and oat smoothie with fine bubbles.",
       "ingredients": ["fenugreek seed", "dark chocolate", "sesame seed", "banana", "oat milk", "date"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.25, "unit": "tsp", "item": "fenugreek seeds", "note": "lightly dry-toasted 35 seconds and finely ground"},
@@ -1249,6 +1325,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Golden South Asian-inspired lassi blending chilled strained fenugreek seed tea with steamed sweet carrot, peeled navel orange, Greek yogurt, and fresh grated ginger.",
+      "image": "fenugreek-seed/fenugreek-seed-smoothies-carrot-orange-ginger-yogurt-fenugreek.webp",
+      "image_alt": "A pale orange carrot and yogurt lassi stands in a clear tumbler with ice floating on top.",
       "ingredients": ["fenugreek seed", "carrot", "orange", "ginger", "yogurt", "water"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.75, "unit": "tsp", "item": "whole fenugreek seeds", "note": "steeped 5 minutes in 1/3 cup hot water, strained and chilled"},
@@ -1280,6 +1358,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Wholesome North African-inspired breakfast smoothie uniting chilled soft pearl barley, juicy apricots, toasted walnuts, cinnamon, oat milk, and soaked fenugreek seeds.",
+      "image": "fenugreek-seed/fenugreek-seed-smoothies-barley-apricot-walnut-cinnamon-fenugreek.webp",
+      "image_alt": "A pale apricot smoothie blended with cooked barley and walnuts is served over ice in a clear glass.",
       "ingredients": ["fenugreek seed", "barley", "apricot", "walnut", "cinnamon", "oat milk"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 0.5, "unit": "tsp", "item": "whole fenugreek seeds", "note": "soaked 2 hours in warm water and drained"},
@@ -1311,6 +1391,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Reviving golden wellness press blending chilled strained fenugreek seed tea with crisp cored apple, zesty fresh ginger, and bright lemon juice.",
+      "image": "fenugreek-seed/fenugreek-seed-juices-steeped-fenugreek-ginger-lemon-apple-wellness.webp",
+      "image_alt": "Golden apple and ginger juice fills a clear glass over ice on warm stone.",
       "ingredients": ["fenugreek seed", "apple", "ginger", "lemon", "water"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 1.5, "unit": "tsp", "item": "whole fenugreek seeds", "note": "steeped 5 minutes in 3/4 cup hot water, strained and chilled"},
@@ -1341,6 +1423,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Luminous amber juice pairing chilled strained fenugreek seed infusion with freshly pressed sweet carrots, navel orange, ginger, turmeric, and a tiny crack of black pepper.",
+      "image": "fenugreek-seed/fenugreek-seed-juices-golden-carrot-orange-turmeric-fenugreek-press.webp",
+      "image_alt": "Vivid orange carrot and turmeric juice fills a clear tumbler over translucent ice cubes.",
       "ingredients": ["fenugreek seed", "carrot", "orange", "turmeric", "ginger", "black pepper", "water"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 1.5, "unit": "tsp", "item": "whole fenugreek seeds", "note": "steeped 5 minutes in 1/2 cup hot water, strained and chilled"},
@@ -1373,6 +1457,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Chilled twist on classic Egyptian helba tea, pairing strained golden fenugreek infusion with crisp green apple, cooling fresh spearmint leaves, and bright lemon juice.",
+      "image": "fenugreek-seed/fenugreek-seed-juices-egyptian-helba-lemon-spearmint-apple-cooler.webp",
+      "image_alt": "Pale golden apple, lemon, and spearmint cooler is served over ice in a tall glass.",
       "ingredients": ["fenugreek seed", "lemon", "spearmint", "apple", "water"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 1.5, "unit": "tsp", "item": "whole fenugreek seeds", "note": "steeped 5 minutes in 1 cup hot water, strained and chilled"},
@@ -1403,6 +1489,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Aromatic autumn juice uniting chilled fenugreek-cinnamon infusion with pressed ripe pear, fresh grated ginger, and a bright squeeze of lemon.",
+      "image": "fenugreek-seed/fenugreek-seed-juices-spiced-pear-ginger-cinnamon-fenugreek-press.webp",
+      "image_alt": "Golden pear and ginger orchard juice sits in a short clear tumbler over ice.",
       "ingredients": ["fenugreek seed", "pear", "ginger", "cinnamon", "lemon", "water"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 1.5, "unit": "tsp", "item": "whole fenugreek seeds", "note": "steeped 5 minutes with cinnamon in 3/4 cup hot water and chilled"},
@@ -1434,6 +1522,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Antioxidant-rich crimson tonic pairing chilled golden fenugreek tea with sweet navel orange juice, pulsed ruby pomegranate arils, and fresh ginger.",
+      "image": "fenugreek-seed/fenugreek-seed-juices-pomegranate-orange-ginger-fenugreek-tonic.webp",
+      "image_alt": "A clear glass holds vivid ruby pomegranate and orange juice over ice with a thin frothy rim.",
       "ingredients": ["fenugreek seed", "pomegranate arils", "orange", "ginger", "water"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 1.5, "unit": "tsp", "item": "whole fenugreek seeds", "note": "steeped 5 minutes in 1/2 cup hot water, strained and chilled"},
@@ -1464,6 +1554,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Clean green wellness juice combining chilled strained fenugreek infusion with hydrating celery stalks, crisp green apple, fresh ginger, and bright lemon.",
+      "image": "fenugreek-seed/fenugreek-seed-juices-celery-apple-lemon-ginger-fenugreek-press.webp",
+      "image_alt": "Fresh celery and green apple juice fills a plain tumbler with a thin line of foam.",
       "ingredients": ["fenugreek seed", "celery stalk", "apple", "ginger", "lemon", "water"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 1.25, "unit": "tsp", "item": "whole fenugreek seeds", "note": "steeped 5 minutes in 1/2 cup hot water, strained and chilled"},
@@ -1495,6 +1587,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Ruby spiced iced tea steeping mild black tea alongside lightly toasted fenugreek seeds, blended with strained sweet dark cherries and fresh orange juice.",
+      "image": "fenugreek-seed/fenugreek-seed-juices-black-tea-dark-cherry-orange-fenugreek-cooler.webp",
+      "image_alt": "Deep red black tea and sweet cherry cooler is served over a few clear ice cubes.",
       "ingredients": ["fenugreek seed", "black tea", "cherry", "orange", "water"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 1, "unit": "tsp", "item": "whole fenugreek seeds", "note": "lightly toasted 30 seconds and steeped with black tea 3.5 minutes"},
@@ -1525,6 +1619,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Silky sunlit melon-citrus press uniting chilled golden fenugreek infusion with ripe sweet cantaloupe, peeled navel orange, fresh ginger, and a bright squeeze of lemon.",
+      "image": "fenugreek-seed/fenugreek-seed-juices-cantaloupe-orange-ginger-fenugreek-golden.webp",
+      "image_alt": "A clear tumbler holds bright orange cantaloupe and orange juice under a layer of ice.",
       "ingredients": ["fenugreek seed", "cantaloupe", "orange", "ginger", "lemon", "water"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 1.25, "unit": "tsp", "item": "whole fenugreek seeds", "note": "steeped 5 minutes in 1/2 cup hot water, strained and chilled"},
@@ -1556,6 +1652,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Deep ruby root-and-spice press blending chilled strained fenugreek seed tea with fresh beetroot, sweet carrot, zesty ginger, and bright lemon juice.",
+      "image": "fenugreek-seed/fenugreek-seed-juices-beetroot-carrot-lemon-ginger-fenugreek-press.webp",
+      "image_alt": "A glass of deep ruby beetroot and carrot juice shows a few clear ice cubes.",
       "ingredients": ["fenugreek seed", "beetroot", "carrot", "ginger", "lemon", "water"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 1.5, "unit": "tsp", "item": "whole fenugreek seeds", "note": "steeped 5 minutes in 1/2 cup hot water, strained and chilled"},
@@ -1587,6 +1685,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Naturally caffeine-free amber botanical tonic steeping red rooibos, whole fenugreek seeds, and Ceylon cinnamon, then chilled and pressed with sweet apple and lemon.",
+      "image": "fenugreek-seed/fenugreek-seed-juices-rooibos-apple-lemon-cinnamon-fenugreek-tonic.webp",
+      "image_alt": "Amber rooibos and apple tonic is served over ice in a short glass on pale stone.",
       "ingredients": ["fenugreek seed", "rooibos", "apple", "cinnamon", "lemon", "water"],
       "ingredient_details": [
         {"key": "fenugreek seed", "amount": 1.25, "unit": "tsp", "item": "whole fenugreek seeds", "note": "steeped 5 minutes with rooibos and cinnamon"},

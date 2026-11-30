@@ -11,6 +11,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Aromatic Mediterranean rolled oats infused with lightly toasted crushed fennel seeds, milk, sweet orange zest, and honey.",
+      "image": "fennel-seed/fennel-seed-breakfast-toasted-fennel-orange-oats.webp",
+      "image_alt": "Creamy rolled oats are topped with orange segments, sliced almonds, and a light drizzle of honey.",
       "ingredients": [
         "fennel seed",
         "oats",
@@ -87,6 +89,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Sweet Italian sausage flavor made lean and low-sodium using ground turkey seasoned with toasted crushed fennel seeds and garlic folded into soft eggs.",
+      "image": "fennel-seed/fennel-seed-breakfast-turkey-fennel-scramble.webp",
+      "image_alt": "Soft scrambled eggs, ground turkey, and wilted spinach share a plate with toasted fennel seed.",
       "ingredients": [
         "fennel seed",
         "ground turkey",
@@ -165,6 +169,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Creamy plain Greek yogurt layered with ripe diced pear, toasted rolled oats, and warm honey scented with toasted crushed fennel seeds.",
+      "image": "fennel-seed/fennel-seed-breakfast-pear-yogurt-fennel-honey.webp",
+      "image_alt": "Diced pear and toasted rolled oats sit on Greek yogurt beneath a glossy fennel honey drizzle.",
       "ingredients": [
         "fennel seed",
         "greek yogurt",
@@ -236,6 +242,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Creamy cannellini beans gently simmered with toasted crushed fennel seeds, burst cherry tomatoes, garlic, and extra-virgin olive oil on whole-grain toast.",
+      "image": "fennel-seed/fennel-seed-breakfast-tuscan-white-bean-toast.webp",
+      "image_alt": "Creamy cannellini beans and burst cherry tomatoes are piled onto a slice of toasted whole-grain bread.",
       "ingredients": [
         "fennel seed",
         "cannellini beans",
@@ -316,6 +324,8 @@
       "cook_minutes": 1,
       "servings": 2,
       "summary": "Make-ahead creamy rolled oats infused with toasted crushed fennel seeds, cardamom, almond milk, chia seeds, and sweet chopped dates.",
+      "image": "fennel-seed/fennel-seed-breakfast-spiced-chai-overnight-oats.webp",
+      "image_alt": "An open glass jar holds creamy overnight oats with scattered chia specks and pieces of chopped date.",
       "ingredients": [
         "fennel seed",
         "oats",
@@ -394,6 +404,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Creamy dairy-free Italian soup built on dry-toasted crushed fennel seeds, sweet carrots, garlic, cannellini beans, and bright lemon.",
+      "image": "fennel-seed/fennel-seed-lunch-tuscan-fennel-white-bean-soup.webp",
+      "image_alt": "A plain ceramic bowl holds smooth orange carrot and white bean soup with a lightly swirled surface.",
       "ingredients": [
         "fennel seed",
         "cannellini beans",
@@ -482,6 +494,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized sweet carrots roasted with olive oil and toasted crushed fennel seeds, served over fluffy quinoa, baby spinach, orange segments, and chickpeas.",
+      "image": "fennel-seed/fennel-seed-lunch-roasted-carrot-fennel-quinoa-bowl.webp",
+      "image_alt": "Fennel-roasted carrots and orange segments top quinoa, chickpeas, and baby spinach in a shallow bowl.",
       "ingredients": [
         "fennel seed",
         "carrot",
@@ -570,6 +584,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Savory rustic Italian lunch soup simmering brown lentils, crushed tomatoes, garlic, baby spinach, and fragrant toasted crushed fennel seeds.",
+      "image": "fennel-seed/fennel-seed-lunch-italian-tomato-fennel-lentil-soup.webp",
+      "image_alt": "A bowl of brown lentils and crushed tomato broth holds glossy pieces of wilted baby spinach.",
       "ingredients": [
         "fennel seed",
         "lentils",
@@ -655,6 +671,8 @@
       "cook_minutes": 1,
       "servings": 2,
       "summary": "Crisp no-cook Sicilian-inspired salad layering steamed beets, sweet orange segments, baby spinach, white beans, and toasted fennel-lemon vinaigrette.",
+      "image": "fennel-seed/fennel-seed-lunch-citrus-beet-fennel-salad.webp",
+      "image_alt": "Beetroot cubes, orange segments, and creamy white beans are tossed with baby spinach in fennel vinaigrette.",
       "ingredients": [
         "fennel seed",
         "beet",
@@ -741,6 +759,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Soft spoonable whole-wheat orzo tossed with extra-virgin olive oil infused with toasted crushed fennel seeds, lemon zest, sweet peas, and poached salmon.",
+      "image": "fennel-seed/fennel-seed-lunch-poached-salmon-fennel-orzo.webp",
+      "image_alt": "Warm whole-wheat orzo is tossed with flaked poached salmon, sweet green peas, and lemon zest.",
       "ingredients": [
         "fennel seed",
         "salmon",
@@ -818,6 +838,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky baked salmon fillets rubbed with extra-virgin olive oil, garlic, orange zest, and fragrant toasted crushed fennel seeds beside tender green beans.",
+      "image": "fennel-seed/fennel-seed-dinner-fennel-crusted-baked-salmon.webp",
+      "image_alt": "An orange and fennel crust covers baked salmon served beside a pile of tender green beans.",
       "ingredients": [
         "fennel seed",
         "salmon",
@@ -897,6 +919,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Weeknight comfort pasta browning lean ground turkey with toasted crushed fennel seeds, garlic, broccoli florets, olive oil, and Parmesan.",
+      "image": "fennel-seed/fennel-seed-dinner-lean-turkey-sausage-pasta.webp",
+      "image_alt": "Rigatoni is tossed with browned ground turkey and broccoli, with fine Parmesan visible between the pieces.",
       "ingredients": [
         "fennel seed",
         "ground turkey",
@@ -982,6 +1006,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Moist chicken thighs braised gently in crushed tomatoes, garlic, baby spinach, and toasted crushed fennel seeds over creamy polenta.",
+      "image": "fennel-seed/fennel-seed-dinner-braised-fennel-seed-chicken-tomatoes.webp",
+      "image_alt": "Tender tomato-braised chicken thighs and wilted spinach are served over a soft bed of golden polenta.",
       "ingredients": [
         "fennel seed",
         "chicken",
@@ -1067,6 +1093,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Lean pork tenderloin rubbed with toasted crushed fennel seeds, rosemary, garlic, lemon zest, and olive oil roasted alongside halved baby potatoes.",
+      "image": "fennel-seed/fennel-seed-dinner-pork-tenderloin-fennel-roast.webp",
+      "image_alt": "Pork tenderloin medallions are served beside roasted baby potato halves, with crushed fennel and rosemary visible.",
       "ingredients": [
         "fennel seed",
         "pork tenderloin",
@@ -1153,6 +1181,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Meltingly tender peeled eggplant and chickpeas simmered in olive oil, garlic, crushed tomatoes, and aromatic toasted crushed fennel seeds.",
+      "image": "fennel-seed/fennel-seed-dinner-braised-chickpea-eggplant-fennel.webp",
+      "image_alt": "Soft eggplant and chickpea stew is spooned over brown rice and sprinkled with chopped parsley.",
       "ingredients": [
         "fennel seed",
         "eggplant",
@@ -1239,6 +1269,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Cooling, digestion-friendly smoothie uniting frozen mango, plain Greek yogurt, milk, and chilled tea steeped from lightly toasted fennel seeds.",
+      "image": "fennel-seed/fennel-seed-smoothie-saunf-mango-yogurt.webp",
+      "image_alt": "A plain clear glass holds a creamy golden mango and yogurt smoothie with a smooth surface.",
       "ingredients": [
         "fennel seed",
         "mango",
@@ -1310,6 +1342,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Soothing dairy-free morning glass blending ripe peeled pear, rolled oats, oat milk, vanilla, and chilled toasted fennel seed tea.",
+      "image": "fennel-seed/fennel-seed-smoothie-pear-oat-fennel-milk.webp",
+      "image_alt": "A tall clear glass holds a creamy beige pear and oat smoothie with tiny surface bubbles.",
       "ingredients": [
         "fennel seed",
         "pear",
@@ -1382,6 +1416,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Refreshing green refresher pairing chilled brewed toasted fennel seed tea with baby spinach, sweet apple, banana, and fresh lemon.",
+      "image": "fennel-seed/fennel-seed-smoothie-apple-spinach-fennel-green.webp",
+      "image_alt": "A tall clear tumbler holds a bright green apple and spinach smoothie with a lightly frothy surface.",
       "ingredients": [
         "fennel seed",
         "apple",
@@ -1461,6 +1497,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Antioxidant purple smoothie combining frozen blueberries, fresh orange juice, Greek yogurt, banana, and steeped toasted fennel seed infusion.",
+      "image": "fennel-seed/fennel-seed-smoothie-blueberry-orange-fennel.webp",
+      "image_alt": "A clear glass holds a thick purple blueberry and orange yogurt smoothie with fine surface bubbles.",
       "ingredients": [
         "fennel seed",
         "blueberry",
@@ -1539,6 +1577,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Gut-friendly cultured smoothie uniting plain kefir, sweet frozen pineapple, grated fresh ginger, and chilled toasted fennel seed infusion.",
+      "image": "fennel-seed/fennel-seed-smoothie-pineapple-ginger-kefir.webp",
+      "image_alt": "A tall clear glass holds a pale yellow pineapple and kefir smoothie beneath a frothy surface.",
       "ingredients": [
         "fennel seed",
         "pineapple",
@@ -1610,6 +1650,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Beloved North Indian cooling tonic steeping lightly toasted fennel seeds with honey, fresh lemon juice, and chilled water, strained crystal clear over ice.",
+      "image": "fennel-seed/fennel-seed-juice-indian-saunf-sharbat-cooler.webp",
+      "image_alt": "A tall clear glass holds pale golden fennel and lemon sharbat served over clear ice cubes.",
       "ingredients": [
         "fennel seed",
         "lemon",
@@ -1680,6 +1722,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Cooling green spa press uniting chilled brewed toasted fennel seed tea, fresh pressed cucumber juice, bright lime, and spearmint.",
+      "image": "fennel-seed/fennel-seed-juice-cucumber-lime-fennel-spa.webp",
+      "image_alt": "A short glass holds green cucumber and lime cooler over ice, topped with a fresh spearmint sprig.",
       "ingredients": [
         "fennel seed",
         "cucumber",
@@ -1757,6 +1801,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Refreshing Italian citrus spritzer pairing freshly squeezed sweet orange juice, chilled steeped toasted fennel infusion, and sparkling water.",
+      "image": "fennel-seed/fennel-seed-juice-sicilian-orange-fennel-press.webp",
+      "image_alt": "A tall glass holds sparkling orange and fennel juice over ice with fine bubbles collecting at the rim.",
       "ingredients": [
         "fennel seed",
         "orange",
@@ -1827,6 +1873,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Crisp unfiltered pressed apple juice gently infused with dry-toasted fennel seeds and fresh ginger, brightened with lemon and poured over ice.",
+      "image": "fennel-seed/fennel-seed-juice-apple-ginger-fennel-press.webp",
+      "image_alt": "Cloudy golden apple and ginger cooler fills a clear tumbler with ice cubes floating at the surface.",
       "ingredients": [
         "fennel seed",
         "apple",
@@ -1897,6 +1945,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Bright golden press layering chilled steeped toasted fennel seed tea with pure pear juice, pineapple juice, and fresh lime.",
+      "image": "fennel-seed/fennel-seed-juice-pineapple-pear-fennel-press.webp",
+      "image_alt": "A short glass holds golden pineapple and pear juice served over ice with a clear rim.",
       "ingredients": [
         "fennel seed",
         "pear",
@@ -1974,6 +2024,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Soothing quick pearl barley gently perfumed with finely crushed fennel seed, mashed banana, bright orange zest, blueberries, and fruity olive oil.",
+      "image": "fennel-seed/fennel-seed-syn-breakfast-fennel-orange-banana-barley-porridge.webp",
+      "image_alt": "Soft barley porridge holds blueberries and orange zest beneath a light sheen of olive oil.",
       "ingredients": [
         "fennel seed",
         "barley",
@@ -2058,6 +2110,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Creamy gentle morning eggs folded with softened celery stalk, finely crushed fennel seed, flaky poached salmon, fresh tarragon, and olive oil.",
+      "image": "fennel-seed/fennel-seed-syn-breakfast-fennel-salmon-celery-tarragon-eggs.webp",
+      "image_alt": "Creamy scrambled eggs are folded with flaked poached salmon, softened celery, and chopped fresh tarragon.",
       "ingredients": [
         "fennel seed",
         "salmon",
@@ -2142,6 +2196,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Lightly toasted soft bread layered with fluffy ricotta and topped with warm cherries simmered with crushed fennel seed, cinnamon, and walnut oil.",
+      "image": "fennel-seed/fennel-seed-syn-breakfast-fennel-cherry-cinnamon-ricotta-toast.webp",
+      "image_alt": "Whipped ricotta covers a piece of toast topped with warm cinnamon cherries and glossy walnut oil.",
       "ingredients": [
         "fennel seed",
         "cherry",
@@ -2220,6 +2276,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Comforting chai-spiced rolled oats simmered in mild black tea with crushed fennel seed, grated ginger, fresh raspberries, and flaxseed oil.",
+      "image": "fennel-seed/fennel-seed-syn-breakfast-fennel-black-tea-ginger-chai-oats.webp",
+      "image_alt": "Fresh raspberries top creamy rolled oats simmered in black tea with ginger and crushed fennel seed.",
       "ingredients": [
         "fennel seed",
         "black tea",
@@ -2302,6 +2360,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Greek yogurt dusted with finely ground toasted fennel seed, topped with ripe cantaloupe cubes, halved grapes, spearmint, and pumpkin seed oil.",
+      "image": "fennel-seed/fennel-seed-syn-breakfast-fennel-cantaloupe-spearmint-yogurt-parfait.webp",
+      "image_alt": "Diced cantaloupe, halved grapes, and spearmint sit over Greek yogurt with a light oil drizzle.",
       "ingredients": [
         "fennel seed",
         "cantaloupe",
@@ -2379,6 +2439,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic Sicilian-style lunch pairing flaky poached salmon, sweet orange segments, thinly sliced celery stalk, finely crushed fennel seed, basil, and olive oil.",
+      "image": "fennel-seed/fennel-seed-syn-lunch-fennel-salmon-orange-celery-sicilian-salad.webp",
+      "image_alt": "Flaked poached salmon, orange segments, and sliced celery share a plate with torn fresh basil.",
       "ingredients": [
         "fennel seed",
         "salmon",
@@ -2456,6 +2518,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Aromatic Italian-country soup simmering shredded chicken, pearl barley, finely diced celery stalk, crushed fennel seed, rosemary, black pepper, and olive oil.",
+      "image": "fennel-seed/fennel-seed-syn-lunch-fennel-chicken-barley-rosemary-soup.webp",
+      "image_alt": "Shredded chicken, pearl barley, and diced celery are visible in a pale broth flecked with rosemary.",
       "ingredients": [
         "fennel seed",
         "chicken",
@@ -2546,6 +2610,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Smooth soothing carrot-celery puree gently infused with crushed fennel seed, turmeric, grated ginger, black pepper, and sunflower oil.",
+      "image": "fennel-seed/fennel-seed-syn-lunch-fennel-turmeric-ginger-carrot-veloute.webp",
+      "image_alt": "A shallow bowl holds smooth golden carrot and celery soup with a light swirl across the surface.",
       "ingredients": [
         "fennel seed",
         "celery stalk",
@@ -2636,6 +2702,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Bright Mediterranean lunch warming soft chickpeas with crushed fennel seed, cumin, finely diced celery stalk, ruby sumac, cilantro, and olive oil.",
+      "image": "fennel-seed/fennel-seed-syn-lunch-fennel-chickpea-sumac-cilantro-olive-salad.webp",
+      "image_alt": "Warm chickpeas and diced celery are tossed with ruby sumac, chopped cilantro, and olive oil.",
       "ingredients": [
         "fennel seed",
         "cumin",
@@ -2719,6 +2787,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Delicate no-cook chilled tofu accented with finely ground toasted fennel seed, diced red grapes, grated ginger, fresh shiso, and toasted sesame oil.",
+      "image": "fennel-seed/fennel-seed-syn-lunch-fennel-shiso-grape-tofu-sesame-bowl.webp",
+      "image_alt": "Soft silken tofu is topped with diced red grapes, ribbons of shiso, and a glossy sesame dressing.",
       "ingredients": [
         "fennel seed",
         "grape",
@@ -2796,6 +2866,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Classic coastal stew poaching flaky cod in saffron-orange broth infused with generous crushed fennel seed, thinly sliced celery stalk, thyme, and olive oil.",
+      "image": "fennel-seed/fennel-seed-syn-dinner-fennel-cod-saffron-orange-celery-braise.webp",
+      "image_alt": "A flaky cod fillet sits in golden saffron and celery broth with fresh orange zest.",
       "ingredients": [
         "fennel seed",
         "saffron",
@@ -2886,6 +2958,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Moist oven-baked salmon seasoned gently with finely crushed fennel seed, black pepper, and olive oil, served over warm thyme pearl barley finished with walnut oil.",
+      "image": "fennel-seed/fennel-seed-syn-dinner-fennel-salmon-thyme-barley-walnut-plate.webp",
+      "image_alt": "A fennel-crusted baked salmon fillet rests on warm pearl barley flecked with thyme and walnut oil.",
       "ingredients": [
         "fennel seed",
         "salmon",
@@ -2975,6 +3049,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender diced chicken simmered with creamy cannellini beans, finely diced celery stalk, generous crushed fennel seed, minced sage, black pepper, and olive oil.",
+      "image": "fennel-seed/fennel-seed-syn-dinner-fennel-chicken-sage-white-bean-skillet.webp",
+      "image_alt": "Tender diced chicken, creamy cannellini beans, and chopped celery sit in a shallow bowl of sage broth.",
       "ingredients": [
         "fennel seed",
         "chicken",
@@ -3066,6 +3142,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Aromatic home-style ground turkey gently simmered with finely crushed fennel seed, cinnamon, a floral pinch of Sichuan pepper, ginger, cilantro, and rice bran oil.",
+      "image": "fennel-seed/fennel-seed-syn-dinner-fennel-turkey-sichuan-ginger-rice-bran-bowl.webp",
+      "image_alt": "Crumbled ground turkey sits over warm rice with ginger and a topping of chopped cilantro.",
       "ingredients": [
         "fennel seed",
         "sichuan pepper",
@@ -3155,6 +3233,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Comforting South Asian-inspired panch-phoron style lentil stew simmering red lentils and squash with crushed fennel seed, nigella seed, cumin, turmeric, and sunflower oil.",
+      "image": "fennel-seed/fennel-seed-syn-dinner-fennel-lentil-nigella-turmeric-squash-stew.webp",
+      "image_alt": "Golden red lentil and squash stew is topped with a scattering of toasted black nigella seeds.",
       "ingredients": [
         "fennel seed",
         "nigella seed",
@@ -3252,6 +3332,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Calming purple morning shake blending chilled fennel seed tea, wild blueberries, frozen ripe banana, cinnamon, oat milk, and cold-pressed flaxseed oil.",
+      "image": "fennel-seed/fennel-seed-syn-smoothie-fennel-banana-blueberry-flax-smoothie.webp",
+      "image_alt": "A short clear tumbler holds a creamy purple blueberry and banana oat smoothie with fine froth.",
       "ingredients": [
         "fennel seed",
         "banana",
@@ -3329,6 +3411,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Bright golden citrus-melon shake blending chilled fennel infusion, peeled sweet orange, ripe cantaloupe, yogurt, and fruity extra-virgin olive oil.",
+      "image": "fennel-seed/fennel-seed-syn-smoothie-fennel-orange-cantaloupe-olive-smoothie.webp",
+      "image_alt": "A plain glass holds a smooth golden orange and cantaloupe yogurt smoothie with a faint surface sheen.",
       "ingredients": [
         "fennel seed",
         "orange",
@@ -3399,6 +3483,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Rich aromatic berry-cacao smoothie pairing chilled fennel tea, frozen dark cherries, finely chopped 70% dark chocolate, oat milk, and walnut oil.",
+      "image": "fennel-seed/fennel-seed-syn-smoothie-fennel-cherry-dark-choc-walnut-smoothie.webp",
+      "image_alt": "A clear glass holds a thick burgundy cherry and dark chocolate smoothie with fine bubbles.",
       "ingredients": [
         "fennel seed",
         "cherry",
@@ -3470,6 +3556,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Hydrating jade smoothie uniting chilled fennel infusion, peeled celery stalk, frozen green grapes, cooling spearmint, and sunflower oil.",
+      "image": "fennel-seed/fennel-seed-syn-smoothie-fennel-grape-celery-spearmint-smoothie.webp",
+      "image_alt": "A clear tumbler holds a vivid green grape and celery smoothie with a softly foamed surface.",
       "ingredients": [
         "fennel seed",
         "grape",
@@ -3541,6 +3629,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Gentle soothing evening smoothie uniting chilled fennel tea, frozen raspberries, calming lemon balm, soft chilled barley, and pumpkin seed oil.",
+      "image": "fennel-seed/fennel-seed-syn-smoothie-fennel-raspberry-lemon-balm-barley-smoothie.webp",
+      "image_alt": "A plain clear glass holds a creamy pink raspberry, lemon balm, and barley smoothie with a smooth surface.",
       "ingredients": [
         "fennel seed",
         "raspberry",
@@ -3618,6 +3708,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Golden digestive-friendly tonic combining chilled strained fennel tea, fresh orange juice, grated ginger, turmeric, and a tiny crack of black pepper.",
+      "image": "fennel-seed/fennel-seed-syn-juice-fennel-orange-ginger-turmeric-press.webp",
+      "image_alt": "A short clear tumbler holds a smooth vivid golden-orange tonic blended with orange, ginger, and turmeric.",
       "ingredients": [
         "fennel seed",
         "orange",
@@ -3688,6 +3780,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Cooling melon-garden press blending chilled strained fennel infusion with sweet cantaloupe, crisp celery stalk, and fresh spearmint.",
+      "image": "fennel-seed/fennel-seed-syn-juice-fennel-cantaloupe-celery-spearmint-cooler.webp",
+      "image_alt": "A clear glass holds softly frothy golden cantaloupe and celery juice with a thin ring of bubbles.",
       "ingredients": [
         "fennel seed",
         "cantaloupe",
@@ -3752,6 +3846,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Polyphenol-rich botanical press combining chilled fennel tea with fresh blueberries, sweet purple grapes, and tender sweet basil.",
+      "image": "fennel-seed/fennel-seed-syn-juice-fennel-grape-blueberry-basil-press.webp",
+      "image_alt": "A short clear glass holds deep purple grape and blueberry juice with a smooth, strained surface.",
       "ingredients": [
         "fennel seed",
         "grape",
@@ -3815,6 +3911,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Ruby iced chai-style press steeping mild black tea with crushed fennel seed and cinnamon, mixed with strained dark cherry nectar.",
+      "image": "fennel-seed/fennel-seed-syn-juice-fennel-black-tea-cherry-cinnamon-iced.webp",
+      "image_alt": "A short glass holds deep ruby chilled black tea and dark cherry juice with a still surface.",
       "ingredients": [
         "fennel seed",
         "black tea",
@@ -3885,6 +3983,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Velvet soothing press uniting chilled barley water, strained fennel tea, fresh raspberries, and calming lemon balm leaves.",
+      "image": "fennel-seed/fennel-seed-syn-juice-fennel-barley-water-raspberry-lemon-balm.webp",
+      "image_alt": "A clear low tumbler holds rich rose-colored raspberry and barley water tonic with a smooth surface.",
       "ingredients": [
         "fennel seed",
         "barley",
