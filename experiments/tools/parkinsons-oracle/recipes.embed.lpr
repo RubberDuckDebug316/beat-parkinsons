@@ -10,18 +10,23 @@ procedure Run;
 var
   LRepo: String;
   LRecipesDir: String;
+  LImagesDir: String;
   LOutput: String;
   LCatalog: TRecipeCatalog;
   LRoundTrip: TRecipeCatalog;
   LJson: UTF8String;
   LHash: String;
   LStream: TStringStream;
+  LBoundImages: Integer;
+  LImageBytes: Int64;
 begin
   if ParamCount <> 2 then
     raise EArgumentException.Create('Usage: recipes.embed REPOSITORY OUTPUT_JSON');
   LRepo := IncludeTrailingPathDelimiter(ExpandFileName(ParamStr(1)));
   LRecipesDir := LRepo + 'experiments' + PathDelim +
     '1000_see_what_sticks_food_all_recipes' + PathDelim + 'recipes';
+  LImagesDir := LRepo + 'experiments' + PathDelim +
+    '1000_see_what_sticks_food_all_recipes' + PathDelim + 'images';
   LOutput := ParamStr(2);
 
   LCatalog := TRecipeCatalog.Create;
@@ -29,6 +34,7 @@ begin
     LCatalog.LoadFromDirectory(LRecipesDir);
     if LCatalog.Count = 0 then
       raise EConvertError.Create('No recipes found in ' + LRecipesDir);
+    LCatalog.BindAndValidateImages(LImagesDir, LBoundImages, LImageBytes);
     LJson := UTF8String(LCatalog.ToJSONString(False));
 
     // Verify serialized output deserializes cleanly back into TRecipeCatalog.
@@ -46,6 +52,7 @@ begin
     try
       LStream.SaveToFile(LOutput);
       WriteLn('recipes=', LCatalog.Count, ' core_ingredients=', Length(LCatalog.CoreIngredients),
+        ' images=', LBoundImages, ' image_bytes=', LImageBytes,
         ' bytes=', LStream.Size, ' sha256=', LHash);
     finally
       LStream.Free;

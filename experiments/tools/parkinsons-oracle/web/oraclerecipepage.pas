@@ -517,6 +517,9 @@ var
   LTopbar: TNyxNode;
   LTools: TNyxNode;
   LHero: TNyxNode;
+  LHeroTop: TNyxNode;
+  LHeroCopy: TNyxNode;
+  LHeroMedia: TNyxNode;
   LBadges: TNyxNode;
   LIngPills: TNyxNode;
   LMetaGrid: TNyxNode;
@@ -640,17 +643,19 @@ begin
   LTopbar.Add(LTools);
   LPage.Add(LTopbar);
 
-  // Recipe Header & Meta Bar
+  // Recipe Header, Reserved Dish Photo & Meta Bar
   LHero := MakeNode(nkCard, 'recipe-sheet-hero');
+  LHeroTop := MakeNode(nkGrid, 'recipe-sheet-hero-top');
+  LHeroCopy := MakeNode(nkColumn, 'recipe-sheet-hero-copy');
   LBadges := MakeNode(nkRow, 'recipe-sheet-badges');
   LBadges.Add(MakeNode(nkBadge, 'recipe-sheet-cat', RecipeCategoryLabel(FRecipe.Category)));
   LBadges.Add(MakeNode(nkBadge, 'recipe-sheet-effort', RecipeEffortLabel(FRecipe.Effort)));
   LBadges.Add(MakeNode(nkBadge, 'recipe-sheet-core',
     'Main ingredient: ' + Capitalized(FRecipe.CoreIngredient)));
-  LHero.Add(LBadges);
+  LHeroCopy.Add(LBadges);
 
-  LHero.Add(MakeNode(nkHeading, 'recipe-sheet-title', FRecipe.Title));
-  LHero.Add(MakeNode(nkLabel, 'recipe-sheet-summary', FRecipe.Summary));
+  LHeroCopy.Add(MakeNode(nkHeading, 'recipe-sheet-title', FRecipe.Title));
+  LHeroCopy.Add(MakeNode(nkLabel, 'recipe-sheet-summary', FRecipe.Summary));
 
   if Length(FRecipe.Ingredients) > 0 then
   begin
@@ -674,8 +679,13 @@ begin
       else
         LIngPills.Add(MakeNode(nkBadge, LPillId, Capitalized(LPillName)));
     end;
-    LHero.Add(LIngPills);
+    LHeroCopy.Add(LIngPills);
   end;
+
+  LHeroMedia := MakeNode(nkPanel, 'recipe-sheet-hero-media');
+  LHeroTop.Add(LHeroCopy);
+  LHeroTop.Add(LHeroMedia);
+  LHero.Add(LHeroTop);
 
   LMetaGrid := MakeNode(nkGrid, 'recipe-sheet-meta');
   AddMetaTile('recipe-meta-prep', 'Prep time', FormatMinutesLabel(FRecipe.PrepMinutes));
@@ -800,7 +810,13 @@ begin
   FDoc.Free;
   FDoc := LDoc;
 
-  // Bind category/effort color attributes & accessibility metadata
+  // Bind finished-dish hero image slot & category/effort color attributes
+  PopulateRecipePhotoSlot(
+    FRenderer.ElementFor('recipe-sheet-hero-media'),
+    FRecipe.Image,
+    FRecipe.EffectiveImageAlt,
+    RecipeCategoryKey(FRecipe.Category),
+    True);
   FRenderer.ElementFor('recipe-sheet-cat').setAttribute('data-category',
     RecipeCategoryKey(FRecipe.Category));
   FRenderer.ElementFor('recipe-sheet-effort').setAttribute('data-effort',

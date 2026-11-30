@@ -455,6 +455,66 @@ begin
   Result := 'ingredients/' + LFile;
 end;
 
+function RecipePhotoPath(const AUri: String; out AMedia: String): String;
+const
+  Prefix = '/recipes/images/';
+var
+  LRest: String;
+  LSlash: Integer;
+  LCore: String;
+  LFile: String;
+  LStem: String;
+
+  function ValidSlug(const ASeg: String): Boolean;
+  var
+    LI: Integer;
+  begin
+    Result := False;
+    if (ASeg = '') or (Length(ASeg) > 110) then
+      Exit;
+    if (ASeg[1] = '-') or (ASeg[Length(ASeg)] = '-') then
+      Exit;
+    for LI := 1 to Length(ASeg) do
+      if not CharInSet(ASeg[LI], ['a'..'z', '0'..'9', '-']) then
+        Exit;
+    Result := True;
+  end;
+
+begin
+  Result := '';
+  AMedia := '';
+  if not StartsStr(Prefix, AUri) then
+    Exit;
+  LRest := Copy(AUri, Length(Prefix) + 1, MaxInt);
+  if (LRest = '') or (Length(LRest) > 160) then
+    Exit;
+  LSlash := Pos('/', LRest);
+  if (LSlash <= 1) or (LSlash >= Length(LRest)) then
+    Exit;
+  LCore := Copy(LRest, 1, LSlash - 1);
+  LFile := Copy(LRest, LSlash + 1, MaxInt);
+  if Pos('/', LFile) > 0 then
+    Exit;
+  if EndsStr('.webp', LFile) then
+  begin
+    LStem := Copy(LFile, 1, Length(LFile) - 5);
+    AMedia := 'image/webp';
+  end
+  else if EndsStr('.jpg', LFile) then
+  begin
+    LStem := Copy(LFile, 1, Length(LFile) - 4);
+    AMedia := 'image/jpeg';
+  end
+  else
+    Exit;
+  if not ValidSlug(LCore) or not ValidSlug(LStem) then
+  begin
+    AMedia := '';
+    Exit;
+  end;
+  Result := 'recipes/images/' + LCore + '/' + LFile;
+end;
+
 function NewsArticleHtmlPath(const AUri: String): String;
 const
   Prefix = '/news/';
@@ -511,6 +571,8 @@ var
   LQueryPos: Integer;
   LIndex: Integer;
   LImage: String;
+  LRecipeImage: String;
+  LRecipeMedia: String;
   LNewsHtml: String;
   LData: TJSONObject;
 begin
@@ -552,8 +614,9 @@ begin
     LRoutePath := Copy(LRoutePath, 1, LQueryPos - 1);
   LIndex := IndexStr(LRoutePath, Paths);
   LImage := IngredientPhotoPath(LRoutePath);
+  LRecipeImage := RecipePhotoPath(LRoutePath, LRecipeMedia);
   LNewsHtml := NewsArticleHtmlPath(LRoutePath);
-  if (LIndex < 0) and (LImage = '') and (LNewsHtml = '') and (LRoutePath <> '/health') then
+  if (LIndex < 0) and (LImage = '') and (LRecipeImage = '') and (LNewsHtml = '') and (LRoutePath <> '/health') then
   begin
     WriteError(AResponse, 404, 'Route not found.');
     Exit;
@@ -571,6 +634,10 @@ begin
   else if LImage <> '' then
   begin
     ServeAsset(AResponse, LImage, 'image/jpeg');
+  end
+  else if LRecipeImage <> '' then
+  begin
+    ServeAsset(AResponse, LRecipeImage, LRecipeMedia);
   end
   else if LNewsHtml <> '' then
   begin

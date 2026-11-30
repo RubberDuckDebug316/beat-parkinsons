@@ -36,6 +36,8 @@ type
     FIngredientsField: TNyxTextFieldRef;
     FStepsField: TNyxTextFieldRef;
     FTagsField: TNyxTextFieldRef;
+    FImageField: TNyxTextFieldRef;
+    FImageAltField: TNyxTextFieldRef;
     FCollection: INyxCollection;
     FSubscription: INyxCollectionSubscription;
     FCatalog: TRecipeCatalog;
@@ -236,6 +238,8 @@ begin
   FIngredientsField := NyxTextField('ingredients');
   FStepsField := NyxTextField('steps');
   FTagsField := NyxTextField('tags');
+  FImageField := NyxTextField('image');
+  FImageAltField := NyxTextField('image_alt');
 
   FSchema := NyxCollectionSchema
     .Text(FIdField, '')
@@ -248,7 +252,9 @@ begin
     .Text(FSummaryField, '')
     .Text(FIngredientsField, '')
     .Text(FStepsField, '')
-    .Text(FTagsField, '');
+    .Text(FTagsField, '')
+    .Text(FImageField, '')
+    .Text(FImageAltField, '');
 
   FCollection := NewNyxCollection(FCollectionKey, FSchema);
   FSubscription := FCollection.Subscribe(@OnCollectionChanged);
@@ -1394,6 +1400,7 @@ begin
       TryParseRecipeEffort(LItem.GetValue(FEffortField), LEffort);
 
       LCard := MakeNode(nkCard, 'recipe-card-' + LTag);
+      LCard.Add(MakeNode(nkPanel, 'recipe-media-' + LTag));
       LMeta := MakeNode(nkRow, 'recipe-meta-' + LTag);
       LMeta.Add(MakeNode(nkBadge, 'recipe-cat-' + LTag, RecipeCategoryLabel(LCat)));
       LMeta.Add(MakeNode(nkBadge, 'recipe-effort-' + LTag, RecipeEffortLabel(LEffort)));
@@ -1469,6 +1476,12 @@ begin
     begin
       LItem := ASnapshot.ItemAt(LIndex);
       LTag := IntToStr(LIndex);
+      PopulateRecipePhotoSlot(
+        FCardsRenderer.ElementFor('recipe-media-' + LTag),
+        LItem.GetValue(FImageField),
+        LItem.GetValue(FImageAltField),
+        LItem.GetValue(FCategoryField),
+        False);
       FCardsRenderer.ElementFor('recipe-effort-' + LTag).setAttribute('data-effort',
         LItem.GetValue(FEffortField));
       FCardsRenderer.ElementFor('recipe-cat-' + LTag).setAttribute('data-category',
@@ -1582,7 +1595,9 @@ begin
       .WithValue(FSummaryField, LRecipe.Summary)
       .WithValue(FIngredientsField, JoinPacked(LRecipe.Ingredients, '|'))
       .WithValue(FStepsField, JoinPacked(LRecipe.Steps, #10))
-      .WithValue(FTagsField, JoinPacked(LRecipe.Tags, '|'));
+      .WithValue(FTagsField, JoinPacked(LRecipe.Tags, '|'))
+      .WithValue(FImageField, LRecipe.Image)
+      .WithValue(FImageAltField, LRecipe.EffectiveImageAlt);
   end;
 
   LNext := NewNyxCollection(FCollectionKey, FSchema, LItems);
