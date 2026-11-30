@@ -11,6 +11,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Effortless Scandinavian morning plate arranging silky smoked salmon, cucumber coins, ripe avocado, and baby arugula dressed with lemony extra-virgin olive oil and ground dill seed.",
+      "image": "dill-seed/dill-seed-breakfast-nordic-smoked-salmon-cucumber-avocado-plate.webp",
+      "image_alt": "Silky smoked salmon shares a plate with cucumber rounds, avocado slices, and baby arugula.",
       "ingredients": [
         "dill seed",
         "salmon",
@@ -105,6 +107,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Plush slow-folded eggs cooked in extra-virgin olive oil with tender quartered artichoke hearts, warm ground dill seed, sweet basil, fresh tarragon, and cracked black pepper.",
+      "image": "dill-seed/dill-seed-breakfast-mediterranean-artichoke-dill-seed-eggs.webp",
+      "image_alt": "Soft scrambled eggs are folded with quartered artichoke hearts and finished with basil and tarragon.",
       "ingredients": [
         "dill seed",
         "artichoke",
@@ -193,6 +197,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Comforting savory morning oats simmered in vegetable broth with golden sautéed button mushrooms, shredded carrots, aromatic ground dill seed, black pepper, and nutty walnut oil.",
+      "image": "dill-seed/dill-seed-breakfast-savory-nordic-mushroom-dill-seed-oats.webp",
+      "image_alt": "A bowl of savory rolled oats holds browned mushrooms and grated carrot beneath snipped celery leaves.",
       "ingredients": [
         "dill seed",
         "button mushroom",
@@ -284,6 +290,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Bright Scandinavian breakfast toast spreading lemon-whipped cashew cream accented with ground dill seed and caraway beneath crisp five-minute pickled cucumber coins.",
+      "image": "dill-seed/dill-seed-breakfast-quick-pickled-cucumber-cashew-dill-seed-toast.webp",
+      "image_alt": "Shingled quick-pickled cucumber rounds top rye toast spread with lemony whipped cashew cream.",
       "ingredients": [
         "dill seed",
         "cucumber",
@@ -377,6 +385,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Savory egg-free morning scramble lightly mashing tender chickpeas in olive oil with sweet red bell pepper, turmeric, ground dill seed, black pepper, and warm brown rice.",
+      "image": "dill-seed/dill-seed-breakfast-golden-chickpea-bell-pepper-dill-seed-scramble.webp",
+      "image_alt": "Golden chickpea and red pepper scramble is plated beside a mound of warm brown rice.",
       "ingredients": [
         "dill seed",
         "chickpeas",
@@ -468,6 +478,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Oven-baked crustless frittata folding tender asparagus tips, flaky cooked salmon, snipped fresh tarragon, olive oil, and fragrant ground dill seed into soft oat-milk eggs.",
+      "image": "dill-seed/dill-seed-breakfast-baked-asparagus-salmon-dill-seed-frittata.webp",
+      "image_alt": "A golden square of frittata shows asparagus tips, flakes of salmon, and snipped tarragon.",
       "ingredients": [
         "dill seed",
         "salmon",
@@ -561,6 +573,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Wholesome European grain breakfast simmering pre-cooked pearl barley in golden broth with grated carrot, olive oil, fresh thyme, celery leaf, ground dill seed, and soft eggs.",
+      "image": "dill-seed/dill-seed-breakfast-savory-barley-carrot-dill-seed-bowl.webp",
+      "image_alt": "Halved soft-cooked egg and chopped celery leaves top a bowl of barley and carrot.",
       "ingredients": [
         "dill seed",
         "barley",
@@ -660,6 +674,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Vibrant crimson-and-green morning toast topping smashed ripe avocado with sweet sliced beetroot, baby arugula, walnut oil, lemon juice, cracked black pepper, and ground dill seed.",
+      "image": "dill-seed/dill-seed-breakfast-scandinavian-beetroot-dill-seed-avocado-toast.webp",
+      "image_alt": "Sweet beetroot slices and baby arugula top whole-grain toast spread with creamy mashed avocado.",
       "ingredients": [
         "dill seed",
         "beetroot",
@@ -753,6 +769,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "One-pan savory breakfast steaming tiny broccoli florets and pre-sliced mushrooms in olive oil with rosemary, ground dill seed, and black pepper beneath gently lidded eggs.",
+      "image": "dill-seed/dill-seed-breakfast-broccoli-mushroom-dill-seed-skillet-eggs.webp",
+      "image_alt": "Softly set eggs nestle among broccoli florets and sliced mushrooms on a shallow stoneware plate.",
       "ingredients": [
         "dill seed",
         "broccoli",
@@ -837,6 +855,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Pliable savory gluten-free buckwheat crepes scented with a whisper of ground dill seed, folded around flaky smoked salmon, thin cucumber strips, smooth cashew cream, and olive oil.",
+      "image": "dill-seed/dill-seed-breakfast-nordic-salmon-dill-seed-buckwheat-crepes.webp",
+      "image_alt": "Folded buckwheat crepes reveal smoked salmon, cucumber strips, and a layer of smooth cashew cream.",
       "ingredients": [
         "dill seed",
         "salmon",
@@ -944,6 +964,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lively Baltic-inspired salad tossing crisp cucumber coins, cooked beetroot cubes, tender chickpeas, and baby arugula in tangy cider, walnut oil, ground dill seed, and caraway.",
+      "image": "dill-seed/dill-seed-lunch-quick-pickled-cucumber-beetroot-chickpea-salad.webp",
+      "image_alt": "Pickled cucumber rounds, cubed beetroot, chickpeas, and baby arugula fill a shallow bowl.",
       "ingredients": [
         "dill seed",
         "cucumber",
@@ -1045,6 +1067,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Soothing Finnish-style *lohikeitto* made dairy-free—simmering Yukon potatoes, carrots, celery, bay leaf, and warm ground dill seed in silky oat milk with tender poached salmon.",
+      "image": "dill-seed/dill-seed-lunch-nordic-salmon-potato-dill-seed-oat-chowder.webp",
+      "image_alt": "Chunks of salmon and potato sit with sliced carrots in a creamy oat milk chowder.",
       "ingredients": [
         "dill seed",
         "salmon",
@@ -1151,6 +1175,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Mediterranean grain salad combining cooked pearl barley, jarred artichoke hearts, diced cucumber, chickpeas, fresh sweet basil, olive oil, lemon juice, and ground dill seed.",
+      "image": "dill-seed/dill-seed-lunch-greek-lemon-dill-seed-artichoke-barley-bowl.webp",
+      "image_alt": "Tender barley, artichoke hearts, chickpeas, and diced cucumber are tossed with chopped basil.",
       "ingredients": [
         "dill seed",
         "artichoke",
@@ -1252,6 +1278,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Hearty woodland soup simmering browned button mushrooms, sweet carrots, celery stalks, nutty buckwheat groats, bay leaf, thyme, and aromatic ground dill seed in savory broth.",
+      "image": "dill-seed/dill-seed-lunch-baltic-dill-seed-mushroom-buckwheat-soup.webp",
+      "image_alt": "Sliced mushrooms, diced carrots, celery, and buckwheat groats fill a bowl of savory broth.",
       "ingredients": [
         "dill seed",
         "button mushroom",
@@ -1358,6 +1386,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fresh, mayonnaise-free chicken salad tossing shredded chicken breast, diced sweet apple, finely chopped celery, snipped celery leaves, and toasted almonds in lemon-dill-seed walnut oil.",
+      "image": "dill-seed/dill-seed-lunch-deli-free-dill-seed-chicken-apple-celery-salad.webp",
+      "image_alt": "Shredded chicken, diced apple, and celery are tossed together beneath toasted sliced almonds.",
       "ingredients": [
         "dill seed",
         "chicken",
@@ -1457,6 +1487,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Vibrant one-pan lunch sizzling bite-size broccoli florets, sweet bell pepper strips, and golden chickpeas in olive oil with turmeric, ground dill seed, black pepper, and tart sumac.",
+      "image": "dill-seed/dill-seed-lunch-warm-broccoli-pepper-dill-seed-chickpea-skillet.webp",
+      "image_alt": "Broccoli florets, red pepper strips, and chickpeas are dusted with tangy sumac in a stoneware bowl.",
       "ingredients": [
         "dill seed",
         "broccoli",
@@ -1556,6 +1588,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing dairy-free Bulgarian *tarator*-inspired cold soup blending peeled cucumber, ripe avocado, plain coconut yogurt, fresh spearmint, sweet basil, olive oil, and ground dill seed.",
+      "image": "dill-seed/dill-seed-lunch-chilled-cucumber-avocado-dill-seed-mint-soup.webp",
+      "image_alt": "A pale green cucumber and avocado soup is finished with a thin swirl of olive oil.",
       "ingredients": [
         "dill seed",
         "cucumber",
@@ -1653,6 +1687,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Light, soothing Nordic soup simmering pre-shredded cabbage, carrots, celery, creamy cannellini beans, bay leaf, ground dill seed, and caraway in golden olive-oil broth.",
+      "image": "dill-seed/dill-seed-lunch-scandinavian-dill-seed-caraway-white-bean-broth.webp",
+      "image_alt": "Cannellini beans, shredded cabbage, carrots, and sliced celery sit in a light golden broth.",
       "ingredients": [
         "dill seed",
         "caraway",
@@ -1759,6 +1795,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Tender pan-seared salmon seasoned with ground dill seed and black pepper over warm nutty brown rice, bright asparagus pieces, crisp cucumber, fresh tarragon, and lemony olive oil.",
+      "image": "dill-seed/dill-seed-lunch-herbed-dill-seed-asparagus-salmon-rice-bowl.webp",
+      "image_alt": "Pan-seared salmon with tarragon sits over brown rice beside asparagus and thin cucumber rounds.",
       "ingredients": [
         "dill seed",
         "salmon",
@@ -1858,6 +1896,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Silky golden autumn soup simmering pre-cubed butternut squash with olive oil, ground dill seed, fresh ginger, turmeric, and black pepper, finished with roasted pumpkin seed oil.",
+      "image": "dill-seed/dill-seed-lunch-velvet-squash-dill-seed-ginger-soup.webp",
+      "image_alt": "Smooth golden butternut squash soup is finished with a dark swirl of pumpkin seed oil.",
       "ingredients": [
         "dill seed",
         "butternut squash",
@@ -1950,6 +1990,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky oven-baked salmon glazed with extra-virgin olive oil, fresh lemon juice, ground dill seed, and snipped tarragon alongside tender roasted asparagus and broccoli florets.",
+      "image": "dill-seed/dill-seed-dinner-nordic-lemon-dill-seed-baked-salmon-asparagus.webp",
+      "image_alt": "Tarragon-topped baked salmon is served alongside roasted asparagus and tender broccoli florets.",
       "ingredients": [
         "dill seed",
         "salmon",
@@ -2043,6 +2085,8 @@
       "cook_minutes": 30,
       "servings": 4,
       "summary": "Juicy oven-roasted chicken thighs brushed with olive oil, ground dill seed, minced rosemary, thyme, and garlic beside sweet carrots and pre-cooked beetroot wedges.",
+      "image": "dill-seed/dill-seed-dinner-sheet-pan-dill-seed-rosemary-chicken-roots.webp",
+      "image_alt": "Rosemary-roasted chicken thighs are plated with carrots and glossy deep red beetroot wedges.",
       "ingredients": [
         "dill seed",
         "chicken",
@@ -2142,6 +2186,8 @@
       "cook_minutes": 42,
       "servings": 4,
       "summary": "Deeply comforting Baltic-style one-pot beef braise simmering small tender beef cubes, carrots, button mushrooms, bay leaf, pearl barley, and warm ground dill seed.",
+      "image": "dill-seed/dill-seed-dinner-braised-beef-dill-seed-barley-skillet.webp",
+      "image_alt": "A warm bowl holds braised beef cubes, tender barley, sliced mushrooms, and carrot rounds.",
       "ingredients": [
         "dill seed",
         "beef",
@@ -2241,6 +2287,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Bright Greek-inspired skillet simmering thin chicken cutlets and tender jarred artichoke hearts in lemon-thyme broth perfumed with olive oil and ground dill seed over brown rice.",
+      "image": "dill-seed/dill-seed-dinner-mediterranean-lemon-dill-seed-chicken-artichokes.webp",
+      "image_alt": "Saucy chicken cutlets and tender artichoke hearts are served on a bed of brown rice.",
       "ingredients": [
         "dill seed",
         "chicken",
@@ -2339,6 +2387,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Fragrant seaside tomato stew warming tender chopped clams with olive oil, ground dill seed, ground fennel seed, cracked black pepper, and fresh sweet basil over brown rice.",
+      "image": "dill-seed/dill-seed-dinner-coastal-dill-seed-fennel-clam-tomato-stew.webp",
+      "image_alt": "Chopped clams in tomato stew sit over warm brown rice under ribbons of sweet basil.",
       "ingredients": [
         "dill seed",
         "clams",
@@ -2439,6 +2489,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Caramelized plant-based harvest tray roasting halved Brussels sprouts, pre-cubed butternut squash, and chickpeas in olive oil, ground dill seed, and black pepper with sumac and cashews.",
+      "image": "dill-seed/dill-seed-dinner-sheet-pan-dill-seed-brussels-squash-chickpeas.webp",
+      "image_alt": "Caramelized Brussels sprouts, squash, and chickpeas are topped with roasted cashews and a dusting of sumac.",
       "ingredients": [
         "dill seed",
         "brussels sprouts",
@@ -2531,6 +2583,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Golden pan-roasted salmon crusted in ground dill seed and black pepper, served over warm sliced beetroot, sweet orange segments, peppery arugula, and cold-pressed walnut oil.",
+      "image": "dill-seed/dill-seed-dinner-pan-seared-salmon-dill-seed-beet-orange-arugula.webp",
+      "image_alt": "Dill-seed-crusted salmon rests over sliced beetroot, sweet orange segments, and peppery arugula.",
       "ingredients": [
         "dill seed",
         "salmon",
@@ -2616,6 +2670,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Tender halved bell peppers baked silky around a savory filling of toasted buckwheat groats, sautéed button mushrooms, shredded carrot, summer savory, tomato, and ground dill seed.",
+      "image": "dill-seed/dill-seed-dinner-eastern-european-dill-seed-buckwheat-stuffed-peppers.webp",
+      "image_alt": "A roasted red pepper half cradles buckwheat, sliced mushrooms, and grated carrot in tomato sauce.",
       "ingredients": [
         "dill seed",
         "bell pepper",
@@ -2715,6 +2771,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Comforting skillet meal simmering bite-size chicken and tender broccoli florets in a silky oat-milk and cashew sauce seasoned with olive oil, thyme, lemon, and warm ground dill seed.",
+      "image": "dill-seed/dill-seed-dinner-creamy-cashew-dill-seed-chicken-broccoli-barley.webp",
+      "image_alt": "Chicken and broccoli in a creamy cashew sauce are served over tender pearl barley.",
       "ingredients": [
         "dill seed",
         "chicken",
@@ -2821,6 +2879,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Autumnal Northern European skillet braising golden chicken thighs, sweet carrot coins, tender apple wedges, garden sage, ground caraway, and ground dill seed in savory broth.",
+      "image": "dill-seed/dill-seed-dinner-caraway-dill-seed-apple-skillet-chicken-carrots.webp",
+      "image_alt": "Golden braised chicken thighs sit with soft carrot rounds and apple wedges in savory broth.",
       "ingredients": [
         "dill seed",
         "chicken",
@@ -2919,6 +2979,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Crisp dairy-free kefir-alternative smoothie blending chilled steeped dill-seed tea, peeled English cucumber, sweet green apple, fresh spearmint, tangy oat yogurt, lemon, and flaxseed oil.",
+      "image": "dill-seed/dill-seed-smoothie-cucumber-apple-dill-seed-oat-yogurt-kefir-style.webp",
+      "image_alt": "A tall clear glass holds a creamy pale green cucumber and apple oat-yogurt smoothie.",
       "ingredients": [
         "dill seed",
         "cucumber",
@@ -3004,6 +3066,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Lush purple berry smoothie pairing chilled steeped dill-seed and spearmint tea with frozen wild blueberries, ripe banana, ground chia, sweet almond oil, and tangy oat yogurt.",
+      "image": "dill-seed/dill-seed-smoothie-nordic-blueberry-spearmint-dill-seed-shake.webp",
+      "image_alt": "A thick purple wild blueberry and oat-yogurt smoothie fills a tall, clear tumbler.",
       "ingredients": [
         "dill seed",
         "blueberry",
@@ -3089,6 +3153,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Spa-velvet green smoothie uniting chilled steeped dill-seed infusion, peeled cucumber, sweet apple, creamy avocado, fresh basil, coconut water, lime, and flaxseed oil.",
+      "image": "dill-seed/dill-seed-smoothie-cucumber-avocado-basil-dill-seed-green.webp",
+      "image_alt": "A short glass holds a vivid green cucumber, avocado, and basil smoothie with a smooth surface.",
       "ingredients": [
         "dill seed",
         "cucumber",
@@ -3181,6 +3247,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Hydrating coral-peach smoothie combining chilled steeped dill-seed infusion with ripe cantaloupe, peeled cucumber, fresh spearmint, ground chia, walnut oil, and coconut water.",
+      "image": "dill-seed/dill-seed-smoothie-cantaloupe-cucumber-mint-dill-seed-spa.webp",
+      "image_alt": "A tall glass is filled with creamy pale orange cantaloupe and cucumber smoothie with fine speckles.",
       "ingredients": [
         "dill seed",
         "cantaloupe",
@@ -3266,6 +3334,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Vibrant berry-mint shake uniting chilled steeped dill-seed tea with frozen raspberries, banana, fresh spearmint, smooth almond butter, almond milk, and cold-pressed flaxseed oil.",
+      "image": "dill-seed/dill-seed-smoothie-raspberry-spearmint-dill-seed-almond-shake.webp",
+      "image_alt": "A clear glass holds a bright pink raspberry and almond smoothie with a level surface.",
       "ingredients": [
         "dill seed",
         "raspberry",
@@ -3351,6 +3421,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Chilled savory-fresh Eastern European *ayran*-style drink blending chilled steeped dill-seed tea, peeled cucumber, tender celery, smooth cashew butter, tangy coconut yogurt, and apple.",
+      "image": "dill-seed/dill-seed-smoothie-savory-cucumber-celery-cashew-dill-seed-kefir.webp",
+      "image_alt": "A short clear glass holds a pale green cucumber, celery, and cashew yogurt shake.",
       "ingredients": [
         "dill seed",
         "cucumber",
@@ -3443,6 +3515,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Jewel-magenta smoothie uniting tender cooked beetroot, sweet apple, blackberries, fresh ginger, chilled steeped dill-seed tea, tangy coconut yogurt, and cold-pressed walnut oil.",
+      "image": "dill-seed/dill-seed-smoothie-beetroot-apple-blackberry-dill-seed-ruby.webp",
+      "image_alt": "A clear tumbler holds a deep magenta beetroot, apple, and blackberry smoothie.",
       "ingredients": [
         "dill seed",
         "beetroot",
@@ -3529,6 +3603,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Soothing golden smoothie steeping dill seeds and gentle chamomile blossoms together before blending with sweet orange, juicy apricots, banana, oat milk, and sweet almond oil.",
+      "image": "dill-seed/dill-seed-smoothie-orange-apricot-chamomile-dill-seed-calming.webp",
+      "image_alt": "A smooth golden orange and apricot smoothie fills a clear tumbler with soft foam.",
       "ingredients": [
         "dill seed",
         "chamomile",
@@ -3616,6 +3692,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Velvet pale-green smoothie combining chilled steeped dill-seed tea, tender baby arugula, ripe peeled pear, sweet apple, ground chia, walnut oil, lemon, and almond milk.",
+      "image": "dill-seed/dill-seed-smoothie-pear-arugula-dill-seed-chia-green.webp",
+      "image_alt": "A clear tumbler holds a smooth pale green pear and arugula smoothie with fine blended flecks.",
       "ingredients": [
         "dill seed",
         "arugula",
@@ -3708,6 +3786,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Bright Scandinavian pink shake blending chilled steeped dill-seed tea with tart cranberries, juicy sweet orange, Medjool dates, peeled apple, smooth cashew butter, and oat yogurt.",
+      "image": "dill-seed/dill-seed-smoothie-nordic-cranberry-orange-dill-seed-cashew.webp",
+      "image_alt": "A tall clear glass holds a vivid pink cranberry and orange cashew smoothie.",
       "ingredients": [
         "dill seed",
         "cranberry",
@@ -3794,6 +3874,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Sparkling-clean digestive cooler pairing strained steeped dill-seed, spearmint, and ginger tea with fresh-pressed English cucumber, sweet apple juice, and bright lemon.",
+      "image": "dill-seed/dill-seed-juice-crisp-steeped-dill-seed-cucumber-lemon-apple.webp",
+      "image_alt": "Pale green cucumber, apple, and lemon cooler is served over ice in a clear glass.",
       "ingredients": [
         "dill seed",
         "cucumber",
@@ -3880,6 +3962,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Time-honored European apothecary cooler steeping dill seed, caraway, fennel seed, and gentle chamomile blossoms, chilled and lightly sweetened with pressed apple and lemon.",
+      "image": "dill-seed/dill-seed-juice-traditional-nordic-dill-caraway-chamomile-cooler.webp",
+      "image_alt": "A clear tumbler holds a golden apple and chamomile infusion served over ice.",
       "ingredients": [
         "dill seed",
         "caraway",
@@ -3964,6 +4048,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Ultra-crisp pale-green press combining chilled strained dill-seed tea with cold-pressed English cucumber, celery stalk, sweet green apple, fresh basil, and bright lime.",
+      "image": "dill-seed/dill-seed-juice-garden-cucumber-celery-basil-dill-seed-press.webp",
+      "image_alt": "A clear glass holds bright green cucumber, celery, and basil juice over ice.",
       "ingredients": [
         "dill seed",
         "cucumber",
@@ -4052,6 +4138,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Glowing golden press marrying sweet carrot and orange juice with chilled steeped dill-seed, fresh ginger, and turmeric infusion plus a gentle pinch of black pepper.",
+      "image": "dill-seed/dill-seed-juice-carrot-orange-ginger-dill-seed-press.webp",
+      "image_alt": "Vivid orange carrot and citrus juice fills a short glass with a light pepper speckling.",
       "ingredients": [
         "dill seed",
         "carrot",
@@ -4137,6 +4225,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Deep crimson tonic steeping whole dill seeds, lemon balm, and fresh ginger, chilled and blended with pure beetroot juice, crisp pressed apple, and lemon juice.",
+      "image": "dill-seed/dill-seed-juice-ruby-beetroot-apple-lemon-balm-dill-seed-elixir.webp",
+      "image_alt": "A tall clear glass holds deep crimson beetroot and apple juice over ice.",
       "ingredients": [
         "dill seed",
         "beetroot",
@@ -4222,6 +4312,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Silky coral summer cooler uniting strained steeped dill-seed, spearmint, and ginger infusion with fresh-pressed sweet cantaloupe, crisp English cucumber, and fresh lime.",
+      "image": "dill-seed/dill-seed-juice-cantaloupe-cucumber-spearmint-dill-seed-cooler.webp",
+      "image_alt": "A clear tumbler holds smooth coral-orange cantaloupe, cucumber, and spearmint cooler.",
       "ingredients": [
         "dill seed",
         "cantaloupe",
@@ -4306,6 +4398,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Garden-bright low-sodium brunch cooler mixing chilled strained dill-seed tea with pure tomato juice, fresh pressed celery juice, bruised basil, black pepper, and crisp lemon.",
+      "image": "dill-seed/dill-seed-juice-savory-tomato-dill-seed-celery-cooler.webp",
+      "image_alt": "Bright red tomato and celery cooler fills a plain clear tumbler with ice.",
       "ingredients": [
         "dill seed",
         "celery stalk",
@@ -4400,6 +4494,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Sparkling ruby cooler steeping whole dill seeds and fresh ginger, chilled and blended with pure unsweetened cranberry juice, sweet orange juice, pressed apple, and sparkling water.",
+      "image": "dill-seed/dill-seed-juice-nordic-cranberry-orange-dill-seed-spritzer.webp",
+      "image_alt": "A rounded clear glass holds a ruby cranberry and orange spritzer with tiny bubbles.",
       "ingredients": [
         "dill seed",
         "cranberry",
@@ -4484,6 +4580,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Restorative deep-ruby evening cooler steeping dill seed, fennel seed, and soothing chamomile together, chilled and stirred with pure tart cherry juice and crisp apple.",
+      "image": "dill-seed/dill-seed-juice-tart-cherry-dill-seed-fennel-evening-cooler.webp",
+      "image_alt": "Deep ruby tart cherry and apple cooler fills a plain straight-sided glass on pale stone.",
       "ingredients": [
         "dill seed",
         "fennel seed",
@@ -4561,6 +4659,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Velvet-purple antioxidant refresher pairing strained steeped dill-seed, spearmint, and ginger infusion with pure Concord grape juice, seed-strained blackberries, and lime.",
+      "image": "dill-seed/dill-seed-juice-concord-grape-blackberry-dill-seed-mint-press.webp",
+      "image_alt": "A clear tumbler holds deep purple Concord grape and blackberry press over ice.",
       "ingredients": [
         "dill seed",
         "grape",

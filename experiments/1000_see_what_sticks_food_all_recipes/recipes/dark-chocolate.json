@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Creamy stovetop rolled oats swirled with plain melted dark chocolate, warm bursting raspberries, and sliced almonds.",
+      "image": "dark-chocolate/dark-chocolate-breakfast-raspberry-oats.webp",
+      "image_alt": "Fresh raspberries and sliced almonds top warm rolled oats swirled with melted dark chocolate.",
       "ingredients": [
         "dark chocolate",
         "oats",
@@ -87,6 +89,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Warm whole-grain toast layered with smooth peanut butter, ripe banana coins, shaved dark chocolate, and chia seeds.",
+      "image": "dark-chocolate/dark-chocolate-breakfast-banana-pb-toast.webp",
+      "image_alt": "Banana slices, shaved chocolate, chia seeds, and cinnamon top two slices of peanut butter toast.",
       "ingredients": [
         "dark chocolate",
         "whole grain bread",
@@ -166,6 +170,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy plain Greek yogurt layered with finely chopped plain dark chocolate, tart dried cherries, toasted oats, and orange zest.",
+      "image": "dark-chocolate/dark-chocolate-breakfast-yogurt-parfait.webp",
+      "image_alt": "White Greek yogurt is layered with dried cherries, toasted oats, and dark chocolate beneath orange zest.",
       "ingredients": [
         "dark chocolate",
         "greek yogurt",
@@ -243,6 +249,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Make-ahead lush chocolate chia pudding whisked with gently melted plain dark chocolate, warm milk, vanilla, and berries.",
+      "image": "dark-chocolate/dark-chocolate-breakfast-chia-bowl.webp",
+      "image_alt": "Sliced strawberries top a ceramic bowl of chilled dark chocolate and vanilla chia pudding.",
       "ingredients": [
         "dark chocolate",
         "chia seed",
@@ -320,6 +328,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fluffy whole-wheat skillet pancakes dotted with diced ripe pear and melty dark chocolate pieces.",
+      "image": "dark-chocolate/dark-chocolate-breakfast-pear-pancakes.webp",
+      "image_alt": "A stack of golden whole wheat pancakes shows pieces of pear and melted dark chocolate.",
       "ingredients": [
         "dark chocolate",
         "whole wheat flour",
@@ -407,6 +417,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Velvety Mexican-inspired black bean soup deepened with a small square of plain dark chocolate, cumin, garlic, and tomato.",
+      "image": "dark-chocolate/dark-chocolate-lunch-black-bean-soup.webp",
+      "image_alt": "A shallow ceramic bowl holds thick cumin black bean soup with diced tomatoes and melted dark chocolate.",
       "ingredients": [
         "dark chocolate",
         "black beans",
@@ -494,6 +506,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender roasted sweet potato cubes and chickpeas tossed in a 5-minute savory dark chocolate, peanut butter, and tomato mole sauce.",
+      "image": "dark-chocolate/dark-chocolate-lunch-mole-sweet-potato-bowl.webp",
+      "image_alt": "Sweet potato cubes and chickpeas coated with dark mole sit over spinach in a ceramic bowl.",
       "ingredients": [
         "dark chocolate",
         "sweet potato",
@@ -579,6 +593,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Fresh baby spinach, sliced strawberries, toasted pecans, and goat cheese finished with warm balsamic vinaigrette and dark chocolate shavings.",
+      "image": "dark-chocolate/dark-chocolate-lunch-balsamic-berry-salad.webp",
+      "image_alt": "Dark chocolate shavings, strawberries, pecans, and goat cheese sit over dressed baby spinach on a plate.",
       "ingredients": [
         "dark chocolate",
         "spinach",
@@ -663,6 +679,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Earthy cooked green lentils and tender squash tossed in a light warm dark-chocolate spiced olive oil dressing with parsley.",
+      "image": "dark-chocolate/dark-chocolate-lunch-spiced-lentil-squash.webp",
+      "image_alt": "Cooked lentils and orange squash cubes are tossed with parsley and chocolate lemon dressing.",
       "ingredients": [
         "dark chocolate",
         "lentils",
@@ -749,6 +767,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Tender shredded cooked chicken folded into a silky 5-minute dark chocolate tomato-sesame mole, tucked into soft warm tortillas with avocado.",
+      "image": "dark-chocolate/dark-chocolate-lunch-mole-chicken-wraps.webp",
+      "image_alt": "Two tortillas hold shredded chicken in dark mole with avocado slices and toasted sesame seeds.",
       "ingredients": [
         "dark chocolate",
         "chicken",
@@ -833,6 +853,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Rich, family-favorite chicken thighs simmered in a smooth tomato, almond butter, cumin, cinnamon, and plain dark chocolate mole sauce.",
+      "image": "dark-chocolate/dark-chocolate-dinner-chicken-mole.webp",
+      "image_alt": "Tender chicken thighs are coated in a glossy dark chocolate mole sauce in a shallow bowl.",
       "ingredients": [
         "dark chocolate",
         "chicken",
@@ -918,6 +940,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Authentic Sicilian sweet-and-sour braised eggplant, celery stalk, tomato, and olive stew finished with a velvety hint of dark chocolate.",
+      "image": "dark-chocolate/dark-chocolate-dinner-sicilian-caponata.webp",
+      "image_alt": "Cooked eggplant, tomatoes, celery, and sliced green olives sit in a glossy caponata braise.",
       "ingredients": [
         "dark chocolate",
         "eggplant",
@@ -1004,6 +1028,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Cozy one-pot lean turkey, pinto bean, and fire-roasted tomato chili rounded with plain dark chocolate for subtle richness.",
+      "image": "dark-chocolate/dark-chocolate-dinner-turkey-chili.webp",
+      "image_alt": "A ceramic bowl holds smoked paprika turkey chili with fire roasted tomatoes and pinto beans.",
       "ingredients": [
         "dark chocolate",
         "ground turkey",
@@ -1090,6 +1116,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Sweet roasted bell pepper halves filled with brown rice, black beans, and a velvety tomato-dark chocolate mole filling.",
+      "image": "dark-chocolate/dark-chocolate-dinner-stuffed-peppers.webp",
+      "image_alt": "Tender red and yellow pepper halves are filled with black beans and brown rice in a savory chocolate sauce.",
       "ingredients": [
         "dark chocolate",
         "bell pepper",
@@ -1177,6 +1205,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Comforting French-style braised brown lentils with sweet carrots, rosemary, balsamic vinegar, and a silk-making square of dark chocolate.",
+      "image": "dark-chocolate/dark-chocolate-dinner-braised-lentils.webp",
+      "image_alt": "Brown lentils, diced carrots, and rosemary sit in a glossy dark chocolate braising liquid.",
       "ingredients": [
         "dark chocolate",
         "lentils",
@@ -1262,6 +1292,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush Black Forest-inspired smoothie blending finely grated plain dark chocolate, frozen cherries, almond milk, and banana.",
+      "image": "dark-chocolate/dark-chocolate-smoothie-cherry-almond.webp",
+      "image_alt": "A clear glass holds a smooth dark chocolate and sweet cherry smoothie with a finely bubbled surface.",
       "ingredients": [
         "dark chocolate",
         "cherry",
@@ -1332,6 +1364,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Satisfying chocolate breakfast smoothie with melted plain dark chocolate, rolled oats, frozen banana, milk, and a pinch of cinnamon.",
+      "image": "dark-chocolate/dark-chocolate-smoothie-banana-oats.webp",
+      "image_alt": "A clear glass holds a frothy chocolate, banana, and oat smoothie on a warm stone surface.",
       "ingredients": [
         "dark chocolate",
         "banana",
@@ -1404,6 +1438,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Silky mousse-like smoothie pairing melted plain dark chocolate, creamy avocado, frozen raspberries, and oat milk.",
+      "image": "dark-chocolate/dark-chocolate-smoothie-avocado-raspberry.webp",
+      "image_alt": "A clear glass holds a thick reddish brown chocolate and raspberry smoothie with a silky swirl.",
       "ingredients": [
         "dark chocolate",
         "avocado",
@@ -1475,6 +1511,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Classic chocolate-peanut butter cup smoothie made whole-food with plain dark chocolate, peanut butter, ground flaxseed, yogurt, and milk.",
+      "image": "dark-chocolate/dark-chocolate-smoothie-peanut-flax.webp",
+      "image_alt": "A plain glass holds a smooth, creamy brown chocolate shake blended with peanut butter and flaxseed.",
       "ingredients": [
         "dark chocolate",
         "peanut butter",
@@ -1553,6 +1591,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Delicate French bistro flavor pairing sweet ripe pear, melted plain dark chocolate, almond milk, cinnamon, and ice.",
+      "image": "dark-chocolate/dark-chocolate-smoothie-pear-cinnamon.webp",
+      "image_alt": "A tall plain tumbler holds a smooth light brown pear, cinnamon, and dark chocolate smoothie.",
       "ingredients": [
         "dark chocolate",
         "pear",
@@ -1632,6 +1672,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Refreshing citrus-cacao cooler whisking dissolved plain dark chocolate into freshly squeezed orange juice, chilled water, and ice.",
+      "image": "dark-chocolate/dark-chocolate-juice-orange-agua-fresca.webp",
+      "image_alt": "A tall glass holds an orange and dark chocolate press with clear ice floating on top.",
       "ingredients": [
         "dark chocolate",
         "orange",
@@ -1703,6 +1745,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Light, antioxidant-rich chilled tonic combining dissolved dark chocolate, pure tart cherry juice, cold water, and a hint of vanilla.",
+      "image": "dark-chocolate/dark-chocolate-juice-tart-cherry-cooler.webp",
+      "image_alt": "A plain tumbler holds dark red tart cherry and chocolate agua fresca over clear ice.",
       "ingredients": [
         "dark chocolate",
         "cherry",
@@ -1774,6 +1818,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Orchard-sweet pressed apple cider whisked with dissolved plain dark chocolate, warming cinnamon, and a squeeze of fresh lemon.",
+      "image": "dark-chocolate/dark-chocolate-juice-spiced-apple-cider.webp",
+      "image_alt": "A short glass of amber brown chocolate and apple cider cooler is filled with ice.",
       "ingredients": [
         "dark chocolate",
         "apple",
@@ -1845,6 +1891,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Jewel-toned pomegranate juice layered with a lightly whisked dark chocolate water infusion, fresh spearmint, and sparkling water.",
+      "image": "dark-chocolate/dark-chocolate-juice-pomegranate-mint.webp",
+      "image_alt": "Ruby pomegranate and dark chocolate tonic bubbles around ice cubes and lightly bruised mint leaves.",
       "ingredients": [
         "dark chocolate",
         "pomegranate",
@@ -1922,6 +1970,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Ruby-red chilled drink blending fresh pressed raspberry juice, brewed hibiscus tea, and smoothly dissolved plain dark chocolate.",
+      "image": "dark-chocolate/dark-chocolate-juice-raspberry-hibiscus.webp",
+      "image_alt": "A clear tumbler holds red raspberry, hibiscus, and dark chocolate press with floating ice cubes.",
       "ingredients": [
         "dark chocolate",
         "raspberry",
@@ -1995,6 +2045,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Rich morning rolled oats cooked with mashed ripe banana and cinnamon, swirled with 70% dark chocolate, wild blueberries, and flaxseed oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-breakfast-dark-choc-banana-blueberry-flax-oats.webp",
+      "image_alt": "Dark chocolate and banana oats are topped with blueberries and a light drizzle of flaxseed oil.",
       "ingredients": [
         "dark chocolate",
         "banana",
@@ -2080,6 +2132,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Cozy quick pearl barley simmered with halved dark cherries and a splash of coffee, swirled with 70% dark chocolate and cold-pressed walnut oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-breakfast-dark-choc-cherry-coffee-barley-porridge.webp",
+      "image_alt": "Tender barley porridge holds dark cherry pieces and melted chocolate with a sheen of walnut oil.",
       "ingredients": [
         "dark chocolate",
         "cherry",
@@ -2157,6 +2211,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mediterranean whipped ricotta topped with finely shaved 70% dark chocolate, sweet orange segments, fresh raspberries, cinnamon, and fruity olive oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-breakfast-dark-choc-orange-olive-oil-ricotta-bowl.webp",
+      "image_alt": "Orange segments, raspberries, cinnamon, and shaved chocolate sit over white ricotta in a stoneware bowl.",
       "ingredients": [
         "dark chocolate",
         "orange",
@@ -2235,6 +2291,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky make-ahead chia pudding gently melted with 70% dark chocolate, grated ginger, a pinch of clove, sweet cherries, and roasted pumpkin seed oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-breakfast-dark-choc-ginger-clove-pumpkin-oil-chia.webp",
+      "image_alt": "Quartered dark cherries and a drizzle of pumpkin seed oil top a bowl of chocolate chia pudding.",
       "ingredients": [
         "dark chocolate",
         "ginger",
@@ -2320,6 +2378,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Pillowy banana-oat griddle cakes dotted with finely chopped 70% dark chocolate, saffron-warmed milk, and fresh spearmint, cooked gently in sunflower oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-breakfast-dark-choc-saffron-spearmint-banana-pancakes.webp",
+      "image_alt": "Three small banana and dark chocolate griddle cakes are topped with finely snipped spearmint.",
       "ingredients": [
         "dark chocolate",
         "banana",
@@ -2407,6 +2467,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender shredded chicken bathed in a mild velvety cacao-cumin broth with orange juice, cinnamon, cilantro, and olive oil over warm pearl barley.",
+      "image": "dark-chocolate/dark-chocolate-syn-lunch-dark-choc-cumin-chicken-mild-mole-bowl.webp",
+      "image_alt": "Warm pearl barley is topped with shredded chicken in mild dark chocolate mole and chopped cilantro.",
       "ingredients": [
         "dark chocolate",
         "chicken",
@@ -2504,6 +2566,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Velvety black bean puree deepened with a gentle square of 70% dark chocolate, celery stalk, golden turmeric, cumin, black pepper, and olive oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-lunch-dark-choc-celery-black-bean-turmeric-soup.webp",
+      "image_alt": "A bowl of smooth dark black bean and chocolate soup is topped with chopped fresh cilantro.",
       "ingredients": [
         "dark chocolate",
         "celery stalk",
@@ -2602,6 +2666,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Nourishing cool lunch bowl combining creamy Greek yogurt, cooked soft barley, fresh blueberries, halved red grapes, shaved 70% dark chocolate, and walnut oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-lunch-dark-choc-blueberry-grape-walnut-yogurt-plate.webp",
+      "image_alt": "Blueberries, halved red grapes, tender barley, and dark chocolate shavings top a bowl of Greek yogurt.",
       "ingredients": [
         "dark chocolate",
         "blueberry",
@@ -2686,6 +2752,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Plant-forward midday bowl tossing tender sweet potato and fluffy quinoa with a whisper of 70% dark chocolate, cumin, halved cherries, ruby sumac, and olive oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-lunch-dark-choc-cherry-sumac-quinoa-bowl.webp",
+      "image_alt": "Glazed sweet potato cubes and halved cherries sit on warm quinoa dusted with ruby sumac.",
       "ingredients": [
         "dark chocolate",
         "cherry",
@@ -2770,6 +2838,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light high-protein lunch whipping soft cottage cheese smooth with grated ginger, ground anise seed, fresh raspberries, shaved 70% dark chocolate, and flaxseed oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-lunch-dark-choc-anise-raspberry-cottage-bowl.webp",
+      "image_alt": "Creamy white cottage cheese is topped with fresh raspberries, fine chocolate shavings, and a drizzle of oil.",
       "ingredients": [
         "dark chocolate",
         "raspberry",
@@ -2846,6 +2916,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tuscan-inspired tender chicken simmered with diced celery stalk, halved dark cherries, minced sage, thyme, a silky touch of 70% dark chocolate, and olive oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-dinner-dark-choc-chicken-cherry-sage-braise.webp",
+      "image_alt": "Diced chicken, halved cherries, and soft celery sit in a glossy dark chocolate and sage sauce.",
       "ingredients": [
         "dark chocolate",
         "chicken",
@@ -2939,6 +3011,8 @@
       "cook_minutes": 17,
       "servings": 3,
       "summary": "Smooth comforting vegetarian chili simmering red lentils and diced celery stalk with brewed coffee, cumin, cinnamon, a mild pinch of cayenne, 70% dark chocolate, and sunflower oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-dinner-dark-choc-coffee-cumin-lentil-chili.webp",
+      "image_alt": "A bowl of thick red lentil chili shows diced celery in a chocolate and coffee broth.",
       "ingredients": [
         "dark chocolate",
         "coffee",
@@ -3038,6 +3112,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender ground turkey simmered in bright orange juice with grated ginger, a floral pinch of Sichuan pepper, 70% dark chocolate, cilantro, and rice bran oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-dinner-dark-choc-sichuan-orange-turkey-skillet.webp",
+      "image_alt": "Glossy dark chocolate and orange ground turkey is finished with fine orange zest and chopped cilantro.",
       "ingredients": [
         "dark chocolate",
         "orange",
@@ -3128,6 +3204,8 @@
       "cook_minutes": 17,
       "servings": 2,
       "summary": "Cozy autumn stew simmering tender butternut squash and pearl barley with celery stalk, minced rosemary, black pepper, a glossy touch of 70% dark chocolate, and walnut oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-dinner-dark-choc-rosemary-black-pepper-squash-stew.webp",
+      "image_alt": "A bowl of glossy dark chocolate stew holds orange butternut squash, pearl barley, celery, and rosemary.",
       "ingredients": [
         "dark chocolate",
         "barley",
@@ -3226,6 +3304,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Aromatic Mediterranean-Mexican fusion braising soft chickpeas with diced celery stalk, crushed fennel seed, cinnamon, a pinch of clove, 70% dark chocolate, and olive oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-dinner-dark-choc-fennel-clove-chickpea-braise.webp",
+      "image_alt": "Tender chickpeas and diced celery sit in a thick chocolate braise speckled with fennel seeds.",
       "ingredients": [
         "dark chocolate",
         "celery stalk",
@@ -3317,6 +3397,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Polyphenol-packed velvet shake blending finely chopped 70% dark chocolate, frozen banana, wild blueberries, ground cinnamon, and cold-pressed flaxseed oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-smoothie-dark-choc-banana-blueberry-flax-smoothie.webp",
+      "image_alt": "A clear tumbler holds a smooth purple brown chocolate and blueberry smoothie with a fine froth.",
       "ingredients": [
         "dark chocolate",
         "banana",
@@ -3393,6 +3475,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Decadent crimson-cacao blend pairing 70% dark chocolate, frozen dark cherries, raspberries, grated ginger, and cold-pressed walnut oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-smoothie-dark-choc-cherry-raspberry-walnut-smoothie.webp",
+      "image_alt": "A thick deep red cherry and raspberry chocolate smoothie fills a short plain glass.",
       "ingredients": [
         "dark chocolate",
         "cherry",
@@ -3470,6 +3554,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy chocolate-orange glass uniting 70% dark chocolate, peeled sweet orange, golden turmeric, a tiny pinch of black pepper, cinnamon, and mild olive oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-smoothie-dark-choc-orange-turmeric-olive-smoothie.webp",
+      "image_alt": "A warm golden brown dark chocolate, orange, and turmeric smoothie fills a clear glass.",
       "ingredients": [
         "dark chocolate",
         "orange",
@@ -3553,6 +3639,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sustaining cafe-mocha smoothie combining 70% dark chocolate, chilled coffee, soft cooked barley, frozen banana, cinnamon, and pumpkin seed oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-smoothie-dark-choc-coffee-barley-cinnamon-smoothie.webp",
+      "image_alt": "A light brown mocha smoothie of coffee, dark chocolate, and barley has a gently bubbled surface.",
       "ingredients": [
         "dark chocolate",
         "coffee",
@@ -3636,6 +3724,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool refreshing mint-cacao shake pairing 70% dark chocolate, frozen red grapes, fresh spearmint, calming lemon balm, and mild sunflower oil.",
+      "image": "dark-chocolate/dark-chocolate-syn-smoothie-dark-choc-spearmint-grape-sunflower-smoothie.webp",
+      "image_alt": "A clear glass holds a pinkish brown chocolate, red grape, and spearmint smoothie with fine bubbles.",
       "ingredients": [
         "dark chocolate",
         "grape",
@@ -3712,6 +3802,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Silky chilled drinking-chocolate citrus press whisking melted 70% dark chocolate into strained fresh orange juice, grated ginger, and cinnamon.",
+      "image": "dark-chocolate/dark-chocolate-syn-juice-dark-choc-orange-ginger-cinnamon-elixir.webp",
+      "image_alt": "A plain clear glass holds a warm brown cacao, orange, and ginger elixir with a smooth surface.",
       "ingredients": [
         "dark chocolate",
         "orange",
@@ -3782,6 +3874,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Velvety chilled ruby cacao-tea infusion combining smoothly melted 70% dark chocolate, mild black tea, strained dark cherry nectar, and a pinch of clove.",
+      "image": "dark-chocolate/dark-chocolate-syn-juice-dark-choc-cherry-black-tea-clove-cooler.webp",
+      "image_alt": "A plain clear tumbler holds dark ruby cherry and black tea cooler whisked with melted chocolate.",
       "ingredients": [
         "dark chocolate",
         "cherry",
@@ -3846,6 +3940,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Smooth Italian-style chilled cacao-coffee drink blending melted 70% dark chocolate, brewed coffee, chilled barley water, and a hint of anise seed.",
+      "image": "dark-chocolate/dark-chocolate-syn-juice-dark-choc-coffee-anise-barley-water-press.webp",
+      "image_alt": "A short glass holds a smooth coffee brown cacao and barley water tonic with a bare surface.",
       "ingredients": [
         "dark chocolate",
         "coffee",
@@ -3916,6 +4012,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Refreshing chilled berry-cacao press uniting melted 70% dark chocolate with strained fresh raspberry, sweet red grape, and spearmint juice.",
+      "image": "dark-chocolate/dark-chocolate-syn-juice-dark-choc-raspberry-spearmint-grape-tonic.webp",
+      "image_alt": "A clear tumbler holds a smooth deep red raspberry and grape tonic whisked with dark chocolate.",
       "ingredients": [
         "dark chocolate",
         "raspberry",
@@ -3986,6 +4084,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Smooth chilled elixir uniting melted 70% dark chocolate with strained sweet cantaloupe juice, golden turmeric, a tiny crack of black pepper, and lemon balm.",
+      "image": "dark-chocolate/dark-chocolate-syn-juice-dark-choc-cantaloupe-turmeric-pepper-sipper.webp",
+      "image_alt": "An amber brown cantaloupe, turmeric, and cacao drink fills a clear glass on warm neutral stone.",
       "ingredients": [
         "dark chocolate",
         "cantaloupe",

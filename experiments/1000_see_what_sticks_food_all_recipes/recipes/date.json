@@ -11,6 +11,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Nutty toasted buckwheat groats simmered with soft chopped Medjool dates, ripe banana, and Ceylon cinnamon, finished with wild blueberries and cold-pressed walnut oil.",
+      "image": "date/date-breakfast-medjool-cinnamon-buckwheat-porridge.webp",
+      "image_alt": "Warm buckwheat porridge with chopped dates is topped with blueberries and a drizzle of walnut oil.",
       "ingredients": [
         "date",
         "buckwheat groats",
@@ -99,6 +101,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead chilled rolled oats infused overnight with fragrant saffron threads, fresh orange juice, tender Deglet Noor dates, chia seeds, and sliced almonds.",
+      "image": "date/date-breakfast-moroccan-orange-blossom-date-oats.webp",
+      "image_alt": "A clear jar of saffron overnight oats with chopped dates is topped with sliced almonds.",
       "ingredients": [
         "date",
         "oats",
@@ -194,6 +198,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Tender diced apples sauteed gently with fresh grated ginger, soft Medjool dates, and cinnamon, spooned warm over creamy coconut yogurt with cashews and flaxseed oil.",
+      "image": "date/date-breakfast-caramelized-date-apple-skillet-bowl.webp",
+      "image_alt": "Warm spiced apples and caramelized dates are spooned over coconut yogurt and sprinkled with chopped cashews.",
       "ingredients": [
         "date",
         "apple",
@@ -289,6 +295,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Warm whole-grain toast layered with a 2-minute whipped Medjool date-tahini spread, thin ripe banana coins, chia seeds, shaved dark chocolate, and a hint of sesame oil.",
+      "image": "date/date-breakfast-tahini-date-banana-toast.webp",
+      "image_alt": "Whole-grain toast holds a date and tahini spread beneath banana, chia seeds, and shaved dark chocolate.",
       "ingredients": [
         "date",
         "whole grain bread",
@@ -384,6 +392,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Inspired by traditional Iranian khagineh and khorma-o-tokhmemorgh, pairing velvety olive-oil scrambled eggs with warm caramelized dates, saffron, turmeric, and cracked black pepper.",
+      "image": "date/date-breakfast-persian-date-saffron-egg-scramble.webp",
+      "image_alt": "Soft saffron scrambled eggs are folded with caramelized dates and finished with cracked black pepper.",
       "ingredients": [
         "date",
         "egg",
@@ -471,6 +481,8 @@
       "cook_minutes": 30,
       "servings": 3,
       "summary": "Plush morning pearl barley cooked with sweet pitted dates, diced dried apricots, aromatic cinnamon, and a warm whisper of ground clove, finished with cold-pressed almond oil.",
+      "image": "date/date-breakfast-barley-date-apricot-compote.webp",
+      "image_alt": "Soft dates and diced apricots are folded through warm pearl barley in a ceramic bowl.",
       "ingredients": [
         "date",
         "barley",
@@ -558,6 +570,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Chilled cafe-mocha breakfast pudding made by blending brewed coffee, almond milk, and plump Medjool dates before whisking in chia seeds, cinnamon, and shaved dark chocolate.",
+      "image": "date/date-breakfast-espresso-date-chia-pudding.webp",
+      "image_alt": "A clear jar of coffee chocolate chia pudding is topped with grated chocolate and crushed almonds.",
       "ingredients": [
         "date",
         "coffee",
@@ -645,6 +659,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Cozy stovetop oats brimming with finely grated sweet carrot, melting Medjool dates, warm ginger, cinnamon, and clove, finished with toasted walnut oil.",
+      "image": "date/date-breakfast-spiced-date-carrot-cake-oats.webp",
+      "image_alt": "Grated carrot and soft date pieces are stirred throughout a warm bowl of spiced oatmeal.",
       "ingredients": [
         "date",
         "oats",
@@ -737,6 +753,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Plump dates gently steeped in warm floral chamomile tea until syrupy, spooned over cool almond yogurt with fresh blackberries, raspberries, sliced almonds, and flaxseed oil.",
+      "image": "date/date-breakfast-chamomile-poached-date-berry-bowl.webp",
+      "image_alt": "Chamomile-steeped dates sit on almond yogurt with blackberries, raspberries, and sliced almonds.",
       "ingredients": [
         "date",
         "chamomile",
@@ -823,6 +841,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Velvety warm butternut squash mashed with soft Medjool dates, fragrant crushed anise seed, cinnamon, bright orange zest, cashews, and cold-pressed almond oil.",
+      "image": "date/date-breakfast-butternut-date-anise-mash.webp",
+      "image_alt": "Golden butternut squash and date mash is topped with a scattering of finely chopped cashews.",
       "ingredients": [
         "date",
         "butternut squash",
@@ -911,6 +931,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Warm cumin-and-coriander-toasted chickpeas tossed with tender chopped dates, juicy orange segments, peppery baby arugula, and bright olive oil vinaigrette.",
+      "image": "date/date-lunch-moroccan-chickpea-date-arugula-salad.webp",
+      "image_alt": "Warm spiced chickpeas, chopped dates, and orange segments are tossed with bright baby arugula.",
       "ingredients": [
         "date",
         "chickpeas",
@@ -1006,6 +1028,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Jewel-toned steamed or roasted beetroot folded with chewy cooked pearl barley, finely diced celery stalk, sweet chopped dates, fresh rosemary, and toasted walnut oil.",
+      "image": "date/date-lunch-roasted-beet-date-rosemary-barley-bowl.webp",
+      "image_alt": "Ruby beetroot, chopped dates, and celery are tossed with pearl barley in a shallow bowl.",
       "ingredients": [
         "date",
         "beetroot",
@@ -1102,6 +1126,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender pan-seared chicken strips dusted with tangy crimson sumac, served over fluffy brown rice with cool diced cucumber, chopped dates, fresh spearmint, and cilantro.",
+      "image": "date/date-lunch-levantine-sumac-chicken-date-grain-bowl.webp",
+      "image_alt": "Sumac chicken strips are served over brown rice, diced cucumber, chopped dates, and fresh herbs.",
       "ingredients": [
         "date",
         "chicken",
@@ -1199,6 +1225,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Mediterranean no-cook lunch salad combining peeled cucumber half-moons, sweet orange segments, soft Medjool dates, fragrant crushed fennel seed, basil, and sliced almonds.",
+      "image": "date/date-lunch-fennel-orange-date-cucumber-salad.webp",
+      "image_alt": "Cucumber, orange segments, Medjool dates, and sliced almonds are tossed with a fennel dressing.",
       "ingredients": [
         "date",
         "cucumber",
@@ -1296,6 +1324,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Golden red lentil and sweet carrot soup naturally rounded with plump Medjool dates, fresh ginger, turmeric, and cumin, blended smooth and topped with fresh cilantro.",
+      "image": "date/date-lunch-spiced-carrot-date-red-lentil-soup.webp",
+      "image_alt": "Golden carrot and red lentil soup fills a shallow bowl topped with chopped cilantro.",
       "ingredients": [
         "date",
         "carrot",
@@ -1399,6 +1429,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Coarsely mashed chickpeas folded with extra-virgin olive oil, finely minced dates, cucumber, fresh cilantro, spearmint, and tangy sumac inside warm whole-wheat pita.",
+      "image": "date/date-lunch-persian-herb-chickpea-date-wrap.webp",
+      "image_alt": "Warm whole-wheat pita is stuffed with mashed chickpeas, minced dates, cucumber, and fresh herbs.",
       "ingredients": [
         "date",
         "chickpeas",
@@ -1496,6 +1528,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Silky autumn soup simmering sweet butternut squash, diced celery stalk, pitted dates, fresh sage leaves, and ginger, finished with emerald pumpkin seed oil.",
+      "image": "date/date-lunch-butternut-date-sage-bisque.webp",
+      "image_alt": "A slender swirl of dark green pumpkin seed oil tops a bowl of golden butternut squash bisque.",
       "ingredients": [
         "date",
         "butternut squash",
@@ -1592,6 +1626,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fluffy cooked buckwheat groats tossed with finely diced sweet red bell pepper, chopped Deglet Noor dates, tender celery leaf, fresh thyme, lemon, and fruity olive oil.",
+      "image": "date/date-lunch-bell-pepper-date-thyme-buckwheat-salad.webp",
+      "image_alt": "Cooked buckwheat groats are tossed with diced sweet red pepper, chopped dates, and tender celery leaves.",
       "ingredients": [
         "date",
         "buckwheat groats",
@@ -1687,6 +1723,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic coronation-style lunch salad lightened with shredded cooked chicken, crisp diced celery stalk, sweet diced apple, pitted dates, turmeric, black pepper, and olive-oil yogurt dressing.",
+      "image": "date/date-lunch-turmeric-chicken-celery-date-salad.webp",
+      "image_alt": "Golden turmeric chicken salad with diced celery and dates sits on greens beneath sliced almonds.",
       "ingredients": [
         "date",
         "chicken",
@@ -1788,6 +1826,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Warm cannellini beans and quartered marinated artichoke hearts gently tossed with chopped Medjool dates, rosemary, baby arugula, and peppery extra-virgin olive oil.",
+      "image": "date/date-lunch-mediterranean-artichoke-date-bean-bowl.webp",
+      "image_alt": "Marinated artichoke quarters and white beans are tossed with chopped dates and wilted arugula.",
       "ingredients": [
         "date",
         "artichoke",
@@ -1883,6 +1923,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Succulent chicken thighs braised in one deep skillet with fragrant saffron threads, sweet Medjool dates, ginger, cumin, cinnamon, and fresh cilantro.",
+      "image": "date/date-dinner-moroccan-chicken-date-saffron-tagine.webp",
+      "image_alt": "Golden saffron chicken thighs and halved Medjool dates sit in glossy tagine sauce with chopped cilantro.",
       "ingredients": [
         "date",
         "chicken",
@@ -1986,6 +2028,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Flaky oven-baked salmon brushed with a glossy Medjool date, orange juice, and fresh ginger glaze alongside tender roasted broccoli florets and warm brown rice.",
+      "image": "date/date-dinner-date-glazed-salmon-rosemary-broccoli.webp",
+      "image_alt": "Glossy orange and date glazed salmon sits on brown rice beside roasted broccoli florets.",
       "ingredients": [
         "date",
         "salmon",
@@ -2088,6 +2132,8 @@
       "cook_minutes": 28,
       "servings": 3,
       "summary": "Savory lean ground or finely diced beef simmered gently with carrots, celery stalk, warm turmeric, cinnamon, black pepper, and plump dates into a rich spoonable stew.",
+      "image": "date/date-dinner-persian-beef-date-turmeric-stew.webp",
+      "image_alt": "Ground beef, carrots, celery, and halved dates sit together in a thick Persian-style skillet stew.",
       "ingredients": [
         "date",
         "beef",
@@ -2189,6 +2235,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Creamy plant-based skillet curry combining tender cubes of butternut squash, chickpeas, melting Medjool dates, fragrant coriander seed, cumin, turmeric, and fresh cilantro.",
+      "image": "date/date-dinner-chickpea-butternut-date-coriander-curry.webp",
+      "image_alt": "Golden butternut squash, chickpeas, and softened dates fill a bowl of curry topped with cilantro.",
       "ingredients": [
         "date",
         "chickpeas",
@@ -2298,6 +2346,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized shaved Brussels sprouts and tender button mushrooms roasted with fresh thyme and soft chopped dates, tossed over warm barley with balsamic vinegar and walnut oil.",
+      "image": "date/date-dinner-roasted-brussels-date-mushroom-barley.webp",
+      "image_alt": "Thinly sliced Brussels sprouts, roasted mushrooms, and soft dates are tossed over pearl barley.",
       "ingredients": [
         "date",
         "brussels sprouts",
@@ -2401,6 +2451,8 @@
       "cook_minutes": 32,
       "servings": 3,
       "summary": "Aromatic one-pot pilaf simmering tender diced chicken, whole-grain brown rice, sweet dates, golden apricots, cinnamon, and bay leaf, finished with toasted sliced almonds.",
+      "image": "date/date-dinner-spiced-chicken-apricot-date-pilaf.webp",
+      "image_alt": "Diced chicken, golden apricots, and quartered dates fill a brown rice pilaf topped with toasted almonds.",
       "ingredients": [
         "date",
         "chicken",
@@ -2504,6 +2556,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Savory-sweet roasted salmon lacquered with silky white miso, mashed Medjool date, fresh ginger, and toasted sesame oil alongside tender asparagus tips and warm brown rice.",
+      "image": "date/date-dinner-date-miso-sesame-glazed-salmon-asparagus.webp",
+      "image_alt": "Date and miso glazed salmon is served over brown rice with asparagus and chopped cilantro.",
       "ingredients": [
         "date",
         "salmon",
@@ -2599,6 +2653,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Sweet red and yellow bell pepper halves baked until velvety and filled with cumin-and-cinnamon spiced beef, plush pearl barley, juicy diced tomato, and chopped dates.",
+      "image": "date/date-dinner-stuffed-bell-peppers-date-beef-barley.webp",
+      "image_alt": "Roasted red and yellow bell pepper halves are stuffed with spiced beef, barley, tomatoes, and dates.",
       "ingredients": [
         "date",
         "bell pepper",
@@ -2693,6 +2749,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Comforting one-pan buckwheat simmered risotto-style with tender golden button mushrooms, sweet minced dates, aromatic fresh tarragon, thyme, and black pepper.",
+      "image": "date/date-dinner-mushroom-date-tarragon-buckwheat-risotto.webp",
+      "image_alt": "Sliced browned mushrooms, minced dates, and chopped tarragon are stirred through creamy buckwheat risotto.",
       "ingredients": [
         "date",
         "button mushroom",
@@ -2788,6 +2846,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Pan-seared sumac-dusted salmon resting on a cozy skillet ragout of tender chickpeas, sweet red bell pepper, chopped Medjool dates, cumin, and bright cilantro.",
+      "image": "date/date-dinner-sumac-salmon-chickpea-date-ragout.webp",
+      "image_alt": "Sumac-dusted salmon rests on warm chickpea, red pepper, and date ragout scattered with chopped cilantro.",
       "ingredients": [
         "date",
         "salmon",
@@ -2890,6 +2950,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Naturally caramel-sweet morning shake blending plump Medjool dates, frozen ripe banana, almond butter or almonds, chia seeds, warm cinnamon, and sweet almond oil.",
+      "image": "date/date-smoothies-classic-medjool-banana-cinnamon-shake.webp",
+      "image_alt": "A creamy pale tan banana, almond, and date smoothie fills a plain clear glass.",
       "ingredients": [
         "date",
         "banana",
@@ -2975,6 +3037,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Decadent cafe-inspired blend combining chilled brewed coffee, soft Medjool dates, finely chopped 70% dark chocolate, frozen banana, creamy cashews, and cinnamon.",
+      "image": "date/date-smoothies-dark-chocolate-date-espresso-frappe.webp",
+      "image_alt": "A tall clear glass holds a frothy dark chocolate, date, and coffee smoothie.",
       "ingredients": [
         "date",
         "coffee",
@@ -3061,6 +3125,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep purple antioxidant smoothie pairing sweet Medjool dates, wild blueberries, frozen banana, fresh ginger, chia seeds, and cold-pressed flaxseed oil.",
+      "image": "date/date-smoothies-blueberry-date-flaxseed-velvet.webp",
+      "image_alt": "A clear glass holds a thick deep purple wild blueberry, banana, and Medjool date smoothie.",
       "ingredients": [
         "date",
         "blueberry",
@@ -3146,6 +3212,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Warmly spiced golden-milk style chilled smoothie blending plump dates, frozen banana, turmeric, fresh ginger, black pepper, cinnamon, oat milk, and sweet almond oil.",
+      "image": "date/date-smoothies-golden-turmeric-date-ginger-lassi.webp",
+      "image_alt": "A clear glass holds a thick golden turmeric and ginger oat smoothie with a smooth surface.",
       "ingredients": [
         "date",
         "oat milk",
@@ -3238,6 +3306,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Black-forest inspired smoothie pairing frozen pitted dark cherries, caramel Medjool dates, finely chopped dark chocolate, blanched almonds, chia seeds, and cinnamon.",
+      "image": "date/date-smoothies-sweet-cherry-date-cacao-smoothie.webp",
+      "image_alt": "A plain tall glass holds a smooth deep ruby cherry, date, and dark chocolate smoothie.",
       "ingredients": [
         "date",
         "cherry",
@@ -3323,6 +3393,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright, creamy orange smoothie blending tender steamed carrot, juicy orange segments, plump dates, raw cashews, fresh ginger, and cinnamon.",
+      "image": "date/date-smoothies-carrot-orange-date-sunshine-blend.webp",
+      "image_alt": "A smooth orange carrot, date, and ginger smoothie fills a short clear glass.",
       "ingredients": [
         "date",
         "carrot",
@@ -3409,6 +3481,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Aromatic botanical smoothie blending sweet blackberries, soft dates, a gentle whisper of culinary lavender, creamy cashews, banana, and cold-pressed flaxseed oil.",
+      "image": "date/date-smoothies-blackberry-date-lavender-cream.webp",
+      "image_alt": "A short glass holds a creamy purple blackberry and date smoothie with fine berry flecks.",
       "ingredients": [
         "date",
         "blackberry",
@@ -3494,6 +3568,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Gentle caffeine-free afternoon or evening smoothie pairing chilled chamomile tea, ripe or soaked apricots, plump Medjool dates, banana, almonds, and cinnamon.",
+      "image": "date/date-smoothies-apricot-date-chamomile-evening-shake.webp",
+      "image_alt": "A pale golden apricot, date, and chamomile smoothie fills a clear glass.",
       "ingredients": [
         "date",
         "apricot",
@@ -3579,6 +3655,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool, sun-ripened cantaloupe blended with soft Medjool dates, garden spearmint, a hint of ginger, chia seeds, and chilled almond milk.",
+      "image": "date/date-smoothies-cantaloupe-date-spearmint-cooler.webp",
+      "image_alt": "A glass of creamy cantaloupe and date smoothie has tiny flecks of blended spearmint and chia.",
       "ingredients": [
         "date",
         "cantaloupe",
@@ -3657,6 +3735,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant crimson blend of cooked sweet beetroot, tart raspberries, caramel Medjool dates, frozen banana, fresh ginger, and cold-pressed walnut oil.",
+      "image": "date/date-smoothies-beetroot-raspberry-date-ruby-smoothie.webp",
+      "image_alt": "A bright crimson beetroot and raspberry smoothie fills a plain clear glass.",
       "ingredients": [
         "date",
         "beetroot",
@@ -3743,6 +3823,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing lightly strained cooler inspired by traditional Ramadan date infusions, pairing steeped Medjool dates, fresh orange juice, cinnamon, ginger, and garden spearmint.",
+      "image": "date/date-juices-spiced-date-orange-agua-fresca.webp",
+      "image_alt": "An amber orange and date agua fresca is served over ice with lightly bruised spearmint leaves.",
       "ingredients": [
         "date",
         "orange",
@@ -3822,6 +3904,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Fragrant amber iced tea naturally sweetened with steeped Deglet Noor dates, whole clove, cinnamon, and a bright splash of fresh orange and lemon juice.",
+      "image": "date/date-juices-chilled-black-tea-date-clove-cooler.webp",
+      "image_alt": "A glass of amber black tea and citrus cooler is poured over clear ice.",
       "ingredients": [
         "date",
         "black tea",
@@ -3900,6 +3984,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Autumn-bright strained cooler blending sweet apple, soft Medjool dates, fresh ginger, golden turmeric, cinnamon, and lemon juice into a clean orchard press.",
+      "image": "date/date-juices-golden-apple-date-ginger-press.webp",
+      "image_alt": "An amber apple, date, and ginger cooler is served over ice in a clear glass.",
       "ingredients": [
         "date",
         "apple",
@@ -3987,6 +4073,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-red hydrating tonic combining crisp celery stalk, sweet beetroot, orange juice, pitted dates, fresh ginger, and a delicate whisper of black pepper.",
+      "image": "date/date-juices-ruby-beet-date-celery-tonic.webp",
+      "image_alt": "A short glass holds vibrant crimson beetroot and celery juice with a lightly frothy surface.",
       "ingredients": [
         "date",
         "beetroot",
@@ -4075,6 +4163,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cooling sun-drenched agua fresca blending ripe cantaloupe, peeled cucumber, plump dates, fresh sweet basil leaves, and bright lime juice.",
+      "image": "date/date-juices-cantaloupe-date-basil-agua-fresca.webp",
+      "image_alt": "A single basil leaf tops a chilled cantaloupe and date agua fresca with clear ice.",
       "ingredients": [
         "date",
         "cantaloupe",
@@ -4154,6 +4244,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Silky pale-amber nectar steeping soft dates, ripe or dried apricots, fresh ginger, and calming lemon balm in fragrant chamomile tea, then lightly strained.",
+      "image": "date/date-juices-chamomile-date-apricot-nectar.webp",
+      "image_alt": "A short clear glass holds amber chamomile, apricot, and date nectar poured over ice.",
       "ingredients": [
         "date",
         "chamomile",
@@ -4234,6 +4326,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Polyphenol-rich purple press blending sweet seedless red grapes, fresh blueberries, soft dates, a whisper of crushed anise seed, and cool spearmint.",
+      "image": "date/date-juices-grape-blueberry-date-anise-press.webp",
+      "image_alt": "A short clear glass holds a deep red grape and blueberry press with light pink foam.",
       "ingredients": [
         "date",
         "grape",
@@ -4312,6 +4406,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunlit amber elixir combining crisp sweet carrots, fresh orange juice, pitted Medjool dates, crushed fennel seed, fresh ginger, and golden turmeric.",
+      "image": "date/date-juices-carrot-date-fennel-seed-elixir.webp",
+      "image_alt": "A bright orange carrot, date, and fennel drink fills a clear glass with ice.",
       "ingredients": [
         "date",
         "carrot",
@@ -4400,6 +4496,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Festive ruby spritzer simmering fresh cranberries with sweet Medjool dates, apple, cinnamon, and a rosemary sprig, strained crisp and topped with cold sparkling water.",
+      "image": "date/date-juices-cranberry-date-rosemary-spritzer.webp",
+      "image_alt": "A ruby cranberry and date spritzer fills a rounded clear glass with ice and fine bubbles.",
       "ingredients": [
         "date",
         "cranberry",
@@ -4487,6 +4585,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Japanese-inspired green refresher combining cool peeled cucumber, celery stalk, fresh shiso leaves, fresh ginger, bright lime, and two sweet Medjool dates.",
+      "image": "date/date-juices-cucumber-date-shiso-lime-refresher.webp",
+      "image_alt": "A short clear glass holds vivid green cucumber, celery, and shiso juice with fine foam.",
       "ingredients": [
         "date",
         "cucumber",

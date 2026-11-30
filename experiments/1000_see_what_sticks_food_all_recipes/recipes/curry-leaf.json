@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Savory South Indian morning oats simmered over a crackling tadka of fresh Murraya koenigii curry leaves, cumin seeds, grated ginger, turmeric, sweet diced carrot, and toasted cashews.",
+      "image": "curry-leaf/curry-leaf-breakfast-tadka-savory-oats-upma.webp",
+      "image_alt": "Golden savory oats are tossed with diced carrot, cashews, and chopped cilantro in a shallow bowl.",
       "ingredients": [
         "curry leaf",
         "sesame oil",
@@ -111,6 +113,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Whole-grain twist on classic golden poha tempering fresh curry leaves, cumin, turmeric, and diced sweet bell pepper in olive oil with fluffy buckwheat groats, cilantro, and crunchy almonds.",
+      "image": "curry-leaf/curry-leaf-breakfast-golden-buckwheat-poha.webp",
+      "image_alt": "Golden buckwheat groats are mixed with diced bell pepper and topped with sliced almonds and cilantro.",
       "ingredients": [
         "curry leaf",
         "buckwheat groats",
@@ -211,6 +215,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Deeply comforting Tamil-style warm savory porridge pairing soft cooked brown rice and yellow split moong dal with a sizzling sesame-oil tadka of curry leaves, cracked black pepper, cumin, ginger, and cashews.",
+      "image": "curry-leaf/curry-leaf-breakfast-black-pepper-pongal-brown-rice.webp",
+      "image_alt": "Soft brown rice and moong dal porridge is flecked with black pepper, tempered curry leaves, and cashews.",
       "ingredients": [
         "curry leaf",
         "brown rice",
@@ -305,6 +311,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Vibrant Indian-style soft scrambled eggs cooked over tempered fresh curry leaves, sweet bell pepper, fresh ginger, turmeric, cracked black pepper, and bright chopped cilantro.",
+      "image": "curry-leaf/curry-leaf-breakfast-masala-egg-bhurji-skillet.webp",
+      "image_alt": "Soft turmeric scrambled eggs are folded with diced red pepper, black pepper, and chopped cilantro.",
       "ingredients": [
         "curry leaf",
         "egg",
@@ -399,6 +407,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Savory plant-based besan chilla pancakes whisked from chickpea flour, finely snipped fresh curry leaves, grated carrot, ground coriander seed, cumin, fresh ginger, and cilantro.",
+      "image": "curry-leaf/curry-leaf-breakfast-chickpea-flour-coriander-chilla.webp",
+      "image_alt": "A short stack of golden chickpea flour crepes is flecked with grated carrot and finely snipped curry leaves.",
       "ingredients": [
         "curry leaf",
         "chickpeas",
@@ -493,6 +503,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Warm golden morning khichdi simmering cooked pearl barley with tender diced carrot, celery stalk, turmeric, grated ginger, and a fragrant sesame-oil curry leaf and cumin tadka.",
+      "image": "curry-leaf/curry-leaf-breakfast-tempered-barley-carrot-khichdi.webp",
+      "image_alt": "Golden pearl barley khichdi fills a shallow bowl with diced carrots and tempered curry leaves.",
       "ingredients": [
         "curry leaf",
         "barley",
@@ -593,6 +605,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Crisp whole-grain sourdough spread with creamy cashew-cilantro paste and crowned with olive-oil sautéed sweet bell pepper, cumin, cracked black pepper, and crisp fried curry leaves.",
+      "image": "curry-leaf/curry-leaf-breakfast-crispy-curry-leaf-cashew-toast.webp",
+      "image_alt": "Cashew cream covers sourdough toast topped with sautéed red peppers, cilantro, and crisp curry leaves.",
       "ingredients": [
         "curry leaf",
         "cashew",
@@ -686,6 +700,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Savory morning skillet tempering fresh curry leaves and crushed fennel seeds in extra-virgin olive oil with sliced button mushrooms, golden turmeric, soft eggs, and cilantro.",
+      "image": "curry-leaf/curry-leaf-breakfast-savory-mushroom-fennel-scramble.webp",
+      "image_alt": "Soft golden eggs and sliced mushrooms are folded together with tempered curry leaves and chopped cilantro.",
       "ingredients": [
         "curry leaf",
         "button mushroom",
@@ -779,6 +795,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Golden breakfast skillet sautéing cubed butternut squash and cooked buckwheat groats in sunflower oil tempered with crackling curry leaves, nigella seeds, cumin, turmeric, and cilantro.",
+      "image": "curry-leaf/curry-leaf-breakfast-spiced-butternut-buckwheat-hash.webp",
+      "image_alt": "Roasted butternut squash cubes and buckwheat hash are topped with chopped cilantro and black nigella seeds.",
       "ingredients": [
         "curry leaf",
         "butternut squash",
@@ -871,6 +889,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Feather-light Indian flattened rice poha tossed in almond oil tempered with crisp curry leaves, grated carrot, turmeric, roasted cashews, sweet orange juice, and fresh cilantro.",
+      "image": "curry-leaf/curry-leaf-breakfast-citrus-cilantro-poha-cashew-bowl.webp",
+      "image_alt": "Golden flattened rice is tossed with grated carrot, toasted cashews, crisp curry leaves, and chopped cilantro.",
       "ingredients": [
         "curry leaf",
         "flattened rice",
@@ -966,6 +986,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Beloved South Indian pepper-spiced broth simmering crushed black pepper, cumin, coriander seed, fresh ginger, ripe tomato, and aromatic fresh curry leaves finished with crackling tadka.",
+      "image": "curry-leaf/curry-leaf-lunch-south-indian-pepper-ginger-rasam.webp",
+      "image_alt": "Peppery tomato rasam fills a ceramic bowl with wilted curry leaves and chopped fresh cilantro.",
       "ingredients": [
         "curry leaf",
         "black pepper",
@@ -1066,6 +1088,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Fragrant Karnataka-style citrus rice tossing warm cooked brown rice with golden sesame-oil tadka of crisp curry leaves, ginger, turmeric, roasted cashews, sweet orange-lemon juice, and cilantro.",
+      "image": "curry-leaf/curry-leaf-lunch-chitranna-citrus-cashew-brown-rice.webp",
+      "image_alt": "A bowl of golden citrus brown rice is scattered with toasted cashews, curry leaves, and cilantro.",
       "ingredients": [
         "curry leaf",
         "brown rice",
@@ -1159,6 +1183,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Savory festival-style tempered chickpeas tossed with olive oil, crackling fresh curry leaves, cumin seeds, fresh ginger, tiny pinch of cayenne, grated sweet carrot, and bright cilantro.",
+      "image": "curry-leaf/curry-leaf-lunch-sundal-tempered-chickpeas-carrot.webp",
+      "image_alt": "Tempered chickpeas are tossed with finely grated carrot, chopped cilantro, and cooked curry leaf pieces.",
       "ingredients": [
         "curry leaf",
         "chickpeas",
@@ -1259,6 +1285,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Velvety South Indian lentil and cubed butternut squash sambar seasoned from scratch with toasted coriander seed, cumin, turmeric, a hint of cayenne, and crackling fresh curry leaves.",
+      "image": "curry-leaf/curry-leaf-lunch-butternut-lentil-sambar-bowl.webp",
+      "image_alt": "A bowl of golden lentil sambar holds tender butternut squash cubes beneath cilantro and curry leaves.",
       "ingredients": [
         "curry leaf",
         "butternut squash",
@@ -1360,6 +1388,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Crisp festive Kannada salad of finely diced cucumber, grated sweet carrot, fresh cilantro, and toasted chopped almonds crowned with a quick warm olive-oil tadka of crisp curry leaves and ginger.",
+      "image": "curry-leaf/curry-leaf-lunch-kosambari-cucumber-carrot-almond-salad.webp",
+      "image_alt": "Finely diced cucumber and grated carrot are topped with chopped almonds and crisp tempered curry leaves.",
       "ingredients": [
         "curry leaf",
         "cucumber",
@@ -1453,6 +1483,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Jewel-colored Tamil-style dry sauté tossing diced tender beetroot with sunflower oil tempered with crackling curry leaves, crushed fennel seed, cumin, turmeric, and cilantro over pearl barley.",
+      "image": "curry-leaf/curry-leaf-lunch-ruby-beetroot-fennel-poriyal.webp",
+      "image_alt": "Ruby diced beetroot poriyal sits over pearl barley with a scattering of chopped fresh cilantro.",
       "ingredients": [
         "curry leaf",
         "beetroot",
@@ -1546,6 +1578,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Emerald broccoli florets steamed lightly in a skillet with sesame oil tempered with crackling curry leaves, cumin, ginger, golden turmeric, cracked black pepper, and crunchy cashews.",
+      "image": "curry-leaf/curry-leaf-lunch-broccoli-cashew-garlic-poriyal.webp",
+      "image_alt": "A plate of tender broccoli florets is tossed with roasted cashews, cracked pepper, and curry leaves.",
       "ingredients": [
         "curry leaf",
         "broccoli",
@@ -1638,6 +1672,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Warm brown rice layered with moist flaked salmon and crisp cucumber ribbons, finished with a sizzling 3-minute extra-virgin olive oil tadka of fresh curry leaves, ginger, turmeric, and cilantro.",
+      "image": "curry-leaf/curry-leaf-lunch-flaked-salmon-tadka-cucumber-bowl.webp",
+      "image_alt": "Flaked salmon and wide cucumber ribbons top brown rice with golden curry leaf oil and chopped cilantro.",
       "ingredients": [
         "curry leaf",
         "salmon",
@@ -1738,6 +1774,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Aromatic savory soup simmering sliced button mushrooms, celery stalk, pearl barley, coriander seed, cumin, and cracked black pepper in vegetable broth crowned with crispy olive-oil curry leaves.",
+      "image": "curry-leaf/curry-leaf-lunch-celery-mushroom-tamarind-barley-soup.webp",
+      "image_alt": "Mushroom slices, pearl barley, and celery sit in peppery broth with crispy curry leaves on top.",
       "ingredients": [
         "curry leaf",
         "button mushroom",
@@ -1838,6 +1876,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender chicken strips pan-seared in olive oil with crackling curry leaves, coriander seed, and turmeric, tumbled warm over peppery arugula, crisp bell pepper, and toasted sliced almonds.",
+      "image": "curry-leaf/curry-leaf-lunch-spiced-chicken-arugula-curry-leaf-salad.webp",
+      "image_alt": "Golden chicken strips and sliced almonds top a bowl of arugula and crisp red bell pepper.",
       "ingredients": [
         "curry leaf",
         "chicken",
@@ -1939,6 +1979,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Authentic Kerala-style pepper chicken simmering tender chicken pieces in light sesame oil tempered with generous fresh curry leaves, cracked black pepper, fennel seed, coriander seed, and ginger over brown rice.",
+      "image": "curry-leaf/curry-leaf-dinner-malabar-black-pepper-chicken-rice.webp",
+      "image_alt": "Peppery chicken pieces sit over brown rice with wilted curry leaves in the glossy sauce.",
       "ingredients": [
         "curry leaf",
         "chicken",
@@ -2039,6 +2081,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Golden turmeric-and-pepper rubbed salmon fillets pan-seared alongside tender asparagus spears and showered with a shimmering extra-virgin olive oil tadka of fresh curry leaves, ginger, and cilantro.",
+      "image": "curry-leaf/curry-leaf-dinner-kerala-seared-salmon-ginger-tadka.webp",
+      "image_alt": "Golden seared salmon and asparagus share a plate with a glistening drizzle of curry leaf and ginger oil.",
       "ingredients": [
         "curry leaf",
         "salmon",
@@ -2140,6 +2184,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Fragrant Kerala-inspired pepper stir-fry searing thin lean sirloin strips with fresh curry leaves, cracked black pepper, fennel seed, warm clove, cinnamon, and emerald broccoli florets.",
+      "image": "curry-leaf/curry-leaf-dinner-pepper-roast-sirloin-broccoli.webp",
+      "image_alt": "Glossy sirloin strips and broccoli florets are tossed together with cracked pepper and cooked curry leaves.",
       "ingredients": [
         "curry leaf",
         "beef",
@@ -2240,6 +2286,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Creamy dairy-free evening stew inspired by Kerala ishtu, simmering sweet butternut squash in velvety blended cashew milk scented with ginger, cinnamon, clove, black pepper, and fresh curry leaves.",
+      "image": "curry-leaf/curry-leaf-dinner-cashew-butternut-coriander-stew.webp",
+      "image_alt": "A ceramic bowl holds butternut squash cubes and curry leaves in a creamy pale cashew stew.",
       "ingredients": [
         "curry leaf",
         "butternut squash",
@@ -2334,6 +2382,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Hearty plant-based skillet stew simmering chickpeas and sweet bell peppers in crushed tomato with toasted cumin, coriander seed, turmeric, fresh ginger, and crackling fresh curry leaves.",
+      "image": "curry-leaf/curry-leaf-dinner-chickpea-bell-pepper-tadka-skillet.webp",
+      "image_alt": "Chickpeas and diced peppers in tomato stew are served beside brown rice with cooked curry leaves.",
       "ingredients": [
         "curry leaf",
         "chickpeas",
@@ -2434,6 +2484,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Festive one-pan dinner folding tender olive-oil seared chicken strips, crackling curry leaves, toasted cashews, bay leaf, cinnamon, and golden steeped saffron into fluffy cooked brown rice.",
+      "image": "curry-leaf/curry-leaf-dinner-saffron-cashew-chicken-pulao.webp",
+      "image_alt": "Golden saffron brown rice is tossed with chicken strips, toasted cashews, and tempered curry leaves.",
       "ingredients": [
         "curry leaf",
         "chicken",
@@ -2536,6 +2588,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Inspired by Malabar coastal shellfish, steaming sweet littleneck clams in a fragrant sesame-oil broth of crackling fresh curry leaves, crushed fennel seed, ginger, turmeric, cracked pepper, and cilantro.",
+      "image": "curry-leaf/curry-leaf-dinner-tamarind-fennel-clams-curry-leaf.webp",
+      "image_alt": "Opened littleneck clams sit in a golden curry leaf and ginger broth topped with chopped cilantro.",
       "ingredients": [
         "curry leaf",
         "clams",
@@ -2636,6 +2690,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Caramelized halved Brussels sprouts and baby carrots roasted on parchment with cumin, turmeric, and black pepper, showered right out of the oven with crispy olive-oil curry leaves and roasted cashews.",
+      "image": "curry-leaf/curry-leaf-dinner-brussels-carrot-sheet-pan-tadka.webp",
+      "image_alt": "Roasted Brussels sprouts and carrots share a platter with toasted cashews and crispy curry leaves.",
       "ingredients": [
         "curry leaf",
         "brussels sprouts",
@@ -2729,6 +2785,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Savory one-pan buckwheat groats steamed with olive-oil sautéed button mushrooms, tender asparagus, toasted cumin, coriander seed, cracked black pepper, and fragrant fresh curry leaves.",
+      "image": "curry-leaf/curry-leaf-dinner-mushroom-asparagus-buckwheat-pilaf.webp",
+      "image_alt": "Brown buckwheat groats are tossed with sautéed mushroom slices, pieces of asparagus, and wilted curry leaves.",
       "ingredients": [
         "curry leaf",
         "buckwheat groats",
@@ -2830,6 +2888,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Spoon-soft red lentil dal simmered with tender quartered artichoke hearts, turmeric, ginger, and a tiny whisper of cayenne, crowned tableside with sizzling olive-oil cumin and curry leaf tadka.",
+      "image": "curry-leaf/curry-leaf-dinner-artichoke-lentil-dal-tadka.webp",
+      "image_alt": "Golden red lentil dal holds quartered artichoke hearts beneath crisp curry leaf tadka and chopped cilantro.",
       "ingredients": [
         "curry leaf",
         "artichoke",
@@ -2932,6 +2992,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cooling dairy-free homage to Tamil Nadu neer mor blending tangy plain cashew yogurt, chilled water, fresh Murraya koenigii curry leaves, crisp cucumber, fresh ginger, cilantro, roasted cumin, and cracked black pepper.",
+      "image": "curry-leaf/curry-leaf-smoothie-neer-mor-cashew-buttermilk.webp",
+      "image_alt": "A tall glass holds pale green cucumber and cashew yogurt smoothie with ice under the froth.",
       "ingredients": [
         "curry leaf",
         "cashew",
@@ -3024,6 +3086,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Savory-crisp spiced chaas smoothie whipping soaked raw cashews with cool cucumber, celery stalk, fresh curry leaves, spearmint, ginger, toasted cumin, and bright lime.",
+      "image": "curry-leaf/curry-leaf-smoothie-green-cucumber-spearmint-chaas.webp",
+      "image_alt": "An iced green cucumber and cashew chaas fills a clear glass with a lightly frothy surface.",
       "ingredients": [
         "curry leaf",
         "cashew",
@@ -3125,6 +3189,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunlit citrus-herb smoothie pairing tender fresh curry leaves with sweet steamed carrot, navel orange, soaked cashews, fresh ginger, golden turmeric, and a pinch of black pepper.",
+      "image": "curry-leaf/curry-leaf-smoothie-golden-carrot-orange-turmeric.webp",
+      "image_alt": "A plain clear glass holds a smooth, saturated orange carrot and cashew smoothie on pale stone.",
       "ingredients": [
         "curry leaf",
         "carrot",
@@ -3219,6 +3285,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp energizing green smoothie blending fresh curry leaves, sweet-tart apple, celery stalk, fresh spearmint, ginger, smooth almond butter, chia seeds, and chilled almond milk.",
+      "image": "curry-leaf/curry-leaf-smoothie-crisp-apple-celery-almond-green.webp",
+      "image_alt": "A clear glass holds a frothy jade apple, celery, and almond smoothie with fine green flecks.",
       "ingredients": [
         "curry leaf",
         "apple",
@@ -3314,6 +3382,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety warm-weather smoothie uniting frozen cantaloupe cubes, ripe banana, soaked cashews, fresh curry leaves, ginger, lightly toasted fennel seed, and fresh lime.",
+      "image": "curry-leaf/curry-leaf-smoothie-cantaloupe-ginger-fennel-silk.webp",
+      "image_alt": "A clear tumbler holds a creamy peach-orange cantaloupe and cashew smoothie with a smooth surface.",
       "ingredients": [
         "curry leaf",
         "cantaloupe",
@@ -3407,6 +3477,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Striking crimson smoothie combining tender steamed beetroot, crisp sweet apple, fresh curry leaves, ginger, ground coriander seed, almond butter, cold-pressed flaxseed oil, and almond milk.",
+      "image": "curry-leaf/curry-leaf-smoothie-ruby-beetroot-apple-coriander.webp",
+      "image_alt": "A short clear glass holds a velvety ruby beetroot and apple smoothie with tiny surface bubbles.",
       "ingredients": [
         "curry leaf",
         "beetroot",
@@ -3501,6 +3573,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Softly spiced golden smoothie blending ripe banana, plump apricots, creamy cashews, fresh curry leaves, ginger, warm Ceylon cinnamon, chia seed, and oat milk.",
+      "image": "curry-leaf/curry-leaf-smoothie-banana-apricot-cashew-spice.webp",
+      "image_alt": "A clear glass holds a creamy golden banana and apricot smoothie with fine spice flecks.",
       "ingredients": [
         "curry leaf",
         "banana",
@@ -3595,6 +3669,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp jade smoothie blending frozen seedless green grapes, English cucumber, fresh curry leaves, cilantro, ginger, bright lime, and 1 creamy soaked Brazil nut.",
+      "image": "curry-leaf/curry-leaf-smoothie-grape-cucumber-brazil-nut-cooler.webp",
+      "image_alt": "A clear tumbler holds a bright jade green grape and cucumber smoothie with tiny surface bubbles.",
       "ingredients": [
         "curry leaf",
         "grape",
@@ -3688,6 +3764,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep purple botanical smoothie uniting wild blueberries, ripe banana, tender fresh curry leaves, ginger, cinnamon, smooth almond butter, cold-pressed flaxseed oil, and almond milk.",
+      "image": "curry-leaf/curry-leaf-smoothie-blueberry-ginger-almond-tonic.webp",
+      "image_alt": "A tall clear glass holds a silky purple wild blueberry and banana smoothie with slight surface froth.",
       "ingredients": [
         "curry leaf",
         "blueberry",
@@ -3780,6 +3858,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Nourishing savory-sweet green smoothie combining lightly steamed chilled broccoli florets, crisp sweet apple, fresh curry leaves, cilantro, ginger, soaked cashews, and chia seeds.",
+      "image": "curry-leaf/curry-leaf-smoothie-cilantro-broccoli-apple-green.webp",
+      "image_alt": "A clear tumbler holds silky emerald broccoli, apple, and cashew smoothie with fine green flecks.",
       "ingredients": [
         "curry leaf",
         "broccoli",
@@ -3874,6 +3954,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Authentic refreshing South Indian kadi patta morning press blending and straining fresh curry leaves with crisp English cucumber, sweet apple, ginger, cilantro, roasted cumin, and bright lime.",
+      "image": "curry-leaf/curry-leaf-juice-kadi-patta-lime-ginger-cucumber.webp",
+      "image_alt": "A tall glass holds deep green cucumber and curry leaf cooler with ice floating at the surface.",
       "ingredients": [
         "curry leaf",
         "cucumber",
@@ -3967,6 +4049,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Zesty garden-fresh green press uniting crisp green apple, celery stalk, English cucumber, tender fresh curry leaves, spearmint, ginger, and lemon juice.",
+      "image": "curry-leaf/curry-leaf-juice-green-apple-celery-spearmint-press.webp",
+      "image_alt": "A clear glass holds chilled green apple, celery, and spearmint juice poured over ice cubes.",
       "ingredients": [
         "curry leaf",
         "apple",
@@ -4061,6 +4145,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant golden cooler pulsing fresh curry leaves into pure cold-pressed carrot juice, sweet orange juice, apple juice, fresh ginger, turmeric, and a tiny pinch of cracked black pepper.",
+      "image": "curry-leaf/curry-leaf-juice-orange-carrot-turmeric-zest.webp",
+      "image_alt": "A tall glass holds bright golden orange and carrot juice with ice cubes at the surface.",
       "ingredients": [
         "curry leaf",
         "orange",
@@ -4153,6 +4239,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Festival-inspired cooling tonic echoing traditional Tamil panakam with lightly bruised fresh curry leaves, fresh ginger, steeped whole clove, cracked black pepper, sweet orange juice, apple juice, and lime.",
+      "image": "curry-leaf/curry-leaf-juice-panakam-ginger-clove-orange.webp",
+      "image_alt": "Orange-apple panakam with ginger and clove is served over ice in a short clear glass.",
       "ingredients": [
         "curry leaf",
         "ginger",
@@ -4246,6 +4334,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Striking crimson tonic pulsing fresh curry leaves and cilantro into pure beetroot juice and crisp apple juice with roasted cumin, fresh ginger, and zesty lime.",
+      "image": "curry-leaf/curry-leaf-juice-beetroot-apple-cumin-ruby-tonic.webp",
+      "image_alt": "A tall clear tumbler holds deep ruby beetroot and apple juice with ice and fine surface bubbles.",
       "ingredients": [
         "curry leaf",
         "beetroot",
@@ -4338,6 +4428,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky summer agua fresca blending ripe cantaloupe chunks and sweet orange juice with fresh curry leaves, sweet basil, ginger, and bright lime, strained smooth over ice.",
+      "image": "curry-leaf/curry-leaf-juice-cantaloupe-lime-basil-fresca.webp",
+      "image_alt": "A clear glass holds golden-orange cantaloupe agua fresca over ice beneath a thin ring of froth.",
       "ingredients": [
         "curry leaf",
         "cantaloupe",
@@ -4430,6 +4522,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Effervescent pale-jade cooler pressing fresh green grapes, cucumber, fresh curry leaves, and spearmint into chilled fennel-seed tea finished with lime and sparkling water.",
+      "image": "curry-leaf/curry-leaf-juice-green-grape-fennel-sparkler.webp",
+      "image_alt": "A tall glass holds pale jade green grape and cucumber cooler with ice and fine carbonation bubbles.",
       "ingredients": [
         "curry leaf",
         "grape",
@@ -4525,6 +4619,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp ruby refresher pulsing fresh curry leaves into unsweetened cranberry juice, sweet orange juice, apple juice, fresh ginger, and the tiniest warming whisper of cayenne pepper.",
+      "image": "curry-leaf/curry-leaf-juice-cranberry-orange-cayenne-zing.webp",
+      "image_alt": "A tall glass of ruby cranberry and orange juice shows clear ice cubes through the red liquid.",
       "ingredients": [
         "curry leaf",
         "cranberry",
@@ -4611,6 +4707,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Uplifting botanical green press pairing steeped coriander seed tea with blended crisp apple, celery stalk, cucumber, fresh curry leaves, lemon balm, and fresh lime.",
+      "image": "curry-leaf/curry-leaf-juice-lemon-balm-coriander-garden-spritz.webp",
+      "image_alt": "A short tumbler holds bright green celery, apple, and lemon balm spritz served over clear ice.",
       "ingredients": [
         "curry leaf",
         "coriander seed",
@@ -4707,6 +4805,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Glowing amber cooler blending pure apricot nectar and sweet orange juice with fresh curry leaves, cilantro, ginger, toasted cumin, and fresh lime, strained silky over ice.",
+      "image": "curry-leaf/curry-leaf-juice-apricot-ginger-cilantro-nectar.webp",
+      "image_alt": "A short clear glass holds golden apricot and orange cooler with ice cubes and a smooth surface.",
       "ingredients": [
         "curry leaf",
         "apricot",
