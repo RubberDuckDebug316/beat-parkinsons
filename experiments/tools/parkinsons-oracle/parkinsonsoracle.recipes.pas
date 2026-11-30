@@ -909,6 +909,7 @@ var
   LWhole: Integer;
   LFrac: Double;
   LIndex: Integer;
+  LNearestIndex: Integer;
   LTenths: Integer;
 begin
   if AAmount <= 0 then
@@ -923,14 +924,15 @@ begin
   end;
   if LFrac > 0.96 then
     Exit(IntToStr(LWhole + 1));
-  for LIndex := Low(CFracValues) to High(CFracValues) do
+  LNearestIndex := Low(CFracValues);
+  for LIndex := Low(CFracValues) + 1 to High(CFracValues) do
+    if Abs(LFrac - CFracValues[LIndex]) < Abs(LFrac - CFracValues[LNearestIndex]) then
+      LNearestIndex := LIndex;
+  if Abs(LFrac - CFracValues[LNearestIndex]) <= 0.045 then
   begin
-    if Abs(LFrac - CFracValues[LIndex]) <= 0.045 then
-    begin
-      if LWhole > 0 then
-        Exit(IntToStr(LWhole) + ' ' + CFracLabels[LIndex]);
-      Exit(CFracLabels[LIndex]);
-    end;
+    if LWhole > 0 then
+      Exit(IntToStr(LWhole) + ' ' + CFracLabels[LNearestIndex]);
+    Exit(CFracLabels[LNearestIndex]);
   end;
   LTenths := Round(AAmount * 10);
   if (LTenths mod 10) = 0 then

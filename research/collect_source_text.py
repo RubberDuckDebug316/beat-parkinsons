@@ -10,6 +10,7 @@ import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from http.client import HTTPSConnection, HTTPException
+from itertools import islice
 from pathlib import Path
 from threading import local
 from urllib.parse import parse_qs, unquote, urlencode, urlsplit
@@ -130,8 +131,11 @@ def download(root, pmcid, bucket):
     path = root / bucket / "Source-Text" / f"{pmcid}.txt"
     if path.is_file():
         with path.open(encoding="utf-8") as stream:
-            header = dict(line.rstrip().split(": ", 1) for line in [stream.readline() for _ in range(13)]
-                          if ": " in line)
+            header = {}
+            for line in islice(stream, 13):
+                name, separator, value = line.partition(": ")
+                if separator:
+                    header[name] = value.rstrip()
         return pmcid, "text_available", header["License"].split(" (", 1)[0], header["Version"]
     try:
         metadata = select_version(pmcid)
