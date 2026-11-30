@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Crisp toasted rye bread heaped with hand-torn oyster mushroom ribbons seared golden and lacy in olive oil with sweet garlic, fresh thyme leaves, black pepper, and lemon zest.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-hand-torn-thyme-oyster-rye-toast.webp",
+      "image_alt": "Golden hand torn oyster mushrooms with garlic and thyme are piled on dark rye toast under chopped parsley.",
       "ingredients": [
         "oyster mushroom",
         "rye bread",
@@ -106,6 +108,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Velvety morning brown-rice congee infused with fresh ginger and sweet white miso, topped with sesame-seared crispy oyster mushroom ribbons, scallions, and toasted sesame seeds.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-ginger-miso-oyster-congee.webp",
+      "image_alt": "Warm brown rice congee is crowned with crisp oyster mushrooms, sliced scallions, and toasted sesame seeds.",
       "ingredients": [
         "oyster mushroom",
         "brown rice",
@@ -193,6 +197,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Silky egg-free morning scramble combining golden turmeric medium-soft tofu, meaty hand-torn seared oyster mushrooms, aromatic fresh sage, garlic, olive oil, and black pepper.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-turmeric-tofu-oyster-sage-scramble.webp",
+      "image_alt": "Soft golden turmeric tofu scramble with browned oyster mushrooms and sage is served beside sliced ripe tomato.",
       "ingredients": [
         "oyster mushroom",
         "tofu",
@@ -281,6 +287,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Broth-simmered savory steel-cut oats topped with oven-crisped hand-torn rosemary oyster mushrooms, toasted crushed walnuts, bright lemon zest, and fruity olive oil.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-savory-oat-bowl-oyster-rosemary.webp",
+      "image_alt": "A bowl of steel cut oats holds crisp rosemary oyster mushrooms, toasted walnuts, and fine lemon zest.",
       "ingredients": [
         "oyster mushroom",
         "oats",
@@ -376,6 +384,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Hearty Eastern European-inspired morning skillet folding toasted buckwheat kasha with sweet caramelized onion, lacy olive-oil oyster mushrooms, aromatic caraway seeds, and fresh parsley.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-buckwheat-kasha-oyster-caraway.webp",
+      "image_alt": "Toasted buckwheat groats are tossed with browned oyster mushrooms and sweet onions and topped with chopped parsley.",
       "ingredients": [
         "oyster mushroom",
         "buckwheat groats",
@@ -471,6 +481,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Cloud-soft olive-oil yellow cornmeal polenta topped with golden hand-torn oyster mushrooms, tender garlic-wilted baby kale, fresh thyme, and freshly cracked black pepper.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-creamy-polenta-garlic-oyster-kale.webp",
+      "image_alt": "Garlic seared oyster mushrooms and wilted baby kale sit on creamy yellow polenta in a stoneware bowl.",
       "ingredients": [
         "oyster mushroom",
         "cornmeal",
@@ -565,6 +577,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Golden crisp-edged chickpea-flour pancake folded around pan-seared hand-torn oyster mushrooms, sweet garlic, peppery baby arugula, lemon juice, and toasted pumpkin seeds.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-chickpea-flour-oyster-herb-socca.webp",
+      "image_alt": "A folded chickpea flour cake holds crisp oyster mushrooms, baby arugula, and toasted pumpkin seeds.",
       "ingredients": [
         "oyster mushroom",
         "chickpeas",
@@ -659,6 +673,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Light, aromatic Japanese-inspired morning soup simmering delicate hand-torn oyster mushrooms, tender baby bok choy, freshly grated ginger, scallions, white miso, and sesame oil.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-miso-broth-oyster-bok-choy-morning.webp",
+      "image_alt": "A warm bowl of ginger miso broth holds tender oyster mushrooms, baby bok choy, tofu, and scallions.",
       "ingredients": [
         "oyster mushroom",
         "miso",
@@ -747,6 +763,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Effortless oven morning hash roasting golden sweet potato cubes, sweet red bell pepper, cumin, sweet smoked paprika, and crispy hand-torn oyster mushrooms drizzled with olive oil.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-smoky-oyster-sweet-potato-hash.webp",
+      "image_alt": "Roasted sweet potato, red bell pepper, and golden oyster mushroom breakfast hash is topped with chopped cilantro.",
       "ingredients": [
         "oyster mushroom",
         "sweet potato",
@@ -844,6 +862,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Toasted whole-grain flatbread spread with cool dill-seed and garlic yogurt, heaped with olive-oil crisped oyster mushrooms, toasted pumpkin seeds, and fresh lemon zest.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-herbed-yogurt-oyster-flatbread.webp",
+      "image_alt": "Warm flatbread is spread with dill garlic yogurt and topped with golden oyster mushrooms and pumpkin seeds.",
       "ingredients": [
         "oyster mushroom",
         "yogurt",
@@ -937,6 +957,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Shakshuka-inspired cumin-garlic crushed tomato morning pan bubbling with hearty chickpeas and crowned with crisp hand-torn golden oyster mushrooms and fresh cilantro.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-shakshuka-tomato-oyster-chickpea.webp",
+      "image_alt": "Seared oyster mushrooms and fresh cilantro top warm tomato chickpeas served with two slices of toasted rye.",
       "ingredients": [
         "oyster mushroom",
         "tomato",
@@ -1033,6 +1055,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soft warm golden millet porridge topped with glossy ginger-tamari glazed hand-torn oyster mushrooms, tender shelled edamame, scallions, and toasted sesame oil.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-millet-porridge-sesame-oyster.webp",
+      "image_alt": "A bowl of creamy millet holds glossy ginger tamari oyster mushrooms, shelled edamame, and sliced scallions.",
       "ingredients": [
         "oyster mushroom",
         "millet",
@@ -1121,6 +1145,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Gentle French-leaning morning grain bowl pairing olive-oil softened sweet leeks, lacy seared oyster mushrooms, delicate fresh tarragon, lemon zest, and warm pearl barley.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-barley-breakfast-bowl-oyster-leek.webp",
+      "image_alt": "Warm pearl barley is tossed with braised leek, golden oyster mushrooms, fresh tarragon, and fine lemon zest.",
       "ingredients": [
         "oyster mushroom",
         "leek",
@@ -1216,6 +1242,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Scandinavian open-faced dark rye toast layered with lemony mashed white beans, crisp cucumber ribbons, golden olive-oil oyster mushrooms, crushed dill seed, and black pepper.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-nordic-dill-oyster-rye-smorrebrod.webp",
+      "image_alt": "Dark rye toast with creamy white bean mash is layered with sliced cucumber and seared oyster mushrooms.",
       "ingredients": [
         "oyster mushroom",
         "rye bread",
@@ -1311,6 +1339,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Lacy golden Indian chickpea-flour griddle cakes fragrant with toasted curry leaves, turmeric, ginger, and coriander seed, folded around crisp seared oyster mushroom shreds.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-turmeric-besan-oyster-curry-chilla.webp",
+      "image_alt": "Two folded chickpea flour chillas hold cooked oyster mushrooms, red onion, and curry leaves.",
       "ingredients": [
         "oyster mushroom",
         "chickpeas",
@@ -1406,6 +1436,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Crisp whole-grain rye slices smeared with garlicky olive-oil white beans and crowned with sheet-pan roasted oyster mushrooms dusted in ruby sumac, thyme, and toasted sesame seeds.",
+      "image": "oyster-mushroom/oyster-mushroom-breakfast-zaatar-oyster-white-bean-toast.webp",
+      "image_alt": "Rye toast has creamy smashed white beans, crisp roasted oyster mushrooms, ruby sumac, and toasted sesame.",
       "ingredients": [
         "oyster mushroom",
         "white beans",
@@ -1502,6 +1534,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Luxuriously smooth dairy-free mushroom bisque blending browned oyster mushrooms, sweet braised leeks, garlic, fresh thyme, and unsweetened oat milk crowned with crispy seared mushroom ribbons.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-velvety-oyster-leek-thyme-oat-soup.webp",
+      "image_alt": "Velvety blended mushroom and leek soup is topped with reserved golden oyster mushrooms in a shallow bowl.",
       "ingredients": [
         "oyster mushroom",
         "leek",
@@ -1596,6 +1630,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Lively midday noodle bowl tossing 100% buckwheat soba with golden sesame-seared oyster mushrooms, tender baby bok choy, garlic, grated ginger, tamari, and scallions.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-korean-sesame-oyster-soba-bowl.webp",
+      "image_alt": "Buckwheat soba noodles are tossed with blistered oyster mushrooms, tender bok choy, and sliced scallions.",
       "ingredients": [
         "oyster mushroom",
         "buckwheat groats",
@@ -1691,6 +1727,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Classic bistro-inspired midday plate pairing warm lemon-olive-oil French green lentils and peppery baby arugula beneath golden hand-torn oyster mushrooms perfumed with fresh tarragon.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-french-tarragon-oyster-lentil-plate.webp",
+      "image_alt": "Golden seared oyster mushrooms with fresh tarragon sit over warm green lentils and tender arugula.",
       "ingredients": [
         "oyster mushroom",
         "lentils",
@@ -1786,6 +1824,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Sheet-pan roasted hand-shredded oyster mushrooms with sweet bell pepper, red onion, cumin, garlic, and bright cilantro tucked into warm soft corn tortillas.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-mexican-cumin-oyster-pepper-tacos.webp",
+      "image_alt": "Warm soft corn tortillas are filled with shredded roasted oyster mushrooms, sweet peppers, red onion, and cilantro.",
       "ingredients": [
         "oyster mushroom",
         "bell pepper",
@@ -1882,6 +1922,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Bright Mediterranean grain bowl marrying seared golden oyster mushrooms, quartered tender artichoke hearts, toasted walnuts, fresh basil, lemon zest, and warm pearl barley.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-mediterranean-oyster-artichoke-barley.webp",
+      "image_alt": "Warm pearl barley is tossed with artichoke hearts, crisp oyster mushrooms, chopped walnuts, and torn basil.",
       "ingredients": [
         "oyster mushroom",
         "artichoke",
@@ -1978,6 +2020,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Satisfying Japanese-style rice bowl layering velvety seared tofu cubes and golden hand-torn oyster mushrooms glazed in fresh ginger, garlic, tamari, and sesame over steaming brown rice.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-japanese-ginger-oyster-tofu-rice-bowl.webp",
+      "image_alt": "Glazed oyster mushrooms and golden tofu cubes sit on warm brown rice with sliced scallions.",
       "ingredients": [
         "oyster mushroom",
         "tofu",
@@ -2073,6 +2117,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Aromatic Indian midday curry folding crispy seared oyster mushroom clusters and tender chickpeas into a bright tomato, ginger, coriander-seed, turmeric, and cumin masala over brown rice.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-indian-coriander-oyster-chickpea-masala.webp",
+      "image_alt": "A bowl of brown rice holds oyster mushrooms and chickpeas in tomato masala with chopped cilantro.",
       "ingredients": [
         "oyster mushroom",
         "chickpeas",
@@ -2166,6 +2212,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Cozy one-pan Tuscan lunch simmering golden seared oyster mushrooms, creamy white beans, burst cherry tomatoes, garlic, fresh rosemary, and baby kale in olive oil.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-tuscan-rosemary-oyster-white-bean-stew.webp",
+      "image_alt": "Tender white beans, oyster mushrooms, kale, and cherry tomatoes sit in a brothy Tuscan stew.",
       "ingredients": [
         "oyster mushroom",
         "white beans",
@@ -2262,6 +2310,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Silky Levantine hummus swooped across wide bowls and crowned with crisp-seared sumac-cumin oyster mushrooms, diced cucumber, ripe tomato, toasted sesame seeds, and ruby pomegranate arils.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-middle-eastern-sumac-oyster-hummus-bowl.webp",
+      "image_alt": "Crisp oyster mushrooms, cucumber, tomato, and pomegranate arils top smooth hummus served with whole grain flatbread.",
       "ingredients": [
         "oyster mushroom",
         "chickpeas",
@@ -2357,6 +2407,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Aromatic Cantonese-inspired wok bowl pairing seared golden oyster mushrooms and crisp-tender broccoli florets glazed in fresh ginger, sweet scallions, tamari, and sesame oil over brown rice.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-cantonese-ginger-scallion-oyster-rice.webp",
+      "image_alt": "Glossy ginger braised oyster mushrooms, broccoli florets, and scallions are spooned over a bowl of brown rice.",
       "ingredients": [
         "oyster mushroom",
         "broccoli",
@@ -2452,6 +2504,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Earthy Scandinavian harvest salad layering tender roasted beetroot wedges, lacy caraway-seared oyster mushrooms, peppery arugula, toasted walnuts, crisp rye croutons, and walnut oil.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-nordic-caraway-oyster-beetroot-rye.webp",
+      "image_alt": "Beetroot wedges, seared oyster mushrooms, rye croutons, and walnuts are tossed over baby arugula.",
       "ingredients": [
         "oyster mushroom",
         "beetroot",
@@ -2547,6 +2601,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Fragrant southern French lunch bowl pairing crisp-edged oyster mushrooms, lightly crushed fennel seed, garlic, burst cherry tomatoes, fresh basil, and fluffy warm millet.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-provencal-oyster-fennel-tomato-bowl.webp",
+      "image_alt": "Golden oyster mushrooms and softened cherry tomatoes top warm cooked millet with fresh torn basil.",
       "ingredients": [
         "oyster mushroom",
         "millet",
@@ -2642,6 +2698,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Refreshing 100% buckwheat soba tossed with crisp cucumber, shelled edamame, sesame-tamari dressing, gentle citrusy Sichuan peppercorn, and hot lacy seared oyster mushrooms.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-sichuan-pepper-oyster-cucumber-noodle.webp",
+      "image_alt": "Crispy oyster mushrooms and scallions top chilled buckwheat soba tossed with cucumber and shelled edamame.",
       "ingredients": [
         "oyster mushroom",
         "buckwheat groats",
@@ -2737,6 +2795,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Golden autumn sheet-pan bowl pairing caramelized butternut squash, crisp sage leaves, and lacy roasted oyster mushrooms over warm quinoa with pumpkin seeds and lemon-olive oil.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-warm-oyster-butternut-sage-quinoa.webp",
+      "image_alt": "Roasted butternut squash and crisp sage oyster mushrooms top warm quinoa with toasted pumpkin seeds.",
       "ingredients": [
         "oyster mushroom",
         "butternut squash",
@@ -2832,6 +2892,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Warm whole-grain flatbread layered with velvety Aegean lemon-olive-oil fava bean purée, crisp oregano-seared oyster mushrooms, thinly sliced red onion, and fresh parsley.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-greek-oregano-oyster-fava-flatbread.webp",
+      "image_alt": "A warm flatbread holds fava purée, golden oyster mushrooms, thin red onion, and chopped parsley.",
       "ingredients": [
         "oyster mushroom",
         "fava beans",
@@ -2928,6 +2990,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Inspired by Hungarian gomba paprikás, caramelized sweet onion and golden seared oyster mushrooms bloomed with sweet paprika are swirled off-heat with tangy plain yogurt over warm pearl barley.",
+      "image": "oyster-mushroom/oyster-mushroom-lunch-hungarian-paprika-oyster-yogurt-barley.webp",
+      "image_alt": "Coral paprika yogurt sauce coats oyster mushrooms and sweet bell pepper over warm pearl barley.",
       "ingredients": [
         "oyster mushroom",
         "onion",
@@ -3025,6 +3089,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Juicy boneless chicken thighs braised in one pan with sweet sliced carrots, garlic, rosemary, fresh thyme, and deeply browned hand-torn oyster mushrooms.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-rosemary-chicken-oyster-braise.webp",
+      "image_alt": "Braised chicken thighs and tender carrots on mashed sweet potato are topped with golden oyster mushrooms.",
       "ingredients": [
         "oyster mushroom",
         "chicken",
@@ -3121,6 +3187,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Effortless single-sheet supper roasting omega-3 salmon fillets beside sesame-kissed oyster mushroom fans and tender baby bok choy under a savory white-miso ginger glaze.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-miso-sesame-salmon-oyster-bok-choy.webp",
+      "image_alt": "A glazed salmon fillet, crisp oyster mushrooms, and roasted bok choy sit over brown rice with toasted sesame.",
       "ingredients": [
         "oyster mushroom",
         "salmon",
@@ -3215,6 +3283,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Inspired by French beef bourguignon simplified for weeknights, thinly sliced tender beef simmers with caramelized onion, garlic, fresh thyme, and meaty golden oyster mushrooms over pearl barley.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-french-beef-oyster-thyme-skillet.webp",
+      "image_alt": "Glossy braised beef, sweet onions, and golden oyster mushrooms are piled over cooked pearl barley.",
       "ingredients": [
         "oyster mushroom",
         "beef",
@@ -3310,6 +3380,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Rich plant-based Italian ragù simmering deeply browned finely torn oyster mushrooms and tender lentils with crushed tomatoes, sweet grated carrot, fennel seed, and fresh basil over buckwheat pasta.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-italian-oyster-lentil-bolognese.webp",
+      "image_alt": "Buckwheat pasta is tossed with tomato lentil ragù, hand torn oyster mushrooms, and torn fresh basil.",
       "ingredients": [
         "oyster mushroom",
         "lentils",
@@ -3403,6 +3475,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Sunny Aegean one-pan dinner pairing aromatic oregano-garlic tender lamb with braised artichoke hearts, crisp-seared oyster mushrooms, fresh lemon juice, and warm pearl barley.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-greek-lemon-lamb-oyster-artichoke.webp",
+      "image_alt": "Braised lamb, artichoke hearts, and golden oyster mushrooms sit on warm pearl barley with chopped parsley.",
       "ingredients": [
         "oyster mushroom",
         "lamb",
@@ -3499,6 +3573,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Omega-3-rich mackerel fillets roasted crisp-skinned beside sesame-kissed oyster mushroom fans and bright green broccoli florets, drizzled with ginger-tamari glaze over warm brown rice.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-japanese-teriyaki-mackerel-oyster-rice.webp",
+      "image_alt": "Glazed broiled mackerel sits over warm brown rice with roasted broccoli, browned oyster mushrooms, and scallions.",
       "ingredients": [
         "oyster mushroom",
         "mackerel",
@@ -3593,6 +3669,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Velvety dairy-free Italian orzotto simmering pearl barley in warm garlic-herb broth until naturally creamy, folded with crispy sage oyster mushrooms, toasted walnuts, and cold-pressed walnut oil.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-tuscan-barley-risotto-oyster-walnut.webp",
+      "image_alt": "Creamy pearl barley risotto is topped with crisp sage oyster mushrooms, toasted walnuts, and fine lemon zest.",
       "ingredients": [
         "oyster mushroom",
         "barley",
@@ -3689,6 +3767,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Fragrant North African one-pot stew simmering tender sweet potato, hearty chickpeas, bloomed saffron, cinnamon, and cumin, crowned with golden seared oyster mushrooms, cilantro, and toasted almonds.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-moroccan-saffron-chickpea-oyster-tagine.webp",
+      "image_alt": "Golden saffron chickpea and sweet potato tagine is topped with crisp oyster mushrooms, toasted almonds, and chopped cilantro.",
       "ingredients": [
         "oyster mushroom",
         "chickpeas",
@@ -3784,6 +3864,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Sweet farm-raised mussels steamed open in an aromatic sweet-leek, garlic, fresh thyme, and lemon broth enriched with golden seared oyster mushrooms and served with toasted rye bread.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-coastal-mussels-oyster-leek-broth.webp",
+      "image_alt": "Open mussels, seared oyster mushrooms, and soft leeks sit in broth beside pieces of rye toast.",
       "ingredients": [
         "oyster mushroom",
         "mussels",
@@ -3880,6 +3962,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Classic Cantonese-inspired weeknight wok supper searing tender thin beef strips, lacy hand-torn oyster mushrooms, and bright green broccoli in ginger-garlic-sesame glaze over brown rice.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-cantonese-seared-beef-oyster-broccoli.webp",
+      "image_alt": "Glossy beef strips, torn oyster mushrooms, and bright broccoli sit over a bowl of brown rice.",
       "ingredients": [
         "oyster mushroom",
         "beef",
@@ -3974,6 +4058,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Bright Mediterranean supper resting flaky seared tuna atop golden garlic oyster mushrooms, burst cherry tomatoes, tender wilted baby kale, fresh basil, and lemon-olive oil.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-italian-seared-tuna-oyster-tomato-kale.webp",
+      "image_alt": "Seared tuna with a pink center rests over oyster mushrooms, blistered tomatoes, and wilted kale.",
       "ingredients": [
         "oyster mushroom",
         "tuna",
@@ -4070,6 +4156,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Velvety turmeric-ginger red lentil dal folded with tender baby kale and crowned with crisp skillet-seared cumin, coriander, and garlic oyster mushrooms over warm brown rice.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-indian-garlic-oyster-kale-lentil-dal.webp",
+      "image_alt": "Crisp oyster mushrooms crown golden lentil and kale dal over brown rice.",
       "ingredients": [
         "oyster mushroom",
         "lentils",
@@ -4164,6 +4252,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Fragrant French one-skillet supper pairing tender boneless chicken thighs, sweet diced sweet potato, garlic, delicate fresh tarragon, lemon, and golden hand-torn oyster mushrooms.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-provencal-chicken-oyster-tarragon-pot.webp",
+      "image_alt": "Braised chicken thighs, golden oyster mushrooms, and diced sweet potatoes sit in a glossy tarragon sauce.",
       "ingredients": [
         "oyster mushroom",
         "chicken",
@@ -4261,6 +4351,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Restorative Korean jjigae-inspired stew simmering cloud-soft tofu, tender hand-torn oyster mushrooms, half-moon zucchini, garlic, ginger, and savory miso broth over warm brown rice.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-korean-doenjang-oyster-tofu-stew.webp",
+      "image_alt": "Soft tofu, oyster mushrooms, and zucchini sit in scallion-topped miso stew beside a bowl of brown rice.",
       "ingredients": [
         "oyster mushroom",
         "tofu",
@@ -4356,6 +4448,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Golden Spanish paella-style skillet infusing warm brown rice with saffron threads, sweet smoked paprika, red bell pepper, garlic, chickpeas, bright lemon, and crispy oyster mushrooms.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-spanish-saffron-oyster-bell-pepper-paella.webp",
+      "image_alt": "Crisp oyster mushrooms top saffron brown rice with chickpeas, red peppers, parsley, and a lemon wedge.",
       "ingredients": [
         "oyster mushroom",
         "brown rice",
@@ -4452,6 +4546,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Effortless single-pan dinner roasting flaky lemon-dill salmon fillets alongside lacy olive-oil oyster mushroom fans and crisp-tender slender asparagus spears.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-sheet-pan-herb-salmon-oyster-asparagus.webp",
+      "image_alt": "Baked salmon with a roasted lemon round shares a plate with asparagus and crisp oyster mushrooms.",
       "ingredients": [
         "oyster mushroom",
         "salmon",
@@ -4548,6 +4644,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Inspired by Georgian bazhe walnut sauce, crispy golden oyster mushrooms and sweet caramelized onion are enveloped in a velvety ground-walnut, garlic, coriander, and saffron sauce with pomegranate arils.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-georgian-walnut-coriander-oyster-stew.webp",
+      "image_alt": "Seared oyster mushrooms in walnut sauce sit over brown rice with cilantro and pomegranate arils.",
       "ingredients": [
         "oyster mushroom",
         "walnut",
@@ -4643,6 +4741,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Comforting Mediterranean supper pairing oven-roasted lacy oyster mushrooms, silky caramelized eggplant, burst cherry tomatoes, garlic, and torn basil over creamy olive-oil polenta.",
+      "image": "oyster-mushroom/oyster-mushroom-dinner-mediterranean-roasted-oyster-eggplant-polenta.webp",
+      "image_alt": "Roasted oyster mushrooms, eggplant, and cherry tomatoes top creamy polenta with torn basil.",
       "ingredients": [
         "oyster mushroom",
         "eggplant",

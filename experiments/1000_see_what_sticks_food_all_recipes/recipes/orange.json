@@ -11,6 +11,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool creamy Greek yogurt topped with juicy raw orange segments, warm cinnamon, chopped walnuts, and a light drizzle of honey.",
+      "image": "orange/orange-breakfast-yogurt-cinnamon-segments.webp",
+      "image_alt": "Juicy orange segments and chopped walnuts top Greek yogurt with torn mint, honey, and ground cinnamon.",
       "ingredients": [
         "orange",
         "greek yogurt",
@@ -89,6 +91,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Fragrant warm oatmeal perfumed with fresh orange zest and topped with raw orange pieces, sliced almonds, and vanilla.",
+      "image": "orange/orange-breakfast-zesty-oat-bowl.webp",
+      "image_alt": "Warm rolled oats are topped with fresh orange pieces, sliced almonds, a little zest, and honey.",
       "ingredients": [
         "orange",
         "oats",
@@ -166,6 +170,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp whole-grain toast spread with creamy ricotta and crowned with thin raw orange slices, olive oil, honey, and black pepper.",
+      "image": "orange/orange-breakfast-ricotta-citrus-toast.webp",
+      "image_alt": "Whole-grain toast is spread with whipped ricotta and topped with thin orange rounds and cracked pepper.",
       "ingredients": [
         "orange",
         "ricotta",
@@ -242,6 +248,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead creamy oats soaked with fresh orange juice, zest, Greek yogurt, vanilla, and chia seeds, topped with fresh segments.",
+      "image": "orange/orange-breakfast-overnight-creamsicle-oats.webp",
+      "image_alt": "A clear jar of creamy overnight oats and chia seeds is topped with diced fresh orange.",
       "ingredients": [
         "orange",
         "oats",
@@ -319,6 +327,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Balanced savory-bright breakfast plate featuring raw orange slices, ripe avocado, soft-cooked egg, olive oil, and black pepper.",
+      "image": "orange/orange-breakfast-avocado-citrus-plate.webp",
+      "image_alt": "Orange rounds, sliced avocado, and a halved soft-boiled egg share a plate with chopped parsley.",
       "ingredients": [
         "orange",
         "avocado",
@@ -399,6 +409,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic Sicilian citrus salad pairing juicy raw orange rounds with thinly sliced celery stalk, sweet red onion, mint, olive oil, and black pepper.",
+      "image": "orange/orange-lunch-fennel-olive-oil-salad.webp",
+      "image_alt": "Juicy orange rounds and thin celery slices are layered with red onion, torn mint, and olive oil.",
       "ingredients": [
         "orange",
         "celery stalk",
@@ -479,6 +491,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant no-cook bowl of finely grated sweet carrots, chickpeas, raw orange segments, cumin, cinnamon, olive oil, and cilantro.",
+      "image": "orange/orange-lunch-chickpea-carrot-moroccan-salad.webp",
+      "image_alt": "Grated carrots and chickpeas are tossed with fresh orange segments, warm spices, and chopped cilantro.",
       "ingredients": [
         "orange",
         "carrot",
@@ -566,6 +580,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender baby spinach tossed in fresh orange-olive oil vinaigrette with sweet orange segments, creamy avocado, toasted walnuts, and black pepper.",
+      "image": "orange/orange-lunch-avocado-spinach-citrus-bowl.webp",
+      "image_alt": "Orange segments, sliced avocado, and toasted walnuts top baby spinach dressed in orange vinaigrette.",
       "ingredients": [
         "orange",
         "spinach",
@@ -645,6 +661,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fluffy chilled quinoa tossed with shelled edamame, crisp cucumber, fresh raw orange pieces, sesame oil, ginger, and soy sauce.",
+      "image": "orange/orange-lunch-quinoa-ginger-citrus-salad.webp",
+      "image_alt": "Chilled quinoa is tossed with diced cucumber, shelled edamame, chopped cilantro, and fresh orange pieces.",
       "ingredients": [
         "orange",
         "quinoa",
@@ -739,6 +757,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender shredded chicken over crisp greens with sweet raw orange segments, shaved carrot, sliced almonds, and ginger-orange dressing.",
+      "image": "orange/orange-lunch-poached-chicken-mandarin-greens.webp",
+      "image_alt": "Shredded poached chicken tops crisp greens, shaved carrot, orange segments, and sliced almonds with citrus dressing.",
       "ingredients": [
         "orange",
         "chicken",
@@ -825,6 +845,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Juicy oven-baked salmon roasted over fragrant orange rounds with fresh rosemary, garlic, olive oil, and freshly cracked black pepper.",
+      "image": "orange/orange-dinner-citrus-rosemary-salmon.webp",
+      "image_alt": "Baked salmon rests on roasted orange rounds and rosemary beneath a topping of diced fresh orange.",
       "ingredients": [
         "orange",
         "salmon",
@@ -902,6 +924,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Quick weeknight skillet pairing tender chicken and crisp broccoli in a fresh orange juice, ginger, garlic, and sesame oil glaze.",
+      "image": "orange/orange-dinner-ginger-orange-chicken-skillet.webp",
+      "image_alt": "Orange and ginger glazed chicken and broccoli sit over warm rice with fresh orange segments.",
       "ingredients": [
         "orange",
         "chicken",
@@ -989,6 +1013,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Silky, easy-to-swallow golden soup blending tender sweet potato, sauteed onion, fresh ginger, olive oil, and bright raw orange juice.",
+      "image": "orange/orange-dinner-sweet-potato-orange-soup.webp",
+      "image_alt": "Smooth sweet potato, orange, and ginger soup fills a shallow ceramic bowl with a soft ladle swirl.",
       "ingredients": [
         "orange",
         "sweet potato",
@@ -1083,6 +1109,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Golden pan-seared tofu glazed in fresh orange juice, garlic, ginger, and black pepper over warm rice and tender spinach.",
+      "image": "orange/orange-dinner-citrus-herb-tofu-rice.webp",
+      "image_alt": "Golden orange-garlic tofu and wilted spinach sit over brown rice with fresh orange segments on top.",
       "ingredients": [
         "orange",
         "tofu",
@@ -1178,6 +1206,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Moist baked white fish simmered in a light dish of juicy orange pieces, cherry tomatoes, onion, thyme, olive oil, and black pepper.",
+      "image": "orange/orange-dinner-mediterranean-cod-olives.webp",
+      "image_alt": "A flaky cod fillet sits in a light tomato and onion braise topped with fresh orange segments.",
       "ingredients": [
         "orange",
         "cod",
@@ -1263,6 +1293,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Frosty creamsicle smoothie blending peeled raw orange, plain Greek yogurt, half a banana, pure vanilla, and chilled milk.",
+      "image": "orange/orange-smoothie-vanilla-yogurt-sunrise.webp",
+      "image_alt": "A tall clear glass holds a pale creamy orange and vanilla yogurt smoothie with fine froth.",
       "ingredients": [
         "orange",
         "greek yogurt",
@@ -1333,6 +1365,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright golden smoothie blending raw orange, sweet carrot, fresh ginger, turmeric, a pinch of black pepper, and coconut water.",
+      "image": "orange/orange-smoothie-carrot-turmeric-glow.webp",
+      "image_alt": "A clear tumbler holds golden orange, carrot, and turmeric smoothie with ice visible at the surface.",
       "ingredients": [
         "orange",
         "carrot",
@@ -1409,6 +1443,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Fresh emerald smoothie pairing peeled raw orange with sweet pineapple chunks, baby spinach, fresh mint, and cold water.",
+      "image": "orange/orange-smoothie-spinach-pineapple.webp",
+      "image_alt": "A tall clear glass holds a vivid green orange, spinach, and pineapple smoothie with soft froth.",
       "ingredients": [
         "orange",
         "spinach",
@@ -1478,6 +1514,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Indulgent yet light chocolate-citrus smoothie blending raw orange, orange zest, unsweetened cocoa, rolled oats, banana, and almond milk.",
+      "image": "orange/orange-smoothie-dark-chocolate-oat.webp",
+      "image_alt": "A tall clear glass holds a creamy brown chocolate-orange oat smoothie with small bubbles on top.",
       "ingredients": [
         "orange",
         "dark chocolate",
@@ -1547,6 +1585,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lively sunset-pink smoothie blending raw sweet orange, raspberries, ripe banana, Greek yogurt, and chilled water.",
+      "image": "orange/orange-smoothie-berry-citrus-blend.webp",
+      "image_alt": "A clear glass holds a bright pink orange and raspberry yogurt smoothie with fine surface bubbles.",
       "ingredients": [
         "orange",
         "raspberry",
@@ -1616,6 +1656,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Pure hand-pressed sweet raw orange juice finished with lightly muddled fresh mint and a tiny splash of lemon.",
+      "image": "orange/orange-juice-classic-fresh-squeezed.webp",
+      "image_alt": "Freshly squeezed golden orange juice fills a short clear glass with one mint leaf floating on top.",
       "ingredients": [
         "orange",
         "mint",
@@ -1672,6 +1714,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright gold breakfast press combining raw oranges, sweet carrots, fresh ginger root, and a squeeze of lemon.",
+      "image": "orange/orange-juice-carrot-ginger-classic.webp",
+      "image_alt": "A short clear glass holds bright gold carrot, orange, and ginger juice with fine bubbles at the rim.",
       "ingredients": [
         "orange",
         "carrot",
@@ -1736,6 +1780,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp, hydrating blend of freshly juiced raw oranges, celery stalk, cool cucumber, and fresh basil.",
+      "image": "orange/orange-juice-celery-cucumber-green.webp",
+      "image_alt": "A clear tumbler holds pale green orange, celery, and cucumber cooler with ice floating at the surface.",
       "ingredients": [
         "orange",
         "celery stalk",
@@ -1800,6 +1846,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-red pressed juice pairing sweet raw oranges with crisp apple, scrubbed red beet, and fresh ginger.",
+      "image": "orange/orange-juice-beet-apple-sunrise.webp",
+      "image_alt": "A clear tumbler holds vivid ruby orange, beetroot, and apple juice with a thin frothy surface.",
       "ingredients": [
         "orange",
         "beet",
@@ -1864,6 +1912,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Invigorating fresh-squeezed orange juice whisked with fresh ginger, turmeric, lemon, a pinch of black pepper, and cold water.",
+      "image": "orange/orange-juice-turmeric-pepper-shot.webp",
+      "image_alt": "A short clear glass holds vivid orange and turmeric tonic with a thin lightly frothy surface.",
       "ingredients": [
         "orange",
         "turmeric",
@@ -1941,6 +1991,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Warm citrus-kissed rolled oats sweetened with mashed banana, fresh orange juice and zest, juicy blueberries, cinnamon, and flaxseed oil.",
+      "image": "orange/orange-syn-breakfast-orange-banana-blueberry-cinnamon-oats.webp",
+      "image_alt": "Creamy cinnamon and banana oats hold folded blueberries and fine orange zest beneath a light oil sheen.",
       "ingredients": [
         "orange",
         "banana",
@@ -2026,6 +2078,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant quick pearl barley simmered with saffron threads, fresh orange juice, halved dark cherries, grated ginger, and cold-pressed walnut oil.",
+      "image": "orange/orange-syn-breakfast-orange-saffron-barley-cherry-porridge.webp",
+      "image_alt": "Golden saffron barley porridge holds dark cherry halves and orange zest with a glossy walnut oil finish.",
       "ingredients": [
         "orange",
         "saffron",
@@ -2112,6 +2166,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky whipped ricotta brightened with sweet orange segments, fresh raspberries, shaved 70% dark chocolate, cinnamon, and fruity olive oil.",
+      "image": "orange/orange-syn-breakfast-orange-dark-choc-raspberry-ricotta-bowl.webp",
+      "image_alt": "Whipped ricotta is topped with orange segments, raspberries, dark chocolate shavings, and a little olive oil.",
       "ingredients": [
         "orange",
         "dark chocolate",
@@ -2190,6 +2246,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Tender orange segments gently warmed in mild black tea with a pinch of clove, ground anise seed, and cantaloupe, served over Greek yogurt.",
+      "image": "orange/orange-syn-breakfast-orange-black-tea-clove-anise-compote.webp",
+      "image_alt": "Orange segments and diced cantaloupe steeped in spiced black tea are spooned over chilled Greek yogurt.",
       "ingredients": [
         "orange",
         "black tea",
@@ -2267,6 +2325,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Sunlit soft griddle cakes uniting fresh orange juice and zest, mashed banana, golden turmeric, grated ginger, a pinch of black pepper, and sunflower oil.",
+      "image": "orange/orange-syn-breakfast-orange-turmeric-ginger-sunflower-cakes.webp",
+      "image_alt": "A short stack of golden orange and turmeric griddle cakes is served with slices of ripe banana.",
       "ingredients": [
         "orange",
         "banana",
@@ -2359,6 +2419,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sicilian-inspired lunch uniting flaky poached salmon, sweet orange segments, thinly sliced celery stalk, crushed fennel seed, spearmint, and olive oil.",
+      "image": "orange/orange-syn-lunch-orange-salmon-fennel-olive-oil-salad.webp",
+      "image_alt": "Flaked poached salmon, orange segments, and thinly sliced celery share a plate with torn spearmint.",
       "ingredients": [
         "orange",
         "salmon",
@@ -2437,6 +2499,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Warm citrus-ginger grain bowl tossing tender poached chicken and pearl barley with fresh orange juice, grated ginger, ribboned shiso, and toasted sesame oil.",
+      "image": "orange/orange-syn-lunch-orange-chicken-ginger-sesame-barley.webp",
+      "image_alt": "Poached chicken, pearl barley, orange segments, and thin ribbons of shiso are tossed together in a shallow bowl.",
       "ingredients": [
         "orange",
         "chicken",
@@ -2515,6 +2579,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp refreshing midday salad uniting sweet orange segments, halved red grapes, finely diced celery stalk, chopped tarragon, black pepper, and walnut oil over chickpeas.",
+      "image": "orange/orange-syn-lunch-orange-celery-grape-tarragon-walnut-bowl.webp",
+      "image_alt": "Orange segments, halved red grapes, celery, and chickpeas are tossed with chopped tarragon and walnut oil.",
       "ingredients": [
         "orange",
         "grape",
@@ -2601,6 +2667,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Silky bright-orange soup simmering sweet carrots, diced celery stalk, fresh orange juice, turmeric, cumin, ginger, black pepper, and olive oil.",
+      "image": "orange/orange-syn-lunch-orange-turmeric-cumin-carrot-ginger-soup.webp",
+      "image_alt": "A plain ceramic bowl holds bright orange carrot and turmeric soup blended to a smooth finish.",
       "ingredients": [
         "orange",
         "celery stalk",
@@ -2699,6 +2767,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright jewel-colored lunch bowl combining fluffy cooked quinoa, sweet orange segments, fresh blueberries, tangy sumac, cilantro, and pumpkin seed oil.",
+      "image": "orange/orange-syn-lunch-orange-blueberry-sumac-cilantro-quinoa.webp",
+      "image_alt": "Fluffy quinoa is tossed with orange segments, fresh blueberries, chopped cilantro, and finely mixed sumac.",
       "ingredients": [
         "orange",
         "blueberry",
@@ -2776,6 +2846,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Moist baked salmon bathed in fresh orange juice, grated ginger, a delicate floral pinch of Sichuan pepper, rice bran oil, and fresh shiso.",
+      "image": "orange/orange-syn-dinner-orange-salmon-ginger-sichuan-rice-bran.webp",
+      "image_alt": "An orange-glazed baked salmon fillet rests in golden pan juices beneath thin ribbons of fresh shiso.",
       "ingredients": [
         "orange",
         "salmon",
@@ -2854,6 +2926,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Comforting Mediterranean skillet braising tender diced chicken in fresh orange juice with diced celery stalk, rosemary, thyme, black pepper, and barley.",
+      "image": "orange/orange-syn-dinner-orange-chicken-rosemary-thyme-barley.webp",
+      "image_alt": "Tender diced chicken, chopped celery, and pearl barley sit in a glossy orange, rosemary, and thyme braise.",
       "ingredients": [
         "orange",
         "chicken",
@@ -2945,6 +3019,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Delicate coastal fish stew gently poaching tender white cod in saffron-orange broth with celery stalk, crushed fennel seed, thyme, and olive oil.",
+      "image": "orange/orange-syn-dinner-orange-saffron-fennel-cod-stew.webp",
+      "image_alt": "Flaky cod chunks sit in golden saffron and orange broth with sliced celery and fresh orange zest.",
       "ingredients": [
         "orange",
         "saffron",
@@ -3030,6 +3106,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Velvety pan-steamed sweet potato cubes glazed in fresh orange juice, halved dark cherries, minced sage, cinnamon, and cold-pressed walnut oil.",
+      "image": "orange/orange-syn-dinner-orange-cherry-sage-walnut-sweet-potato.webp",
+      "image_alt": "Sweet potato cubes and dark cherry halves are coated in glossy orange glaze flecked with sage.",
       "ingredients": [
         "orange",
         "cherry",
@@ -3108,6 +3186,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Warm golden red lentils seasoned with toasted nigella seed, turmeric, cumin, black pepper, fresh orange juice, cilantro, and sunflower oil.",
+      "image": "orange/orange-syn-dinner-orange-turmeric-cilantro-nigella-lentils.webp",
+      "image_alt": "A bowl of golden red lentils is topped with chopped cilantro and scattered black nigella seeds.",
       "ingredients": [
         "orange",
         "turmeric",
@@ -3199,6 +3279,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy citrus-berry smoothie blending peeled sweet orange, frozen banana, wild blueberries, grated ginger, and cold-pressed flaxseed oil.",
+      "image": "orange/orange-syn-smoothie-orange-banana-blueberry-ginger-smoothie.webp",
+      "image_alt": "A clear tumbler holds a creamy purple-pink blueberry, orange, and banana smoothie with fine berry flecks.",
       "ingredients": [
         "orange",
         "banana",
@@ -3274,6 +3356,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous golden smoothie uniting sweet orange, chilled cantaloupe, turmeric, a pinch of black pepper, cinnamon, and mild olive oil.",
+      "image": "orange/orange-syn-smoothie-orange-turmeric-black-pepper-cantaloupe-smoothie.webp",
+      "image_alt": "A short clear glass holds a smooth golden orange and cantaloupe smoothie with fine seasoning flecks.",
       "ingredients": [
         "orange",
         "cantaloupe",
@@ -3356,6 +3440,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Classic terry's chocolate-orange inspired smoothie blending peeled orange, frozen banana, 70% dark chocolate, cinnamon, and walnut oil.",
+      "image": "orange/orange-syn-smoothie-orange-dark-choc-banana-walnut-smoothie.webp",
+      "image_alt": "A tall clear glass holds a smooth light brown chocolate-orange and banana smoothie with fine bubbles.",
       "ingredients": [
         "orange",
         "dark chocolate",
@@ -3432,6 +3518,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing coral-pink smoothie pairing sweet orange, tangy raspberries, fresh spearmint, calming lemon balm, and flaxseed oil.",
+      "image": "orange/orange-syn-smoothie-orange-raspberry-spearmint-lemon-balm-smoothie.webp",
+      "image_alt": "A short clear tumbler holds a smooth coral-pink orange and raspberry smoothie with a thin foam ring.",
       "ingredients": [
         "orange",
         "raspberry",
@@ -3508,6 +3596,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety Persian-inspired smoothie combining sweet orange, pitted dark cherries, saffron threads, soft cooked barley, and pumpkin seed oil.",
+      "image": "orange/orange-syn-smoothie-orange-cherry-saffron-barley-smoothie.webp",
+      "image_alt": "A clear glass holds a thick rosy cherry, orange, and barley smoothie with a softly swirled surface.",
       "ingredients": [
         "orange",
         "cherry",
@@ -3584,6 +3674,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic golden-bright morning juice pressing sweet oranges, crisp celery stalk, fresh ginger, golden turmeric, and a tiny crack of black pepper.",
+      "image": "orange/orange-syn-juice-orange-celery-ginger-turmeric-press.webp",
+      "image_alt": "A short clear tumbler holds smooth golden orange, celery, ginger, and turmeric juice on pale stone.",
       "ingredients": [
         "orange",
         "celery stalk",
@@ -3654,6 +3746,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant ruby-citrus juice pressing fresh orange juice, sweet blueberries, red grapes, and cooling fresh spearmint leaves.",
+      "image": "orange/orange-syn-juice-orange-blueberry-grape-spearmint-juice.webp",
+      "image_alt": "A short clear glass holds deep ruby orange, blueberry, and red grape juice with a thin foam ring.",
       "ingredients": [
         "orange",
         "blueberry",
@@ -3716,6 +3810,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fragrant iced orange-spice tea combining fresh orange juice, chilled mild black tea, cinnamon, a pinch of clove, and grated ginger.",
+      "image": "orange/orange-syn-juice-orange-black-tea-cinnamon-clove-iced.webp",
+      "image_alt": "A clear glass holds amber spiced orange black tea served over ice with a bare rim.",
       "ingredients": [
         "orange",
         "black tea",
@@ -3785,6 +3881,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soothing golden garden cooler pressing sweet orange juice, ripe cantaloupe, tender sweet basil, and fresh lemon balm leaves.",
+      "image": "orange/orange-syn-juice-orange-cantaloupe-basil-lemon-balm-press.webp",
+      "image_alt": "A short glass holds golden orange and cantaloupe cooler with a lightly frothy surface.",
       "ingredients": [
         "orange",
         "cantaloupe",
@@ -3847,6 +3945,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lively coral-ruby juice blending fresh orange juice, raspberries, pitted dark cherries, and aromatic fresh shiso leaves.",
+      "image": "orange/orange-syn-juice-orange-raspberry-shiso-cherry-tonic.webp",
+      "image_alt": "A clear tumbler holds bright ruby raspberry, dark cherry, and orange juice with a softly frothy rim.",
       "ingredients": [
         "orange",
         "raspberry",

@@ -11,6 +11,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Velvety Cantonese morning rice porridge infused with sweet oyster liquor and matchstick ginger, folded with silky pre-shucked oysters, celery leaf, scallions, cilantro, and sesame oil.",
+      "image": "oysters/oysters-breakfast-cantonese-ginger-scallion-congee.webp",
+      "image_alt": "Silky rice congee holds poached oysters topped with ginger matchsticks, scallions, and fresh herbs.",
       "ingredients": [
         "oysters",
         "brown rice",
@@ -106,6 +108,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Lightly toasted rye bread spread thickly with lemon-mashed avocado and topped with crisp cucumber ribbons, savory pull-tab smoked oysters, fresh dill weed, and olive oil.",
+      "image": "oysters/oysters-breakfast-pacific-northwest-smoked-avocado-rye-tartine.webp",
+      "image_alt": "Avocado and cucumber ribbons top rye toast with bronze smoked oysters, fresh dill, and lemon zest.",
       "ingredients": [
         "oysters",
         "rye bread",
@@ -202,6 +206,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Soothing Japanese coastal morning bowl pouring freshly brewed mild green tea over warm brown rice, silky ginger-poached oysters, julienned shiso, scallions, and toasted sesame seeds.",
+      "image": "oysters/oysters-breakfast-japanese-shiso-oyster-ochazuke.webp",
+      "image_alt": "Brown rice and poached oysters sit in warm green tea broth with shiso, scallions, ginger, and sesame.",
       "ingredients": [
         "oysters",
         "brown rice",
@@ -291,6 +297,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Coastal savory oatmeal simmered with garlicky sweet leek, fresh thyme, and savory oyster liquor, gently folding in silky pre-shucked oysters, bright lemon, and cracked black pepper.",
+      "image": "oysters/oysters-breakfast-savory-leek-thyme-oyster-oats.webp",
+      "image_alt": "Plump poached oysters are folded with leeks and thyme into a bowl of creamy savory oats.",
       "ingredients": [
         "oysters",
         "oats",
@@ -385,6 +393,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Mid-Atlantic harbor comfort simmering warm pearled barley with finely diced celery stalk, sweet onion, bay leaf, and thyme, crowned with silky poached oysters and bright lemon.",
+      "image": "oysters/oysters-breakfast-chesapeake-celery-barley-morning-bowl.webp",
+      "image_alt": "Plump poached oysters and tender celery sit in warm pearl barley with cracked black pepper.",
       "ingredients": [
         "oysters",
         "barley",
@@ -486,6 +496,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Beloved Korean morning soup simmering sweet shredded carrot, garlic, ginger, and savory oyster liquor with plump pre-shucked oysters, warm brown rice, scallions, and sesame oil.",
+      "image": "oysters/oysters-breakfast-korean-gul-gukbap-carrot-rice-soup.webp",
+      "image_alt": "Shucked oysters and shredded carrots sit in hot rice soup with scallions and toasted sesame seeds.",
       "ingredients": [
         "oysters",
         "brown rice",
@@ -588,6 +600,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Warm garlic-rubbed rye slices soaked with fresh grated tomato pulp, extra-virgin olive oil, tender smoked oysters, torn sweet basil, lemon zest, and cracked black pepper.",
+      "image": "oysters/oysters-breakfast-mediterranean-tomato-basil-oyster-toast.webp",
+      "image_alt": "A slice of rye toast with grated tomato is topped with smoked oysters and torn basil.",
       "ingredients": [
         "oysters",
         "rye bread",
@@ -685,6 +699,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Earthy toasted buckwheat groats simmered with tender sliced shiitake mushrooms, fresh ginger, and garlic, finished with plump poached oysters, scallions, cilantro, and sesame oil.",
+      "image": "oysters/oysters-breakfast-savory-buckwheat-shiitake-oyster-porridge.webp",
+      "image_alt": "Poached oysters and sliced shiitakes top warm buckwheat porridge with chopped scallions and cilantro.",
       "ingredients": [
         "oysters",
         "buckwheat groats",
@@ -781,6 +797,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Coastal French morning skillet softening sweet leek, garlic, and glossy baby spinach in lemony tarragon juice before gently warming silky oysters over warm rye toast.",
+      "image": "oysters/oysters-breakfast-breton-spinach-tarragon-oyster-skillet.webp",
+      "image_alt": "Gently poached oysters, wilted spinach, and leek are spooned onto rye toast with fine lemon zest.",
       "ingredients": [
         "oysters",
         "spinach",
@@ -875,6 +893,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Open-faced Nordic rye toast topped with ruby grated cooked beetroot, crisp sweet apple, caraway, fresh dill weed, nutty walnut oil, and savory smoked oysters.",
+      "image": "oysters/oysters-breakfast-nordic-beet-caraway-smoked-oyster-rye.webp",
+      "image_alt": "Two open rye sandwiches hold grated beetroot and apple topped with smoked oysters and fresh dill.",
       "ingredients": [
         "oysters",
         "rye bread",
@@ -970,6 +990,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Luminous anti-inflammatory breakfast soup infusing sweet grated carrot, garlic, ginger, golden turmeric, and black pepper with plump poached oysters, celery leaf, and warm brown rice.",
+      "image": "oysters/oysters-breakfast-golden-turmeric-oyster-morning-broth.webp",
+      "image_alt": "Plump poached oysters and grated carrot sit in golden turmeric broth over brown rice with celery leaves.",
       "ingredients": [
         "oysters",
         "brown rice",
@@ -1070,6 +1092,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Chilled lemon-and-spearmint cultured yogurt swirled onto shallow plates beneath crisp diced cucumber, savory smoked oysters, tangy sumac, olive oil, and warm rye toast strips.",
+      "image": "oysters/oysters-breakfast-aegean-yogurt-mint-smoked-oyster-plate.webp",
+      "image_alt": "Brown smoked oysters and diced cucumber sit on spearmint yogurt with sumac and warm rye dippers.",
       "ingredients": [
         "oysters",
         "yogurt",
@@ -1164,6 +1188,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Lid-steamed soft sweet potato cubes, sweet red bell pepper, onion, and minced rosemary finished off the heat with savory smoked oysters, bright lemon juice, and black pepper.",
+      "image": "oysters/oysters-breakfast-soft-sweet-potato-rosemary-oyster-hash.webp",
+      "image_alt": "Tender sweet potato cubes, onions, and red peppers are tossed with bronze smoked oysters and rosemary.",
       "ingredients": [
         "oysters",
         "sweet potato",
@@ -1257,6 +1283,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Warm thyme-and-garlic mashed fava beans spooned over toasted rye bread and crowned with juicy diced tomato, savory smoked oysters, lemon juice, and olive oil.",
+      "image": "oysters/oysters-breakfast-provencal-fava-garlic-oyster-tartine.webp",
+      "image_alt": "Smoked oysters and finely diced tomatoes top rye toast covered with mashed fava beans.",
       "ingredients": [
         "oysters",
         "fava beans",
@@ -1352,6 +1380,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Aromatic street-market inspired morning bowl simmering brown rice, finely diced celery stalk, garlic, ginger, and cracked black pepper with silky poached oysters, cilantro, and sesame oil.",
+      "image": "oysters/oysters-breakfast-taiwanese-cilantro-pepper-oyster-rice-soup.webp",
+      "image_alt": "Plump oysters sit in peppery brown rice soup beneath a scattering of fresh cilantro.",
       "ingredients": [
         "oysters",
         "brown rice",
@@ -1445,6 +1475,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Garlicky smashed artichoke hearts spread generously across warm rye toast and topped with savory smoked oysters, bright lemon balm ribbons, lemon zest, olive oil, and black pepper.",
+      "image": "oysters/oysters-breakfast-coastal-artichoke-lemon-balm-oyster-toast.webp",
+      "image_alt": "Dark smoked oysters top rye toast spread with garlicky smashed artichokes and snipped lemon balm.",
       "ingredients": [
         "oysters",
         "artichoke",
@@ -1543,6 +1575,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Traditional harbor comfort reimagined dairy-free by simmering tender sweet potato, leek, celery stalk, thyme, bay leaf, and savory oyster liquor into a velvety stew with poached oysters.",
+      "image": "oysters/oysters-lunch-dairy-free-chesapeake-oyster-stew.webp",
+      "image_alt": "Poached oysters, sweet potato, leeks, and celery fill a bowl of dairy-free oyster stew.",
       "ingredients": [
         "oysters",
         "sweet potato",
@@ -1636,6 +1670,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Quick coastal Japanese lunch gently searing plump pre-shucked oysters with grated ginger, garlic, and toasted sesame oil over silky baby spinach and warm brown rice.",
+      "image": "oysters/oysters-lunch-japanese-sesame-spinach-oyster-rice-bowl.webp",
+      "image_alt": "Glossy seared oysters and wilted spinach sit over brown rice topped with scallions and toasted sesame.",
       "ingredients": [
         "oysters",
         "brown rice",
@@ -1730,6 +1766,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp chopped romaine tossed with tender chickpeas, juicy cherry tomatoes, diced cucumber, fresh sweet basil, bright lemon juice, olive oil, and savory smoked oysters.",
+      "image": "oysters/oysters-lunch-mediterranean-chickpea-smoked-oyster-salad.webp",
+      "image_alt": "Smoked oysters top a romaine salad with chickpeas, halved cherry tomatoes, cucumber, and sweet basil.",
       "ingredients": [
         "oysters",
         "chickpeas",
@@ -1830,6 +1868,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Peppery baby arugula paired with sweet sliced navel orange, lightly crushed fennel seed, toasted walnuts, bright lemon-olive oil, and tender olive-oil smoked oysters.",
+      "image": "oysters/oysters-lunch-french-fennel-orange-arugula-oyster-plate.webp",
+      "image_alt": "Smoked oysters, sliced sweet orange, and toasted walnuts are arranged on a bed of baby arugula.",
       "ingredients": [
         "oysters",
         "orange",
@@ -1924,6 +1964,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Refreshing chilled nutty buckwheat groats tossed with grated ginger and toasted sesame oil, topped with crisp cucumber, aromatic shiso, scallions, and gently poached oysters.",
+      "image": "oysters/oysters-lunch-korean-buckwheat-cucumber-shiso-oyster-bowl.webp",
+      "image_alt": "Chilled poached oysters and cucumber sit on nutty buckwheat groats topped with shiso ribbons and sesame.",
       "ingredients": [
         "oysters",
         "buckwheat groats",
@@ -2020,6 +2062,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Cozy Italian lunchtime soup simmering tender pearled barley, finely diced celery stalk, garlic, juicy ripe tomatoes, and savory oyster liquor with plump poached oysters and fresh basil.",
+      "image": "oysters/oysters-lunch-tuscan-barley-tomato-oyster-soup.webp",
+      "image_alt": "Poached oysters, tender barley, and tomatoes sit in a rustic broth scattered with torn basil.",
       "ingredients": [
         "oysters",
         "barley",
@@ -2113,6 +2157,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Gulf-inspired lunchtime gumbo thickened naturally with silky sliced okra alongside bell pepper, celery stalk, onion, garlic, thyme, bay leaf, plump poached oysters, and brown rice.",
+      "image": "oysters/oysters-lunch-coastal-okra-bell-pepper-oyster-gumbo-bowl.webp",
+      "image_alt": "Poached oysters and sliced okra fill a light vegetable gumbo ladled over brown rice.",
       "ingredients": [
         "oysters",
         "okra",
@@ -2221,6 +2267,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Warm pearled barley tossed with cumin-and-coriander-braised sweet carrot coins, fresh cilantro, lemon juice, sparkling pomegranate arils, and savory olive-oil smoked oysters.",
+      "image": "oysters/oysters-lunch-moroccan-cumin-carrot-oyster-barley-bowl.webp",
+      "image_alt": "Warm barley and cumin carrots are topped with smoked oysters, pomegranate arils, and chopped cilantro.",
       "ingredients": [
         "oysters",
         "barley",
@@ -2320,6 +2368,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Silky olive-oil sautéed button mushrooms, sweet leek, and garlic simmered briefly with oyster liquor and fresh tarragon, cradling plump poached oysters beside warm rye toast.",
+      "image": "oysters/oysters-lunch-normandy-button-mushroom-tarragon-oyster-skillet.webp",
+      "image_alt": "Warm rye toast holds poached oysters, sliced button mushrooms, and leeks in a tarragon pan sauce.",
       "ingredients": [
         "oysters",
         "button mushroom",
@@ -2414,6 +2464,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "South Indian coastal lunch tossing sweet sliced onion, fresh curry leaves, ginger, garlic, golden turmeric, and cracked black pepper with silky poached oysters over brown rice.",
+      "image": "oysters/oysters-lunch-malabar-curry-leaf-turmeric-oyster-rice.webp",
+      "image_alt": "Turmeric-coated poached oysters, sweet onions, and curry leaves sit over a bowl of warm brown rice.",
       "ingredients": [
         "oysters",
         "brown rice",
@@ -2515,6 +2567,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ruby steamed beetroot wedges, crisp sliced apple, baby arugula, toasted walnuts, fresh dill weed, nutty walnut oil, and savory smoked oysters plated for a brisk Nordic lunch.",
+      "image": "oysters/oysters-lunch-scandinavian-smoked-oyster-walnut-beet-salad.webp",
+      "image_alt": "Arugula, beetroot wedges, and sliced apple are topped with smoked oysters, walnuts, and fresh dill.",
       "ingredients": [
         "oysters",
         "beetroot",
@@ -2610,6 +2664,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Golden Spanish coastal stew simmering peeled fava beans, sweet onion, garlic, ripe tomato, bay leaf, and bloomed saffron, finished gently with silky poached oysters and cilantro.",
+      "image": "oysters/oysters-lunch-spanish-saffron-fava-oyster-pot.webp",
+      "image_alt": "Silky poached oysters and peeled fava beans sit in golden saffron broth with chopped cilantro.",
       "ingredients": [
         "oysters",
         "fava beans",
@@ -2711,6 +2767,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp inner romaine boats spooned with cooling garlicky cultured yogurt, diced cucumber, fresh spearmint, savory smoked oysters, bright lemon, olive oil, and ruby sumac.",
+      "image": "oysters/oysters-lunch-levantine-yogurt-sumac-oyster-romaine-wraps.webp",
+      "image_alt": "Crisp romaine boats hold garlicky yogurt, diced cucumber, smoked oysters, and a dusting of sumac.",
       "ingredients": [
         "oysters",
         "yogurt",
@@ -2811,6 +2869,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Caramelized garlic-and-sage-roasted butternut squash folded with warm pearled barley, tender baby arugula, toasted pumpkin seeds, lemon, olive oil, and savory smoked oysters.",
+      "image": "oysters/oysters-lunch-autumn-butternut-sage-oyster-barley-bowl.webp",
+      "image_alt": "Roasted butternut squash, pearl barley, and arugula are topped with smoked oysters, sage, and pumpkin seeds.",
       "ingredients": [
         "oysters",
         "butternut squash",
@@ -2913,6 +2973,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Silky fork-mashed avocado and tender finely chopped smoked oysters brightened with fresh dill weed, celery leaves, lemon zest, olive oil, and black pepper alongside rye dippers.",
+      "image": "oysters/oysters-lunch-whipped-avocado-smoked-oyster-celery-dippers.webp",
+      "image_alt": "A small bowl of mashed avocado with chopped smoked oysters sits beside toasted rye dippers.",
       "ingredients": [
         "oysters",
         "avocado",
@@ -3009,6 +3071,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "One-pan lunch pairing crisp-tender small broccoli florets, sweet shelled edamame, ginger, garlic, nutty buckwheat groats, toasted sesame oil, lemon, and gently poached oysters.",
+      "image": "oysters/oysters-lunch-garlicky-broccoli-edamame-oyster-buckwheat.webp",
+      "image_alt": "Poached oysters, broccoli florets, and shelled edamame sit in a bowl of garlicky buckwheat groats.",
       "ingredients": [
         "oysters",
         "broccoli",
@@ -3109,6 +3173,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Dairy-free New Orleans classic baking plump pre-shucked oysters in a shallow casserole beneath silky garlic-leek spinach perfumed with fennel seed, fresh tarragon, lemon, and toasted rye crumbs.",
+      "image": "oysters/oysters-dinner-rockefeller-inspired-spinach-fennel-bake.webp",
+      "image_alt": "A shallow casserole holds baked oysters beneath wilted spinach and lightly toasted rye crumbs.",
       "ingredients": [
         "oysters",
         "spinach",
@@ -3211,6 +3277,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Classic Hong Kong clay-pot comfort gently poaching plump pre-shucked oysters with velvety sliced shiitake mushrooms, abundant fresh ginger, garlic, scallions, cilantro, and sesame oil over brown rice.",
+      "image": "oysters/oysters-dinner-cantonese-ginger-scallion-shiitake-clay-pot.webp",
+      "image_alt": "A rustic clay pot holds poached oysters, shiitake mushrooms, ginger, and scallions over brown rice.",
       "ingredients": [
         "oysters",
         "shiitake mushroom",
@@ -3312,6 +3380,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Golden French coastal blanquette-style stew simmering pearled barley, sweet leeks, carrot, celery stalk, thyme, bay leaf, and bloomed saffron before poaching tender oysters in the broth.",
+      "image": "oysters/oysters-dinner-french-saffron-leek-carrot-oyster-blanquette.webp",
+      "image_alt": "Plump oysters, pearl barley, softened leek, and carrot rounds fill a bowl of golden saffron stew.",
       "ingredients": [
         "oysters",
         "barley",
@@ -3411,6 +3481,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Beloved Korean autumn pot gently steaming plump oysters atop warm brown rice layered with savory shiitake mushrooms, sweet carrot matchsticks, garlic, sesame oil, scallions, and shiso.",
+      "image": "oysters/oysters-dinner-korean-gulbap-shiitake-brown-rice-pot.webp",
+      "image_alt": "A rice pot holds steamed oysters, shiitake mushrooms, carrot matchsticks, and chopped shiso and scallions.",
       "ingredients": [
         "oysters",
         "brown rice",
@@ -3512,6 +3584,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "San Francisco harbor-style tomato stew infusing sweet onion, garlic, crushed fennel seed, bay leaf, and savory oyster liquor with plump poached oysters, torn basil, and toasted rye bread.",
+      "image": "oysters/oysters-dinner-italian-tomato-garlic-fennel-oyster-cioppino.webp",
+      "image_alt": "Poached oysters sit in a rich tomato cioppino with torn basil and toasted rye bread.",
       "ingredients": [
         "oysters",
         "tomato",
@@ -3614,6 +3688,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Aromatic dinner steaming bite-sized broccoli and plump oysters in ginger-garlic broth finished with scallions, fresh cilantro, toasted sesame oil, and a delicate whisper of Sichuan pepper over brown rice.",
+      "image": "oysters/oysters-dinner-sichuan-pepper-broccoli-oyster-braise.webp",
+      "image_alt": "Poached oysters, broccoli florets, scallions, and cilantro are served over warm brown rice.",
       "ingredients": [
         "oysters",
         "broccoli",
@@ -3714,6 +3790,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Mediterranean oven-baked skillet tucking plump pre-shucked oysters among tender artichoke hearts, sweet cherry tomatoes, minced garlic, thyme, lemon zest, and golden rye crumbs.",
+      "image": "oysters/oysters-dinner-provencal-artichoke-thyme-oyster-gratin.webp",
+      "image_alt": "Baked oysters, artichoke hearts, and cherry tomatoes sit in a shallow casserole topped with golden rye crumbs.",
       "ingredients": [
         "oysters",
         "artichoke",
@@ -3816,6 +3894,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Aromatic Kerala coastal curry gently poaching pre-shucked oysters in a golden tomato-onion gravy fragrant with fresh curry leaves, turmeric, coriander seed, ginger, and garlic over brown rice.",
+      "image": "oysters/oysters-dinner-south-indian-curry-leaf-tomato-oyster-curry.webp",
+      "image_alt": "Plump oysters simmered in turmeric tomato gravy with onions and curry leaves are served over brown rice.",
       "ingredients": [
         "oysters",
         "tomato",
@@ -3923,6 +4003,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Golden Andalusian-inspired skillet simmering tender chickpeas, sweet onion, garlic, bloomed saffron, mild cayenne, and silky baby spinach with plump poached oysters and bright lemon.",
+      "image": "oysters/oysters-dinner-spanish-saffron-chickpea-spinach-oysters.webp",
+      "image_alt": "Poached oysters sit in a saffron broth with wilted spinach and tender chickpeas.",
       "ingredients": [
         "oysters",
         "chickpeas",
@@ -4025,6 +4107,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Restorative Japanese autumn hot pot simmering hand-torn oyster mushrooms, sweet carrot coins, ginger, scallions, and nutty buckwheat groats with plump poached oysters, shiso, and sesame oil.",
+      "image": "oysters/oysters-dinner-japanese-oyster-mushroom-buckwheat-nabe.webp",
+      "image_alt": "Poached oysters, oyster mushrooms, and carrot coins sit over buckwheat with scallions and shredded shiso.",
       "ingredients": [
         "oysters",
         "oyster mushroom",
@@ -4119,6 +4203,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Meltingly soft peeled eggplant, sweet red bell pepper, juicy tomatoes, and garlic simmered into a silky Mediterranean ragout cradling gently poached oysters, fresh basil, and lemon.",
+      "image": "oysters/oysters-dinner-mediterranean-eggplant-basil-oyster-skillet.webp",
+      "image_alt": "Poached oysters and torn basil top a saucy bowl of eggplant, bell peppers, and tomatoes.",
       "ingredients": [
         "oysters",
         "eggplant",
@@ -4218,6 +4304,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Northern European skillet braising shaved Brussels sprouts, sweet leek, and caraway with warm pearled barley, topped with gently poached oysters, toasted walnuts, lemon, and fresh dill weed.",
+      "image": "oysters/oysters-dinner-nordic-barley-dill-brussels-oyster-skillet.webp",
+      "image_alt": "Poached oysters sit over pearled barley and shaved Brussels sprouts with toasted walnuts and fresh dill.",
       "ingredients": [
         "oysters",
         "barley",
@@ -4317,6 +4405,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Golden island-inspired stew simmering cubed sweet potato, velvety sliced okra, sweet bell pepper, onion, garlic, thyme, and earthy annatto before poaching plump oysters in the broth.",
+      "image": "oysters/oysters-dinner-caribbean-annatto-sweet-potato-okra-oyster-stew.webp",
+      "image_alt": "Poached oysters, sweet potato cubes, and sliced okra sit in a golden annatto broth.",
       "ingredients": [
         "oysters",
         "sweet potato",
@@ -4417,6 +4507,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Velvety warm pearled barley folded with crisp-tender bite-sized asparagus, sweet garlic, fresh tarragon, lemon zest, toasted pumpkin seeds, and gently poached oysters.",
+      "image": "oysters/oysters-dinner-spring-asparagus-tarragon-barley-oysters.webp",
+      "image_alt": "Poached oysters and crisp asparagus are folded into creamy pearled barley with toasted pumpkin seeds.",
       "ingredients": [
         "oysters",
         "asparagus",
@@ -4518,6 +4610,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Fragrant North African coastal skillet simmering sweet bell pepper, ripe tomato, tender chickpeas, garlic, cumin, and coriander seed with silky poached oysters and fresh cilantro.",
+      "image": "oysters/oysters-dinner-moroccan-coriander-tomato-chickpea-oyster-tagine.webp",
+      "image_alt": "Poached oysters, chickpeas, and diced peppers sit in a spiced tomato stew topped with cilantro.",
       "ingredients": [
         "oysters",
         "tomato",
@@ -4618,6 +4712,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Aromatic golden saffron brown rice generously folded with fresh dill weed, cilantro, and sweet garlic, crowned with tender lemon-poached oysters and chopped roasted pistachios.",
+      "image": "oysters/oysters-dinner-persian-saffron-herb-brown-rice-oysters.webp",
+      "image_alt": "Poached oysters sit on saffron rice with chopped herbs and a sprinkle of pistachios.",
       "ingredients": [
         "oysters",
         "brown rice",
@@ -4720,6 +4816,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Rustic central Italian skillet simmering peeled fava beans, celery stalk, sweet garlic, rosemary, and ripe tomatoes into a glossy ragout finished with silky poached oysters and warm rye toast.",
+      "image": "oysters/oysters-dinner-tuscan-rosemary-fava-tomato-oyster-ragout.webp",
+      "image_alt": "Poached oysters sit in a glossy fava bean and tomato ragout beside a slice of rye toast.",
       "ingredients": [
         "oysters",
         "fava beans",
@@ -4820,6 +4918,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Velvety dairy-free autumn bisque pureeing tender steamed butternut squash, sweet leek, garlic, golden turmeric, and sage with savory oyster liquor, garnished with poached oysters and pumpkin seeds.",
+      "image": "oysters/oysters-dinner-coastal-butternut-turmeric-sage-oyster-bisque.webp",
+      "image_alt": "Golden butternut squash bisque holds poached oysters topped with thin sage ribbons and toasted pumpkin seeds.",
       "ingredients": [
         "oysters",
         "butternut squash",

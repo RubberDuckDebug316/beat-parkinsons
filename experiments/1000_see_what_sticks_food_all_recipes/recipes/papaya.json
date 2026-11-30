@@ -11,6 +11,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Spoon-soft ripe papaya halves drizzled with fresh lime juice and filled with cool probiotic yogurt, wild blueberries, finely chopped walnuts, and chia seeds.",
+      "image": "papaya/papaya-breakfast-stuffed-papaya-yogurt-walnut-boat.webp",
+      "image_alt": "A ripe papaya half filled with yogurt holds blueberries, chopped walnuts, chia seeds, and lime zest.",
       "ingredients": [
         "papaya",
         "yogurt",
@@ -98,6 +100,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Creamy stovetop rolled oats topped with gently warmed ginger-cinnamon papaya cubes, toasted pumpkin seeds, and cold-pressed flaxseed oil.",
+      "image": "papaya/papaya-breakfast-warm-ginger-papaya-cinnamon-oats.webp",
+      "image_alt": "Warm ginger papaya cubes and toasted pumpkin seeds top a bowl of creamy rolled oats.",
       "ingredients": [
         "papaya",
         "oats",
@@ -191,6 +195,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky overnight coconut-chia pudding striped with coral-gold ripe papaya puree, fragrant lime zest, crushed pistachios, and fresh spearmint.",
+      "image": "papaya/papaya-breakfast-layered-coconut-chia-papaya-pudding.webp",
+      "image_alt": "A clear glass shows alternating coconut chia and papaya layers topped with pistachios and spearmint.",
       "ingredients": [
         "papaya",
         "chia seed",
@@ -284,6 +290,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Nutty soft-simmered buckwheat groats scented with green cardamom and topped with ripe golden papaya, creamy hemp hearts, banana slices, and almond milk.",
+      "image": "papaya/papaya-breakfast-toasted-buckwheat-cardamom-papaya-bowl.webp",
+      "image_alt": "Banana slices, warm papaya cubes, and hemp hearts top a bowl of toasted buckwheat porridge.",
       "ingredients": [
         "papaya",
         "buckwheat groats",
@@ -372,6 +380,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool, gut-friendly kefir studded with lush coral papaya, wild blueberries, ground flaxseed, toasted rolled oats, and refreshing spearmint ribbons.",
+      "image": "papaya/papaya-breakfast-kefir-papaya-blueberry-mint-bowl.webp",
+      "image_alt": "Diced papaya and blueberries top a bowl of kefir with toasted oats and thin spearmint ribbons.",
       "ingredients": [
         "papaya",
         "kefir",
@@ -459,6 +469,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Savory-sweet toasted sourdough layered with olive-oil smashed avocado, juicy lime-kissed papaya dice, fresh cilantro, cracked black pepper, and toasted pepitas.",
+      "image": "papaya/papaya-breakfast-avocado-papaya-pumpkin-seed-tartine.webp",
+      "image_alt": "Diced papaya, cilantro, and toasted pumpkin seeds top mashed avocado on a slice of sourdough.",
       "ingredients": [
         "papaya",
         "avocado",
@@ -553,6 +565,8 @@
       "cook_minutes": 17,
       "servings": 2,
       "summary": "Golden simmered millet naturally sweetened with mashed ripe banana and topped with sunset-coral papaya, toasted sliced almonds, and aromatic almond oil.",
+      "image": "papaya/papaya-breakfast-banana-millet-papaya-almond-bowl.webp",
+      "image_alt": "Ripe papaya cubes and toasted almond slices top a bowl of creamy banana millet.",
       "ingredients": [
         "papaya",
         "millet",
@@ -647,6 +661,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Indian-inspired savory morning pilaf combining tender shredded green papaya, fluffy turmeric flattened rice, sweet onion, ginger, curry leaves, lemon, and cashews.",
+      "image": "papaya/papaya-breakfast-spiced-green-papaya-turmeric-poha.webp",
+      "image_alt": "Golden flattened rice is tossed with shredded green papaya, toasted cashews, and fresh cilantro.",
       "ingredients": [
         "papaya",
         "flattened rice",
@@ -748,6 +764,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Egg-free blender oat pancakes topped with a sunny, ginger-scented papaya and fresh lime spoon compote plus toasted walnuts.",
+      "image": "papaya/papaya-breakfast-oat-banana-griddle-cakes-papaya-compote.webp",
+      "image_alt": "A stack of oat griddle cakes is topped with warm papaya compote and chopped walnuts.",
       "ingredients": [
         "papaya",
         "oats",
@@ -842,6 +860,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Gently caramelized warm papaya halves glazed with raw honey, lime zest, and Ceylon cinnamon, cradled with cool oat yogurt and toasted pecans.",
+      "image": "papaya/papaya-breakfast-broiled-honey-lime-papaya-oat-yogurt.webp",
+      "image_alt": "Broiled papaya halves hold oat yogurt topped with crushed pecans, ground flaxseed, and lime zest.",
       "ingredients": [
         "papaya",
         "oat yogurt",
@@ -929,6 +949,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crunchy plant-based Som Tum-style slaw uniting crisp shredded green papaya, sweet carrot, cherry tomatoes, toasted cashews, cilantro, and bright garlic-lime tamari dressing.",
+      "image": "papaya/papaya-lunch-thai-inspired-green-papaya-cashew-salad.webp",
+      "image_alt": "Shredded green papaya, carrots, cucumber, and cherry tomatoes are tossed with toasted cashews and cilantro.",
       "ingredients": [
         "papaya",
         "carrot",
@@ -1037,6 +1059,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Vibrant Latin-inspired grain bowl pairing warm cumin-kissed black beans and fluffy quinoa with cool sweet papaya, diced avocado, red onion, and olive-oil lime dressing.",
+      "image": "papaya/papaya-lunch-coral-papaya-avocado-black-bean-quinoa-bowl.webp",
+      "image_alt": "Diced papaya, avocado, red onion, and cilantro top a bowl of quinoa and black beans.",
       "ingredients": [
         "papaya",
         "quinoa",
@@ -1140,6 +1164,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Elegant omega-3 lunch plate combining silky wild smoked salmon, sweet ripe papaya wedges, cool cucumber ribbons, baby arugula, fresh dill weed, and lemon-olive oil.",
+      "image": "papaya/papaya-lunch-smoked-salmon-papaya-cucumber-dill-salad.webp",
+      "image_alt": "Ribbons of smoked salmon, ripe papaya wedges, and cucumber sit over arugula with fresh dill.",
       "ingredients": [
         "papaya",
         "salmon",
@@ -1234,6 +1260,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp romaine lettuce boats stuffed with lightly smashed cumin-turmeric chickpeas, sweet juicy papaya, creamy avocado, cilantro, and fresh lime.",
+      "image": "papaya/papaya-lunch-chickpea-papaya-avocado-romaine-wraps.webp",
+      "image_alt": "Crisp romaine leaves hold spiced chickpeas, diced papaya, creamy avocado, and chopped cilantro.",
       "ingredients": [
         "papaya",
         "chickpeas",
@@ -1337,6 +1365,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Luminous sunset-orange bisque simmering ripe papaya with sweet potato, fresh ginger, golden turmeric, and silky coconut milk, brightened with lime juice.",
+      "image": "papaya/papaya-lunch-velvety-papaya-sweet-potato-ginger-soup.webp",
+      "image_alt": "A ceramic bowl holds smooth orange papaya and sweet potato bisque with a soft swirl.",
       "ingredients": [
         "papaya",
         "sweet potato",
@@ -1445,6 +1475,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Warm island-spiced chicken with thyme, garlic, and warm clove over fluffy brown rice, crowned with chilled sweet papaya, crisp cucumber, scallion, and lime.",
+      "image": "papaya/papaya-lunch-caribbean-lime-chicken-papaya-rice-bowl.webp",
+      "image_alt": "Shredded thyme chicken sits over brown rice with diced papaya, cucumber, and scallions.",
       "ingredients": [
         "papaya",
         "chicken",
@@ -1553,6 +1585,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Comforting golden dal simmering tender diced green papaya right alongside split red lentils, ginger, turmeric, toasted cumin seeds, fresh cilantro, and lemon.",
+      "image": "papaya/papaya-lunch-gujarati-green-papaya-red-lentil-dal.webp",
+      "image_alt": "Tender diced green papaya and chopped cilantro sit in a bowl of golden red lentil dal.",
       "ingredients": [
         "papaya",
         "red lentils",
@@ -1652,6 +1686,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Refreshing Southeast Asian noodle bowl tangling cool rice vermicelli with coral papaya, shelled edamame, crisp shredded carrot, fresh basil, and ginger-sesame lime dressing.",
+      "image": "papaya/papaya-lunch-chilled-rice-noodle-papaya-edamame-basil.webp",
+      "image_alt": "Rice vermicelli is tossed with sweet papaya strips, edamame, matchstick carrots, and torn basil.",
       "ingredients": [
         "papaya",
         "rice noodles",
@@ -1752,6 +1788,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Quick Mediterranean-meets-tropical lunch pairing peppery arugula, creamy cannellini beans, sweet papaya cubes, crunchy walnuts, and lemon-olive oil.",
+      "image": "papaya/papaya-lunch-arugula-papaya-white-bean-walnut-salad.webp",
+      "image_alt": "Arugula, ripe papaya cubes, and cannellini beans are tossed with toasted walnuts.",
       "ingredients": [
         "papaya",
         "arugula",
@@ -1846,6 +1884,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Warm soft corn tortillas cradling golden turmeric-cumin seared tofu strips, cool diced papaya-avocado salsa, fresh cilantro, and bright squeezed lime.",
+      "image": "papaya/papaya-lunch-turmeric-tofu-papaya-salsa-corn-tacos.webp",
+      "image_alt": "Two soft corn tortillas hold golden tofu strips topped with diced papaya, avocado, and cilantro.",
       "ingredients": [
         "papaya",
         "firm tofu",
@@ -1949,6 +1989,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Restorative aromatic tinola-style soup simmering tender chicken thighs, fragrant ribbons of fresh ginger, sweet onion, mellow green papaya wedges, and baby spinach.",
+      "image": "papaya/papaya-dinner-filipino-tinola-ginger-chicken-papaya-broth.webp",
+      "image_alt": "Chicken, pale green papaya wedges, and wilted spinach sit in ginger broth with fresh lime.",
       "ingredients": [
         "papaya",
         "chicken",
@@ -2060,6 +2102,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Flaky olive-oil seared salmon crowned with a cooling salsa of sweet ripe papaya, creamy avocado, lime, and cilantro alongside warm brown rice.",
+      "image": "papaya/papaya-dinner-pan-seared-salmon-papaya-avocado-salsa.webp",
+      "image_alt": "Seared salmon topped with papaya and avocado salsa sits beside warm brown rice.",
       "ingredients": [
         "papaya",
         "salmon",
@@ -2163,6 +2207,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Velvety golden coconut stew simmering fork-soft green papaya, protein-rich chickpeas, ginger, garlic, turmeric, and wilted kale with bright lime.",
+      "image": "papaya/papaya-dinner-coconut-turmeric-green-papaya-chickpea-stew.webp",
+      "image_alt": "Tender cubes of green papaya, chickpeas, and wilted kale sit in a golden coconut stew.",
       "ingredients": [
         "papaya",
         "chickpeas",
@@ -2279,6 +2325,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Rich wild mackerel fillets pan-seared alongside golden roasted sweet potato cubes, sweet caramelized fennel ribbons, and lightly blistered lime-ginger papaya.",
+      "image": "papaya/papaya-dinner-lime-ginger-mackerel-caramelized-papaya.webp",
+      "image_alt": "Seared mackerel and glazed papaya share a plate with roasted sweet potato, fennel, and cilantro.",
       "ingredients": [
         "papaya",
         "mackerel",
@@ -2372,6 +2420,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Fermented plant-protein tempeh cubes roasted alongside sweet bell pepper strips, red onion, and warm lime-glazed papaya over baby spinach.",
+      "image": "papaya/papaya-dinner-chili-lime-tempeh-papaya-sheet-pan.webp",
+      "image_alt": "Roasted tempeh, papaya, sweet peppers, and red onion are piled over wilted baby spinach.",
       "ingredients": [
         "papaya",
         "tempeh",
@@ -2474,6 +2524,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Succulent skillet chicken braised in a lightly mashed ripe papaya, fresh thyme, garlic, and lime reduction with sweet bell peppers served over warm millet.",
+      "image": "papaya/papaya-dinner-caribbean-thyme-papaya-glazed-chicken-millet.webp",
+      "image_alt": "Thyme-scented chicken, sweet peppers, and ripe papaya in a glossy sauce top fluffy millet.",
       "ingredients": [
         "papaya",
         "chicken",
@@ -2578,6 +2630,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Aromatic Vietnamese-inspired bowl pairing silky garlic-ginger braised green papaya and seared tofu over tender rice noodles with fresh spearmint, cilantro, and lime.",
+      "image": "papaya/papaya-dinner-vietnamese-green-papaya-tofu-noodle-bowl.webp",
+      "image_alt": "Seared tofu and braised green papaya sit over flat rice noodles with mint, cilantro, and lime.",
       "ingredients": [
         "papaya",
         "firm tofu",
@@ -2695,6 +2749,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Fragrant mild curry uniting tender green papaya cubes, velvety red lentils, sweet carrot, cumin, coriander seed, turmeric, and emerald spinach over brown rice.",
+      "image": "papaya/papaya-dinner-simmered-green-papaya-lentil-spinach-curry.webp",
+      "image_alt": "Green papaya, carrots, and wilted spinach sit in a golden lentil curry over brown rice.",
       "ingredients": [
         "papaya",
         "red lentils",
@@ -2817,6 +2873,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender oven-baked salmon rested over fluffy quinoa folded with gently warmed papaya cubes, sliced scallions, omega-3 walnuts, olive oil, and fresh lime.",
+      "image": "papaya/papaya-dinner-baked-oregano-salmon-papaya-walnut-quinoa.webp",
+      "image_alt": "A baked salmon fillet rests over quinoa tossed with diced papaya, scallions, and toasted walnuts.",
       "ingredients": [
         "papaya",
         "salmon",
@@ -2912,6 +2970,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Fast weeknight stir-fry uniting crisp-edged tofu, silky ginger-glazed semi-ripe papaya slices, tender baby bok choy, toasted sesame seeds, and steamed brown rice.",
+      "image": "papaya/papaya-dinner-ginger-tamari-tofu-papaya-bok-choy-skillet.webp",
+      "image_alt": "Glazed papaya slices, browned tofu, and baby bok choy sit over brown rice with toasted sesame seeds.",
       "ingredients": [
         "papaya",
         "firm tofu",
@@ -3020,6 +3080,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ultra-soothing coral smoothie whipping ripe papaya with zesty fresh ginger, bright lime juice, hydrating coconut water, chia seeds, and ice.",
+      "image": "papaya/papaya-smoothies-classic-papaya-lime-ginger-digestive-silk.webp",
+      "image_alt": "A clear glass holds a coral papaya smoothie with tiny chia flecks and a foamy top.",
       "ingredients": [
         "papaya",
         "coconut water",
@@ -3097,6 +3159,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Antioxidant-packed mauve-coral smoothie marrying ripe papaya, frozen wild blueberries, tangy probiotic kefir, banana, chia seeds, and lime.",
+      "image": "papaya/papaya-smoothies-sunset-papaya-blueberry-kefir-chia.webp",
+      "image_alt": "A clear glass holds a thick mauve blueberry and papaya smoothie with fine dark flecks.",
       "ingredients": [
         "papaya",
         "blueberry",
@@ -3174,6 +3238,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Plush marigold-gold smoothie blending ripe papaya, frozen banana, rolled oats, anti-inflammatory turmeric, cracked black pepper, cinnamon, and oat milk.",
+      "image": "papaya/papaya-smoothies-golden-papaya-turmeric-banana-oat-cream.webp",
+      "image_alt": "A clear glass holds a thick golden smoothie with a smooth, softly swirled surface.",
       "ingredients": [
         "papaya",
         "banana",
@@ -3257,6 +3323,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety rose-coral smoothie pairing sweet ripe papaya and frozen strawberries with creamy hemp hearts, fresh sweet basil, almond milk, and lemon.",
+      "image": "papaya/papaya-smoothies-coral-papaya-strawberry-hemp-basil.webp",
+      "image_alt": "A tall clear glass holds an opaque coral-pink smoothie flecked with strawberry seeds.",
       "ingredients": [
         "papaya",
         "strawberry",
@@ -3334,6 +3402,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luxe jade-green smoothie uniting mellow baby spinach and buttery avocado with sweet coral papaya, cooling spearmint, fresh lime, and chilled water.",
+      "image": "papaya/papaya-smoothies-papaya-spinach-avocado-mint-emerald.webp",
+      "image_alt": "A clear glass holds a vivid green smoothie with a thick, softly swirled surface.",
       "ingredients": [
         "papaya",
         "spinach",
@@ -3418,6 +3488,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fragrant South Asian-inspired golden lassi blending ripe papaya, frozen mango, tangy coconut yogurt, aromatic green cardamom, lime, and chilled water.",
+      "image": "papaya/papaya-smoothies-lush-papaya-mango-cardamom-coconut-lassi.webp",
+      "image_alt": "A clear glass holds golden papaya lassi with a light dusting of cardamom.",
       "ingredients": [
         "papaya",
         "mango",
@@ -3495,6 +3567,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Radiant tangerine smoothie combining ripe papaya, finely grated sweet carrot, juicy orange, soaked omega-3 walnuts, ginger, and almond milk.",
+      "image": "papaya/papaya-smoothies-papaya-carrot-orange-walnut-radiance.webp",
+      "image_alt": "A clear glass holds a bright tangerine smoothie with tiny bubbles on its velvety surface.",
       "ingredients": [
         "papaya",
         "carrot",
@@ -3574,6 +3648,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp spa-bright smoothie blending enzyme-rich papaya and frozen pineapple with cooling cucumber, cold-pressed flaxseed oil, fresh mint, and coconut water.",
+      "image": "papaya/papaya-smoothies-papaya-pineapple-cucumber-flax-cooler.webp",
+      "image_alt": "A clear glass holds a yellow-orange papaya and pineapple smoothie with tiny green flecks.",
       "ingredients": [
         "papaya",
         "pineapple",
@@ -3658,6 +3734,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Satin rose smoothie balancing lush sweet papaya and tart frozen raspberries with smooth roasted almond butter, ground flaxseed, vanilla, and oat milk.",
+      "image": "papaya/papaya-smoothies-papaya-raspberry-almond-butter-velvet.webp",
+      "image_alt": "A clear glass holds a satin rose smoothie topped with a fine layer of bubbles.",
       "ingredients": [
         "papaya",
         "raspberry",
@@ -3735,6 +3813,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mellow late-afternoon velvet blend pairing chilled antioxidant rooibos tea with soft papaya, caramelly Medjool dates, Ceylon cinnamon, and cashew milk.",
+      "image": "papaya/papaya-smoothies-papaya-rooibos-cinnamon-date-silk.webp",
+      "image_alt": "A clear glass holds a tawny papaya smoothie with a soft swirl and tiny cinnamon flecks.",
       "ingredients": [
         "papaya",
         "rooibos",
@@ -3811,6 +3891,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing street-market coral agua fresca blending juicy ripe papaya with cool filtered water, fresh lime juice, grated ginger, and a kiss of raw honey.",
+      "image": "papaya/papaya-juices-coral-papaya-lime-ginger-agua-fresca.webp",
+      "image_alt": "A clear glass holds bright coral papaya agua fresca poured over ice.",
       "ingredients": [
         "papaya",
         "lime",
@@ -3889,6 +3971,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Glowing tangerine morning press uniting sweet pressed carrot juice and golden turmeric with strained ripe papaya nectar, lemon, and cracked black pepper.",
+      "image": "papaya/papaya-juices-sunrise-papaya-carrot-turmeric-pepper-press.webp",
+      "image_alt": "A clear glass holds a bright tangerine papaya and carrot juice with a fine froth.",
       "ingredients": [
         "papaya",
         "carrot",
@@ -3970,6 +4054,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Spa-crisp hydrating juice straining cool English cucumber, fragrant spearmint, and ripe papaya into chilled electrolyte-rich coconut water with lime.",
+      "image": "papaya/papaya-juices-papaya-cucumber-mint-coconut-hydration-press.webp",
+      "image_alt": "A clear glass holds a muted golden papaya and cucumber juice with a thin foamy rim.",
       "ingredients": [
         "papaya",
         "cucumber",
@@ -4042,6 +4128,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-crimson vitality juice balancing earthy raw beetroot and crisp sweet apple with mellow strained papaya nectar and bright lemon.",
+      "image": "papaya/papaya-juices-papaya-beetroot-apple-lemon-ruby-press.webp",
+      "image_alt": "A clear glass holds deep ruby beet and papaya juice with ice and vivid pink froth.",
       "ingredients": [
         "papaya",
         "beetroot",
@@ -4123,6 +4211,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Festive sunset spritzer layering steeped crimson hibiscus tea with strained fresh papaya, sweet orange juice, and crisp sparkling water.",
+      "image": "papaya/papaya-juices-sparkling-papaya-orange-hibiscus-spritzer.webp",
+      "image_alt": "A clear glass shows crimson hibiscus and orange papaya layers with ice and bubbles.",
       "ingredients": [
         "papaya",
         "orange",
@@ -4203,6 +4293,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Balanced sweet-savory morning juice pairing mineral-crisp celery stalk and tart green apple with mellow papaya nectar, ginger, and lemon.",
+      "image": "papaya/papaya-juices-papaya-celery-green-apple-ginger-press.webp",
+      "image_alt": "A clear glass holds a deep orange papaya and celery press with a thin foamy rim.",
       "ingredients": [
         "papaya",
         "celery stalk",
@@ -4284,6 +4376,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ultra-quenching coral-ruby cooler blending juicy seedless watermelon and sweet papaya with bright lime, a delicate hint of cilantro, and flaky sea salt.",
+      "image": "papaya/papaya-juices-watermelon-papaya-lime-cilantro-cooler.webp",
+      "image_alt": "A clear glass holds a coral watermelon and papaya cooler with visible ice.",
       "ingredients": [
         "papaya",
         "watermelon",
@@ -4362,6 +4456,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Gentle golden digestive elixir uniting sweet pressed fennel bulb, juicy pineapple, ripe papaya, cooling peppermint, and bright lime.",
+      "image": "papaya/papaya-juices-papaya-pineapple-fennel-peppermint-elixir.webp",
+      "image_alt": "A clear glass holds a golden papaya, pineapple, and fennel juice with a thin foamy rim.",
       "ingredients": [
         "papaya",
         "pineapple",
@@ -4441,6 +4537,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous iced tea refresher swirling silky cold-brew sencha green tea with strained fresh papaya nectar, bright lemon juice, and a touch of honey.",
+      "image": "papaya/papaya-juices-sencha-green-tea-papaya-lemon-nectar.webp",
+      "image_alt": "A tall clear glass holds amber papaya and sencha tea poured over ice.",
       "ingredients": [
         "papaya",
         "green tea",
@@ -4512,6 +4610,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-toned effervescent refresher uniting pressed pomegranate arils, strained ripe papaya nectar, zesty lime, plump chia seeds, and sparkling water.",
+      "image": "papaya/papaya-juices-pomegranate-papaya-chia-sparkling-fresca.webp",
+      "image_alt": "A clear glass holds a ruby-red papaya and pomegranate sparkler with suspended chia seeds.",
       "ingredients": [
         "papaya",
         "pomegranate arils",
