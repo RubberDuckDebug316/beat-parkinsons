@@ -1097,9 +1097,8 @@ end;
 
 function TOracleNewsPage.CreateMasthead(const AStatusText: String): TJSHTMLElement;
 var
-  LHeader, LBrandGroup, LBrandLink, LHatSpan, LRight, LNav: TJSHTMLElement;
+  LHeader, LBrandGroup, LBrandLink, LHatSpan, LNavHost: TJSHTMLElement;
   LBase: String;
-  LNewsLink, LHomeLink, LRssLink: TJSHTMLAnchorElement;
 begin
   LBase := OracleBasePath;
   LHeader := MakeEl('header', 'news-masthead');
@@ -1115,20 +1114,12 @@ begin
   LBrandGroup.appendChild(MakeEl('p', 'news-brand-subtitle', 'Everyday food notes, recipes & research'));
   LHeader.appendChild(LBrandGroup);
 
-  LRight := MakeEl('div', 'news-masthead-right');
-  LNav := MakeEl('nav', 'news-top-nav');
-  LNav.setAttribute('aria-label', 'Primary navigation');
-  LHomeLink := MakeLink(LBase, 'news-nav-pill', 'Research & Recipes', False);
-  LNewsLink := MakeLink(LBase + 'news/', 'news-nav-pill news-nav-pill-active', 'News', False);
-  LNewsLink.setAttribute('aria-current', 'page');
-  LRssLink := MakeLink(LBase + 'news/feed.xml', 'news-nav-pill news-nav-rss', 'RSS', True);
-  LNav.appendChild(LHomeLink);
-  LNav.appendChild(LNewsLink);
-  LNav.appendChild(LRssLink);
-  LRight.appendChild(LNav);
+  LNavHost := MakeEl('div', 'news-masthead-nav');
+  LNavHost.appendChild(CreateSiteNavMenu('news'));
+  LHeader.appendChild(LNavHost);
+
   if AStatusText <> '' then
-    LRight.appendChild(MakeEl('p', 'news-masthead-status', AStatusText));
-  LHeader.appendChild(LRight);
+    LHeader.appendChild(MakeEl('p', 'news-masthead-status', AStatusText));
 
   Result := LHeader;
 end;
@@ -1294,8 +1285,12 @@ begin
   LPill.appendChild(MakeLink(AArticle.AuthorUrl, 'news-inline-link', AArticle.Author, True));
   LPill.appendChild(document.createTextNode(' with full study links and honest uncertainty notes.'));
   LAboutCard.appendChild(LPill);
-  LAboutCard.appendChild(MakeLink(LBase + 'news/feed.xml', 'news-sidebar-feed-link',
-    'Subscribe via RSS feed ↗', True));
+  LPill := MakeLink(LBase + 'news/feed.xml', 'news-sidebar-feed-link', '', True);
+  LMoreBtn := MakeEl('span', 'oracle-nav-glyph oracle-glyph-rss');
+  LMoreBtn.setAttribute('aria-hidden', 'true');
+  LPill.appendChild(LMoreBtn);
+  LPill.appendChild(document.createTextNode('Subscribe via RSS feed'));
+  LAboutCard.appendChild(LPill);
   LAside.appendChild(LAboutCard);
 
   Result := LAside;
@@ -1303,7 +1298,7 @@ end;
 
 procedure TOracleNewsPage.RenderIndex(AHost: TJSHTMLElement);
 var
-  LWrap, LHero, LGrid, LCard, LMeta, LChips, LFooter: TJSHTMLElement;
+  LWrap, LGrid, LCard, LMeta, LChips, LFooter: TJSHTMLElement;
   LIndex, LIngIdx, LMaxIngs: Integer;
   LArticle: TNewsArticle;
   LBase, LArticleHref: String;
@@ -1311,18 +1306,12 @@ var
   LChip: TJSHTMLElement;
 begin
   LBase := OracleBasePath;
-  document.title := 'News & Caregiver Research Digests · The Parkinson’s Cookbook';
+  document.title := 'News · The Parkinson’s Cookbook';
   AHost.innerHTML := '';
-  AHost.appendChild(CreateMasthead(IntToStr(FNewsCatalog.Count) + ' caregiver digests'));
+  AHost.appendChild(CreateMasthead(IntToStr(FNewsCatalog.Count) + ' articles'));
 
   LWrap := MakeEl('div', 'news-page-wrap');
-
-  LHero := MakeEl('section', 'news-index-hero');
-  LHero.appendChild(MakeEl('p', 'news-eyebrow', 'Food-First Parkinson’s Research'));
-  LHero.appendChild(MakeEl('h1', 'news-index-title', 'News & Caregiver Research Digests'));
-  LHero.appendChild(MakeEl('p', 'news-index-lead',
-    'Plain-language breakdowns of recent Parkinson’s nutrition studies, written for caregivers and families. Hover or tap any highlighted ingredient for quick evidence notes, or jump straight into matching recipes.'));
-  LWrap.appendChild(LHero);
+  LWrap.appendChild(MakeEl('h1', 'sr-only', 'News'));
 
   LGrid := MakeEl('div', 'news-card-grid');
   for LIndex := 0 to FNewsCatalog.Count - 1 do

@@ -7,9 +7,9 @@ uses
   SysUtils, Classes, FPImage, FPReadPNG, FPWritePNG, ZStream, Base64;
 
 const
-  CGlyphs: array[0..13] of String = ('all', 'study', 'culture', 'symptoms',
+  CGlyphs: array[0..17] of String = ('all', 'study', 'culture', 'symptoms',
     'sources', 'eases', 'worsens', 'unclear', 'search', 'filters', 'guide',
-    'reference', 'ingredient', 'preparation');
+    'reference', 'ingredient', 'preparation', 'menu', 'cookbook', 'news', 'rss');
 
 procedure Require(ACondition: Boolean; const AMessage: String);
 begin

@@ -1,6 +1,6 @@
 # Generated oracle glyphs
 
-These fourteen transparent PNG masters were generated with the built-in imagegen tool on 2026-11-18 UTC. No external image-generation API or CLI was used. Labels remain visible text; the glyphs are decorative CSS masks, not the sole indicator of a control or evidence direction.
+These eighteen transparent PNG masters were generated with the built-in imagegen tool (initial fourteen on 2026-11-18 UTC; four navigation glyphs `menu.png`, `cookbook.png`, `news.png`, and `rss.png` added on 2026-11-29 UTC). No external image-generation API or CLI was used. Labels remain visible text; the glyphs are decorative CSS masks, not the sole indicator of a control or evidence direction.
 
 The selected files are original generation outputs. The native [glyph encoder](../../../glyphs.embed.lpr) preserves every alpha value and image dimension while encoding monochrome masks into the built stylesheet. It verifies the encoded masks by decoding and comparing all alpha pixels. RGB color is supplied by CSS. No image server, extra route or external image request is needed, including in the portable Pages build.
 
@@ -22,6 +22,10 @@ The selected files are original generation outputs. The native [glyph encoder](.
 | [reference.png](reference.png) | one document sheet with a folded corner and a prominent bookmark ribbon |
 | [ingredient.png](ingredient.png) | a simple culinary spoon crossing a short sprig with two leaves |
 | [preparation.png](preparation.png) | a plain mixing bowl with one spoon and two simple steam curves |
+| [menu.png](menu.png) | three balanced horizontal rounded bars stacked vertically for the navigation hamburger menu trigger |
+| [cookbook.png](cookbook.png) | an upright closed cookbook with a clean left spine band, notched bottom bookmark ribbon, and centered culinary leaf cutout |
+| [news.png](news.png) | a folded newspaper digest front sheet with right folded column tab, bold headline bar, image block, and two article lines |
+| [rss.png](rss.png) | classic RSS feed broadcast dot in the lower-left with two thick concentric quarter-circle signal arcs |
 
 [SHA-256 manifest](sha256.tsv) records the selected master files. The initially generated human-profile culture icon was replaced by the speech-bubble design above; it is not included in this set.
 
