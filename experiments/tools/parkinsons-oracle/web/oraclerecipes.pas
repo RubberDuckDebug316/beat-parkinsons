@@ -684,7 +684,7 @@ begin
     Exit;
   FCatalogLoading := True;
   FCatalogError := '';
-  GetOracleAsset('./recipes.json',
+  GetOracleAsset(OracleBasePath + 'recipes.json',
     procedure(AData: TJSObject; const AError: String)
     var
       LLoaded: TRecipeCatalog;
@@ -1437,7 +1437,7 @@ begin
       LSteps := SplitPacked(LItem.GetValue(FStepsField), #10);
       LRecipeId := LItem.GetValue(FIdField);
       LRecipeTitle := LItem.GetValue(FTitleField);
-      LRecipeURL := './?recipe=' + EncodeURIComponent(LRecipeId);
+      LRecipeURL := OracleBasePath + '?recipe=' + EncodeURIComponent(LRecipeId);
       LActionsRow := MakeNode(nkRow, 'recipe-actions-' + LTag);
       if Length(LSteps) > 0 then
         LActionsRow.Add(MakeButton('recipe-steps-toggle-' + LTag, 'Show quick steps', nvSecondary));

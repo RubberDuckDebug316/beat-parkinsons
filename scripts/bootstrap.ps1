@@ -260,7 +260,8 @@ if ($RunTests) {
             'selection.tests.lpr',
             'rubric.tests.lpr',
             'ingredients.tests.lpr',
-            'recipes.tests.lpr'
+            'recipes.tests.lpr',
+            'news.tests.lpr'
         )) {
             Write-Host "  -> $Test"
             & $FpcBin -Mdelphi -Sa -Cr -Co -Ci -gl `

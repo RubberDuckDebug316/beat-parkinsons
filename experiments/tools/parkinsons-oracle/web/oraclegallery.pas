@@ -19,7 +19,7 @@ procedure BindIngredientGallery(ARenderer: TNyxBrowserRenderer; const AIngredien
 
 implementation
 
-uses SysUtils, Math, Web, nyx.types, parkinsonsoracle.ingredientguides;
+uses SysUtils, Math, Web, nyx.types, oraclevocab, parkinsonsoracle.ingredientguides;
 
 function HasIngredientGallery(const AIngredient: String): Boolean;
 begin
@@ -35,7 +35,7 @@ begin
   begin
     Exit('');
   end;
-  Result := 'ingredients/' + IngredientThumbnailName(LIndex);
+  Result := OracleBasePath + 'ingredients/' + IngredientThumbnailName(LIndex);
 end;
 
 function IngredientTipText(const AIngredient: String): String;
@@ -149,7 +149,8 @@ var
     LFrame := (AFrame + Length(CIngredientGuides[LIndex].Frames)) mod
       Length(CIngredientGuides[LIndex].Frames);
     LItem := CIngredientGuides[LIndex].Frames[LFrame];
-    LPhoto.style.setProperty('background-image', 'url("ingredients/' + LItem.Asset + '")');
+    LPhoto.style.setProperty('background-image',
+      'url("' + OracleBasePath + 'ingredients/' + LItem.Asset + '")');
     if LItem.Column >= 0 then
     begin
       LPhoto.style.setProperty('background-size',

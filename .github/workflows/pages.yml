@@ -204,7 +204,7 @@ jobs:
           $ErrorActionPreference = 'Stop'
           $testOut = 'build/parkinsons-oracle/ci-tests'
           New-Item -ItemType Directory -Path "$testOut/units", "$testOut/bin" -Force | Out-Null
-          foreach ($t in @('compat.tests.lpr', 'graph.tests.lpr', 'presentation.tests.lpr', 'selection.tests.lpr', 'rubric.tests.lpr', 'ingredients.tests.lpr', 'recipes.tests.lpr')) {
+          foreach ($t in @('compat.tests.lpr', 'graph.tests.lpr', 'presentation.tests.lpr', 'selection.tests.lpr', 'rubric.tests.lpr', 'ingredients.tests.lpr', 'recipes.tests.lpr', 'news.tests.lpr')) {
             & $env:FPC -Mdelphi -Sa -Cr -Co -Ci -gl `
               -Fuexperiments/tools/parkinsons-oracle `
               -Fuexperiments/tools/vendor/wfc/src `
@@ -232,7 +232,7 @@ jobs:
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
 
           $rev = (git rev-parse --verify HEAD).Trim()
-          foreach ($rel in @('index.html', '.nojekyll', 'app.js', 'rtl.js', 'oracle.css', 'recipes.json', "model/$rev/claims.json", "model/$rev/search/manifest.json", "model/$rev/search/documents.json")) {
+          foreach ($rel in @('index.html', '.nojekyll', 'app.js', 'rtl.js', 'oracle.css', 'recipes.json', 'news.json', 'sitemap.xml', 'robots.txt', 'news/feed.xml', 'news/index.html', "model/$rev/claims.json", "model/$rev/search/manifest.json", "model/$rev/search/documents.json")) {
             $full = Join-Path $siteDir $rel
             if (!(Test-Path -LiteralPath $full -PathType Leaf)) {
               throw "Missing required Pages file: $rel"
@@ -267,6 +267,11 @@ jobs:
           test -f _site/.nojekyll
           test -f _site/app.js
           test -f _site/recipes.json
+          test -f _site/news.json
+          test -f _site/sitemap.xml
+          test -f _site/robots.txt
+          test -f _site/news/feed.xml
+          test -f _site/news/index.html
           ls -la _site
 
       - name: Upload GitHub Pages artifact

@@ -6,7 +6,8 @@ param(
     [string] $Runtime = $env:PAS2JS_RTL,
     [string] $UnitRoot = $env:PAS2JS_UNITS,
     [string] $RepositoryUrl,
-    [string] $OutputDirectory
+    [string] $OutputDirectory,
+    [string] $SiteOrigin = 'https://parkinsonscookbook.com'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -35,7 +36,8 @@ try {
 
     & (Join-Path $PSScriptRoot 'build.ps1') -Compiler $Compiler -BuildRoot $BuildRoot -SkipWeb
     if ($LASTEXITCODE) { exit $LASTEXITCODE }
-    & (Join-Path $PSScriptRoot 'web/build.ps1') -Compiler $Pas2js -Runtime $Runtime -UnitRoot $UnitRoot -NativeCompiler $Compiler -OutputDirectory $Stage -StaticModel
+    $NewsRepoUrl = if ($RepositoryUrl) { $RepositoryUrl } else { 'https://github.com/mr-highball/beat-parkinsons' }
+    & (Join-Path $PSScriptRoot 'web/build.ps1') -Compiler $Pas2js -Runtime $Runtime -UnitRoot $UnitRoot -NativeCompiler $Compiler -OutputDirectory $Stage -StaticModel -SiteOrigin $SiteOrigin -OracleRevision $Revision -RepositoryUrl $NewsRepoUrl
     if ($LASTEXITCODE) { exit $LASTEXITCODE }
     $Notices = (New-Item -ItemType Directory -Path (Join-Path $Stage 'licenses')).FullName
     $Nyx = Join-Path $Repo 'experiments/tools/vendor/nyx'
@@ -73,8 +75,9 @@ try {
     if ($LASTEXITCODE -or @(git ls-files --others -- research).Count -ne 0) {
         throw 'The research working tree changed during the build.'
     }
-    $Assets = @('index.html', 'app.js', 'rtl.js', 'oracle.css', 'recipes.json', "$Model/claims.json",
-        "$Model/search/manifest.json", "$Model/search/documents.json")
+    $Assets = @('index.html', 'app.js', 'rtl.js', 'oracle.css', 'recipes.json', 'news.json',
+        'sitemap.xml', 'robots.txt', 'news/feed.xml', 'news/index.html',
+        "$Model/claims.json", "$Model/search/manifest.json", "$Model/search/documents.json")
     foreach ($Asset in $Assets) {
         if (!(Test-Path -LiteralPath (Join-Path $Stage $Asset) -PathType Leaf)) {
             throw "Published asset missing: $Asset"

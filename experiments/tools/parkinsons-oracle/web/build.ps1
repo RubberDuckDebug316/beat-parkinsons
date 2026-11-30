@@ -6,7 +6,10 @@ param(
     [string] $UnitRoot = $env:PAS2JS_UNITS,
     [string] $NativeCompiler = $env:FPC,
     [string] $OutputDirectory,
-    [switch] $StaticModel
+    [switch] $StaticModel,
+    [string] $SiteOrigin = 'https://parkinsonscookbook.com',
+    [string] $OracleRevision = '',
+    [string] $RepositoryUrl = 'https://github.com/mr-highball/beat-parkinsons'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -69,6 +72,17 @@ if (!(Test-Path -LiteralPath $RecipesExe)) { $RecipesExe = Join-Path $GlyphBuild
 & $RecipesExe $Repo (Join-Path $Output 'recipes.json')
 if ($LASTEXITCODE) { exit $LASTEXITCODE }
 
+$NewsArgs = @('-Mdelphi', '-Sa', '-Cr', '-Co', '-Ci', '-gl', "-Fu$SharedUnits",
+    "-Fu$Repo/experiments/tools/vendor/wfc/src",
+    "-FU$GlyphBuild/units", "-FE$GlyphBuild/bin", (Join-Path $SharedUnits 'news.embed.lpr'))
+& $NativeCompiler @NewsArgs
+if ($LASTEXITCODE) { exit $LASTEXITCODE }
+$NewsExe = Join-Path $GlyphBuild 'bin/news.embed.exe'
+if (!(Test-Path -LiteralPath $NewsExe)) { $NewsExe = Join-Path $GlyphBuild 'bin/news.embed' }
+$RevArg = if ($OracleRevision) { $OracleRevision } else { '-' }
+& $NewsExe $Repo $Output $SiteOrigin $RevArg $RepositoryUrl
+if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
 $CompilerArgs = @(
     '-Mdelphi', '-Tbrowser', '-Jc',
     "-Fu$Vendor", "-Fi$Vendor", "-Fu$Repo/experiments/tools/vendor/wfc/src",
@@ -98,7 +112,7 @@ if ($LASTEXITCODE) { exit $LASTEXITCODE }
 [IO.File]::AppendAllText((Join-Path $Output 'oracle.css'), [IO.File]::ReadAllText($InlineCss), [Text.UTF8Encoding]::new($false))
 
 if (!$StaticModel) {
-    foreach ($Name in @('app.js', 'rtl.js', 'oracle.css', 'graph.json', 'recipes.json')) {
+    foreach ($Name in @('app.js', 'rtl.js', 'oracle.css', 'graph.json', 'recipes.json', 'news.json')) {
         $Asset = Join-Path $Output $Name
         $InputStream = [IO.File]::OpenRead($Asset)
         try {

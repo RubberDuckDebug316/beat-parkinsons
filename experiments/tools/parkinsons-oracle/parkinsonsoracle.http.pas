@@ -455,17 +455,55 @@ begin
   Result := 'ingredients/' + LFile;
 end;
 
+function NewsArticleHtmlPath(const AUri: String): String;
+const
+  Prefix = '/news/';
+var
+  LRest: String;
+  LIndex: Integer;
+begin
+  Result := '';
+  if not StartsStr(Prefix, AUri) then
+    Exit;
+  LRest := Copy(AUri, Length(Prefix) + 1, MaxInt);
+  if EndsStr('/index.html', LRest) then
+    LRest := Copy(LRest, 1, Length(LRest) - Length('/index.html'))
+  else if EndsStr('/', LRest) then
+    LRest := Copy(LRest, 1, Length(LRest) - 1);
+  if (LRest = '') or (Length(LRest) > 120) then
+    Exit;
+  for LIndex := 1 to Length(LRest) do
+  begin
+    if not CharInSet(LRest[LIndex], ['a'..'z', '0'..'9', '-']) then
+      Exit;
+  end;
+  Result := 'news/' + LRest + '/index.html';
+end;
+
 procedure TOracleWeb.HandleRequest(Sender: TObject; var ARequest: TFPHTTPConnectionRequest;
   var AResponse: TFPHTTPConnectionResponse);
 const
-  Paths: array[0..6] of String = ('/', '/index.html', '/app.js', '/rtl.js', '/oracle.css',
-    '/graph.json', '/recipes.json');
-  Files: array[0..6] of String = ('index.html', 'index.html', 'app.js', 'rtl.js', 'oracle.css',
-    'graph.json', 'recipes.json');
-  Types: array[0..6] of String = ('text/html; charset=utf-8', 'text/html; charset=utf-8',
+  Paths: array[0..13] of String = (
+    '/', '/index.html', '/app.js', '/rtl.js', '/oracle.css',
+    '/graph.json', '/recipes.json', '/news.json',
+    '/sitemap.xml', '/robots.txt', '/news/feed.xml',
+    '/news', '/news/', '/news/index.html'
+  );
+  Files: array[0..13] of String = (
+    'index.html', 'index.html', 'app.js', 'rtl.js', 'oracle.css',
+    'graph.json', 'recipes.json', 'news.json',
+    'sitemap.xml', 'robots.txt', 'news/feed.xml',
+    'news/index.html', 'news/index.html', 'news/index.html'
+  );
+  Types: array[0..13] of String = (
+    'text/html; charset=utf-8', 'text/html; charset=utf-8',
     'application/javascript; charset=utf-8', 'application/javascript; charset=utf-8',
     'text/css; charset=utf-8', 'application/json; charset=utf-8',
-    'application/json; charset=utf-8');
+    'application/json; charset=utf-8', 'application/json; charset=utf-8',
+    'application/xml; charset=utf-8', 'text/plain; charset=utf-8',
+    'application/rss+xml; charset=utf-8',
+    'text/html; charset=utf-8', 'text/html; charset=utf-8', 'text/html; charset=utf-8'
+  );
 var
   LOrigin: String;
   LPeerAddress: TSockAddr;
@@ -473,6 +511,7 @@ var
   LQueryPos: Integer;
   LIndex: Integer;
   LImage: String;
+  LNewsHtml: String;
   LData: TJSONObject;
 begin
   // KeepConnections is disabled, so clients must open a new socket for the next request.
@@ -513,7 +552,8 @@ begin
     LRoutePath := Copy(LRoutePath, 1, LQueryPos - 1);
   LIndex := IndexStr(LRoutePath, Paths);
   LImage := IngredientPhotoPath(LRoutePath);
-  if (LIndex < 0) and (LImage = '') and (LRoutePath <> '/health') then
+  LNewsHtml := NewsArticleHtmlPath(LRoutePath);
+  if (LIndex < 0) and (LImage = '') and (LNewsHtml = '') and (LRoutePath <> '/health') then
   begin
     WriteError(AResponse, 404, 'Route not found.');
     Exit;
@@ -531,6 +571,10 @@ begin
   else if LImage <> '' then
   begin
     ServeAsset(AResponse, LImage, 'image/jpeg');
+  end
+  else if LNewsHtml <> '' then
+  begin
+    ServeAsset(AResponse, LNewsHtml, 'text/html; charset=utf-8');
   end
   else
   begin
