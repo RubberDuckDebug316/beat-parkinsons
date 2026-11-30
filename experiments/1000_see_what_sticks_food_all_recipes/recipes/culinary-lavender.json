@@ -11,6 +11,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Creamy oat-milk rolled oats infused gently with a light 1/4 tsp steep of food-grade culinary lavender buds, swirled with wild blueberries, honey, orange zest, toasted almonds, and flaxseed oil.",
+      "image": "culinary-lavender/culinary-lavender-breakfast-provencal-honey-blueberry-oats.webp",
+      "image_alt": "Warm blueberry rolled oats are topped with whole blueberries, sliced almonds, and bright orange zest.",
       "ingredients": [
         "culinary lavender",
         "oat milk",
@@ -111,6 +113,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Toasted buckwheat groats simmered in almond milk softly scented with culinary lavender, plump snipped apricots, Medjool dates, cinnamon, toasted almonds, and sweet culinary almond oil.",
+      "image": "culinary-lavender/culinary-lavender-breakfast-apricot-almond-buckwheat-bake.webp",
+      "image_alt": "Golden apricot and date pieces fill a bowl of buckwheat porridge topped with slivered almonds.",
       "ingredients": [
         "culinary lavender",
         "buckwheat groats",
@@ -207,6 +211,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Cozy café-inspired morning bowl warming tender pearl barley in Earl Grey-style black tea and oat milk gently infused with culinary lavender, mashed banana, cinnamon, and sliced almonds.",
+      "image": "culinary-lavender/culinary-lavender-breakfast-london-fog-barley-bowl.webp",
+      "image_alt": "A bowl of creamy pearl barley is topped with sliced banana, almonds, and orange zest.",
       "ingredients": [
         "culinary lavender",
         "black tea",
@@ -300,6 +306,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook make-ahead chia parfait set in softly steeped culinary lavender almond milk and crowned with juicy blackberries, wild blueberries, snipped lemon balm, and toasted almonds.",
+      "image": "culinary-lavender/culinary-lavender-breakfast-blackberry-chia-almond-jar.webp",
+      "image_alt": "A clear jar of chia parfait is topped with dark berries, chopped almonds, and lemon balm.",
       "ingredients": [
         "culinary lavender",
         "almond milk",
@@ -394,6 +402,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Velvety golden breakfast polenta whisked into lavender-and-fennel infused water, folded with warm cinnamon-sautéed Honeycrisp apples, toasted almonds, and cold-pressed walnut oil.",
+      "image": "culinary-lavender/culinary-lavender-breakfast-apple-fennel-polenta.webp",
+      "image_alt": "Golden breakfast polenta is folded with sautéed apple pieces and topped with toasted sliced almonds.",
       "ingredients": [
         "culinary lavender",
         "fennel seed",
@@ -489,6 +499,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Delicate buckwheat crepes infused with a whisper of culinary lavender and orange zest, folded warm over lightly crushed raspberries, shaved dark chocolate, and toasted almonds.",
+      "image": "culinary-lavender/culinary-lavender-breakfast-raspberry-dark-chocolate-crepes.webp",
+      "image_alt": "Folded buckwheat crepes hold fresh raspberries and are topped with shaved dark chocolate and almonds.",
       "ingredients": [
         "culinary lavender",
         "oat milk",
@@ -591,6 +603,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Savory Provençal breakfast skillet sautéing button mushrooms in extra-virgin olive oil with thyme, rosemary, and a tiny finely crushed pinch of culinary lavender before folding in soft eggs.",
+      "image": "culinary-lavender/culinary-lavender-breakfast-provencal-herb-mushroom-eggs.webp",
+      "image_alt": "Soft scrambled eggs with sliced mushrooms and herbs are served next to fresh baby arugula.",
       "ingredients": [
         "culinary lavender",
         "thyme",
@@ -686,6 +700,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Warm cooked brown rice simmered in lavender-infused almond milk with sweet pitted cherries, warm cinnamon, orange zest, and chopped roasted cashews.",
+      "image": "culinary-lavender/culinary-lavender-breakfast-cherry-cashew-brown-rice-bowl.webp",
+      "image_alt": "Cherries nestle in warm brown rice beneath a topping of fresh orange zest and chopped cashews.",
       "ingredients": [
         "culinary lavender",
         "almond milk",
@@ -780,6 +796,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Crisp whole-grain toast layered with creamy almond butter, ripe cantaloupe slices, wild blueberries, fresh spearmint, walnut oil, and a delicate drizzle of steeped lavender honey.",
+      "image": "culinary-lavender/culinary-lavender-breakfast-cantaloupe-spearmint-almond-toast.webp",
+      "image_alt": "Cantaloupe slices, blueberries, and chopped spearmint top a thick slice of almond butter toast.",
       "ingredients": [
         "culinary lavender",
         "honey",
@@ -874,6 +892,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Velvety café-inspired morning oats cooked in smooth brewed coffee and oat milk lightly infused with culinary lavender, mashed banana, chopped Medjool dates, cinnamon, and toasted almonds.",
+      "image": "culinary-lavender/culinary-lavender-breakfast-espresso-date-almond-oats.webp",
+      "image_alt": "Toasted sliced almonds top coffee and date oatmeal in a small ceramic bowl.",
       "ingredients": [
         "culinary lavender",
         "coffee",
@@ -969,6 +989,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Provençal salad tossing tender chickpeas, peppery arugula, sweet orange segments, and toasted almonds in a lightly steeped culinary lavender, fennel seed, and olive oil vinaigrette.",
+      "image": "culinary-lavender/culinary-lavender-lunch-citrus-fennel-arugula-chickpea-salad.webp",
+      "image_alt": "Sweet orange segments, chickpeas, and toasted almond slices are tossed with arugula in a shallow bowl.",
       "ingredients": [
         "culinary lavender",
         "olive oil",
@@ -1064,6 +1086,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender chicken strips and sweet carrot coins sautéed in olive oil with thyme, rosemary, and a subtle pinch of ground culinary lavender, spooned warm over nutty pearl barley.",
+      "image": "culinary-lavender/culinary-lavender-lunch-provencal-herb-chicken-barley-bowl.webp",
+      "image_alt": "Sautéed chicken strips, carrot coins, and herb pan juices are spooned over tender pearl barley.",
       "ingredients": [
         "culinary lavender",
         "thyme",
@@ -1158,6 +1182,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-toned lunch salad combining tender steamed ruby beetroot, fresh blackberries, peppery arugula, fresh thyme, and toasted almonds in a culinary lavender walnut-oil dressing.",
+      "image": "culinary-lavender/culinary-lavender-lunch-beetroot-blackberry-walnut-oil-salad.webp",
+      "image_alt": "Deep red beet wedges, blackberries, and toasted sliced almonds sit on a bed of arugula.",
       "ingredients": [
         "culinary lavender",
         "walnut oil",
@@ -1252,6 +1278,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Light, herbaceous southern-French garden soup simmering tender asparagus, quartered artichoke hearts, celery stalk, summer savory, olive oil, and a delicate infusion of culinary lavender.",
+      "image": "culinary-lavender/culinary-lavender-lunch-artichoke-asparagus-summer-savory-soup.webp",
+      "image_alt": "Quartered artichoke hearts, asparagus, and celery sit in a clear herb broth with cracked pepper.",
       "ingredients": [
         "culinary lavender",
         "summer savory",
@@ -1348,6 +1376,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Warm nutty brown rice crowned with moist flaked salmon, crisp cucumber, snipped apricots, and fresh tarragon drizzled with warm culinary lavender-infused extra-virgin olive oil.",
+      "image": "culinary-lavender/culinary-lavender-lunch-apricot-tarragon-salmon-grain-salad.webp",
+      "image_alt": "Flaked salmon, golden apricot pieces, cucumber, and fresh tarragon top a warm brown rice bowl.",
       "ingredients": [
         "culinary lavender",
         "olive oil",
@@ -1444,6 +1474,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Creamy golden soup blending sweet butternut squash, white beans, raw cashews, fresh sage, thyme, cracked black pepper, and a gentle tea-ball infusion of culinary lavender.",
+      "image": "culinary-lavender/culinary-lavender-lunch-butternut-sage-white-bean-veloute.webp",
+      "image_alt": "Silky golden squash and white bean soup fills a ceramic bowl with cracked pepper across the surface.",
       "ingredients": [
         "culinary lavender",
         "butternut squash",
@@ -1545,6 +1577,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing warm-weather grain salad combining cooked cooled buckwheat groats, crisp cucumber, halved sweet grapes, celery stalk, fresh spearmint, and culinary lavender almond-oil dressing.",
+      "image": "culinary-lavender/culinary-lavender-lunch-cucumber-grape-celery-buckwheat-salad.webp",
+      "image_alt": "Diced cucumber, halved red grapes, celery, and fresh spearmint are tossed with tender buckwheat groats.",
       "ingredients": [
         "culinary lavender",
         "buckwheat groats",
@@ -1641,6 +1675,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Open-faced crusty sourdough topped with warm olive-oil mashed chickpeas and sweet bell peppers gently scented with thyme, fresh basil, cracked black pepper, and a pinch of ground culinary lavender.",
+      "image": "culinary-lavender/culinary-lavender-lunch-roasted-bell-pepper-chickpea-tartine.webp",
+      "image_alt": "Toasted sourdough holds chickpeas and soft sweet peppers topped with torn fresh basil leaves.",
       "ingredients": [
         "culinary lavender",
         "chickpeas",
@@ -1738,6 +1774,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Tender shredded chicken, lightly steamed broccoli florets, crisp apple, and celery stalk tossed in a silky culinary lavender, dill seed, lemon, and cold-pressed sunflower oil dressing.",
+      "image": "culinary-lavender/culinary-lavender-lunch-apple-broccoli-dill-chicken-salad.webp",
+      "image_alt": "Shredded poached chicken, broccoli florets, apple pieces, and celery are tossed in a ceramic bowl.",
       "ingredients": [
         "culinary lavender",
         "chicken",
@@ -1833,6 +1871,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Hearty French-countryside one-pot lunch simmering golden olive-oil mushrooms, sweet carrots, pearl barley, fresh thyme, bay leaf, and a delicate bouquet-garni steep of culinary lavender.",
+      "image": "culinary-lavender/culinary-lavender-lunch-mushroom-barley-bay-leaf-stew.webp",
+      "image_alt": "Pearl barley, sliced mushrooms, and carrot coins sit in a hearty herb broth.",
       "ingredients": [
         "culinary lavender",
         "button mushroom",
@@ -1926,6 +1966,8 @@
       "cook_minutes": 28,
       "servings": 3,
       "summary": "Juicy boneless chicken thighs and sweet carrot batons roasted on one parchment-lined sheet pan with extra-virgin olive oil and an authentic homemade herbes de Provence blend with culinary lavender.",
+      "image": "culinary-lavender/culinary-lavender-dinner-provencal-roasted-chicken-carrots.webp",
+      "image_alt": "Herb-roasted chicken thighs sit alongside caramelized carrot batons on a shallow ceramic plate.",
       "ingredients": [
         "culinary lavender",
         "rosemary",
@@ -2019,6 +2061,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Caramelized cubed butternut squash and golden chickpeas roasted with olive oil, crisp fresh sage, sweet orange zest, toasted almonds, and a post-oven glaze of warm culinary lavender honey.",
+      "image": "culinary-lavender/culinary-lavender-dinner-honey-orange-butternut-chickpea-traybake.webp",
+      "image_alt": "Roasted butternut squash and chickpeas are glazed with orange honey and topped with sage and almonds.",
       "ingredients": [
         "culinary lavender",
         "butternut squash",
@@ -2114,6 +2158,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky oven-baked salmon fillets and tender asparagus spears brushed with extra-virgin olive oil infused with crushed fennel seed, thyme, cracked black pepper, and a gentle touch of culinary lavender.",
+      "image": "culinary-lavender/culinary-lavender-dinner-fennel-herb-crusted-salmon-asparagus.webp",
+      "image_alt": "Herb-crusted baked salmon fillets are plated next to a bundle of roasted asparagus spears.",
       "ingredients": [
         "culinary lavender",
         "fennel seed",
@@ -2208,6 +2254,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Roasted halved Brussels sprouts and sweet beetroot tossed over nutty pearl barley with caraway seeds, fresh thyme, cold-pressed walnut oil, and a delicate lavender-cider reduction.",
+      "image": "culinary-lavender/culinary-lavender-dinner-brussels-beetroot-caraway-barley-bowl.webp",
+      "image_alt": "Roasted Brussels sprouts and beetroot cubes sit over pearl barley in a wide bowl.",
       "ingredients": [
         "culinary lavender",
         "brussels sprouts",
@@ -2310,6 +2358,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Tender skillet chicken braised in low-sodium broth with golden apricots, celery stalk, warm ground coriander seed, and a clean tea-ball steep of culinary lavender, spooned over brown rice.",
+      "image": "culinary-lavender/culinary-lavender-dinner-apricot-coriander-braised-chicken-rice.webp",
+      "image_alt": "Braised chicken, golden apricots, and celery are spooned over warm brown rice.",
       "ingredients": [
         "culinary lavender",
         "chicken",
@@ -2406,6 +2456,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Sun-warmed ratatouille-inspired skillet stew simmering sweet bell peppers, button mushrooms, chickpeas, fresh thyme, sweet basil, olive oil, and a tiny whisper of culinary lavender.",
+      "image": "culinary-lavender/culinary-lavender-dinner-ratatouille-style-bell-pepper-chickpeas.webp",
+      "image_alt": "Chickpeas, mushrooms, and bell peppers fill a rustic basil-topped ragout served with crusty bread.",
       "ingredients": [
         "culinary lavender",
         "bell pepper",
@@ -2501,6 +2553,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender sliced lean sirloin quickly seared with rosemary, cracked black pepper, bay leaf, and a subtle Provençal pinch of ground culinary lavender, served alongside crisp-tender olive-oil broccoli.",
+      "image": "culinary-lavender/culinary-lavender-dinner-red-wine-herb-sirloin-broccoli.webp",
+      "image_alt": "Seared sirloin strips sit in their pan juices beside bright green broccoli florets.",
       "ingredients": [
         "culinary lavender",
         "rosemary",
@@ -2595,6 +2649,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Sweet littleneck clams steamed open in a coastal Provençal broth of olive oil, celery stalk, crushed fennel seed, fresh tarragon, lemon, and an enclosed steep of culinary lavender.",
+      "image": "culinary-lavender/culinary-lavender-dinner-lemon-tarragon-clams-fennel-broth.webp",
+      "image_alt": "Open littleneck clams sit in a light fennel and celery broth finished with chopped tarragon.",
       "ingredients": [
         "culinary lavender",
         "clams",
@@ -2691,6 +2747,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Savory toasted buckwheat groats cooked directly in olive oil and vegetable broth with browned button mushrooms, quartered artichoke hearts, thyme, summer savory, and culinary lavender.",
+      "image": "culinary-lavender/culinary-lavender-dinner-artichoke-mushroom-buckwheat-skillet.webp",
+      "image_alt": "Toasted buckwheat groats are tossed with browned sliced mushrooms and quartered artichoke hearts.",
       "ingredients": [
         "culinary lavender",
         "buckwheat groats",
@@ -2786,6 +2844,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Tender roasted salmon brushed with a light culinary lavender-orange glaze and served over velvety olive-oil mashed butternut squash scented with fresh sage and a pinch of cinnamon.",
+      "image": "culinary-lavender/culinary-lavender-dinner-citrus-sage-salmon-butternut-mash.webp",
+      "image_alt": "Orange-glazed salmon rests on sage-flecked butternut squash mash with a scattering of orange zest.",
       "ingredients": [
         "culinary lavender",
         "salmon",
@@ -2882,6 +2942,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Plush deep-violet smoothie blending chilled lightly steeped culinary lavender infusion, almond milk, frozen blackberries, ripe banana, almond butter, chia seed, and cold-pressed flaxseed oil.",
+      "image": "culinary-lavender/culinary-lavender-smoothie-velvet-blackberry-almond.webp",
+      "image_alt": "A plain clear glass holds a thick deep purple blackberry, banana, and almond smoothie.",
       "ingredients": [
         "culinary lavender",
         "almond milk",
@@ -2968,6 +3030,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Calming evening berry smoothie uniting chilled chamomile-lavender infusion, wild blueberries, raw soaked cashews, sweet banana, and a light dusting of Ceylon cinnamon.",
+      "image": "culinary-lavender/culinary-lavender-smoothie-wild-blueberry-chamomile-twilight.webp",
+      "image_alt": "A short clear glass holds a smooth deep indigo blueberry, banana, and cashew smoothie.",
       "ingredients": [
         "culinary lavender",
         "chamomile",
@@ -3049,6 +3113,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy café-style shake blending chilled Earl Grey-style black tea steeped with culinary lavender, oat milk, frozen banana, Medjool date, almond butter, and warm cinnamon.",
+      "image": "culinary-lavender/culinary-lavender-smoothie-london-fog-oat-vanilla-shake.webp",
+      "image_alt": "A light tan London Fog smoothie sits in a clear glass with an even foamy surface.",
       "ingredients": [
         "culinary lavender",
         "black tea",
@@ -3136,6 +3202,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunlit Mediterranean smoothie blending chilled culinary lavender water, sweet navel orange, plump apricots, creamy soaked cashews, fresh ginger, and chia seeds.",
+      "image": "culinary-lavender/culinary-lavender-smoothie-apricot-orange-cashew-sunset.webp",
+      "image_alt": "A tall glass holds a golden apricot, orange, and cashew smoothie with fine chia flecks.",
       "ingredients": [
         "culinary lavender",
         "apricot",
@@ -3225,6 +3293,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Artisan confection-inspired smoothie swirling chilled culinary lavender infusion, creamy oat milk, frozen raspberries, dark chocolate, almond butter, and sweet Medjool date.",
+      "image": "culinary-lavender/culinary-lavender-smoothie-raspberry-dark-chocolate-silky.webp",
+      "image_alt": "A tall clear glass holds a thick, dark rosy raspberry and chocolate smoothie.",
       "ingredients": [
         "culinary lavender",
         "oat milk",
@@ -3312,6 +3382,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Nourishing ruby-violet smoothie blending chilled lavender infusion, almond milk, frozen tart cherries, ripe banana, cooled cooked buckwheat groats, cinnamon, and sweet almond oil.",
+      "image": "culinary-lavender/culinary-lavender-smoothie-tart-cherry-buckwheat-calm.webp",
+      "image_alt": "A chilled clear glass holds a thick ruby tart cherry and buckwheat smoothie.",
       "ingredients": [
         "culinary lavender",
         "almond milk",
@@ -3398,6 +3470,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Morning pick-me-up smoothie blending smooth cold-brew coffee, lightly steeped culinary lavender water, almond milk, frozen banana, Medjool date, raw cashews, and cinnamon.",
+      "image": "culinary-lavender/culinary-lavender-smoothie-iced-lavender-coffee-cashew.webp",
+      "image_alt": "A tall clear glass holds a frothy coffee, banana, and cashew smoothie.",
       "ingredients": [
         "culinary lavender",
         "coffee",
@@ -3485,6 +3559,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Light summer garden smoothie blending chilled culinary lavender infusion, frozen purple grapes, ripe cantaloupe, fresh lemon balm leaves, chia seeds, and sliced almonds.",
+      "image": "culinary-lavender/culinary-lavender-smoothie-grape-cantaloupe-lemon-balm.webp",
+      "image_alt": "A creamy mauve grape and cantaloupe smoothie fills a clear, unmarked glass.",
       "ingredients": [
         "culinary lavender",
         "grape",
@@ -3564,6 +3640,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant magenta antioxidant smoothie blending chilled culinary lavender infusion, steamed ruby beetroot, crisp apple, wild blueberries, ginger, raw cashews, and cold-pressed flaxseed oil.",
+      "image": "culinary-lavender/culinary-lavender-smoothie-apple-beetroot-berry-glow.webp",
+      "image_alt": "A velvety magenta beetroot, apple, and blueberry smoothie fills a clear glass.",
       "ingredients": [
         "culinary lavender",
         "beetroot",
@@ -3660,6 +3738,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool, creamy garden-spa smoothie blending chilled culinary lavender infusion, crisp cucumber, fresh spearmint, sweet apple, frozen banana, chia seed, and 1 soaked Brazil nut.",
+      "image": "culinary-lavender/culinary-lavender-smoothie-cucumber-spearmint-brazil-nut.webp",
+      "image_alt": "A clear glass holds a frothy pale green cucumber and spearmint smoothie.",
       "ingredients": [
         "culinary lavender",
         "cucumber",
@@ -3755,6 +3835,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp, balanced lavender lemonade pouring freshly squeezed lemon, sweet orange, and crisp apple juices into lightly steeped culinary lavender tea with honey, ginger, and clapped lemon balm.",
+      "image": "culinary-lavender/culinary-lavender-juice-provencal-lavender-lemonade.webp",
+      "image_alt": "Golden honey lemonade fills a tall iced glass dotted with bright green lemon balm leaves.",
       "ingredients": [
         "culinary lavender",
         "lemon",
@@ -3850,6 +3932,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous amethyst spritzer pressing sweet wild blueberries and cool spearmint into chilled culinary lavender infusion with apple juice, fresh ginger, lime, and sparkling water.",
+      "image": "culinary-lavender/culinary-lavender-juice-blueberry-spearmint-spritzer.webp",
+      "image_alt": "A tall clear glass holds a sparkling red-violet blueberry spritzer with ice and fine bubbles.",
       "ingredients": [
         "culinary lavender",
         "blueberry",
@@ -3944,6 +4028,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety evening berry cooler blending and straining chilled culinary lavender-cinnamon infusion with juicy blackberries, pure Concord grape juice, apple juice, and fresh lemon balm.",
+      "image": "culinary-lavender/culinary-lavender-juice-blackberry-grape-twilight-cooler.webp",
+      "image_alt": "A short clear glass holds dark blackberry and Concord grape juice with several ice cubes.",
       "ingredients": [
         "culinary lavender",
         "cinnamon",
@@ -4032,6 +4118,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ultra-refreshing botanical green press blending and straining chilled culinary lavender water with crisp English cucumber, celery stalk, tart green apple, fresh spearmint, and ginger.",
+      "image": "culinary-lavender/culinary-lavender-juice-cucumber-celery-apple-spa-tonic.webp",
+      "image_alt": "A clear glass holds bright green cucumber, celery, and apple juice poured over ice.",
       "ingredients": [
         "culinary lavender",
         "cucumber",
@@ -4121,6 +4209,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Brisk ruby cooler pairing culinary lavender and fennel seed infusion with pure tart cherry juice, unsweetened cranberry juice, sweet orange juice, and crisp apple juice over ice.",
+      "image": "culinary-lavender/culinary-lavender-juice-tart-cherry-cranberry-fennel-cooler.webp",
+      "image_alt": "A tall clear glass holds a bright ruby tart cherry and cranberry cooler over ice.",
       "ingredients": [
         "culinary lavender",
         "fennel seed",
@@ -4208,6 +4298,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky coral-gold agua fresca blending chilled culinary lavender infusion with juicy cantaloupe chunks, fresh orange juice, sweet basil leaves, ginger, and crisp lime.",
+      "image": "culinary-lavender/culinary-lavender-juice-cantaloupe-orange-basil-fresca.webp",
+      "image_alt": "A short glass holds bright orange cantaloupe fresca with ice and a thin layer of foam.",
       "ingredients": [
         "culinary lavender",
         "cantaloupe",
@@ -4294,6 +4386,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous golden chilled nectar uniting culinary lavender, German chamomile, and saffron infusion with pure apricot nectar, sweet orange juice, and fresh ginger juice.",
+      "image": "culinary-lavender/culinary-lavender-juice-apricot-chamomile-saffron-press.webp",
+      "image_alt": "Golden apricot and orange nectar fills a tall clear glass with ice.",
       "ingredients": [
         "culinary lavender",
         "chamomile",
@@ -4381,6 +4475,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sparkling blush-pink cooler pressing fresh raspberries into chilled clove-and-lavender infusion with pure apple juice, sweet orange juice, clapped spearmint, and sparkling water.",
+      "image": "culinary-lavender/culinary-lavender-juice-raspberry-hibiscus-apple-spritz.webp",
+      "image_alt": "A tall glass holds a rosy raspberry and apple spritz with ice and spearmint leaves.",
       "ingredients": [
         "culinary lavender",
         "clove",
@@ -4477,6 +4573,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Earthy jewel-red root press pairing pure beetroot and sweet carrot juices with chilled culinary lavender infusion, crisp apple juice, orange juice, and fresh ginger.",
+      "image": "culinary-lavender/culinary-lavender-juice-beetroot-carrot-ginger-lavender-press.webp",
+      "image_alt": "A tall glass holds deep crimson beetroot and carrot juice poured over ice.",
       "ingredients": [
         "culinary lavender",
         "beetroot",
@@ -4563,6 +4661,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp café iced tea cooler steeping black tea with culinary lavender and crushed anise seed, finished over ice with fresh sweet orange juice, apple juice, and fresh lemon balm.",
+      "image": "culinary-lavender/culinary-lavender-juice-iced-black-tea-lavender-citrus.webp",
+      "image_alt": "Amber orange and black tea fills an iced glass with bright lemon balm leaves.",
       "ingredients": [
         "culinary lavender",
         "black tea",

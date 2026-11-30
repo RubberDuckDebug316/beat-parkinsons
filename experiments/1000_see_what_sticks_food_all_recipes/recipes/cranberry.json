@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Creamy rolled oats simmered with bursting ruby cranberries, naturally sweet Medjool dates, fragrant orange zest, cinnamon, toasted almonds, and flaxseed oil.",
+      "image": "cranberry/cranberry-breakfast-warm-orange-cinnamon-oatmeal.webp",
+      "image_alt": "Sliced almonds and fine orange zest top a bowl of oatmeal with soft cranberries and dates.",
       "ingredients": [
         "cranberry",
         "oats",
@@ -103,6 +105,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender buckwheat pancakes topped with a jewel-bright warm compote simmering tart cranberries with sweet diced apple, fresh ginger, cinnamon, and sweet almond oil.",
+      "image": "cranberry/cranberry-breakfast-buckwheat-pancakes-apple-ginger-compote.webp",
+      "image_alt": "A short stack of buckwheat griddle cakes is topped with warm cranberry and apple compote.",
       "ingredients": [
         "cranberry",
         "apple",
@@ -197,6 +201,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Cool creamy coconut yogurt and chia pudding layered with sweet sliced banana, chilled orange-simmered cranberry swirl, cinnamon, and a light drizzle of walnut oil.",
+      "image": "cranberry/cranberry-breakfast-ruby-banana-chia-parfait.webp",
+      "image_alt": "A clear glass shows layers of cranberry and orange swirl, banana slices, and chia yogurt.",
       "ingredients": [
         "cranberry",
         "banana",
@@ -282,6 +288,8 @@
       "cook_minutes": 28,
       "servings": 4,
       "summary": "Plush, sliceable warm oatmeal squares speckled with lightly sweetened dried cranberries, orange zest, dark chocolate chunks, cinnamon, almonds, and sunflower oil.",
+      "image": "cranberry/cranberry-breakfast-dark-chocolate-almond-oat-squares.webp",
+      "image_alt": "A baked oat square is studded with dried cranberries, nuts, and chunks of dark chocolate.",
       "ingredients": [
         "cranberry",
         "dark chocolate",
@@ -379,6 +387,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "A fragrant warm morning barley bowl steeped with golden saffron threads, sweet snipped culinary apricots, tart ruby cranberries, cinnamon, and toasted almonds.",
+      "image": "cranberry/cranberry-breakfast-plumped-apricot-saffron-barley.webp",
+      "image_alt": "Golden saffron barley holds soft cranberries and apricots beneath toasted slivered almonds in a ceramic bowl.",
       "ingredients": [
         "cranberry",
         "apricot",
@@ -465,6 +475,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "A sunny single-serve microwave oat-and-almond mug muffin dotted with ruby dried cranberries, bright orange juice and zest, warm ginger, cinnamon, and sunflower oil.",
+      "image": "cranberry/cranberry-breakfast-ginger-orange-almond-mug-muffin.webp",
+      "image_alt": "A warm cranberry and almond muffin fills a ceramic mug, with cranberries visible in its golden top.",
       "ingredients": [
         "cranberry",
         "orange",
@@ -563,6 +575,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "A comforting savory autumn breakfast skillet pairing fork-tender cubed butternut squash, shredded cooked chicken, fresh sage, thyme, black pepper, and burst ruby cranberries.",
+      "image": "cranberry/cranberry-breakfast-savory-sage-chicken-squash-skillet.webp",
+      "image_alt": "Shredded chicken, roasted butternut squash, sage, and soft cranberries fill a shallow stoneware bowl.",
       "ingredients": [
         "cranberry",
         "chicken",
@@ -648,6 +662,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Soothing warm brown rice simmered in floral chamomile tea and oat milk with peeled diced sweet apple, tart cranberries, cinnamon, and velvety cashew cream.",
+      "image": "cranberry/cranberry-breakfast-chamomile-poached-apple-cashew-rice.webp",
+      "image_alt": "Diced apple and soft cranberries are stirred through creamy chamomile and cashew brown rice.",
       "ingredients": [
         "cranberry",
         "apple",
@@ -732,6 +748,8 @@
       "cook_minutes": 0,
       "servings": 4,
       "summary": "Soft chewy morning energy bites pulsed from tart dried cranberries, sweet Medjool dates, rolled oats, Brazil nuts, chia seeds, cinnamon, and finely chopped dark chocolate.",
+      "image": "cranberry/cranberry-breakfast-no-bake-brazil-nut-date-bites.webp",
+      "image_alt": "Small round cranberry and date bites sit in rows, their surfaces flecked with chopped nuts and oats.",
       "ingredients": [
         "cranberry",
         "date",
@@ -816,6 +834,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Lightly toasted sourdough spread with velvety lemon-whipped cashew cream and topped with warm jewel-red cranberry, sweet orange, cinnamon, clove, and toasted almonds.",
+      "image": "cranberry/cranberry-breakfast-whipped-cashew-toast-clove-relish.webp",
+      "image_alt": "Four quarters of sourdough toast hold whipped cashew cream, cranberry-orange relish, and sliced almonds.",
       "ingredients": [
         "cranberry",
         "orange",
@@ -902,6 +922,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A crisp café-style harvest bowl tossing shredded cooked chicken, plumped ruby cranberries, thinly sliced celery stalk, baby arugula, toasted almonds, and walnut oil-orange dressing.",
+      "image": "cranberry/cranberry-lunch-rotisserie-chicken-celery-almond-salad.webp",
+      "image_alt": "Shredded chicken, sliced celery, plumped cranberries, and toasted almonds are tossed with arugula in a shallow bowl.",
       "ingredients": [
         "cranberry",
         "chicken",
@@ -995,6 +1017,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "A silky golden autumn soup simmering pre-cubed butternut squash, sweet apple, fresh ginger, sage, and black pepper, brightened with a fine-strained ruby cranberry swirl.",
+      "image": "cranberry/cranberry-lunch-velvet-squash-cranberry-ginger-soup.webp",
+      "image_alt": "A thin ruby cranberry coulis swirl crosses the surface of a bowl of velvety golden squash soup.",
       "ingredients": [
         "cranberry",
         "butternut squash",
@@ -1087,6 +1111,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender oven-roasted broccoli florets and warm brown rice tossed with crisp diced sweet apple, plumped cranberries, olive oil, nutty walnut oil, and creamy cashew drizzle.",
+      "image": "cranberry/cranberry-lunch-roasted-broccoli-apple-cashew-grain-bowl.webp",
+      "image_alt": "Roasted broccoli, diced apple, and soft cranberries top brown rice with a creamy cashew drizzle.",
       "ingredients": [
         "cranberry",
         "broccoli",
@@ -1180,6 +1206,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A Scandinavian-inspired chilled lunch bowl marrying cooked pearl barley, tender flaked salmon, diced cucumber, plumped cranberries, crushed dill seed, orange juice, and olive oil.",
+      "image": "cranberry/cranberry-lunch-flaked-salmon-cucumber-dill-barley.webp",
+      "image_alt": "Flaked salmon tops a pearl barley salad tossed with diced cucumber and plumped ruby cranberries.",
       "ingredients": [
         "cranberry",
         "salmon",
@@ -1273,6 +1301,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Gently smashed cumin-warmed chickpeas tossed with shredded sweet carrot, plumped ruby cranberries, bright sumac, fresh cilantro, and olive oil inside tender wraps.",
+      "image": "cranberry/cranberry-lunch-spiced-chickpea-carrot-sumac-wraps.webp",
+      "image_alt": "Two soft wrap halves reveal chickpeas, shredded carrot, cranberries, and chopped cilantro inside the filling.",
       "ingredients": [
         "cranberry",
         "chickpeas",
@@ -1366,6 +1396,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "A glowing jewel-red grain salad tossing fluffy toasted buckwheat groats with ready-cooked beetroot cubes, baby arugula, plumped cranberries, orange juice, walnut oil, and almonds.",
+      "image": "cranberry/cranberry-lunch-beetroot-orange-arugula-buckwheat.webp",
+      "image_alt": "Diced beetroot, arugula, and cranberries are tossed with buckwheat and topped with sliced toasted almonds.",
       "ingredients": [
         "cranberry",
         "beetroot",
@@ -1451,6 +1483,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Earthy golden button mushrooms and creamy white beans gently braised in broth with rosemary, thyme, black pepper, and whole fresh cranberries that pop into tart pockets.",
+      "image": "cranberry/cranberry-lunch-mushroom-rosemary-white-bean-skillet.webp",
+      "image_alt": "Sliced mushrooms, white beans, and softened cranberries share a shallow bowl with slices of crusty toast.",
       "ingredients": [
         "cranberry",
         "button mushroom",
@@ -1542,6 +1576,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A bright midday salad tossing shredded chicken, tender quartered artichoke hearts, thinly sliced celery stalk, snipped dried cranberries, fresh tarragon, olive oil, and coconut yogurt.",
+      "image": "cranberry/cranberry-lunch-chicken-artichoke-tarragon-pita-bowls.webp",
+      "image_alt": "Creamy shredded chicken and artichoke salad with cranberries is served beside greens and a pita wedge.",
       "ingredients": [
         "cranberry",
         "chicken",
@@ -1636,6 +1672,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Quick-cooking golden red lentils simmered with sweet red bell pepper, fresh ginger, cumin, coriander seed, and whole cranberries that melt right into a bright, silky pot.",
+      "image": "cranberry/cranberry-lunch-bell-pepper-cumin-red-lentil-pot.webp",
+      "image_alt": "A shallow bowl holds soft red lentils and finely diced red peppers in bright cranberry-tinted broth.",
       "ingredients": [
         "cranberry",
         "bell pepper",
@@ -1728,6 +1766,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A vivid, crunch-gentle salad combining finely grated sweet apple, shredded carrots, tender celery leaves, plumped cranberries, orange juice, almonds, and roasted pumpkin seed oil.",
+      "image": "cranberry/cranberry-lunch-crisp-apple-celery-leaf-pumpkin-slaw.webp",
+      "image_alt": "Shredded apple and carrots, tender celery leaves, and plumped cranberries are scattered with toasted sliced almonds.",
       "ingredients": [
         "cranberry",
         "apple",
@@ -1815,6 +1855,8 @@
       "cook_minutes": 28,
       "servings": 4,
       "summary": "Succulent boneless chicken thighs seared golden and braised in fresh orange juice, chicken broth, bursting ruby cranberries, fragrant rosemary, thyme, and black pepper.",
+      "image": "cranberry/cranberry-dinner-one-pan-orange-rosemary-chicken-thighs.webp",
+      "image_alt": "Golden chicken thighs sit in glossy cranberry and orange pan sauce flecked with chopped rosemary.",
       "ingredients": [
         "cranberry",
         "chicken",
@@ -1906,6 +1948,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Flaky oven-baked salmon brushed with a bright strained cranberry, orange, and ginger glaze alongside caramelized halved Brussels sprouts and cubed butternut squash.",
+      "image": "cranberry/cranberry-dinner-sheet-pan-ginger-salmon-brussels-squash.webp",
+      "image_alt": "A salmon fillet with smooth ruby cranberry glaze is plated with roasted Brussels sprouts and butternut squash.",
       "ingredients": [
         "cranberry",
         "salmon",
@@ -1997,6 +2041,8 @@
       "cook_minutes": 75,
       "servings": 4,
       "summary": "Meltingly soft beef chuck slowly braised with sweet carrots, celery stalk, bay leaves, thyme, black pepper, and whole cranberries that tenderize the meat into velvety gravy.",
+      "image": "cranberry/cranberry-dinner-slow-simmered-beef-cranberry-bay-stew.webp",
+      "image_alt": "Tender beef, carrot rounds, and celery are visible in a bowl of rich cranberry-braised gravy.",
       "ingredients": [
         "cranberry",
         "beef",
@@ -2095,6 +2141,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "A vibrant autumn plant-forward sheet pan roasting cubed butternut squash, carrots, chickpeas, rosemary, and sage with olive oil, burst ruby cranberries, and warm walnut oil.",
+      "image": "cranberry/cranberry-dinner-herb-chickpeas-squash-sage-sheet-pan.webp",
+      "image_alt": "Roasted butternut squash, carrots, and chickpeas fill a warm bowl with burst cranberries and sage.",
       "ingredients": [
         "cranberry",
         "chickpeas",
@@ -2188,6 +2236,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "A fragrant golden skillet supper combining tender chicken tenders, warm brown rice, saffron threads, cinnamon, tart cranberries, sweet snipped apricots, and toasted almonds.",
+      "image": "cranberry/cranberry-dinner-persian-saffron-chicken-apricot-brown-rice.webp",
+      "image_alt": "Pieces of saffron chicken, cranberries, and apricots are folded into brown rice topped with slivered almonds.",
       "ingredients": [
         "cranberry",
         "chicken",
@@ -2282,6 +2332,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Bite-sized lean beef meatballs and sweet bell pepper strips gently simmered in a smooth, strained ruby sauce of cranberries, fresh orange juice, crushed fennel seed, and broth.",
+      "image": "cranberry/cranberry-dinner-beef-meatballs-cranberry-fennel-glaze.webp",
+      "image_alt": "Tender beef meatballs and red pepper strips are coated in a smooth cranberry and fennel glaze.",
       "ingredients": [
         "cranberry",
         "beef",
@@ -2375,6 +2427,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Tender baked salmon served over warm celery-flecked pearl barley and dressed with a glossy strained ruby sauce of cranberries, sweet orange juice, and fresh tarragon.",
+      "image": "cranberry/cranberry-dinner-baked-salmon-barley-tarragon-sauce.webp",
+      "image_alt": "Ruby cranberry and tarragon sauce drapes over baked salmon served on pearl barley with minced celery.",
       "ingredients": [
         "cranberry",
         "salmon",
@@ -2467,6 +2521,8 @@
       "cook_minutes": 38,
       "servings": 2,
       "summary": "Caramelized halved butternut squash generously filled with nutty toasted buckwheat groats, plumped ruby cranberries, fresh sage, thyme, toasted almonds, and olive oil.",
+      "image": "cranberry/cranberry-dinner-stuffed-squash-buckwheat-sage.webp",
+      "image_alt": "Two roasted butternut squash halves are filled with toasted buckwheat, cranberries, sage, and sliced almonds.",
       "ingredients": [
         "cranberry",
         "butternut squash",
@@ -2561,6 +2617,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Thin golden chicken cutlets and crisp-tender asparagus finished in a lively strained ruby reduction of cranberries, sweet orange juice, sage, broth, and cracked black pepper.",
+      "image": "cranberry/cranberry-dinner-chicken-asparagus-ruby-pepper-jus.webp",
+      "image_alt": "Seared chicken cutlets are spooned with a smooth ruby cranberry jus beside sautéed asparagus pieces.",
       "ingredients": [
         "cranberry",
         "chicken",
@@ -2653,6 +2711,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "A comforting golden coconut curry simmering tender bell peppers, cashews, fresh ginger, turmeric, cumin, and coriander seed brightened with tangy popped cranberries.",
+      "image": "cranberry/cranberry-dinner-bell-pepper-cashew-turmeric-coconut-curry.webp",
+      "image_alt": "Golden coconut curry with sliced peppers, cashews, and cranberries is spooned over warm brown rice.",
       "ingredients": [
         "cranberry",
         "bell pepper",
@@ -2751,6 +2811,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A sunny coral-pink smoothie balancing tart frozen cranberries with juicy peeled orange, creamy banana, smooth almond butter, warm cinnamon, almond milk, and flaxseed oil.",
+      "image": "cranberry/cranberry-smoothies-sweet-orange-banana-cinnamon-almond.webp",
+      "image_alt": "A clear glass holds a smooth coral-pink cranberry, orange, and banana smoothie.",
       "ingredients": [
         "cranberry",
         "orange",
@@ -2835,6 +2897,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A comforting orchard blend uniting crisp sweet apple, soft Medjool dates, tart frozen cranberries, warm cinnamon, creamy oat milk, and cold-pressed walnut oil.",
+      "image": "cranberry/cranberry-smoothies-sweet-apple-date-walnut-autumn.webp",
+      "image_alt": "A tall clear glass is filled with a creamy rosy cranberry, apple, and date smoothie.",
       "ingredients": [
         "cranberry",
         "apple",
@@ -2912,6 +2976,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A deeply pigmented berry blend marrying tart cranberries, sweet wild blueberries, creamy banana, chia seeds, smooth almond butter, and chilled almond milk.",
+      "image": "cranberry/cranberry-smoothies-blueberry-chia-almond-velvet.webp",
+      "image_alt": "A clear tumbler holds a thick purple cranberry and blueberry smoothie with a softly swirled surface.",
       "ingredients": [
         "cranberry",
         "blueberry",
@@ -2988,6 +3054,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A luscious black-forest-style smoothie swirling frozen dark cherries, tart cranberries, soft Medjool date, creamy cashew butter, dark chocolate flecks, and oat milk.",
+      "image": "cranberry/cranberry-smoothies-dark-chocolate-cherry-cashew.webp",
+      "image_alt": "A dark ruby cranberry and cherry smoothie has fine chocolate flecks visible in its thick surface.",
       "ingredients": [
         "cranberry",
         "cherry",
@@ -3064,6 +3132,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "An invigorating coral-gold smoothie uniting tart cranberries, juicy peeled orange, shredded carrot, fresh ginger, turmeric, a whisper of black pepper, flaxseed oil, and coconut water.",
+      "image": "cranberry/cranberry-smoothies-carrot-ginger-turmeric-sunrise.webp",
+      "image_alt": "A clear glass holds a vivid orange cranberry, carrot, and turmeric smoothie with a smooth top.",
       "ingredients": [
         "cranberry",
         "orange",
@@ -3155,6 +3225,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A cool, ultra-hydrating pink-green refresher blending tart cranberries, sweet apple, peeled cucumber, celery stalk, fresh spearmint, chia seeds, and coconut water.",
+      "image": "cranberry/cranberry-smoothies-celery-cucumber-spearmint-hydrator.webp",
+      "image_alt": "A rosy cranberry, cucumber, and celery smoothie fills a tall glass with fine green flecks.",
       "ingredients": [
         "cranberry",
         "apple",
@@ -3241,6 +3313,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A gentle sunset-pink smoothie blending chilled brewed chamomile tea with tart cranberries, sweet culinary apricot flesh, ripe banana, sweet almond oil, and almond milk.",
+      "image": "cranberry/cranberry-smoothies-chamomile-apricot-almond-oil.webp",
+      "image_alt": "A short clear glass holds a pale pink cranberry and apricot smoothie with a lightly frothy surface.",
       "ingredients": [
         "cranberry",
         "apricot",
@@ -3318,6 +3392,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A filling spiced morning smoothie blending chilled soft cooked pearl barley with frozen cranberries, sweet Medjool dates, smooth almond butter, cinnamon, clove, and oat milk.",
+      "image": "cranberry/cranberry-smoothies-cooked-barley-date-clove-breakfast.webp",
+      "image_alt": "A sturdy clear glass holds a thick muted rose shake made with cranberries, barley, and dates.",
       "ingredients": [
         "cranberry",
         "barley",
@@ -3401,6 +3477,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A dazzling ruby-red blend pairing tart cranberries and juicy raspberries with ready-cooked beetroot, sweet peeled orange, fresh ginger, cold water, and flaxseed oil.",
+      "image": "cranberry/cranberry-smoothies-beetroot-raspberry-flax-vitality.webp",
+      "image_alt": "A vivid crimson blend of cranberries, beetroot, and raspberries fills a clear glass on pale stone.",
       "ingredients": [
         "cranberry",
         "raspberry",
@@ -3486,6 +3564,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A refreshing coral-peach smoothie balancing crisp frozen cranberries with honeyed cantaloupe cubes, sweet orange, fresh lemon balm leaves, Brazil nuts, and coconut water.",
+      "image": "cranberry/cranberry-smoothies-cantaloupe-lemon-balm-brazil-nut.webp",
+      "image_alt": "A coral-peach cranberry and cantaloupe smoothie fills a clear glass with a lightly textured surface.",
       "ingredients": [
         "cranberry",
         "cantaloupe",
@@ -3562,6 +3642,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A sparkling-clean ruby press balancing tart fresh cranberries with sweet crisp apples, juicy orange, zesty fresh ginger, and a whisper of cinnamon.",
+      "image": "cranberry/cranberry-juices-classic-apple-orange-ginger-press.webp",
+      "image_alt": "Clear ice cubes top a short glass of bright red cranberry, apple, and orange juice.",
       "ingredients": [
         "cranberry",
         "apple",
@@ -3640,6 +3722,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A crisp, deeply hydrating botanical cooler blending and fine-straining tart cranberries, sweet apple, cool English cucumber, celery stalk, and fresh spearmint leaves.",
+      "image": "cranberry/cranberry-juices-celery-cucumber-spearmint-cooler.webp",
+      "image_alt": "A clear glass holds smooth deep red cranberry, cucumber, and celery cooler over clear ice cubes.",
       "ingredients": [
         "cranberry",
         "apple",
@@ -3720,6 +3804,8 @@
       "cook_minutes": 15,
       "servings": 4,
       "summary": "A nostalgic, cozy ruby wassail gently simmering unfiltered apple juice and whole cranberries with fresh orange rounds, cinnamon sticks, cloves, and fragrant anise seed.",
+      "image": "cranberry/cranberry-juices-warm-hearth-apple-clove-anise-wassail.webp",
+      "image_alt": "A clear handled mug holds still ruby cranberry and apple wassail with a clean surface.",
       "ingredients": [
         "cranberry",
         "apple",
@@ -3798,6 +3884,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A radiant deep-ruby juice pressing tart cranberries with sweet carrots, earthy red beetroot, juicy orange, golden turmeric, and a tiny twist of black pepper.",
+      "image": "cranberry/cranberry-juices-beetroot-carrot-turmeric-vitality.webp",
+      "image_alt": "Vivid crimson cranberry, beetroot, and carrot juice fills a plain glass with a fine foamy rim.",
       "ingredients": [
         "cranberry",
         "beetroot",
@@ -3877,6 +3965,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "A crisp sparkling refresher layering rosemary-ginger steeped black tea with pure unsweetened cranberry juice, sweet orange juice, and chilled sparkling water.",
+      "image": "cranberry/cranberry-juices-iced-black-tea-rosemary-orange-spritz.webp",
+      "image_alt": "A tall clear glass holds an iced cranberry, black tea, and orange spritz with fine bubbles.",
       "ingredients": [
         "cranberry",
         "black tea",
@@ -3956,6 +4046,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A jewel-pink garden press uniting crisp cranberries, sweet seedless grapes, crunchy apple, cooling cucumber, and fragrant shiso leaves strained crystal-smooth.",
+      "image": "cranberry/cranberry-juices-grape-shiso-cucumber-refresher.webp",
+      "image_alt": "A short clear glass holds a bright pink cranberry, grape, and cucumber refresher with a smooth surface.",
       "ingredients": [
         "cranberry",
         "grape",
@@ -4036,6 +4128,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "A peaceful rose-hued caffeine-free sipper blending chilled chamomile and delicate culinary lavender infusion with pure cranberry juice, sweet apple juice, and orange.",
+      "image": "cranberry/cranberry-juices-calm-chamomile-lavender-apple-sipper.webp",
+      "image_alt": "A short glass holds translucent rose-colored cranberry and chamomile sipper on a pale stone tabletop.",
       "ingredients": [
         "cranberry",
         "chamomile",
@@ -4107,6 +4201,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A refreshing sunset-coral press marrying tart cranberries and honeyed cantaloupe with crisp apple, fresh lemon balm leaves, and a whisper of chilled fennel-seed tea.",
+      "image": "cranberry/cranberry-juices-cantaloupe-lemon-balm-fennel-cooler.webp",
+      "image_alt": "A bright coral cranberry and cantaloupe cooler is poured over ice in a short clear glass.",
       "ingredients": [
         "cranberry",
         "cantaloupe",
@@ -4186,6 +4282,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A bold scarlet morning tonic pressing tart cranberries, sweet red bell pepper, crisp carrots, sweet apple, fresh ginger, and a tiny warming whisper of cayenne pepper.",
+      "image": "cranberry/cranberry-juices-red-bell-pepper-carrot-cayenne-tonic.webp",
+      "image_alt": "A clear glass holds a scarlet cranberry, red pepper, and carrot tonic with fine surface froth.",
       "ingredients": [
         "cranberry",
         "bell pepper",
@@ -4265,6 +4363,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A dazzling jewel-red press blending and fine-straining tart cranberries, juicy raspberries, sweet orange juice, fresh garden basil, and tangy sumac into velvet clarity.",
+      "image": "cranberry/cranberry-juices-raspberry-basil-sumac-refresher.webp",
+      "image_alt": "A short glass holds fine-strained ruby cranberry and raspberry juice with ice visible at the surface.",
       "ingredients": [
         "cranberry",
         "raspberry",

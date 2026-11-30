@@ -11,6 +11,8 @@
       "cook_minutes": 6,
       "servings": 1,
       "summary": "Savory morning protein bowl warming tender black beans with fragrant ground cumin and lime alongside soft scrambled eggs and creamy avocado.",
+      "image": "cumin/cumin-breakfast-black-bean-egg-bowl.webp",
+      "image_alt": "Soft scrambled eggs and sliced avocado sit beside cumin-spiced black beans in a stoneware bowl.",
       "ingredients": [
         "cumin",
         "black beans",
@@ -89,6 +91,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Mild, comforting shakshuka simmering crushed tomatoes, garlic, baby spinach, and toasted ground cumin under gently poached eggs.",
+      "image": "cumin/cumin-breakfast-shakshuka-cumin-eggs.webp",
+      "image_alt": "Soft poached eggs nestle in a thick tomato and spinach shakshuka spiced with ground cumin.",
       "ingredients": [
         "cumin",
         "egg",
@@ -165,6 +169,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Plant-based whole-grain toast topped with creamy mashed avocado and chickpeas seasoned with ground cumin, lemon juice, and olive oil.",
+      "image": "cumin/cumin-breakfast-avocado-cumin-chickpea-toast.webp",
+      "image_alt": "Whole-grain toast is spread with a chunky mash of avocado and cumin-seasoned chickpeas.",
       "ingredients": [
         "cumin",
         "chickpea",
@@ -243,6 +249,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Warm comforting rolled oats simmered with sweet green peas, grated carrot, mild turmeric, olive oil, and toasted ground cumin.",
+      "image": "cumin/cumin-breakfast-savory-cumin-turmeric-oats.webp",
+      "image_alt": "Golden savory oats are dotted with green peas and thin shreds of carrot.",
       "ingredients": [
         "cumin",
         "oats",
@@ -325,6 +333,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Caramelized diced sweet potatoes scented with earthy ground cumin and sweet onion, topped with wilted baby spinach and softly set eggs.",
+      "image": "cumin/cumin-breakfast-sweet-potato-cumin-hash.webp",
+      "image_alt": "Two soft-set eggs top a hash of diced sweet potato, sweet onion, and wilted spinach.",
       "ingredients": [
         "cumin",
         "sweet potato",
@@ -401,6 +411,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Iconic golden Levantine red lentil soup infused deeply with fragrant ground cumin, sweet carrot, onion, olive oil, and plenty of fresh lemon.",
+      "image": "cumin/cumin-lunch-middle-eastern-red-lentil-cumin-soup.webp",
+      "image_alt": "A shallow ceramic bowl holds smooth golden lentil and carrot soup with a bare surface.",
       "ingredients": [
         "cumin",
         "red lentils",
@@ -487,6 +499,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright no-cook North African midday salad tossing finely grated carrots, chickpeas, parsley, lemon juice, olive oil, and warm ground cumin.",
+      "image": "cumin/cumin-lunch-moroccan-carrot-cumin-chickpea-salad.webp",
+      "image_alt": "Grated carrot and chickpeas are tossed together with chopped parsley in a shallow ceramic bowl.",
       "ingredients": [
         "cumin",
         "carrot",
@@ -571,6 +585,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Cozy one-pot Southwestern black bean soup scented with toasted ground cumin, garlic, diced tomatoes, sweet corn, and lime.",
+      "image": "cumin/cumin-lunch-cumin-black-bean-quinoa-soup.webp",
+      "image_alt": "A bowl of thick black bean soup shows sweet corn and chunks of tomato.",
       "ingredients": [
         "cumin",
         "black beans",
@@ -656,6 +672,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Soft whole-wheat wraps layered with cool cucumber-lemon Greek yogurt, baby spinach, and shredded poached chicken warmed in olive oil and ground cumin.",
+      "image": "cumin/cumin-lunch-spiced-yogurt-cucumber-chicken-wrap.webp",
+      "image_alt": "Two halves of a whole-wheat wrap show shredded cumin chicken, spinach, cucumber, and creamy yogurt.",
       "ingredients": [
         "cumin",
         "chicken",
@@ -738,6 +756,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Golden cauliflower florets roasted with olive oil and ground cumin served over a generous swoop of creamy hummus, fluffy quinoa, and tomatoes.",
+      "image": "cumin/cumin-lunch-creamy-hummus-roasted-cauliflower-bowl.webp",
+      "image_alt": "Golden roasted cauliflower sits over creamy hummus beside quinoa and diced red tomatoes.",
       "ingredients": [
         "cumin",
         "cauliflower",
@@ -821,6 +841,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist baked salmon rubbed lightly with olive oil, garlic, lime zest, and ground cumin, served over warm black beans and rice with avocado.",
+      "image": "cumin/cumin-dinner-cumin-lime-baked-salmon-black-beans.webp",
+      "image_alt": "A cumin-lime salmon fillet rests on black beans and rice beside slices of avocado.",
       "ingredients": [
         "cumin",
         "salmon",
@@ -908,6 +930,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Juicy oven-roasted chicken thighs, cubed sweet potatoes, and sweet bell pepper coated in extra-virgin olive oil, garlic, lemon, and warm ground cumin.",
+      "image": "cumin/cumin-dinner-cumin-roasted-chicken-sweet-potatoes.webp",
+      "image_alt": "Golden roasted chicken thighs share a ceramic plate with cubed sweet potatoes and red bell pepper.",
       "ingredients": [
         "cumin",
         "chicken",
@@ -993,6 +1017,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Classic Andalusian tapas supper simmering chickpeas, baby spinach, crushed tomatoes, garlic, olive oil, smoked paprika, and fragrant ground cumin.",
+      "image": "cumin/cumin-dinner-mild-cumin-chickpea-spinach-stew.webp",
+      "image_alt": "A bowl of tomato, chickpea, and spinach stew is served with a slice of crusty bread.",
       "ingredients": [
         "cumin",
         "chickpea",
@@ -1077,6 +1103,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Quick weeknight skillet cooking lean ground turkey, diced zucchini, sweet tomatoes, cooked quinoa, and generous earthy ground cumin.",
+      "image": "cumin/cumin-dinner-cumin-turkey-zucchini-skillet.webp",
+      "image_alt": "Ground turkey, diced zucchini, juicy tomatoes, and quinoa are tossed together in a shallow bowl.",
       "ingredients": [
         "cumin",
         "ground turkey",
@@ -1160,6 +1188,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky white fish baked tender beneath a vibrant Moroccan herb sauce of parsley, garlic, olive oil, lemon juice, and warm ground cumin.",
+      "image": "cumin/cumin-dinner-poached-cod-chermoula-cumin.webp",
+      "image_alt": "A flaky cod fillet is coated with green chermoula and surrounded by roasted cherry tomatoes.",
       "ingredients": [
         "cumin",
         "cod",
@@ -1244,6 +1274,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Traditional cooling Indian spiced buttermilk smoothie blending plain Greek yogurt, cold water, peeled cucumber, fresh ginger, spearmint, and roasted ground cumin.",
+      "image": "cumin/cumin-smoothie-indian-chaas-cucumber-yogurt.webp",
+      "image_alt": "A tall clear glass holds pale green cucumber and yogurt chaas with a light foam.",
       "ingredients": [
         "cumin",
         "greek yogurt",
@@ -1319,6 +1351,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety Indian mango lassi uplifted with bright lime juice and a warm, authentic pinch of fragrant ground cumin.",
+      "image": "cumin/cumin-smoothie-spiced-mango-lassi-cumin.webp",
+      "image_alt": "A smooth golden mango and cumin lassi fills a tall, clear tumbler.",
       "ingredients": [
         "cumin",
         "mango",
@@ -1394,6 +1428,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Tangy probiotic smoothie combining frozen sweet pineapple, plain kefir, spearmint leaves, lime juice, and a warm pinch of ground cumin.",
+      "image": "cumin/cumin-smoothie-pineapple-mint-cumin-lassi.webp",
+      "image_alt": "A tall glass holds a creamy yellow-green pineapple and spearmint kefir lassi.",
       "ingredients": [
         "cumin",
         "pineapple",
@@ -1462,6 +1498,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Low-sugar velvety savory-bright green smoothie pairing ripe avocado, cucumber, baby spinach, lime juice, cold water, and fragrant ground cumin.",
+      "image": "cumin/cumin-smoothie-avocado-lime-spinach-savory.webp",
+      "image_alt": "Smooth bright green avocado, lime, and spinach smoothie fills a plain clear tumbler.",
       "ingredients": [
         "cumin",
         "avocado",
@@ -1537,6 +1575,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny orange smoothie blending fresh carrot juice, sweet orange, frozen mango, Greek yogurt, and a fragrant touch of ground cumin.",
+      "image": "cumin/cumin-smoothie-carrot-orange-cumin-yogurt.webp",
+      "image_alt": "Bright orange carrot, mango, and yogurt smoothie fills a clear glass with a smooth surface.",
       "ingredients": [
         "cumin",
         "carrot",
@@ -1605,6 +1645,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Beloved Indian summer cumin-lemonade whisking fragrant ground cumin, fresh lime juice, mint, ginger, honey, and chilled water over ice.",
+      "image": "cumin/cumin-juice-indian-jaljeera-lime-cooler.webp",
+      "image_alt": "An icy tall glass holds yellow-green jaljeera made with lime, mint, and ground cumin.",
       "ingredients": [
         "cumin",
         "lime",
@@ -1681,6 +1723,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp ruby strained watermelon juice elevated the South Asian way with fresh lime juice and a fragrant pinch of ground cumin.",
+      "image": "cumin/cumin-juice-watermelon-cumin-lime-cooler.webp",
+      "image_alt": "Ruby watermelon and lime juice is served over ice in a short clear glass.",
       "ingredients": [
         "cumin",
         "watermelon",
@@ -1750,6 +1794,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing tropical press uniting 100% pure pineapple juice, chilled water, fresh lime, spearmint, and warm ground cumin.",
+      "image": "cumin/cumin-juice-pineapple-mint-cumin-press.webp",
+      "image_alt": "A tall clear glass holds golden pineapple, lime, and spearmint juice over ice.",
       "ingredients": [
         "cumin",
         "pineapple",
@@ -1826,6 +1872,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp chilled tomato and celery vegetable press seasoned brightly with lime juice, black pepper, and earthy ground cumin.",
+      "image": "cumin/cumin-juice-savory-tomato-cumin-celery.webp",
+      "image_alt": "Iced tomato and celery juice fills a clear tumbler with a deep red-orange color.",
       "ingredients": [
         "cumin",
         "tomato",
@@ -1901,6 +1949,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Inspired by Indian summer mango coolers: light mango nectar shaken with chilled water, fresh lime juice, spearmint, and aromatic ground cumin.",
+      "image": "cumin/cumin-juice-aam-panna-style-mango-cumin.webp",
+      "image_alt": "A short clear glass holds golden mango cooler with ice and fresh spearmint leaves.",
       "ingredients": [
         "cumin",
         "mango",
@@ -1976,6 +2026,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Soothing savory breakfast porridge simmering quick pearl barley and finely diced celery stalk with toasted cumin, turmeric, black pepper, cilantro, and olive oil.",
+      "image": "cumin/cumin-syn-breakfast-cumin-turmeric-celery-barley-savory-porridge.webp",
+      "image_alt": "Chopped cilantro tops golden savory barley porridge with tender diced celery in a shallow bowl.",
       "ingredients": [
         "cumin",
         "barley",
@@ -2067,6 +2119,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Creamy gentle scrambled eggs lightly spiced with toasted cumin, turmeric, and black pepper, folded with flaked salmon, fresh cilantro, and olive oil.",
+      "image": "cumin/cumin-syn-breakfast-cumin-salmon-cilantro-olive-oil-scramble.webp",
+      "image_alt": "Soft golden scrambled eggs are folded with cooked salmon flakes and chopped fresh cilantro.",
       "ingredients": [
         "cumin",
         "salmon",
@@ -2150,6 +2204,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Custardy covered skillet frittata pairing softened celery stalk, shredded poached chicken, ground cumin, toasted nigella seed, black pepper, and sunflower oil.",
+      "image": "cumin/cumin-syn-breakfast-cumin-chicken-nigella-sunflower-frittata.webp",
+      "image_alt": "Toasted black nigella seeds speckle a golden frittata filled with shredded chicken and celery.",
       "ingredients": [
         "cumin",
         "chicken",
@@ -2234,6 +2290,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Savory high-fiber morning mash warming soft chickpeas with cumin, orange zest, finely diced celery stalk, fresh cilantro, and roasted pumpkin seed oil.",
+      "image": "cumin/cumin-syn-breakfast-cumin-orange-chickpea-pumpkin-oil-mash.webp",
+      "image_alt": "Warm mashed chickpeas are flecked with diced celery, orange zest, and chopped cilantro.",
       "ingredients": [
         "cumin",
         "orange",
@@ -2310,6 +2368,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Moroccan-inspired cool Greek yogurt dusted with lightly toasted cumin and ruby sumac, topped with sweet cantaloupe cubes, torn spearmint, and olive oil.",
+      "image": "cumin/cumin-syn-breakfast-cumin-sumac-cantaloupe-spearmint-yogurt.webp",
+      "image_alt": "Cantaloupe cubes and torn spearmint top Greek yogurt dusted with toasted cumin and ruby sumac.",
       "ingredients": [
         "cumin",
         "sumac",
@@ -2386,6 +2446,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Velvety red lentil soup blooming generous ground cumin, turmeric, grated ginger, black pepper, and finely diced celery stalk in olive oil with cilantro.",
+      "image": "cumin/cumin-syn-lunch-cumin-turmeric-ginger-lentil-celery-soup.webp",
+      "image_alt": "A smooth golden red lentil and celery soup is topped with chopped fresh cilantro.",
       "ingredients": [
         "cumin",
         "turmeric",
@@ -2484,6 +2546,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright midday grain bowl combining cooked pearl barley, shredded poached chicken, sweet orange segments, fresh cilantro, ground cumin, cinnamon, and olive oil.",
+      "image": "cumin/cumin-syn-lunch-cumin-chicken-orange-cilantro-barley-bowl.webp",
+      "image_alt": "Pearl barley is tossed with shredded chicken, juicy orange segments, and chopped fresh cilantro.",
       "ingredients": [
         "cumin",
         "chicken",
@@ -2567,6 +2631,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Flaky baked salmon rubbed gently with cumin, finely crushed fennel seed, black pepper, and olive oil, served over thinly sliced celery stalk and orange.",
+      "image": "cumin/cumin-syn-lunch-cumin-salmon-fennel-sumac-celery-plate.webp",
+      "image_alt": "A cumin and fennel salmon fillet rests on sliced celery and juicy orange segments.",
       "ingredients": [
         "cumin",
         "salmon",
@@ -2658,6 +2724,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Smooth comforting black bean soup enriched with generous ground cumin, celery stalk, a velvety square of 70% dark chocolate, cilantro, and olive oil.",
+      "image": "cumin/cumin-syn-lunch-cumin-black-bean-dark-choc-celery-soup.webp",
+      "image_alt": "Chopped cilantro tops a smooth dark black bean soup enriched with melted chocolate.",
       "ingredients": [
         "cumin",
         "dark chocolate",
@@ -2749,6 +2817,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Refreshing Mediterranean midday salad pairing lightly warmed cumin chickpeas, halved red grapes, finely diced celery stalk, fresh spearmint, and walnut oil.",
+      "image": "cumin/cumin-syn-lunch-cumin-grape-spearmint-chickpea-walnut-salad.webp",
+      "image_alt": "Chickpeas, halved red grapes, diced celery, and spearmint are tossed together in a shallow bowl.",
       "ingredients": [
         "cumin",
         "grape",
@@ -2833,6 +2903,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender diced chicken gently braised with ground cumin, cinnamon, golden saffron, halved dark cherries, celery stalk, cilantro, and olive oil.",
+      "image": "cumin/cumin-syn-dinner-cumin-chicken-saffron-cherry-tagine.webp",
+      "image_alt": "Saffron-braised chicken, dark cherries, and cilantro are spooned over a bed of warm barley.",
       "ingredients": [
         "cumin",
         "chicken",
@@ -2932,6 +3004,8 @@
       "cook_minutes": 17,
       "servings": 2,
       "summary": "One-pan omega-3 supper roasting fork-tender sweet potato cubes and moist salmon dusted with cumin, golden turmeric, black pepper, nigella seed, and sunflower oil.",
+      "image": "cumin/cumin-syn-dinner-cumin-salmon-turmeric-nigella-sweet-potato.webp",
+      "image_alt": "Spiced baked salmon and roasted sweet potato cubes are scattered with nigella seeds and cilantro.",
       "ingredients": [
         "cumin",
         "salmon",
@@ -3021,6 +3095,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Mild comforting turkey chili gently simmered with generous ground cumin, celery stalk, brewed coffee, cinnamon, a mild pinch of cayenne, and sunflower oil.",
+      "image": "cumin/cumin-syn-dinner-cumin-turkey-coffee-cinnamon-mild-chili.webp",
+      "image_alt": "A shallow bowl holds thick, dark turkey chili with black beans and diced celery.",
       "ingredients": [
         "cumin",
         "coffee",
@@ -3118,6 +3194,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky white cod gently braised over pearl barley in citrus-ginger broth spiced with cumin, celery stalk, fresh cilantro, and olive oil.",
+      "image": "cumin/cumin-syn-dinner-cumin-cod-orange-ginger-barley-braise.webp",
+      "image_alt": "Flaky cod rests on tender barley and sliced celery with orange zest and fresh cilantro.",
       "ingredients": [
         "cumin",
         "barley",
@@ -3215,6 +3293,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Fragrant mild Silk-Road inspired braise pairing fork-tender squash and soft cubed tofu with cumin, a floral pinch of Sichuan pepper, ginger, cilantro, and rice bran oil.",
+      "image": "cumin/cumin-syn-dinner-cumin-sichuan-tofu-butternut-rice-bran-bowl.webp",
+      "image_alt": "Soft tofu and golden butternut squash sit in a light braising sauce topped with cilantro.",
       "ingredients": [
         "cumin",
         "sichuan pepper",
@@ -3305,6 +3385,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Traditional Indian-inspired yogurt lassi blending chilled sweet cantaloupe, lightly toasted cumin, grated ginger, fresh spearmint, and olive oil.",
+      "image": "cumin/cumin-syn-smoothie-cumin-cantaloupe-spearmint-yogurt-lassi.webp",
+      "image_alt": "A clear glass holds a creamy pale orange cantaloupe and yogurt lassi with a light foam.",
       "ingredients": [
         "cumin",
         "cantaloupe",
@@ -3387,6 +3469,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright golden spice smoothie combining peeled sweet orange, frozen banana, golden turmeric, a warm pinch of cumin, black pepper, and flaxseed oil.",
+      "image": "cumin/cumin-syn-smoothie-cumin-orange-turmeric-banana-flax-smoothie.webp",
+      "image_alt": "A smooth golden orange, banana, and turmeric smoothie is served in a plain clear glass.",
       "ingredients": [
         "cumin",
         "orange",
@@ -3469,6 +3553,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp refreshing green blend pairing peeled celery stalk, frozen green grapes, tender cilantro, toasted cumin, yogurt, and sunflower oil.",
+      "image": "cumin/cumin-syn-smoothie-cumin-celery-grape-cilantro-green-smoothie.webp",
+      "image_alt": "A creamy pale green celery, grape, and cilantro smoothie fills a plain clear tumbler.",
       "ingredients": [
         "cumin",
         "celery stalk",
@@ -3552,6 +3638,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety dark-cacao shake combining frozen dark cherries, 70% dark chocolate, cinnamon, a warm whisper of cumin, oat milk, and walnut oil.",
+      "image": "cumin/cumin-syn-smoothie-cumin-cherry-dark-choc-cinnamon-smoothie.webp",
+      "image_alt": "A straight-sided clear glass holds a thick reddish-brown cherry and dark chocolate smoothie.",
       "ingredients": [
         "cumin",
         "dark chocolate",
@@ -3628,6 +3716,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Unique Levantine-style velvet smoothie blending chilled soft cooked barley, frozen raspberries, a pinch of cumin and sumac, yogurt, and pumpkin seed oil.",
+      "image": "cumin/cumin-syn-smoothie-cumin-barley-raspberry-sumac-pumpkin-smoothie.webp",
+      "image_alt": "A short tumbler holds a vivid raspberry and barley smoothie with an even pink surface.",
       "ingredients": [
         "cumin",
         "barley",
@@ -3711,6 +3801,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Inspired by traditional Indian jaljeera—crisp strained orange juice, fresh spearmint, cilantro, grated ginger, and a refreshing pinch of toasted cumin.",
+      "image": "cumin/cumin-syn-juice-cumin-jaljeera-orange-spearmint-ginger-tonic.webp",
+      "image_alt": "A clear tumbler holds strained amber-orange jaljeera with a fine ring of foam.",
       "ingredients": [
         "cumin",
         "orange",
@@ -3787,6 +3879,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating emerald-gold juice pressing celery stalk, sweet green grapes, golden turmeric, a pinch of toasted cumin, and black pepper.",
+      "image": "cumin/cumin-syn-juice-cumin-celery-grape-turmeric-press.webp",
+      "image_alt": "A clear short glass holds yellow-green celery, grape, and turmeric juice with a fine foam ring.",
       "ingredients": [
         "cumin",
         "celery stalk",
@@ -3864,6 +3958,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright sweet-savory cooler blending ripe cantaloupe, fresh cilantro, tangy sumac, and a whisper of toasted cumin.",
+      "image": "cumin/cumin-syn-juice-cumin-cantaloupe-cilantro-sumac-cooler.webp",
+      "image_alt": "A tall clear glass holds smooth coral-orange cantaloupe juice strained with cilantro and warm spices.",
       "ingredients": [
         "cumin",
         "cantaloupe",
@@ -3933,6 +4029,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Traditional warm-spiced jeera water fused with silky chilled barley water, grated ginger, fresh orange juice, and calming lemon balm.",
+      "image": "cumin/cumin-syn-juice-cumin-barley-water-ginger-lemon-balm-tonic.webp",
+      "image_alt": "A short clear glass is filled with golden orange, ginger, and spiced barley water.",
       "ingredients": [
         "cumin",
         "barley",
@@ -4003,6 +4101,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Refreshing chilled botanical tea infusing mild black tea with whole cumin seeds, then blending with strained dark cherries and fresh shiso.",
+      "image": "cumin/cumin-syn-juice-cumin-cherry-black-tea-shiso-press.webp",
+      "image_alt": "A clear tumbler holds deep ruby cherry and black tea press with a smooth surface.",
       "ingredients": [
         "cumin",
         "black tea",

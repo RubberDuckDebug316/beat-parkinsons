@@ -11,6 +11,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Velvety olive-oil scrambled eggs spooned onto lightly toasted whole-grain bread and topped with cool diced cucumber, fresh spearmint, ruby sumac, and nigella seeds.",
+      "image": "cucumber/cucumber-breakfast-levantine-herb-egg-toast.webp",
+      "image_alt": "A slice of toast holds soft scrambled eggs, diced mint cucumber, sumac, and nigella seeds.",
       "ingredients": [
         "cucumber",
         "egg",
@@ -106,6 +108,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Scandinavian morning open-faced toast layered with mashed avocado, silky cold-smoked salmon, paper-thin cucumber ribbons, crushed dill seed, and fruity olive oil.",
+      "image": "cucumber/cucumber-breakfast-smoked-salmon-cucumber-dill-toast.webp",
+      "image_alt": "Smoked salmon and curled cucumber ribbons are layered over avocado toast with crushed dill seed.",
       "ingredients": [
         "cucumber",
         "salmon",
@@ -201,6 +205,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Warm fluffy brown rice topped with cool quick-marinated cucumber coins, fresh green shiso, grated ginger, toasted sesame oil, ripe avocado, and a soft-cooked egg.",
+      "image": "cucumber/cucumber-breakfast-japanese-cucumber-shiso-rice-bowl.webp",
+      "image_alt": "A bowl of brown rice holds cucumber slices, diced avocado, soft boiled egg, and ribboned shiso.",
       "ingredients": [
         "cucumber",
         "brown rice",
@@ -297,6 +303,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Softly simmered sweet bell pepper and tomato menemen eggs scented with cumin, plated beside a refreshing peeled cucumber, spearmint, and sumac salad.",
+      "image": "cucumber/cucumber-breakfast-turkish-skillet-eggs-cool-cucumber.webp",
+      "image_alt": "Soft eggs stirred into red tomato and pepper are served with a cool diced cucumber salad.",
       "ingredients": [
         "cucumber",
         "bell pepper",
@@ -392,6 +400,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Savory plant-protein morning toast spread with warm cumin-olive oil mashed chickpeas and topped with crisp cucumber ribbons, baby arugula, and fragrant celery leaves.",
+      "image": "cucumber/cucumber-breakfast-whipped-chickpea-cucumber-arugula-toast.webp",
+      "image_alt": "Whipped chickpea spread on toast is topped with shaved cucumber ribbons, arugula, and celery leaves.",
       "ingredients": [
         "cucumber",
         "chickpeas",
@@ -494,6 +504,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing summer morning bowl pairing chilled almond yogurt with diced ripe cantaloupe, tender peeled cucumber, torn sweet basil, chia seeds, sliced almonds, and flaxseed oil.",
+      "image": "cucumber/cucumber-breakfast-cantaloupe-cucumber-basil-yogurt-bowl.webp",
+      "image_alt": "Cantaloupe and cucumber cubes sit on yogurt with basil leaves, sliced almonds, and chia seeds.",
       "ingredients": [
         "cucumber",
         "cantaloupe",
@@ -581,6 +593,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Comforting warm cooked pearl barley drizzled with golden turmeric-black pepper olive oil and crowned with a soft poached egg, cool diced cucumber, and cilantro.",
+      "image": "cucumber/cucumber-breakfast-savory-barley-cucumber-turmeric-bowl.webp",
+      "image_alt": "A soft poached egg, diced cucumber, and cilantro top a bowl of barley with turmeric oil.",
       "ingredients": [
         "cucumber",
         "barley",
@@ -668,6 +682,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fluffy stovetop frittata folded with finely diced tender celery stalk and thyme, finished with a crisp spoonful of finely diced cucumber and fresh tarragon relish.",
+      "image": "cucumber/cucumber-breakfast-herb-frittata-cucumber-tarragon-relish.webp",
+      "image_alt": "Two frittata wedges on stoneware are topped with chilled diced cucumber and tarragon relish.",
       "ingredients": [
         "cucumber",
         "egg",
@@ -764,6 +780,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Lightly savory-sweet toasted buckwheat groats topped with finely diced crisp apple, cool peeled cucumber, lightly crushed fennel seed, thyme, lemon, and walnut oil.",
+      "image": "cucumber/cucumber-breakfast-apple-cucumber-fennel-buckwheat-bowl.webp",
+      "image_alt": "Diced apple and cucumber with fennel seeds sit over cooked buckwheat in a ceramic bowl.",
       "ingredients": [
         "cucumber",
         "buckwheat groats",
@@ -852,6 +870,8 @@
       "cook_minutes": 1,
       "servings": 2,
       "summary": "Inspired by traditional sabzi khordan breakfast plates: crisp peeled cucumber spears, soft Medjool dates, fresh spearmint and sweet basil, whipped almond yogurt, nigella seed, and walnut oil.",
+      "image": "cucumber/cucumber-breakfast-persian-cucumber-date-walnut-oil-platter.webp",
+      "image_alt": "Sliced cucumber, dates, fresh herbs, and flatbread surround a small bowl of seasoned yogurt.",
       "ingredients": [
         "cucumber",
         "date",
@@ -945,6 +965,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ultra-silky no-cook green soup blending peeled cucumber, ripe avocado, crisp celery stalk, fresh spearmint, warm cumin, cracked black pepper, and fruity olive oil.",
+      "image": "cucumber/cucumber-lunch-chilled-cucumber-avocado-spearmint-soup.webp",
+      "image_alt": "Smooth green cucumber and avocado soup in a ceramic bowl is finished with an olive oil swirl.",
       "ingredients": [
         "cucumber",
         "avocado",
@@ -1045,6 +1067,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Mediterranean midday bowl tossing plump chickpeas, peeled diced cucumber, sweet red bell pepper, fresh thyme, ruby sumac, lemon juice, and extra-virgin olive oil.",
+      "image": "cucumber/cucumber-lunch-aegean-chickpea-cucumber-pepper-salad.webp",
+      "image_alt": "A bowl of chickpeas, diced cucumber, and red bell pepper is flecked with sumac and herbs.",
       "ingredients": [
         "cucumber",
         "chickpeas",
@@ -1139,6 +1163,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Chinese-inspired crisp smashed cucumbers marinated quickly in toasted sesame oil, grated ginger, and rice vinegar, served over warm brown rice with grated carrot and cilantro.",
+      "image": "cucumber/cucumber-lunch-smashed-cucumber-sesame-ginger-rice-bowl.webp",
+      "image_alt": "Ginger sesame smashed cucumber, shredded carrot, and cilantro sit on a bowl of brown rice.",
       "ingredients": [
         "cucumber",
         "brown rice",
@@ -1227,6 +1253,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy mast-o-khiar inspired lunch bowl blending thick almond yogurt, finely grated cucumber, spearmint, crushed dill seed, chopped dates, and walnut oil over tender pearl barley.",
+      "image": "cucumber/cucumber-lunch-persian-mast-o-khiar-barley-bowl.webp",
+      "image_alt": "Pearl barley is folded with a creamy cucumber and fresh herb mixture and finished with oil.",
       "ingredients": [
         "cucumber",
         "barley",
@@ -1323,6 +1351,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Elegant French-style chicken salad combining tender diced chicken, peeled seeded cucumber, halved grapes, crisp celery stalk, aromatic tarragon, sliced almonds, and olive oil.",
+      "image": "cucumber/cucumber-lunch-poached-chicken-cucumber-tarragon-salad.webp",
+      "image_alt": "Chilled chopped chicken and cucumber salad is topped with sliced almonds and served over butter lettuce.",
       "ingredients": [
         "cucumber",
         "chicken",
@@ -1426,6 +1456,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Chilled golden-green summer gazpacho blending sweet cantaloupe, peeled cucumber, yellow bell pepper, fresh sweet basil, grated ginger, lime juice, and fruity olive oil.",
+      "image": "cucumber/cucumber-lunch-cantaloupe-cucumber-basil-gazpacho.webp",
+      "image_alt": "Silky yellow cantaloupe and cucumber gazpacho with fine basil flecks fills a plain ceramic bowl.",
       "ingredients": [
         "cucumber",
         "cantaloupe",
@@ -1519,6 +1551,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Central European-inspired lunch bowl layering peppery baby arugula, diced cooked beetroot, peeled cucumber moons, sweet diced apple, fragrant caraway seed, and walnut oil.",
+      "image": "cucumber/cucumber-lunch-beetroot-cucumber-caraway-arugula-salad.webp",
+      "image_alt": "Cooked beetroot cubes, cucumber half moons, diced apple, and fresh arugula fill a dressed salad bowl.",
       "ingredients": [
         "cucumber",
         "beetroot",
@@ -1614,6 +1648,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Effortless sushi-inspired lunch bowl pairing warm brown rice, flaky cooked salmon, finely diced peeled cucumber, shredded carrot, creamy avocado, fresh shiso, and ginger-sesame dressing.",
+      "image": "cucumber/cucumber-lunch-salmon-cucumber-shiso-sushi-bowl.webp",
+      "image_alt": "Flaked salmon, diced avocado, cucumber, shredded carrot, and ribboned shiso are arranged over brown rice.",
       "ingredients": [
         "cucumber",
         "salmon",
@@ -1718,6 +1754,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant Levantine-style salad blending peeled cucumber, quartered water-packed artichoke hearts, plump chickpeas, baby arugula, fresh spearmint, olive oil, and tangy sumac.",
+      "image": "cucumber/cucumber-lunch-fattoush-artichoke-cucumber-sumac-bowl.webp",
+      "image_alt": "Quartered artichoke hearts, chickpeas, and cucumber are tossed with arugula and flecked with ruby sumac.",
       "ingredients": [
         "cucumber",
         "artichoke",
@@ -1813,6 +1851,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Traditional South Indian cooling salad pairing finely diced cucumber, grated sweet carrot, and tender chickpeas with a fragrant 1-minute temper of olive oil, curry leaves, coriander seed, and ginger.",
+      "image": "cucumber/cucumber-lunch-south-indian-cucumber-carrot-kosambari.webp",
+      "image_alt": "Diced cucumber, shredded carrot, and curry leaves fill a bowl of South Indian kosambari salad.",
       "ingredients": [
         "cucumber",
         "carrot",
@@ -1916,6 +1956,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Comforting Asian home-style skillet simmering peeled seeded cucumber crescents until tender and translucent alongside juicy chicken strips, fresh ginger, broth, cilantro, and sesame oil over brown rice.",
+      "image": "cucumber/cucumber-dinner-cantonese-braised-cucumber-chicken-rice.webp",
+      "image_alt": "Soft braised cucumber and ginger chicken are spooned over brown rice with chopped cilantro.",
       "ingredients": [
         "cucumber",
         "chicken",
@@ -2012,6 +2054,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Classic French-Nordic pairing of velvety poached salmon nestled over olive-oil braised cucumber ribbons scented with crushed dill seed, fresh thyme, and lemon over warm barley.",
+      "image": "cucumber/cucumber-dinner-warm-dill-cucumber-poached-salmon-barley.webp",
+      "image_alt": "A poached salmon fillet rests on pearl barley and braised cucumber flecked with dill.",
       "ingredients": [
         "cucumber",
         "salmon",
@@ -2112,6 +2156,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Aromatic seared lean ground beef scented with citrusy crushed Sichuan pepper and ginger over warm brown rice, brightened with crisp 10-minute vinegar-pickled cucumber.",
+      "image": "cucumber/cucumber-dinner-quick-pickled-cucumber-sichuan-beef-bowl.webp",
+      "image_alt": "Brown rice and browned Sichuan beef are topped with quick-pickled cucumber slices and chopped cilantro.",
       "ingredients": [
         "cucumber",
         "beef",
@@ -2207,6 +2253,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Juicy pan-roasted rosemary chicken tenders and soft steamed broccoli served with a cooling Greek-style peeled cucumber, spearmint, and almond-yogurt tzatziki sauce.",
+      "image": "cucumber/cucumber-dinner-rosemary-chicken-cucumber-spearmint-plate.webp",
+      "image_alt": "Herbed chicken and green broccoli share a plate with a spoonful of creamy cucumber and mint sauce.",
       "ingredients": [
         "cucumber",
         "chicken",
@@ -2309,6 +2357,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant plant-based skillet pairing golden cubed tofu, tender crisp-cooked cucumber crescents, sweet bell pepper, fresh ginger, toasted cashews, and sweet basil over brown rice.",
+      "image": "cucumber/cucumber-dinner-wok-cucumber-cashew-basil-tofu-skillet.webp",
+      "image_alt": "Golden tofu cubes, soft cucumber, bell pepper, basil, and cashews are served over brown rice.",
       "ingredients": [
         "cucumber",
         "firm tofu",
@@ -2407,6 +2457,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Golden saffron-brushed roasted salmon fillets served over plush pearl barley alongside a jewel-bright Persian Shirazi salad of finely diced cucumber, tomato, spearmint, and sumac.",
+      "image": "cucumber/cucumber-dinner-saffron-salmon-shirazi-cucumber-barley.webp",
+      "image_alt": "Golden saffron salmon is plated with warm pearl barley and a finely diced cucumber tomato salad.",
       "ingredients": [
         "cucumber",
         "salmon",
@@ -2510,6 +2562,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Cozy turmeric-and-coriander chickpea and butternut squash skillet curry paired with a silky chilled cucumber, cumin, and cilantro raita.",
+      "image": "cucumber/cucumber-dinner-chickpea-butternut-curry-cucumber-raita.webp",
+      "image_alt": "Golden chickpea and butternut squash curry is served beside creamy cucumber raita and chopped cilantro.",
       "ingredients": [
         "cucumber",
         "chickpeas",
@@ -2619,6 +2673,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Briny-sweet littleneck clams steamed in a fragrant broth of olive-oil braised cucumber crescents, sliced button mushrooms, fresh tarragon, thyme, and black pepper.",
+      "image": "cucumber/cucumber-dinner-steamed-clams-braised-cucumber-tarragon.webp",
+      "image_alt": "Open clams sit in tarragon broth with braised cucumber, mushrooms, and slices of crusty bread.",
       "ingredients": [
         "cucumber",
         "clams",
@@ -2714,6 +2770,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Warm Moroccan-spiced ground beef simmered with tender diced apricots, cumin, and cinnamon, spooned over fluffy buckwheat tossed with cool diced cucumber and cilantro.",
+      "image": "cucumber/cucumber-dinner-moroccan-beef-apricot-cucumber-buckwheat.webp",
+      "image_alt": "Spiced beef and orange apricot pieces are spooned over buckwheat mixed with diced cucumber and cilantro.",
       "ingredients": [
         "cucumber",
         "beef",
@@ -2810,6 +2868,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Pan-seared salmon and tender snap-trimmed asparagus served over warm brown rice with cool ginger-marinated cucumber ribbons, shiso leaves, and toasted sesame oil.",
+      "image": "cucumber/cucumber-dinner-sesame-salmon-cucumber-asparagus-bowl.webp",
+      "image_alt": "Sesame salmon and asparagus rest on brown rice beneath shaved cucumber ribbons and finely sliced shiso.",
       "ingredients": [
         "cucumber",
         "salmon",
@@ -2906,6 +2966,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing pale-emerald breakfast smoothie blending peeled cucumber, sweet apple, frozen banana, cool spearmint, fresh ginger, and cold-pressed flaxseed oil.",
+      "image": "cucumber/cucumber-smoothies-emerald-cucumber-apple-ginger-flax.webp",
+      "image_alt": "A clear glass holds a pale green cucumber and apple smoothie with a lightly frothy surface.",
       "ingredients": [
         "cucumber",
         "apple",
@@ -2992,6 +3054,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool melon-garden smoothie pairing juicy cantaloupe, peeled cucumber, fresh sweet basil, frozen banana, chia seeds, and chilled coconut water.",
+      "image": "cucumber/cucumber-smoothies-cantaloupe-cucumber-basil-chia.webp",
+      "image_alt": "Blended cantaloupe and cucumber form a pale coral smoothie with dark chia and basil flecks.",
       "ingredients": [
         "cucumber",
         "cantaloupe",
@@ -3069,6 +3133,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep purple smoothie hiding a full cup of hydrating peeled cucumber beneath wild blueberries, calming lemon balm, creamy cashews, banana, and flaxseed oil.",
+      "image": "cucumber/cucumber-smoothies-cucumber-blueberry-lemon-balm-velvet.webp",
+      "image_alt": "A clear tumbler holds a thick violet blueberry and cucumber smoothie with fine berry speckles.",
       "ingredients": [
         "cucumber",
         "blueberry",
@@ -3153,6 +3219,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ultra-creamy savory-bright green smoothie blending peeled cucumber, celery stalk, ripe avocado, sweet apple, fresh cilantro, grated ginger, and fruity olive oil.",
+      "image": "cucumber/cucumber-smoothies-cucumber-celery-avocado-cilantro-spa.webp",
+      "image_alt": "A glass of smooth bright green cucumber, celery, and avocado smoothie stands on pale stone.",
       "ingredients": [
         "cucumber",
         "celery stalk",
@@ -3247,6 +3315,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Soothing pastel-gold smoothie combining chilled chamomile tea, peeled cucumber, ripe or soaked apricots, banana, blanched sliced almonds, and almond milk.",
+      "image": "cucumber/cucumber-smoothies-cucumber-apricot-chamomile-almond.webp",
+      "image_alt": "A short clear glass holds a pale golden apricot and cucumber almond smoothie.",
       "ingredients": [
         "cucumber",
         "apricot",
@@ -3325,6 +3395,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant berry-herb smoothie blending frozen raspberries, crisp peeled cucumber, aromatic shiso leaves, two soft Medjool dates, chia seeds, and chilled coconut water.",
+      "image": "cucumber/cucumber-smoothies-cucumber-raspberry-shiso-date-velvet.webp",
+      "image_alt": "A clear glass holds a smooth ruby raspberry, cucumber, and date smoothie with fine bubbles.",
       "ingredients": [
         "cucumber",
         "raspberry",
@@ -3403,6 +3475,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny citrus smoothie combining peeled cucumber, sweet orange segments, frozen banana, golden turmeric, fresh ginger, black pepper, and silky sweet almond oil.",
+      "image": "cucumber/cucumber-smoothies-cucumber-orange-turmeric-ginger-glow.webp",
+      "image_alt": "A thick golden cucumber, orange, and turmeric smoothie fills a clear glass on pale stone.",
       "ingredients": [
         "cucumber",
         "orange",
@@ -3496,6 +3570,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool berry-mint cream smoothie blending frozen blackberries, peeled cucumber, fresh spearmint, creamy raw cashews, and sweet Medjool dates.",
+      "image": "cucumber/cucumber-smoothies-cucumber-blackberry-spearmint-cashew.webp",
+      "image_alt": "A tall glass holds a thick blackberry and cucumber cashew smoothie with a frothy purple surface.",
       "ingredients": [
         "cucumber",
         "blackberry",
@@ -3574,6 +3650,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Frosted orchard-green smoothie pairing frozen seedless green grapes, crisp peeled cucumber, sweet basil, crushed fennel seed, frozen banana, and chilled almond milk.",
+      "image": "cucumber/cucumber-smoothies-cucumber-grape-fennel-seed-cooler.webp",
+      "image_alt": "A clear tumbler holds a creamy pale green cucumber and grape smoothie with tiny flecks.",
       "ingredients": [
         "cucumber",
         "grape",
@@ -3651,6 +3729,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Smooth garden-harvest blend combining peeled cucumber, cooked or finely grated carrot, sweet apple, ginger, cinnamon, chilled oat milk, and toasted walnut oil.",
+      "image": "cucumber/cucumber-smoothies-cucumber-carrot-apple-walnut-oil.webp",
+      "image_alt": "A glass of smooth orange carrot, cucumber, and apple smoothie stands on a neutral stone surface.",
       "ingredients": [
         "cucumber",
         "carrot",
@@ -3738,6 +3818,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crystal-fresh spa press combining peeled cucumber, crisp celery stalk, sweet apple, cool spearmint leaves, fresh ginger, and bright lime juice.",
+      "image": "cucumber/cucumber-juices-classic-spa-cucumber-spearmint-celery.webp",
+      "image_alt": "Bright green cucumber and celery juice is served over ice in a short clear glass.",
       "ingredients": [
         "cucumber",
         "celery stalk",
@@ -3826,6 +3908,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky strained garden cooler uniting cool peeled cucumber, juicy ripe cantaloupe, aromatic sweet basil leaves, fresh ginger, and zesty lime.",
+      "image": "cucumber/cucumber-juices-cucumber-cantaloupe-basil-lime-cooler.webp",
+      "image_alt": "A clear tumbler holds golden cantaloupe and cucumber juice with ice floating at the surface.",
       "ingredients": [
         "cucumber",
         "cantaloupe",
@@ -3905,6 +3989,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous pale-jade tonic blending peeled cucumber, sweet seedless green grapes, fresh green shiso leaves, tender celery leaves, and lime juice.",
+      "image": "cucumber/cucumber-juices-cucumber-green-grape-shiso-tonic.webp",
+      "image_alt": "Pale green cucumber and grape tonic fills a clear tumbler with a thin ring of froth.",
       "ingredients": [
         "cucumber",
         "grape",
@@ -3983,6 +4069,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Clean digestive-friendly orchard press blending peeled cucumber, crisp sweet apple, calming lemon balm, fresh ginger, and lightly crushed fennel seed.",
+      "image": "cucumber/cucumber-juices-cucumber-apple-fennel-seed-press.webp",
+      "image_alt": "An apple and cucumber press appears yellow-green in a short clear glass filled with ice.",
       "ingredients": [
         "cucumber",
         "apple",
@@ -4064,6 +4152,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-red press balancing hydrating peeled cucumber and fresh orange juice with sweet beetroot, lively ginger, and a delicate whisper of cracked black pepper.",
+      "image": "cucumber/cucumber-juices-ruby-beet-cucumber-orange-ginger-press.webp",
+      "image_alt": "A glass of deep ruby beetroot and cucumber juice has a thin layer of red foam.",
       "ingredients": [
         "cucumber",
         "beetroot",
@@ -4144,6 +4234,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Striking violet-tinted agua fresca blending peeled cucumber, sweet blueberries, calming lemon balm, two pitted dates, and a bright squeeze of lime.",
+      "image": "cucumber/cucumber-juices-cucumber-blueberry-lemon-balm-agua-fresca.webp",
+      "image_alt": "An iced blueberry and cucumber agua fresca fills a tall glass with bright violet juice.",
       "ingredients": [
         "cucumber",
         "blueberry",
@@ -4222,6 +4314,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright golden-amber vegetable press uniting sweet carrots, cooling peeled cucumber, celery stalk, fresh orange juice, golden turmeric, ginger, and black pepper.",
+      "image": "cucumber/cucumber-juices-cucumber-carrot-turmeric-celery-press.webp",
+      "image_alt": "A clear glass holds strained golden carrot and cucumber juice with a thin ring of bubbles.",
       "ingredients": [
         "cucumber",
         "carrot",
@@ -4316,6 +4410,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Botanical mocktail press blending peeled cucumber, sweet blackberries, crisp apple, and a hint of fresh rosemary, strained crisp and lifted with cold sparkling water.",
+      "image": "cucumber/cucumber-juices-cucumber-blackberry-rosemary-spritzer.webp",
+      "image_alt": "Fine bubbles cling to the glass of a sparkling ruby blackberry and cucumber cooler over ice.",
       "ingredients": [
         "cucumber",
         "blackberry",
@@ -4403,6 +4499,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tranquil caffeine-free cooler blending chilled chamomile tea, peeled cucumber, sweet apricots, fresh spearmint, and a touch of pitted date.",
+      "image": "cucumber/cucumber-juices-cucumber-chamomile-apricot-infusion.webp",
+      "image_alt": "An apricot and chamomile infusion with cucumber appears pale gold over ice in a clear tumbler.",
       "ingredients": [
         "cucumber",
         "chamomile",
@@ -4476,6 +4574,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright rosy-green press pairing crisp peeled cucumber and sweet apple with tart fresh cranberries, fresh cilantro, sliced ginger, and Medjool dates.",
+      "image": "cucumber/cucumber-juices-cucumber-cranberry-cilantro-apple-press.webp",
+      "image_alt": "A clear tumbler holds a red cranberry, cucumber, and apple juice with ice floating on top.",
       "ingredients": [
         "cucumber",
         "cranberry",
