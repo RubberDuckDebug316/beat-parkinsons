@@ -3822,75 +3822,216 @@ dialog[data-oracle-reader-modal="true"] .oracle-md-local-link:hover {
 
 
 /* ==========================================================================
-   Masthead Primary Navigation & News / Caregiver Research Digests
+   Masthead Hamburger Navigation, Custom Nav Glyphs & News Section
    ========================================================================== */
 
-#oracle [data-node="masthead-right"] {
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* Unified Masthead Grid (Home + News) */
+#oracle [data-node="masthead"],
+#oracle .news-masthead {
+  background: var(--forest-dark);
+  color: #f5faf3;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "brand nav"
+    "brand status";
+  align-items: center;
+  column-gap: 1.2rem;
+  row-gap: .35rem;
+  padding: 1.85rem max(1.35rem, calc((100vw - 1200px) / 2)) 1.35rem;
+}
+#oracle [data-node="brand-group"],
+#oracle .news-brand-group {
+  grid-area: brand;
   display: flex !important;
   flex-direction: column !important;
-  align-items: flex-end;
-  gap: .5rem;
+  gap: .26rem;
   background: transparent;
   padding: 0;
   min-width: 0;
 }
-#oracle [data-node="masthead-nav"] {
+#oracle [data-node="masthead-nav"],
+#oracle .news-masthead-nav {
+  grid-area: nav;
+  justify-self: end;
+  align-self: start;
   display: flex !important;
-  flex-direction: row !important;
-  flex-wrap: wrap;
   align-items: center;
-  gap: .45rem;
   background: transparent;
   padding: 0;
 }
-#oracle [data-node="masthead-nav"] a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 2.15rem;
-  padding: .34rem .85rem;
-  border-radius: 999px;
-  border: 1px solid rgba(212, 230, 217, .28);
-  background: rgba(255, 255, 255, .06);
-  color: #e4f0e6;
-  font-size: .86rem;
-  font-weight: 600;
-  text-decoration: none;
-  transition: background-color .15s ease, border-color .15s ease, color .15s ease;
-}
-#oracle [data-node="masthead-nav"] a:hover {
-  background: rgba(255, 255, 255, .15);
-  border-color: rgba(229, 243, 232, .52);
-  color: #fff;
-}
-#oracle [data-node="masthead-nav"] a[aria-current="page"] {
-  background: #f5faf3;
-  color: #163628;
-  border-color: #f5faf3;
+#oracle [data-node="index-status"],
+#oracle .news-masthead-status {
+  grid-area: status;
+  justify-self: end;
+  align-self: end;
+  margin: 0;
+  color: #d0e1d3;
+  font-size: .84rem;
+  font-variant-numeric: tabular-nums;
 }
 
-/* News Masthead */
+/* Custom Navigation Glyphs (encoded via glyphs.embed.lpr) */
+.oracle-nav-glyph {
+  display: inline-block;
+  flex: none;
+  width: 1.18rem;
+  height: 1.18rem;
+  background: currentColor;
+  -webkit-mask-position: center;
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+  mask-repeat: no-repeat;
+}
+.oracle-glyph-menu {
+  -webkit-mask-image: var(--glyph-menu);
+  mask-image: var(--glyph-menu);
+}
+.oracle-glyph-cookbook {
+  -webkit-mask-image: var(--glyph-cookbook);
+  mask-image: var(--glyph-cookbook);
+}
+.oracle-glyph-news {
+  -webkit-mask-image: var(--glyph-news);
+  mask-image: var(--glyph-news);
+}
+.oracle-glyph-rss {
+  -webkit-mask-image: var(--glyph-rss);
+  mask-image: var(--glyph-rss);
+}
+
+/* Hamburger Navigation Drawer & Dropdown Menu */
+.oracle-nav-drawer {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+#oracle button.oracle-nav-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0;
+  border-radius: .68rem;
+  border: 1px solid rgba(212, 230, 217, .3);
+  background: rgba(255, 255, 255, .08);
+  color: #f3faf4;
+  cursor: pointer;
+  transition: background-color .15s ease, border-color .15s ease, transform .12s ease;
+}
+#oracle button.oracle-nav-toggle:hover {
+  background: rgba(255, 255, 255, .17);
+  border-color: rgba(232, 245, 235, .56);
+  color: #ffffff;
+}
+#oracle .oracle-nav-drawer[data-open="true"] button.oracle-nav-toggle {
+  background: #f5faf3;
+  border-color: #f5faf3;
+  color: #163628;
+}
+#oracle button.oracle-nav-toggle:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+#oracle button.oracle-nav-toggle .oracle-nav-glyph {
+  width: 1.32rem;
+  height: 1.32rem;
+}
+.oracle-nav-menu {
+  position: absolute;
+  top: calc(100% + .5rem);
+  right: 0;
+  z-index: 240;
+  min-width: 14.5rem;
+  padding: .45rem;
+  border-radius: .85rem;
+  border: 1px solid #c5d5c8;
+  background: #fcfdf9;
+  color: #1c3328;
+  box-shadow: 0 16px 42px rgba(12, 31, 22, .26), 0 3px 10px rgba(12, 31, 22, .1);
+  display: flex;
+  flex-direction: column;
+  gap: .22rem;
+}
+.oracle-nav-menu[hidden] {
+  display: none !important;
+}
+.oracle-nav-item {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  padding: .62rem .82rem;
+  border-radius: .58rem;
+  color: #1e3a2d;
+  font-size: .92rem;
+  font-weight: 650;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color .14s ease, color .14s ease;
+}
+.oracle-nav-item .oracle-nav-glyph {
+  width: 1.18rem;
+  height: 1.18rem;
+  color: #2f5e47;
+}
+.oracle-nav-item:hover {
+  background: #eaf3ec;
+  color: #122d20;
+}
+.oracle-nav-item:hover .oracle-nav-glyph {
+  color: #15422d;
+}
+.oracle-nav-item:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+.oracle-nav-item[aria-current="page"] {
+  background: #e2efe5;
+  color: #123626;
+}
+.oracle-nav-item[aria-current="page"] .oracle-nav-glyph {
+  color: #123626;
+}
+.oracle-nav-divider {
+  height: 1px;
+  margin: .22rem .4rem;
+  background: #dfe8df;
+}
+.oracle-nav-item-rss {
+  color: #3c5447;
+  font-size: .88rem;
+}
+.oracle-nav-item-rss .oracle-nav-glyph {
+  color: #b46d1e;
+}
+.oracle-nav-item-rss:hover .oracle-nav-glyph {
+  color: #935310;
+}
+
+/* News Page Base & Brand */
 body[data-oracle-news-page="true"] {
   background: #f4f5ef;
   color: #1e3228;
 }
-#oracle .news-masthead {
-  background: var(--forest-dark);
-  color: #f5faf3;
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 1.2rem;
-  padding: 2.05rem max(1.35rem, calc((100vw - 1200px) / 2)) 1.45rem;
-}
-#oracle .news-brand-group {
-  display: flex;
-  flex-direction: column;
-  gap: .28rem;
-  min-width: 0;
-}
 #oracle .news-brand-link {
   color: #f5faf3;
-  font: 600 clamp(1.45rem, 2.5vw, 2.05rem)/1.12 "Instrument Serif", Georgia, serif;
+  font: 600 clamp(1.36rem, 2.5vw, 2.05rem)/1.12 "Instrument Serif", Georgia, serif;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -3903,88 +4044,12 @@ body[data-oracle-news-page="true"] {
   line-height: 1.3;
   margin: 0;
 }
-#oracle .news-masthead-right {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: .5rem;
-}
-#oracle .news-top-nav {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: .45rem;
-}
-#oracle .news-nav-pill {
-  display: inline-flex;
-  align-items: center;
-  min-height: 2.15rem;
-  padding: .34rem .85rem;
-  border-radius: 999px;
-  border: 1px solid rgba(212, 230, 217, .28);
-  background: rgba(255, 255, 255, .06);
-  color: #e4f0e6;
-  font-size: .86rem;
-  font-weight: 600;
-  text-decoration: none;
-  transition: background-color .15s ease, border-color .15s ease, color .15s ease;
-}
-#oracle .news-nav-pill:hover {
-  background: rgba(255, 255, 255, .16);
-  border-color: rgba(229, 243, 232, .52);
-  color: #fff;
-}
-#oracle .news-nav-pill-active {
-  background: #f5faf3;
-  color: #163628;
-  border-color: #f5faf3;
-}
-#oracle .news-nav-pill-active:hover {
-  background: #ffffff;
-  color: #102a1f;
-}
-#oracle .news-nav-rss {
-  font-size: .8rem;
-  padding: .3rem .72rem;
-}
-#oracle .news-masthead-status {
-  margin: 0;
-  color: #d0e1d3;
-  font-size: .84rem;
-}
 
 /* News Container & Index */
 #oracle .news-page-wrap {
   max-width: 1200px;
   width: calc(100% - 2.7rem);
-  margin: 2rem auto 3.5rem;
-}
-#oracle .news-index-hero {
-  background: var(--paper);
-  border: 1px solid var(--border);
-  border-radius: 1rem;
-  padding: 2rem 2.2rem;
-  margin-bottom: 1.65rem;
-}
-#oracle .news-eyebrow {
-  margin: 0 0 .45rem;
-  font-size: .78rem;
-  font-weight: 700;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: #2f644a;
-}
-#oracle .news-index-title {
-  margin: 0 0 .6rem;
-  font: 600 clamp(1.8rem, 3vw, 2.45rem)/1.15 "Instrument Serif", Georgia, serif;
-  color: #173427;
-}
-#oracle .news-index-lead {
-  margin: 0;
-  max-width: 68ch;
-  color: var(--muted);
-  font-size: 1rem;
-  line-height: 1.6;
+  margin: 1.85rem auto 3.5rem;
 }
 #oracle .news-card-grid {
   display: grid;
@@ -4509,10 +4574,16 @@ body[data-oracle-news-page="true"] {
 #oracle .news-sidebar-feed-link {
   display: inline-flex;
   align-items: center;
-  font-size: .85rem;
+  gap: .45rem;
+  font-size: .86rem;
   font-weight: 700;
   color: #175239;
   text-decoration: none;
+}
+#oracle .news-sidebar-feed-link .oracle-nav-glyph {
+  width: 1rem;
+  height: 1rem;
+  color: #b46d1e;
 }
 #oracle .news-sidebar-feed-link:hover {
   text-decoration: underline;
@@ -4848,20 +4919,31 @@ dialog.news-ing-modal::backdrop {
   }
 }
 @media (max-width: 740px) {
+  #oracle [data-node="masthead"],
   #oracle .news-masthead {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 1.55rem 1.1rem 1.15rem;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "brand nav"
+      "status status";
+    align-items: start;
+    column-gap: .75rem;
+    row-gap: .5rem;
+    padding: 1.45rem 1.05rem 1rem;
   }
-  #oracle .news-masthead-right,
-  #oracle [data-node="masthead-right"] {
-    align-items: flex-start;
+  #oracle [data-node="brand"],
+  #oracle .news-brand-link {
+    font-size: clamp(1.3rem, 5.2vw, 1.65rem);
+    white-space: nowrap;
+  }
+  #oracle [data-node="index-status"],
+  #oracle .news-masthead-status {
+    justify-self: start;
+    font-size: .78rem;
   }
   #oracle .news-page-wrap {
     width: calc(100% - 1.5rem);
-    margin: 1.25rem auto 2.5rem;
+    margin: 1.15rem auto 2.5rem;
   }
-  #oracle .news-index-hero,
   #oracle .news-article-card {
     padding: 1.35rem 1.2rem;
   }

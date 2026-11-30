@@ -93,6 +93,7 @@ function ResearchIngredientTrendText(const ATrend: String): String;
 function ReadOracleURLParam(const AKey: String): String;
 function OracleBasePath: String;
 function ReadOracleMeta(const AName: String): String;
+function CreateSiteNavMenu(const AActiveSection: String): TJSHTMLElement;
 
 implementation
 
@@ -932,6 +933,158 @@ begin
       Result := True;
     end;
   FHost.addEventListener('keydown', LKey);
+end;
+
+var
+  GSiteNavDocClick: TJSEventHandler;
+  GSiteNavDocKey: TJSEventHandler;
+
+procedure BindSiteNavEvent(ATarget: TJSEventTarget; const AEventName: String;
+  AHandler: TJSEventHandler);
+begin
+  if ATarget <> nil then
+    ATarget.addEventListener(AEventName, AHandler);
+end;
+
+function CreateSiteNavMenu(const AActiveSection: String): TJSHTMLElement;
+var
+  LWrap: TJSHTMLElement;
+  LToggle: TJSHTMLElement;
+  LToggleGlyph: TJSHTMLElement;
+  LMenu: TJSHTMLElement;
+  LDivider: TJSHTMLElement;
+  LBase: String;
+
+  procedure SetOpen(AOpen: Boolean);
+  begin
+    LMenu.hidden := not AOpen;
+    if AOpen then
+    begin
+      LToggle.setAttribute('aria-expanded', 'true');
+      LToggle.setAttribute('aria-label', 'Close navigation menu');
+      LWrap.setAttribute('data-open', 'true');
+    end
+    else
+    begin
+      LToggle.setAttribute('aria-expanded', 'false');
+      LToggle.setAttribute('aria-label', 'Open navigation menu');
+      LWrap.setAttribute('data-open', 'false');
+    end;
+  end;
+
+  function MakeNavItem(const AKey, AHref, ALabel, AGlyphClass: String;
+    AActive, AExternal: Boolean): TJSHTMLAnchorElement;
+  var
+    LGlyph: TJSHTMLElement;
+    LText: TJSHTMLElement;
+  begin
+    Result := TJSHTMLAnchorElement(document.createElement('a'));
+    Result.href := AHref;
+    Result.className := 'oracle-nav-item';
+    Result.setAttribute('data-nav-item', AKey);
+    if AActive then
+      Result.setAttribute('aria-current', 'page');
+    if AExternal then
+    begin
+      Result.setAttribute('target', '_blank');
+      Result.setAttribute('rel', 'noopener');
+    end;
+    LGlyph := TJSHTMLElement(document.createElement('span'));
+    LGlyph.className := 'oracle-nav-glyph ' + AGlyphClass;
+    LGlyph.setAttribute('aria-hidden', 'true');
+    Result.appendChild(LGlyph);
+    LText := TJSHTMLElement(document.createElement('span'));
+    LText.className := 'oracle-nav-item-text';
+    LText.textContent := ALabel;
+    Result.appendChild(LText);
+  end;
+
+begin
+  if Assigned(GSiteNavDocClick) then
+  begin
+    document.removeEventListener('click', GSiteNavDocClick);
+    GSiteNavDocClick := nil;
+  end;
+  if Assigned(GSiteNavDocKey) then
+  begin
+    document.removeEventListener('keydown', GSiteNavDocKey);
+    GSiteNavDocKey := nil;
+  end;
+
+  LBase := OracleBasePath;
+  LWrap := TJSHTMLElement(document.createElement('div'));
+  LWrap.className := 'oracle-nav-drawer';
+  LWrap.setAttribute('data-oracle-nav', 'true');
+  LWrap.setAttribute('data-open', 'false');
+
+  LToggle := TJSHTMLElement(document.createElement('button'));
+  LToggle.setAttribute('type', 'button');
+  LToggle.className := 'oracle-nav-toggle';
+  LToggle.setAttribute('aria-label', 'Open navigation menu');
+  LToggle.setAttribute('aria-expanded', 'false');
+  LToggle.setAttribute('aria-haspopup', 'true');
+  LToggle.setAttribute('aria-controls', 'oracle-site-nav-menu');
+  LToggleGlyph := TJSHTMLElement(document.createElement('span'));
+  LToggleGlyph.className := 'oracle-nav-glyph oracle-glyph-menu';
+  LToggleGlyph.setAttribute('aria-hidden', 'true');
+  LToggle.appendChild(LToggleGlyph);
+  LWrap.appendChild(LToggle);
+
+  LMenu := TJSHTMLElement(document.createElement('nav'));
+  LMenu.id := 'oracle-site-nav-menu';
+  LMenu.className := 'oracle-nav-menu';
+  LMenu.setAttribute('aria-label', 'Site navigation');
+  LMenu.hidden := True;
+
+  LMenu.appendChild(MakeNavItem('research', LBase, 'Research & Recipes',
+    'oracle-glyph-cookbook', SameText(AActiveSection, 'research'), False));
+  LMenu.appendChild(MakeNavItem('news', LBase + 'news/', 'News',
+    'oracle-glyph-news', SameText(AActiveSection, 'news'), False));
+
+  LDivider := TJSHTMLElement(document.createElement('div'));
+  LDivider.className := 'oracle-nav-divider';
+  LDivider.setAttribute('role', 'separator');
+  LMenu.appendChild(LDivider);
+
+  LMenu.appendChild(MakeNavItem('rss', LBase + 'news/feed.xml', 'RSS Feed',
+    'oracle-glyph-rss', False, True));
+  LWrap.appendChild(LMenu);
+
+  BindSiteNavEvent(LToggle, 'click',
+    function(AEvent: TEventListenerEvent): Boolean
+    begin
+      AEvent.stopPropagation;
+      SetOpen(LMenu.hidden);
+      Result := False;
+    end);
+
+  GSiteNavDocClick :=
+    function(AEvent: TEventListenerEvent): Boolean
+    begin
+      if (not LMenu.hidden) and document.body.contains(LWrap) and
+        (not LWrap.contains(TJSNode(AEvent.target))) then
+        SetOpen(False);
+      Result := True;
+    end;
+  document.addEventListener('click', GSiteNavDocClick);
+
+  GSiteNavDocKey :=
+    function(AEvent: TEventListenerEvent): Boolean
+    begin
+      if (not LMenu.hidden) and document.body.contains(LWrap) and
+        (TJSKeyboardEvent(AEvent).key = 'Escape') then
+      begin
+        SetOpen(False);
+        try
+          LToggle.focus;
+        except
+        end;
+      end;
+      Result := True;
+    end;
+  document.addEventListener('keydown', GSiteNavDocKey);
+
+  Result := LWrap;
 end;
 
 end.
