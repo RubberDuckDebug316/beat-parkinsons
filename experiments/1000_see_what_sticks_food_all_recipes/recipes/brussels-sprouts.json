@@ -11,6 +11,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Savory-sweet morning skillet caramelizing pre-shaved Brussels sprouts with peeled diced apple, fragrant fresh sage, toasted almonds, walnut oil, and softly basted eggs.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-apple-sage-hash.webp",
+      "image_alt": "Two soft eggs sit in a bowl of browned Brussels sprouts and apple topped with sliced almonds.",
       "ingredients": [
         "brussels sprouts",
         "apple",
@@ -102,6 +104,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Fluffy low-heat scrambled eggs gently folded with tender olive-oil-braised shaved Brussels sprouts, fresh thyme leaves, a touch of golden turmeric, and black pepper.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-soft-thyme-scramble.webp",
+      "image_alt": "Soft scrambled eggs and braised shaved Brussels sprouts fill a shallow bowl flecked with thyme.",
       "ingredients": [
         "brussels sprouts",
         "egg",
@@ -179,6 +183,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Nutty warm buckwheat groats layered with balsamic-kissed shaved Brussels sprouts, toasted caraway seeds, celery leaf, walnut oil, and a soft-poached egg.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-buckwheat-poached-egg-bowl.webp",
+      "image_alt": "A poached egg sits on warm buckwheat groats and shredded Brussels sprouts with fresh celery leaves.",
       "ingredients": [
         "brussels sprouts",
         "buckwheat groats",
@@ -270,6 +276,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Golden oven-baked breakfast frittata uniting pre-shaved Brussels sprouts, tender diced butternut squash, fragrant rosemary, oat milk, and extra-virgin olive oil.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-butternut-rosemary-frittata.webp",
+      "image_alt": "A round golden frittata holds orange butternut squash cubes and shredded Brussels sprouts.",
       "ingredients": [
         "brussels sprouts",
         "butternut squash",
@@ -355,6 +363,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Warm Japanese-style breakfast bowl tossing tender ginger-glazed shaved Brussels sprouts and carrot ribbons over fluffy brown rice with soft eggs and toasted sesame oil.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-ginger-sesame-brown-rice-bowl.webp",
+      "image_alt": "A halved soft egg tops brown rice with shredded Brussels sprouts and thin carrots.",
       "ingredients": [
         "brussels sprouts",
         "brown rice",
@@ -446,6 +456,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Plant-based protein-rich breakfast hash sautéing pre-shaved Brussels sprouts, creamy chickpeas, sweet bell pepper, warm cumin, coriander seed, and bright cilantro.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-chickpea-cumin-skillet.webp",
+      "image_alt": "Shaved Brussels sprouts, chickpeas, and orange bell pepper fill a shallow bowl topped with fresh cilantro.",
       "ingredients": [
         "brussels sprouts",
         "chickpeas",
@@ -537,6 +549,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Bright savory-sweet breakfast bowl combining fluffy warm quinoa with orange-braised Brussels sprouts, plump dried cranberries, cinnamon, toasted almonds, and walnut oil.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-orange-cranberry-quinoa-bowl.webp",
+      "image_alt": "Toasted almonds and cranberries sit on quinoa tossed with shredded Brussels sprouts and orange.",
       "ingredients": [
         "brussels sprouts",
         "quinoa",
@@ -627,6 +641,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Plush stone-ground cornmeal polenta cooked in oat milk and broth, crowned with sweet braised shaved Brussels sprouts, toasted caraway, thyme, and olive oil.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-oat-polenta-caraway.webp",
+      "image_alt": "Braised shaved Brussels sprouts sit in a mound on a bowl of creamy golden polenta.",
       "ingredients": [
         "brussels sprouts",
         "polenta",
@@ -719,6 +735,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Hearty egg-free morning skillet tossing shredded poached chicken, pre-shaved Brussels sprouts, grated carrot, ginger, turmeric, and celery leaf in olive oil.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-poached-chicken-turmeric-hash.webp",
+      "image_alt": "Shredded poached chicken and Brussels sprouts fill a golden turmeric hash topped with celery leaves.",
       "ingredients": [
         "brussels sprouts",
         "chicken",
@@ -816,6 +834,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Cozy, soothing bowl of simmered pearl barley enriched with finely shredded Brussels sprouts melted soft in broth, fresh sage, celery stalk, and walnut oil.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-savory-barley-melted-sprouts.webp",
+      "image_alt": "Very soft shredded Brussels sprouts sit in a creamy pearl barley porridge flecked with sage.",
       "ingredients": [
         "brussels sprouts",
         "barley",
@@ -900,6 +920,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Effortless baking-dish breakfast combining pre-shaved Brussels sprouts, diced sweet red bell pepper, fresh basil, almond milk, olive oil, and fluffy baked eggs.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-bell-pepper-basil-egg-bake.webp",
+      "image_alt": "A square ceramic baking dish holds four golden portions of Brussels sprout and red pepper egg bake.",
       "ingredients": [
         "brussels sprouts",
         "bell pepper",
@@ -983,6 +1005,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Creamy garlic-sage smashed cannellini beans layered onto whole-grain toast and topped with sweet balsamic-braised shaved Brussels sprouts and olive oil.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-white-bean-sage-toast.webp",
+      "image_alt": "Braised Brussels sprouts sit on warm toast spread with a creamy white bean mash.",
       "ingredients": [
         "brussels sprouts",
         "white beans",
@@ -1076,6 +1100,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Moist morning scramble bringing together omega-3-rich poached salmon, softened shaved Brussels sprouts, aromatic dill seed, lemon zest, and olive oil.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-salmon-dill-scramble.webp",
+      "image_alt": "Flaked salmon and braised shaved Brussels sprouts are folded through soft scrambled eggs.",
       "ingredients": [
         "brussels sprouts",
         "salmon",
@@ -1159,6 +1185,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Fragrant morning skillet warming pre-shaved Brussels sprouts and pre-shredded carrots with ground coriander, cumin, fresh cilantro, and jammy soft-boiled eggs.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-coriander-carrot-egg-hash.webp",
+      "image_alt": "Two soft-boiled egg halves sit on a Brussels sprout and carrot hash topped with cilantro.",
       "ingredients": [
         "brussels sprouts",
         "carrot",
@@ -1250,6 +1278,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Toasted whole-grain tortilla folded around creamy thyme-scented cashew spread, sweet caramelized shaved Brussels sprouts, and baby spinach.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-cashew-herb-quesadilla.webp",
+      "image_alt": "Four toasted tortilla wedges show braised Brussels sprouts, spinach, and creamy cashew filling.",
       "ingredients": [
         "brussels sprouts",
         "cashew",
@@ -1341,6 +1371,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Savory woodland breakfast pairing pre-sliced button mushrooms and pre-shaved Brussels sprouts gently braised with thyme, rosemary, olive oil, and warm basted eggs.",
+      "image": "brussels-sprouts/brussels-sprouts-breakfast-mushroom-thyme-skillet.webp",
+      "image_alt": "Two softly set eggs sit in a skillet of shredded Brussels sprouts and sliced mushrooms.",
       "ingredients": [
         "brussels sprouts",
         "button mushroom",
@@ -1424,6 +1456,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright, tender shaved Brussels sprouts lightly massaged with apple cider vinegar and toasted walnut oil, tossed with peeled sweet apple, dried cranberries, and sliced almonds.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-massaged-apple-walnut-crunch-salad.webp",
+      "image_alt": "Shaved Brussels sprouts, diced apple, and chopped cranberries are tossed with toasted sliced almonds.",
       "ingredients": [
         "brussels sprouts",
         "apple",
@@ -1515,6 +1549,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized halved Brussels sprouts and spiced chickpeas piled over warm brown rice with sweet orange segments, fresh cilantro, olive oil, and tangy sumac.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-roasted-chickpea-orange-sumac-bowl.webp",
+      "image_alt": "Roasted Brussels sprouts, chickpeas, and orange segments sit over brown rice with fresh cilantro.",
       "ingredients": [
         "brussels sprouts",
         "chickpeas",
@@ -1608,6 +1644,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Silky, unexpectedly sweet blended lunch soup simmering shaved Brussels sprouts, carrots, celery stalk, bay leaf, thyme, and soaked cashews into a soothing bisque.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-velvety-carrot-cashew-winter-soup.webp",
+      "image_alt": "Satin-smooth orange Brussels sprout, carrot, and cashew soup fills a shallow ceramic bowl.",
       "ingredients": [
         "brussels sprouts",
         "carrot",
@@ -1706,6 +1744,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Zesty, refreshing midday slaw pairing finely shaved Brussels sprouts with juicy orange segments, chopped dried cranberries, sliced almonds, celery leaf, and almond oil.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-cranberry-almond-citrus-slaw.webp",
+      "image_alt": "Shaved Brussels sprouts, orange segments, and dried cranberries are tossed with celery leaves and sliced almonds.",
       "ingredients": [
         "brussels sprouts",
         "orange",
@@ -1797,6 +1837,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Satisfying lunch bowl combining tender flaked salmon with skillet-warmed shaved Brussels sprouts, pearl barley, dill seed, olive oil, and gentle Dijon-lemon glaze.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-mustard-salmon-warm-barley-bowl.webp",
+      "image_alt": "Flaked salmon sits on a warm bowl of barley and Brussels sprouts with a glossy Dijon dressing.",
       "ingredients": [
         "brussels sprouts",
         "salmon",
@@ -1888,6 +1930,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Warm jewel-toned lunch tossing roasted shaved Brussels sprouts and sweet pre-cooked beetroot over baby arugula with toasted almonds and roasted pumpkin seed oil.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-beetroot-arugula-pumpkin-oil-salad.webp",
+      "image_alt": "Roasted Brussels sprouts and beetroot cubes sit on arugula topped with sliced toasted almonds.",
       "ingredients": [
         "brussels sprouts",
         "beetroot",
@@ -1980,6 +2024,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Savory Asian-inspired plant-based bowl layering warm brown rice with ginger-tamari braised Brussels sprouts, soft seared tofu cubes, cilantro, and toasted sesame oil.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-ginger-sesame-tofu-brown-rice-bowl.webp",
+      "image_alt": "Golden tofu cubes and shaved Brussels sprouts sit over brown rice topped with chopped cilantro.",
       "ingredients": [
         "brussels sprouts",
         "tofu",
@@ -2071,6 +2117,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Hearty cafe-style harvest salad tossing shredded poached chicken, lightly braised shaved Brussels sprouts, crisp celery stalk, sweet apple, sage, and walnut oil.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-chicken-celery-harvest-salad.webp",
+      "image_alt": "Shredded poached chicken, Brussels sprouts, sliced celery, and diced apple fill a pale ceramic bowl.",
       "ingredients": [
         "brussels sprouts",
         "chicken",
@@ -2168,6 +2216,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Aromatic Moroccan-accented bowl simmering pre-shaved Brussels sprouts with snipped dried apricots, cumin, cinnamon, cooked buckwheat groats, and toasted almonds.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-buckwheat-apricot-bowl.webp",
+      "image_alt": "Warm buckwheat groats, tender Brussels sprouts, and pieces of apricot are topped with sliced almonds.",
       "ingredients": [
         "brussels sprouts",
         "buckwheat groats",
@@ -2260,6 +2310,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Crisp whole-grain flatbread spread with smooth garlic-thyme white beans, topped with caramelized balsamic shaved Brussels sprouts, baby arugula, and olive oil.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-balsamic-thyme-white-bean-flatbread.webp",
+      "image_alt": "A square-cut flatbread is topped with roasted Brussels sprouts, a white bean spread, and arugula.",
       "ingredients": [
         "brussels sprouts",
         "white beans",
@@ -2353,6 +2405,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Soft whole-grain wraps layered with warm mashed sweet potato, tender spiced shaved Brussels sprouts, black pepper, fresh cilantro, and olive oil.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-cumin-sweet-potato-cilantro-wrap.webp",
+      "image_alt": "Two flatbread wrap halves show mashed sweet potato, spiced Brussels sprouts, and fresh cilantro.",
       "ingredients": [
         "brussels sprouts",
         "sweet potato",
@@ -2443,6 +2497,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Comforting Central-European brothy lunch soup simmering shaved Brussels sprouts, thinly sliced carrot, celery stalk, cannellini beans, caraway, and bay leaf.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-celery-caraway-vegetable-soup.webp",
+      "image_alt": "Shaved Brussels sprouts, carrots, celery, and white beans fill a bowl of golden clear broth.",
       "ingredients": [
         "brussels sprouts",
         "celery stalk",
@@ -2541,6 +2597,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp-tender massaged shaved Brussels sprouts tossed with halved seedless grapes, finely chopped Brazil nuts, fresh tarragon, baby arugula, and lemon olive oil.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-grape-brazil-nut-herb-salad.webp",
+      "image_alt": "Halved red grapes and minced Brazil nuts are folded through shaved Brussels sprouts and arugula.",
       "ingredients": [
         "brussels sprouts",
         "grape",
@@ -2632,6 +2690,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Nutty cooked farro tossed warm with braised shaved Brussels sprouts, quartered artichoke hearts, fresh basil, toasted almonds, and bright olive-oil lemon dressing.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-artichoke-basil-farro-salad.webp",
+      "image_alt": "Farro, artichoke quarters, and shaved Brussels sprouts are topped with torn basil and toasted sliced almonds.",
       "ingredients": [
         "brussels sprouts",
         "artichoke",
@@ -2723,6 +2783,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Velvety spiced split red lentils simmered with grated ginger, turmeric, cumin, and melted shaved Brussels sprouts for a warming, ultra-tender midday stew.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-turmeric-red-lentil-ginger-bowl.webp",
+      "image_alt": "A bowl of golden red lentils and shredded Brussels sprouts is topped with chopped cilantro.",
       "ingredients": [
         "brussels sprouts",
         "red lentils",
@@ -2821,6 +2883,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Lively all-green warm salad tossing steamed shaved Brussels sprouts and small broccoli florets with chickpeas, fresh spearmint, sliced almonds, and cold-pressed almond oil.",
+      "image": "brussels-sprouts/brussels-sprouts-lunch-broccoli-almond-oil-green-salad.webp",
+      "image_alt": "Tender broccoli and Brussels sprouts are tossed with torn spearmint, chickpeas, and sliced almonds.",
       "ingredients": [
         "brussels sprouts",
         "broccoli",
@@ -2912,6 +2976,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Glazed flaky salmon fillets roasted alongside deeply caramelized pre-halved Brussels sprouts, fragrant thyme, rosemary, olive oil, and tangy-sweet maple balsamic.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-maple-balsamic-salmon-sheet-pan.webp",
+      "image_alt": "Two glazed salmon fillets sit beside deeply browned Brussels sprout halves in a shallow bowl.",
       "ingredients": [
         "brussels sprouts",
         "salmon",
@@ -3003,6 +3069,8 @@
       "cook_minutes": 28,
       "servings": 4,
       "summary": "Cozy autumn sheet-pan dinner roasting juicy boneless chicken thighs, pre-cubed butternut squash, and pre-halved Brussels sprouts with sage, rosemary, and olive oil.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-rosemary-chicken-butternut-sheet-pan.webp",
+      "image_alt": "Rosemary-roasted chicken thighs sit among caramelized Brussels sprouts and butternut squash cubes.",
       "ingredients": [
         "brussels sprouts",
         "chicken",
@@ -3093,6 +3161,8 @@
       "cook_minutes": 15,
       "servings": 4,
       "summary": "Comforting dairy-free pasta night coating tender whole-grain shells and sweet olive-oil-braised shaved Brussels sprouts in velvety sage-thyme cashew cream and walnut oil.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-creamy-cashew-sage-pasta.webp",
+      "image_alt": "Short pasta and tender shaved Brussels sprouts are tossed in creamy cashew and sage sauce.",
       "ingredients": [
         "brussels sprouts",
         "cashew",
@@ -3185,6 +3255,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Savory one-skillet supper braising thin tender beef strips, sweet carrot coins, and pre-halved Brussels sprouts in aromatic thyme, bay leaf, and beef broth.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-braised-beef-carrot-thyme-skillet.webp",
+      "image_alt": "Braised beef, carrot rounds, and Brussels sprout halves sit over a mound of pale mashed potatoes.",
       "ingredients": [
         "brussels sprouts",
         "beef",
@@ -3276,6 +3348,8 @@
       "cook_minutes": 26,
       "servings": 4,
       "summary": "Nutty pearl barley simmered in rich broth with golden pre-sliced button mushrooms, sweet shaved Brussels sprouts, rosemary, sage, and walnut oil.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-barley-mushroom-broth-pilaf.webp",
+      "image_alt": "Pearl barley, sliced mushrooms, and tender shredded Brussels sprouts fill a shallow bowl.",
       "ingredients": [
         "brussels sprouts",
         "barley",
@@ -3374,6 +3448,8 @@
       "cook_minutes": 12,
       "servings": 3,
       "summary": "Weeknight skillet dinner glazing tender chicken bites, shaved Brussels sprouts, sweet red bell pepper, grated ginger, and toasted sesame oil over warm brown rice.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-ginger-sesame-chicken-stir-fry.webp",
+      "image_alt": "Glazed chicken, shredded Brussels sprouts, and red pepper strips are served over warm brown rice.",
       "ingredients": [
         "brussels sprouts",
         "chicken",
@@ -3466,6 +3542,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Warm aromatic sheet-pan dinner roasting pre-halved Brussels sprouts and chickpeas with cumin, coriander, cinnamon, chopped sweet dates, toasted almonds, and cilantro.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-moroccan-chickpea-date-sheet-pan.webp",
+      "image_alt": "Roasted Brussels sprouts, chickpeas, and chopped dates are scattered with toasted almonds and cilantro.",
       "ingredients": [
         "brussels sprouts",
         "chickpeas",
@@ -3566,6 +3644,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Comforting one-pot autumn braise softening pre-halved Brussels sprouts, diced peeled apple, creamy cannellini beans, summer savory, and thyme in golden cider broth.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-apple-cider-white-bean-savory-pot.webp",
+      "image_alt": "Brussels sprout halves, white beans, and diced apple sit in a glossy golden herb broth.",
       "ingredients": [
         "brussels sprouts",
         "white beans",
@@ -3664,6 +3744,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Plush bistro plate layering velvety olive-oil mashed sweet potato with warm sage-braised shaved Brussels sprouts and tender flaky thyme salmon.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-salmon-sweet-potato-shaved-sprouts.webp",
+      "image_alt": "Two seared salmon pieces sit on orange sweet potato mash with tender shaved Brussels sprouts.",
       "ingredients": [
         "brussels sprouts",
         "salmon",
@@ -3750,6 +3832,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Earthy, soothing ragout simmering pre-sliced button mushrooms, pre-shaved Brussels sprouts, and toasted caraway in savory broth folded over cooked buckwheat groats.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-buckwheat-mushroom-caraway-ragout.webp",
+      "image_alt": "Sliced mushrooms and shredded Brussels sprouts are tossed with buckwheat groats in a shallow bowl.",
       "ingredients": [
         "brussels sprouts",
         "button mushroom",
@@ -3847,6 +3931,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Jewel-colored oven supper roasting pre-halved Brussels sprouts, chickpeas, and sweet pre-cooked beetroot with crushed fennel seed, fresh orange juice, and olive oil.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-beetroot-orange-fennel-chickpeas.webp",
+      "image_alt": "Roasted beetroot wedges, Brussels sprout halves, and chickpeas sit on arugula with fine orange zest.",
       "ingredients": [
         "brussels sprouts",
         "beetroot",
@@ -3939,6 +4025,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Holiday-worthy comfort casserole baking tender halved Brussels sprouts in velvety thyme-and-nutmeg cashew cream topped with crisp toasted sliced almonds.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-cashew-gratin-braised-sprouts.webp",
+      "image_alt": "A small baking dish holds creamy Brussels sprout gratin with a golden sliced almond crust.",
       "ingredients": [
         "brussels sprouts",
         "cashew",
@@ -4031,6 +4119,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Creamy shortcut risotto simmering cooked brown rice with golden shaved Brussels sprouts, fragrant sage, creamy cashew butter, celery leaf, and extra-virgin olive oil.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-brown-rice-risotto-sage.webp",
+      "image_alt": "Creamy brown rice with shaved Brussels sprouts and sage fills a bowl topped with celery leaves.",
       "ingredients": [
         "brussels sprouts",
         "brown rice",
@@ -4121,6 +4211,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Bright coastal skillet simmering sweet shaved Brussels sprouts in fragrant fennel-seed and saffron broth finished with tender baby clams, lemon juice, and olive oil.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-clams-fennel-olive-oil-skillet.webp",
+      "image_alt": "Baby clams and tender shredded Brussels sprouts fill a bowl of saffron broth beside whole-grain toast.",
       "ingredients": [
         "brussels sprouts",
         "clams",
@@ -4219,6 +4311,8 @@
       "cook_minutes": 26,
       "servings": 4,
       "summary": "Hearty single-pot dinner simmering tender chicken thigh bites, pearl barley, and late-added shaved Brussels sprouts in fragrant rosemary-lemon broth.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-garlic-chicken-lemon-barley-pot.webp",
+      "image_alt": "Chicken pieces, tender Brussels sprouts, and pearl barley sit with small diced vegetables in a warm bowl.",
       "ingredients": [
         "brussels sprouts",
         "chicken",
@@ -4325,6 +4419,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant wok-style skillet searing pre-halved Brussels sprouts and tender tofu cubes in ginger, toasted sesame oil, floral crushed Sichuan pepper, and cilantro.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-sichuan-sesame-charred-sprouts-tofu.webp",
+      "image_alt": "Browned tofu and charred Brussels sprouts sit on cooked brown rice with chopped cilantro.",
       "ingredients": [
         "brussels sprouts",
         "tofu",
@@ -4417,6 +4513,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Velvety stone-ground polenta bowls crowned with balsamic-glazed shaved Brussels sprouts, plumped cranberries, fresh thyme, toasted almonds, and rich walnut oil.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-polenta-balsamic-cranberry-walnut.webp",
+      "image_alt": "Braised Brussels sprouts, cranberries, and sliced almonds sit atop a shallow bowl of golden polenta.",
       "ingredients": [
         "brussels sprouts",
         "polenta",
@@ -4516,6 +4614,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Juicy rosemary-and-oat mini beef meatballs baked right beside sweet carrot rounds and pre-halved Brussels sprouts in savory olive-oil broth.",
+      "image": "brussels-sprouts/brussels-sprouts-dinner-herb-beef-meatballs-braised-sprouts.webp",
+      "image_alt": "Roasted beef meatballs sit among Brussels sprout halves and soft carrot rounds in a ceramic bowl.",
       "ingredients": [
         "brussels sprouts",
         "beef",
