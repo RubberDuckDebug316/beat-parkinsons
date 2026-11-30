@@ -11,6 +11,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Plush Nordic-inspired rolled oat porridge thickened with freshly ground golden flaxseed, bursting blueberries, Ceylon cinnamon, chopped walnuts, and oat milk.",
+      "image": "flaxseed/flaxseed-breakfast-nordic-golden-flax-oat-blueberry-porridge.webp",
+      "image_alt": "Blueberries streak a bowl of thick oat and golden flaxseed porridge topped with finely chopped toasted walnuts.",
       "ingredients": [
         "flaxseed",
         "oats",
@@ -97,6 +99,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender dairy-free buckwheat griddle cakes bound effortlessly with hydrated flaxseed gel, mashed ripe banana, fresh ginger, cinnamon, and warm olive oil.",
+      "image": "flaxseed/flaxseed-breakfast-flax-gel-banana-buckwheat-griddle-cakes.webp",
+      "image_alt": "Three browned buckwheat griddle cakes share a ceramic plate with a scattering of fresh blueberries.",
       "ingredients": [
         "flaxseed",
         "buckwheat groats",
@@ -193,6 +197,8 @@
       "cook_minutes": 28,
       "servings": 4,
       "summary": "Moist make-ahead baked oatmeal squares combining finely diced sweet apple, ground golden flaxseed binder, rolled oats, Ceylon cinnamon, vanilla, and toasted walnuts.",
+      "image": "flaxseed/flaxseed-breakfast-spiced-apple-walnut-baked-flax-oats.webp",
+      "image_alt": "Four golden baked oatmeal squares show soft apple pieces and toasted walnuts on their cut edges.",
       "ingredients": [
         "flaxseed",
         "oats",
@@ -288,6 +294,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant Indian-style savory chickpea crepes enriched with toasted ground flaxseed, grated carrot, turmeric, cumin, fresh ginger, and cilantro.",
+      "image": "flaxseed/flaxseed-breakfast-indian-savory-chickpea-flax-ginger-chilla.webp",
+      "image_alt": "Two thin golden chickpea crepes are stacked on a plate, with carrot and green herb flecks.",
       "ingredients": [
         "flaxseed",
         "chickpeas",
@@ -389,6 +397,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool probiotic kefir layered with juicy diced strawberries, freshly milled golden flaxseed, rolled oats, pumpkin seeds, and a whisper of vanilla.",
+      "image": "flaxseed/flaxseed-breakfast-kefir-strawberry-toasted-flax-parfait.webp",
+      "image_alt": "A clear glass shows layers of thickened kefir, diced strawberries, rolled oats, and chopped pumpkin seeds.",
       "ingredients": [
         "flaxseed",
         "kefir",
@@ -475,6 +485,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Velvety warm mashed sweet potato swirled with freshly ground flaxseed, almond milk, grated ginger, Ceylon cinnamon, and finely crushed pecans.",
+      "image": "flaxseed/flaxseed-breakfast-roasted-sweet-potato-flax-cinnamon-bowl.webp",
+      "image_alt": "Whipped sweet potato is swirled into a ceramic bowl and sprinkled with finely crushed toasted pecans.",
       "ingredients": [
         "flaxseed",
         "sweet potato",
@@ -561,6 +573,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Toasted rye bread layered with lemony smashed avocado, juicy cherry tomatoes, and a fragrant Maharashtrian-style toasted flaxseed, garlic, and cumin spice sprinkle.",
+      "image": "flaxseed/flaxseed-breakfast-rye-toast-avocado-maharashtrian-flax-chutney.webp",
+      "image_alt": "Rye toast is topped with mashed avocado, diced cherry tomatoes, cilantro, and a sprinkle of flaxseed chutney.",
       "ingredients": [
         "flaxseed",
         "rye bread",
@@ -657,6 +671,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Swiss-style chilled Bircher muesli soaking rolled oats, finely grated sweet apple, crushed raspberries, ground golden flaxseed, lemon juice, and yogurt overnight.",
+      "image": "flaxseed/flaxseed-breakfast-overnight-raspberry-date-golden-flax-bircher.webp",
+      "image_alt": "Bright raspberries and chopped almonds crown a bowl of creamy pink raspberry and apple muesli.",
       "ingredients": [
         "flaxseed",
         "oats",
@@ -751,6 +767,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Comforting warm pearl barley simmered in almond milk with tender chopped apricots, pure vanilla, cinnamon, pistachio, and freshly milled golden flaxseed.",
+      "image": "flaxseed/flaxseed-breakfast-warm-barley-apricot-flax-cardamom-porridge.webp",
+      "image_alt": "Tender apricot pieces and finely chopped pistachios top a bowl of creamy pearl barley porridge.",
       "ingredients": [
         "flaxseed",
         "barley",
@@ -837,6 +855,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lush no-cook breakfast pudding blending melted 70% dark chocolate, oat milk, freshly ground flaxseed, chia seeds, vanilla, and soft pitted dark cherries.",
+      "image": "flaxseed/flaxseed-breakfast-dark-chocolate-cherry-flax-chia-pudding.webp",
+      "image_alt": "Two small glass jars hold dark chocolate flax and chia pudding topped with chopped dark cherries.",
       "ingredients": [
         "flaxseed",
         "chia seed",
@@ -923,6 +943,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Golden pan-seared chickpea, cumin, and cilantro patties bound tenderly with hydrated flaxseed gel and nestled over cool cucumber-dill yogurt and romaine.",
+      "image": "flaxseed/flaxseed-lunch-mediterranean-chickpea-flax-patty-cucumber-bowl.webp",
+      "image_alt": "Three golden chickpea patties sit over shredded romaine and a cool cucumber dill yogurt dressing.",
       "ingredients": [
         "flaxseed",
         "chickpeas",
@@ -1032,6 +1054,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Jewel-bright pre-cooked beetroot wedges, juicy orange segments, tender arugula, and toasted walnuts tossed with a lemon-olive oil dressing and nutty cracked flaxseed.",
+      "image": "flaxseed/flaxseed-lunch-roasted-beetroot-orange-toasted-flax-arugula-salad.webp",
+      "image_alt": "Roasted beetroot wedges, orange segments, chopped walnuts, and cracked flaxseed are scattered across peppery arugula.",
       "ingredients": [
         "flaxseed",
         "beetroot",
@@ -1127,6 +1151,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Golden simmered butternut squash and sweet carrot soup blended with fresh ginger, turmeric, and freshly ground flaxseed for natural dairy-free silkiness.",
+      "image": "flaxseed/flaxseed-lunch-creamy-butternut-flax-ginger-bisque.webp",
+      "image_alt": "Smooth golden butternut squash soup is topped with toasted pumpkin seeds and specks of black pepper.",
       "ingredients": [
         "flaxseed",
         "butternut squash",
@@ -1225,6 +1251,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Moist flaked salmon cakes bound cleanly with hydrated golden flaxseed, fresh dill weed, lemon zest, and celery, served inside crisp romaine leaves with yogurt.",
+      "image": "flaxseed/flaxseed-lunch-flax-bound-salmon-dill-cakes-romaine-wrap.webp",
+      "image_alt": "Four romaine leaves cradle seared salmon and flax cakes with a spoonful of lemon yogurt on each.",
       "ingredients": [
         "flaxseed",
         "salmon",
@@ -1328,6 +1356,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Warm nutty brown rice topped with cumin-glazed tender carrots, curry leaves, roasted chickpeas, cool yogurt, and freshly ground toasted alsi flaxseed chutney.",
+      "image": "flaxseed/flaxseed-lunch-indian-alsi-flaxseed-carrot-brown-rice-bowl.webp",
+      "image_alt": "Glazed carrot rounds, chickpeas, and spiced flaxseed chutney top brown rice beside a dollop of yogurt.",
       "ingredients": [
         "flaxseed",
         "brown rice",
@@ -1436,6 +1466,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Pliable stovetop oat-and-flaxseed rosemary flatbreads served warm alongside a silky blended artichoke, chickpea, garlic, and lemon olive-oil dip.",
+      "image": "flaxseed/flaxseed-lunch-tuscan-white-bean-rosemary-flax-flatbread.webp",
+      "image_alt": "Torn rosemary and flaxseed flatbread surrounds a small bowl of creamy artichoke and chickpea dip.",
       "ingredients": [
         "flaxseed",
         "oats",
@@ -1538,6 +1570,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Savory sautéed shiitake mushrooms, crisp-tender broccoli, and toasted buckwheat groats coated in a ginger, sesame, and freshly milled golden flaxseed dressing.",
+      "image": "flaxseed/flaxseed-lunch-shiitake-buckwheat-noodle-sesame-flax-bowl.webp",
+      "image_alt": "Shiitake slices, broccoli florets, toasted sesame seeds, and chopped cilantro sit on a bed of buckwheat groats.",
       "ingredients": [
         "flaxseed",
         "buckwheat groats",
@@ -1636,6 +1670,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant warm cumin-cinnamon carrots and tender chickpeas tossed with barley, fresh spearmint, cilantro, lemon, olive oil, and coarsely milled golden flaxseed.",
+      "image": "flaxseed/flaxseed-lunch-moroccan-roasted-carrot-chickpea-flax-tabbouleh.webp",
+      "image_alt": "Roasted carrot chunks and chickpeas mingle with barley, flaxseed, and chopped herbs in a shallow bowl.",
       "ingredients": [
         "flaxseed",
         "carrot",
@@ -1742,6 +1778,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Creamy mashed avocado and flaky olive-oil tuna folded with crisp minced celery, dill weed, lemon, and freshly milled golden flaxseed over warm rye bread.",
+      "image": "flaxseed/flaxseed-lunch-avocado-tuna-celery-flax-rye-tartines.webp",
+      "image_alt": "Two slices of rye toast are piled with flaked tuna, mashed avocado, minced celery, and ground flaxseed.",
       "ingredients": [
         "flaxseed",
         "tuna",
@@ -1835,6 +1873,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soothing emerald broccoli and sweet leek soup thickened with pearl barley and crowned with a zesty lemon zest, garlic, thyme, and toasted ground flaxseed gremolata.",
+      "image": "flaxseed/flaxseed-lunch-broccoli-leek-barley-soup-toasted-flax-gremolata.webp",
+      "image_alt": "A bowl of green broccoli and leek soup is topped with finely chopped lemon flaxseed gremolata.",
       "ingredients": [
         "flaxseed",
         "broccoli",
@@ -1936,6 +1976,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist oven-baked salmon fillets crowned with a savory golden flaxseed, fresh dill weed, garlic, and lemon zest crust alongside tender steamed asparagus.",
+      "image": "flaxseed/flaxseed-dinner-golden-flax-herb-crusted-baked-salmon.webp",
+      "image_alt": "A baked salmon fillet has a golden flaxseed and dill crust beside a serving of asparagus spears.",
       "ingredients": [
         "flaxseed",
         "salmon",
@@ -2031,6 +2073,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Juicy herb-scented ground chicken meatballs held tender with hydrated flaxseed binder and quick oats, simmered gently in garlicky crushed tomato and fresh basil sauce.",
+      "image": "flaxseed/flaxseed-dinner-flax-bound-rosemary-chicken-meatballs-tomato-sauce.webp",
+      "image_alt": "Cooked chicken meatballs sit in a bowl of red tomato sauce scattered with torn basil.",
       "ingredients": [
         "flaxseed",
         "chicken",
@@ -2132,6 +2176,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Hearty plant-based shepherd's pie layering thyme-simmered chickpeas, shiitake mushrooms, and carrots thickened with ground flaxseed under velvety whipped sweet potato.",
+      "image": "flaxseed/flaxseed-dinner-roasted-sweet-potato-chickpea-flax-shepherds-bake.webp",
+      "image_alt": "A scoop cut from the sweet potato topping reveals chickpeas, sliced shiitakes, and diced carrot beneath.",
       "ingredients": [
         "flaxseed",
         "sweet potato",
@@ -2233,6 +2279,8 @@
       "cook_minutes": 16,
       "servings": 4,
       "summary": "Aromatic Persian-inspired lean beef patties bound tender with ground flaxseed, fresh spearmint, cilantro, and cumin, served over fragrant saffron brown rice and yogurt.",
+      "image": "flaxseed/flaxseed-dinner-persian-beef-barley-flax-herbed-kofta.webp",
+      "image_alt": "Three browned herb beef kofta rest on saffron rice beside a dollop of plain yogurt.",
       "ingredients": [
         "flaxseed",
         "beef",
@@ -2336,6 +2384,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Tender baked chicken breast strips coated in a toasty golden flaxseed, rolled oat, and fresh thyme crust served with bright lemon-dill yogurt dip.",
+      "image": "flaxseed/flaxseed-dinner-crispy-flax-coated-chicken-tenders-mustard-dip.webp",
+      "image_alt": "Golden flaxseed-crusted chicken strips are plated beside a small bowl of lemon dill yogurt dip.",
       "ingredients": [
         "flaxseed",
         "chicken",
@@ -2435,6 +2485,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Caramelized halved Brussels sprouts, sweet carrots, and white chickpeas finished off-heat with a fragrant toasted walnut, rosemary, lemon zest, and cracked flaxseed crumble.",
+      "image": "flaxseed/flaxseed-dinner-braised-fennel-brussels-sprouts-flax-walnut-crumble.webp",
+      "image_alt": "Roasted Brussels sprouts, carrot rounds, and chickpeas are scattered with a toasted walnut and flaxseed crumble.",
       "ingredients": [
         "flaxseed",
         "brussels sprouts",
@@ -2536,6 +2588,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Restorative one-pot stew simmering tender diced chicken, sweet carrots, celery, pearl barley, ginger, and turmeric, finished off-heat with velvety milled golden flaxseed.",
+      "image": "flaxseed/flaxseed-dinner-flax-thickened-turmeric-chicken-carrot-stew.webp",
+      "image_alt": "Golden chicken and barley stew fills a bowl with carrot rounds, chopped celery, and tender chicken pieces.",
       "ingredients": [
         "flaxseed",
         "chicken",
@@ -2641,6 +2695,8 @@
       "cook_minutes": 30,
       "servings": 4,
       "summary": "Tender halved sweet bell peppers brimming with savory lean beef, brown rice, crushed tomatoes, thyme, and moisture-locking ground flaxseed.",
+      "image": "flaxseed/flaxseed-dinner-mediterranean-bell-pepper-stuffed-flax-beef-rice.webp",
+      "image_alt": "Roasted red and yellow pepper halves hold a cooked beef and rice filling topped with torn basil.",
       "ingredients": [
         "flaxseed",
         "bell pepper",
@@ -2740,6 +2796,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Ginger-sesame glazed salmon topped with toasted flaxseed and sesame seeds, roasted alongside savory shiitake mushrooms and tender broccoli florets.",
+      "image": "flaxseed/flaxseed-dinner-shiitake-broccoli-flax-crusted-salmon-traybake.webp",
+      "image_alt": "A flax and sesame-crusted salmon fillet is plated with browned broccoli florets and sliced shiitakes.",
       "ingredients": [
         "flaxseed",
         "salmon",
@@ -2832,6 +2890,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Cozy risotto-style buckwheat groats simmered with sweet leeks, golden button mushrooms, fresh thyme, and garlic, finished off-heat with silky ground flaxseed and walnut.",
+      "image": "flaxseed/flaxseed-dinner-creamy-leek-button-mushroom-flax-buckwheat-risotto.webp",
+      "image_alt": "Creamy buckwheat risotto shows sliced mushrooms and leeks under a scattering of finely chopped walnuts.",
       "ingredients": [
         "flaxseed",
         "buckwheat groats",
@@ -2939,6 +2999,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep-violet morning smoothie blending frozen wild blueberries, ripe banana, rolled oats, Ceylon cinnamon, oat milk, and freshly ground golden flaxseed.",
+      "image": "flaxseed/flaxseed-smoothies-wild-blueberry-banana-flax-cinnamon-shake.webp",
+      "image_alt": "A clear tumbler holds a deep violet blueberry, banana, and flax smoothie with a softly swirled top.",
       "ingredients": [
         "flaxseed",
         "blueberry",
@@ -3015,6 +3077,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Tangy rose-pink shake pairing frozen sweet strawberries, creamy plain kefir, banana, pure vanilla, and freshly milled golden flaxseed.",
+      "image": "flaxseed/flaxseed-smoothies-strawberry-kefir-golden-flax-vanilla-bliss.webp",
+      "image_alt": "A rose pink strawberry and kefir smoothie fills a short glass with fine bubbles across the surface.",
       "ingredients": [
         "flaxseed",
         "strawberry",
@@ -3092,6 +3156,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cozy autumn-in-a-glass smoothie blending sweet peeled apple, rolled oats, Medjool date, Ceylon cinnamon, fresh ginger, almond milk, and ground golden flaxseed.",
+      "image": "flaxseed/flaxseed-smoothies-spiced-apple-oat-flax-pie-smoothie.webp",
+      "image_alt": "A speckled tan apple and oat smoothie stands in a clear glass on warm pale stone.",
       "ingredients": [
         "flaxseed",
         "apple",
@@ -3177,6 +3243,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Radiant sunrise smoothie uniting tender steamed carrot, sweet peeled orange, yogurt, golden turmeric, cracked black pepper, fresh ginger, and ground flaxseed.",
+      "image": "flaxseed/flaxseed-smoothies-golden-carrot-orange-turmeric-flax-glow.webp",
+      "image_alt": "A bright golden carrot, orange, and turmeric smoothie fills a plain glass with a nearly smooth surface.",
       "ingredients": [
         "flaxseed",
         "carrot",
@@ -3268,6 +3336,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Decadent antioxidant shake combining frozen dark sweet cherries, finely chopped 70% dark chocolate, walnuts, freshly milled brown flaxseed, and cold oat milk.",
+      "image": "flaxseed/flaxseed-smoothies-dark-chocolate-cherry-walnut-flax-velvet.webp",
+      "image_alt": "A thick burgundy-brown cherry and chocolate flax shake fills a short glass with small surface bubbles.",
       "ingredients": [
         "flaxseed",
         "cherry",
@@ -3345,6 +3415,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Thick custard-like smoothie blending chilled roasted sweet potato, Medjool date, ground golden flaxseed, Ceylon cinnamon, grated ginger, clove, and almond milk.",
+      "image": "flaxseed/flaxseed-smoothies-roasted-sweet-potato-date-flax-ginger-shake.webp",
+      "image_alt": "A spiced sweet potato and date smoothie has a thick orange swirl in a clear tumbler.",
       "ingredients": [
         "flaxseed",
         "sweet potato",
@@ -3429,6 +3501,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-crimson smoothie uniting chilled cooked beetroot, frozen raspberries, sweet pomegranate arils, oat milk, fresh orange juice, and milled golden flaxseed.",
+      "image": "flaxseed/flaxseed-smoothies-beetroot-raspberry-pomegranate-flax-ruby.webp",
+      "image_alt": "A vivid crimson beetroot, raspberry, and flax smoothie fills a clear glass with a faint foam ring.",
       "ingredients": [
         "flaxseed",
         "beetroot",
@@ -3507,6 +3581,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Aromatic twilight smoothie combining frozen blackberries, smooth almond butter, freshly milled golden flaxseed, banana, almond milk, and a whisper of culinary lavender.",
+      "image": "flaxseed/flaxseed-smoothies-blackberry-almond-flax-lavender-dream.webp",
+      "image_alt": "A deep purple blackberry almond smoothie with dark berry flecks fills a tumbler on pale stone.",
       "ingredients": [
         "flaxseed",
         "blackberry",
@@ -3584,6 +3660,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hydrating peach-gold smoothie blending chilled cantaloupe cubes, ripe apricots, fresh ginger, spearmint, coconut water, and freshly ground golden flaxseed.",
+      "image": "flaxseed/flaxseed-smoothies-apricot-cantaloupe-ginger-flax-sunshine.webp",
+      "image_alt": "A peach orange apricot and cantaloupe smoothie shows a lightly foamed surface in a clear glass.",
       "ingredients": [
         "flaxseed",
         "apricot",
@@ -3661,6 +3739,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Café-smooth chilled coffee shake pairing cold-brew coffee, frozen banana, 70% dark chocolate, Medjool date, cinnamon, oat milk, and freshly ground flaxseed.",
+      "image": "flaxseed/flaxseed-smoothies-iced-coffee-date-banana-flax-mocha-blend.webp",
+      "image_alt": "A clear glass holds a frothy tan coffee and flax smoothie with ice visible at the surface.",
       "ingredients": [
         "flaxseed",
         "coffee",
@@ -3746,6 +3826,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Soothing Peruvian herbal street tonic simmering whole golden flaxseed, toasted barley, chamomile, and spearmint into a silky strained infusion brightened with fresh lemon.",
+      "image": "flaxseed/flaxseed-juices-peruvian-emoliente-barley-flax-lemon-tonic.webp",
+      "image_alt": "A clear glass holds a strained amber barley and flaxseed tonic with a smooth surface.",
       "ingredients": [
         "flaxseed",
         "barley",
@@ -3833,6 +3915,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Traditional Ethiopian telba refresher blending lightly dry-toasted ground flaxseed with cold water, sweet Medjool date, fresh ginger, and bright lemon juice, strained silky.",
+      "image": "flaxseed/flaxseed-juices-ethiopian-telba-toasted-flax-ginger-date-cooler.webp",
+      "image_alt": "A tan toasted flaxseed and date drink fills a short glass with ice and fine foam.",
       "ingredients": [
         "flaxseed",
         "date",
@@ -3914,6 +3998,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ultra-refreshing Mexican-style agua fresca pairing pressed peeled cucumber, bright lemon, cooling spearmint, and a whisked spoonful of fine golden flaxseed.",
+      "image": "flaxseed/flaxseed-juices-mexican-agua-de-linaza-cucumber-spearmint.webp",
+      "image_alt": "A pale green cucumber and flaxseed agua fresca is poured over ice in a plain glass.",
       "ingredients": [
         "flaxseed",
         "cucumber",
@@ -3992,6 +4078,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous morning press combining cold-pressed carrot juice, fresh sweet orange, grated ginger, golden turmeric, black pepper, and briskly shaken milled golden flaxseed.",
+      "image": "flaxseed/flaxseed-juices-pressed-carrot-orange-turmeric-golden-flax-shot.webp",
+      "image_alt": "A vivid orange carrot and flaxseed tonic has a layer of fine bubbles in a clear tumbler.",
       "ingredients": [
         "flaxseed",
         "carrot",
@@ -4069,6 +4157,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Eastern European kisiel-inspired chilled berry drink lightly simmered with blueberries, cranberries, cinnamon, and whole golden flaxseed, then strained ruby-smooth.",
+      "image": "flaxseed/flaxseed-juices-baltic-blueberry-cranberry-flax-kisiel-cooler.webp",
+      "image_alt": "Deep ruby blueberry and cranberry kisiel fills a short glass with clear ice visible on top.",
       "ingredients": [
         "flaxseed",
         "blueberry",
@@ -4148,6 +4238,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep garnet tonic pressing chilled cooked beetroot, pomegranate arils, fresh ginger, and sweet orange juice, finished with briskly whisked milled golden flaxseed.",
+      "image": "flaxseed/flaxseed-juices-ruby-beetroot-pomegranate-ginger-flax-press.webp",
+      "image_alt": "A clear tumbler holds a dark crimson beetroot and pomegranate drink with froth and tiny flaxseed flecks.",
       "ingredients": [
         "flaxseed",
         "beetroot",
@@ -4226,6 +4318,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp pale-emerald orchard juice blending sweet apple, tender celery stalk, fragrant basil, and bright lemon, strained clean and shaken with fine golden flaxseed.",
+      "image": "flaxseed/flaxseed-juices-orchard-apple-celery-basil-flax-fresca.webp",
+      "image_alt": "A pale green apple and celery flaxseed fresca fills a glass with ice at the surface.",
       "ingredients": [
         "flaxseed",
         "apple",
@@ -4305,6 +4399,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Caffeine-free ruby iced tea simmering whole golden flaxseed briefly with red rooibos, then blending with strained dark cherries and pure vanilla.",
+      "image": "flaxseed/flaxseed-juices-chilled-rooibos-dark-cherry-vanilla-flax-tonic.webp",
+      "image_alt": "A chilled ruby red rooibos and cherry infusion fills a tumbler with ice against the glass.",
       "ingredients": [
         "flaxseed",
         "rooibos",
@@ -4383,6 +4479,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fragrant peach-gold press uniting juicy cantaloupe, ripe apricots, and calming lemon balm, strained smooth and whisked with fine golden flaxseed.",
+      "image": "flaxseed/flaxseed-juices-cantaloupe-apricot-lemon-balm-flax-cooler.webp",
+      "image_alt": "A frothy peach orange cantaloupe and apricot press fills a glass with fine flaxseed flecks.",
       "ingredients": [
         "flaxseed",
         "cantaloupe",
@@ -4460,6 +4558,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Aromatic jewel-toned iced tea combining strained sweet purple grapes, fresh shiso leaves, chilled mild black tea, and briskly shaken milled golden flaxseed.",
+      "image": "flaxseed/flaxseed-juices-purple-grape-shiso-black-tea-flax-iced-press.webp",
+      "image_alt": "A dark red grape and black tea tonic shows ice and fine seed flecks in a rounded glass.",
       "ingredients": [
         "flaxseed",
         "grape",
