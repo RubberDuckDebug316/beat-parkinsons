@@ -11,6 +11,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Plush stovetop rolled oats swirled with smooth roasted walnut butter, ripe banana slices, Ceylon cinnamon, chia seeds, and cold-pressed flaxseed oil.",
+      "image": "walnut/walnut-breakfast-creamy-walnut-butter-banana-cinnamon-oats.webp",
+      "image_alt": "A stoneware bowl of creamy oats is topped with banana slices, chopped walnuts, chia seeds, and cinnamon.",
       "ingredients": [
         "walnut",
         "oats",
@@ -97,6 +99,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Toasty buckwheat groats simmered soft in oat milk and topped with warm bursting blueberries, finely crushed walnuts, ginger, and walnut oil.",
+      "image": "walnut/walnut-breakfast-blueberry-buckwheat-walnut-porridge.webp",
+      "image_alt": "Jammy blueberries streak a bowl of soft buckwheat porridge scattered with finely crushed toasted walnuts.",
       "ingredients": [
         "walnut",
         "buckwheat groats",
@@ -184,6 +188,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead creamy oat-milk chia pudding folded with finely grated sweet carrot, ground walnuts, minced Medjool date, cinnamon, clove, and orange zest.",
+      "image": "walnut/walnut-breakfast-carrot-cake-walnut-chia-pudding.webp",
+      "image_alt": "Grated carrot, chopped dates, and dark chia seeds fleck the spoonable pudding in a clear jar.",
       "ingredients": [
         "walnut",
         "chia seed",
@@ -278,6 +284,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender cinnamon-stewed sweet apples simmered right in a small skillet under a fragrant blanket of finely chopped walnuts, rolled oats, ginger, and olive oil.",
+      "image": "walnut/walnut-breakfast-skillet-baked-apple-walnut-oat-crumble.webp",
+      "image_alt": "A small cast iron skillet holds tender diced apples under a toasted walnut and oat crumble.",
       "ingredients": [
         "walnut",
         "apple",
@@ -372,6 +380,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Cozy pre-cooked pearl barley warmed in oat milk with juicy cinnamon-stewed black plums, finely chopped walnuts, orange zest, and flaxseed oil.",
+      "image": "walnut/walnut-breakfast-stewed-plum-walnut-barley-bowl.webp",
+      "image_alt": "Stewed plum pieces and chopped walnuts top creamy pearl barley porridge in a stoneware bowl.",
       "ingredients": [
         "walnut",
         "barley",
@@ -458,6 +468,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Earthy rye toast spread generously with silky lemon-garlic whipped walnut cream and topped with thoroughly sauteed shiitake caps, fresh thyme, and black pepper.",
+      "image": "walnut/walnut-breakfast-savory-whipped-walnut-shiitake-rye-toast.webp",
+      "image_alt": "A slice of rye toast carries whipped walnut spread, browned shiitake slices, and small thyme leaves.",
       "ingredients": [
         "walnut",
         "shiitake mushroom",
@@ -554,6 +566,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Velvety morning cornmeal porridge melted with 70% dark chocolate, juicy tart cherries, finely chopped toasted walnuts, cinnamon, and oat milk.",
+      "image": "walnut/walnut-breakfast-dark-chocolate-cherry-walnut-cornmeal-porridge.webp",
+      "image_alt": "Glossy chocolate polenta is spooned into a bowl and topped with tart cherries and chopped walnuts.",
       "ingredients": [
         "walnut",
         "oat milk",
@@ -642,6 +656,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant golden brown-rice morning pudding steeped with saffron threads, tender diced dried apricots, finely chopped walnuts, cinnamon, and walnut oil.",
+      "image": "walnut/walnut-breakfast-saffron-apricot-walnut-brown-rice-pudding.webp",
+      "image_alt": "Golden saffron brown rice pudding shows soft apricot pieces beneath a scattering of chopped walnuts.",
       "ingredients": [
         "walnut",
         "brown rice",
@@ -729,6 +745,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Moist egg-free buckwheat griddle cakes bound with chia gel and ground walnut meal, folded with juicy grated pear, warm ginger, and cinnamon.",
+      "image": "walnut/walnut-breakfast-pear-ginger-walnut-buckwheat-pancakes.webp",
+      "image_alt": "Four small buckwheat pancakes with browned tops and irregular edges sit on a pale ceramic plate.",
       "ingredients": [
         "walnut",
         "buckwheat groats",
@@ -825,6 +843,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Smashed ripe avocado on warm rye toast crowned with an aromatic Egyptian-style dukkah of crushed walnuts, coriander seed, cumin, fennel seed, lemon, and baby arugula.",
+      "image": "walnut/walnut-breakfast-avocado-walnut-dukkah-arugula-rye-tartine.webp",
+      "image_alt": "Mashed avocado, arugula, and crushed walnut dukkah cover a thick slice of toasted rye bread.",
       "ingredients": [
         "walnut",
         "avocado",
@@ -926,6 +946,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant ruby spread pulsing pre-cooked beetroot with toasted walnuts, fresh cilantro, coriander seed, garlic, pomegranate arils, and lemon served alongside soft rye toast.",
+      "image": "walnut/walnut-lunch-georgian-beetroot-walnut-pkhali-rye-plate.webp",
+      "image_alt": "Ruby beetroot and walnut spread is scattered with pomegranate arils and served beside strips of rye bread.",
       "ingredients": [
         "walnut",
         "beetroot",
@@ -1027,6 +1049,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Silky autumn soup blending simmered pre-cubed butternut squash with soaked toasted walnuts, fragrant sage, onion, garlic, and roasted walnut oil.",
+      "image": "walnut/walnut-lunch-butternut-squash-toasted-walnut-sage-soup.webp",
+      "image_alt": "Silky orange squash soup is finished with chopped walnuts, scattered sage, and a thin oil drizzle.",
       "ingredients": [
         "walnut",
         "butternut squash",
@@ -1122,6 +1146,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Middle Eastern roasted red bell pepper and toasted walnut muhammara spooned over tender chickpeas, diced cucumber, romaine lettuce, cumin, and pomegranate arils.",
+      "image": "walnut/walnut-lunch-muhammara-bell-pepper-walnut-chickpea-bowl.webp",
+      "image_alt": "Red pepper muhammara sits beside a chickpea and chopped cucumber salad scattered with pomegranate arils.",
       "ingredients": [
         "walnut",
         "bell pepper",
@@ -1224,6 +1250,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Nutty warm pearl barley tossed with olive-oil-softened sweet apple slices, peppery baby arugula, finely chopped toasted walnuts, fresh thyme, and lemon-walnut vinaigrette.",
+      "image": "walnut/walnut-lunch-warm-barley-roasted-apple-walnut-arugula-salad.webp",
+      "image_alt": "Golden apple slices, pearl barley, torn arugula, and chopped walnuts fill a shallow stoneware bowl.",
       "ingredients": [
         "walnut",
         "barley",
@@ -1317,6 +1345,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Smashed chickpeas folded with ripe avocado, finely minced celery, fresh tarragon, lemon, and crushed toasted walnuts nestled into crisp tender romaine hearts.",
+      "image": "walnut/walnut-lunch-tarragon-walnut-celery-chickpea-romaine-cups.webp",
+      "image_alt": "Three crisp romaine leaves hold a chunky chickpea, celery, and walnut filling flecked with herbs.",
       "ingredients": [
         "walnut",
         "chickpeas",
@@ -1412,6 +1442,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Nourishing golden bisque simmering sweet carrots and quick-cooking red lentils with ginger, turmeric, black pepper, and blended toasted walnuts.",
+      "image": "walnut/walnut-lunch-spiced-carrot-red-lentil-walnut-bisque.webp",
+      "image_alt": "Smooth carrot and lentil bisque fills a shallow bowl, with finely crushed walnuts in the center.",
       "ingredients": [
         "walnut",
         "carrot",
@@ -1505,6 +1537,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Warm brown rice and tender-steamed broccoli florets tossed in an emerald basil-walnut-olive oil pesto brightened with garlic and fresh lemon.",
+      "image": "walnut/walnut-lunch-broccoli-basil-walnut-pesto-brown-rice-bowl.webp",
+      "image_alt": "Broccoli florets and brown rice are coated in green walnut basil pesto in a speckled bowl.",
       "ingredients": [
         "walnut",
         "broccoli",
@@ -1596,6 +1630,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fluffy warm buckwheat groats tossed with quartered marinated artichoke hearts, finely chopped toasted walnuts, celery leaf, roasted garlic, and lemon-olive dressing.",
+      "image": "walnut/walnut-lunch-artichoke-lemon-walnut-buckwheat-salad.webp",
+      "image_alt": "Tender artichoke pieces and buckwheat groats are tossed with chopped walnuts and finely grated lemon zest.",
       "ingredients": [
         "walnut",
         "buckwheat groats",
@@ -1692,6 +1728,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing plant-based chilled soup blending soaked walnuts and oat milk into cool cream with finely grated cucumber, fresh dill, garlic, lemon, and olive oil.",
+      "image": "walnut/walnut-lunch-chilled-cucumber-dill-walnut-tarator-soup.webp",
+      "image_alt": "A bowl of pale cucumber and walnut soup is flecked with dill and finished with oil.",
       "ingredients": [
         "walnut",
         "cucumber",
@@ -1780,6 +1818,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Blistered sweet red grapes and thinly sliced celery tossed over finely chopped romaine with toasted walnuts, rosemary, walnut oil, and lemon vinaigrette.",
+      "image": "walnut/walnut-lunch-roasted-grape-celery-walnut-romaine-bowl.webp",
+      "image_alt": "Glossy roasted grape halves sit among romaine leaves, curled celery slices, and chopped walnuts.",
       "ingredients": [
         "walnut",
         "grape",
@@ -1876,6 +1916,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Fragrant Fesenjan-style stew simmering tender chicken bites in a velvet sauce of finely ground toasted walnuts, pure pomegranate juice, saffron, cinnamon, and warm brown rice.",
+      "image": "walnut/walnut-dinner-persian-pomegranate-walnut-saffron-chicken.webp",
+      "image_alt": "Pomegranate arils scatter over braised chicken pieces in thick walnut sauce served on brown rice.",
       "ingredients": [
         "walnut",
         "chicken",
@@ -1971,6 +2013,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky omega-3-rich salmon fillets pressed with a moist herb-walnut crumble of finely ground walnuts, rosemary, lemon zest, and olive oil beside tender asparagus.",
+      "image": "walnut/walnut-dinner-walnut-rosemary-lemon-crusted-baked-salmon.webp",
+      "image_alt": "Two baked salmon fillets with a golden walnut crust sit beside asparagus spears on a ceramic plate.",
       "ingredients": [
         "walnut",
         "salmon",
@@ -2061,6 +2105,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Buckwheat soba noodles glazed in a traditional Italian salsa di noci made from soaked walnuts, oat milk, olive oil, fragrant sage, and tender baby spinach.",
+      "image": "walnut/walnut-dinner-ligurian-walnut-garlic-sage-soba-noodles.webp",
+      "image_alt": "Soba noodles and wilted spinach glisten with creamy walnut sauce in a shallow stoneware bowl.",
       "ingredients": [
         "walnut",
         "buckwheat groats",
@@ -2155,6 +2201,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Sweet halved bell peppers baked tender around a juicy Mediterranean filling of finely chopped walnuts, thoroughly sauteed shiitake mushrooms, brown rice, tomato, and basil.",
+      "image": "walnut/walnut-dinner-crushed-walnut-shiitake-stuffed-bell-peppers.webp",
+      "image_alt": "Roasted red and yellow pepper halves are filled with brown rice, shiitake slices, tomato, and chopped walnuts.",
       "ingredients": [
         "walnut",
         "bell pepper",
@@ -2251,6 +2299,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Caramelized golden cauliflower florets and tender chickpeas finished with a lively bright gremolata of finely minced walnuts, cilantro, lemon zest, cumin, and olive oil.",
+      "image": "walnut/walnut-dinner-cauliflower-steaks-cumin-walnut-gremolata-chickpeas.webp",
+      "image_alt": "Roasted cauliflower florets and chickpeas share an ivory plate under a finely chopped walnut and herb gremolata.",
       "ingredients": [
         "walnut",
         "cauliflower",
@@ -2348,6 +2398,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Warmly spiced North African stew simmering chickpeas, sweet carrots, plump dried apricots, ginger, cinnamon, and coriander seed topped with finely chopped toasted walnuts.",
+      "image": "walnut/walnut-dinner-moroccan-apricot-walnut-chickpea-tagine.webp",
+      "image_alt": "A bowl of chickpea tagine holds tender carrots and apricots beneath a scattering of chopped walnuts.",
       "ingredients": [
         "walnut",
         "chickpeas",
@@ -2450,6 +2502,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Cozy stove-simmered pearl barley enriched with blended walnut cream, sweet caramelized shaved Brussels sprouts, fresh sage, lemon zest, and cracked black pepper.",
+      "image": "walnut/walnut-dinner-brussels-sprouts-walnut-barley-risotto.webp",
+      "image_alt": "Creamy pearl barley risotto is studded with shaved Brussels sprouts and topped with chopped walnuts.",
       "ingredients": [
         "walnut",
         "barley",
@@ -2546,6 +2600,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Hearty plant-based ragout of finely pulsed walnuts, tender brown lentils, crushed tomatoes, garlic, fennel seed, and rosemary ladled over velvet roasted butternut squash.",
+      "image": "walnut/walnut-dinner-smoky-walnut-lentil-ragout-butternut-squash.webp",
+      "image_alt": "Chunky tomato, lentil, and walnut ragout is spooned over golden roasted butternut squash cubes.",
       "ingredients": [
         "walnut",
         "butternut squash",
@@ -2641,6 +2697,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender-crisp broccoli and golden tofu cubes tossed with ginger, garlic, sesame oil, tamari, and finely chopped toasted walnuts over steaming brown rice.",
+      "image": "walnut/walnut-dinner-ginger-sesame-walnut-broccoli-tofu-skillet.webp",
+      "image_alt": "Golden tofu cubes, glossy broccoli florets, and chopped walnuts are piled over warm brown rice.",
       "ingredients": [
         "walnut",
         "tofu",
@@ -2742,6 +2800,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Fragrant South Asian-inspired golden curry simmering diced sweet potato and tender peas in a silky blended sauce of soaked walnuts, turmeric, ginger, coriander seed, and curry leaf.",
+      "image": "walnut/walnut-dinner-turmeric-walnut-velvet-sweet-potato-korma.webp",
+      "image_alt": "A golden curry with cubed sweet potato, green peas, and dark curry leaves sits beside brown rice.",
       "ingredients": [
         "walnut",
         "sweet potato",
@@ -2842,6 +2902,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep purple antioxidant smoothie blending smooth walnut butter with wild blueberries, frozen banana, chilled oat milk, Ceylon cinnamon, and flaxseed oil.",
+      "image": "walnut/walnut-smoothies-wild-blueberry-walnut-banana-shake.webp",
+      "image_alt": "A deep purple blueberry and banana smoothie fills a clear glass, with a soft swirl on top.",
       "ingredients": [
         "walnut",
         "blueberry",
@@ -2925,6 +2987,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Decadent ruby-chocolate smoothie blending soaked raw walnuts with frozen tart cherries, finely chopped 70% dark chocolate, pitted Medjool date, and chilled oat milk.",
+      "image": "walnut/walnut-smoothies-tart-cherry-dark-chocolate-walnut-velvet.webp",
+      "image_alt": "A smooth tart cherry and dark chocolate walnut smoothie fills a low glass with a deep red swirl.",
       "ingredients": [
         "walnut",
         "cherry",
@@ -3004,6 +3068,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy cafe-style morning blend uniting chilled brewed coffee, soaked toasted walnuts, frozen banana, Medjool dates, oat milk, and Ceylon cinnamon.",
+      "image": "walnut/walnut-smoothies-chilled-coffee-date-walnut-morning-frappe.webp",
+      "image_alt": "A clear tumbler holds a tan coffee, date, and walnut frappe with bubbles around the ice.",
       "ingredients": [
         "walnut",
         "coffee",
@@ -3082,6 +3148,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant magenta blend combining pre-cooked chilled red beetroot, blackberries, soaked walnuts, fresh ginger, banana, and chilled oat milk.",
+      "image": "walnut/walnut-smoothies-beetroot-blackberry-walnut-ginger-blend.webp",
+      "image_alt": "A vivid magenta beetroot and blackberry smoothie fills a clear glass with fine bubbles across its surface.",
       "ingredients": [
         "walnut",
         "beetroot",
@@ -3168,6 +3236,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Comforting autumn shake blending sweet peeled apple, rolled oats, smooth walnut butter, Medjool date, Ceylon cinnamon, clove, and chilled oat milk.",
+      "image": "walnut/walnut-smoothies-spiced-apple-cinnamon-walnut-oat-shake.webp",
+      "image_alt": "Two glasses hold a creamy tan apple and walnut oat shake lightly dusted with cinnamon.",
       "ingredients": [
         "walnut",
         "apple",
@@ -3253,6 +3323,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lush golden smoothie uniting chilled steamed butternut squash with smooth walnut butter, sweet Medjool dates, ginger, cinnamon, chia seeds, and oat milk.",
+      "image": "walnut/walnut-smoothies-butternut-squash-date-walnut-harvest-blend.webp",
+      "image_alt": "Two clear tumblers hold a thick golden butternut squash smoothie with gentle swirls on top.",
       "ingredients": [
         "walnut",
         "butternut squash",
@@ -3337,6 +3409,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool mint-chip-inspired smoothie blending ripe avocado, soaked walnuts, fresh peppermint leaves, 70% dark chocolate, banana, and chilled oat milk.",
+      "image": "walnut/walnut-smoothies-avocado-peppermint-cacao-walnut-cream.webp",
+      "image_alt": "Two short crystal clear glasses hold pale green avocado and peppermint smoothies flecked with dark chocolate.",
       "ingredients": [
         "walnut",
         "avocado",
@@ -3415,6 +3489,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunny citrus-ginger blend pairing chilled steamed carrots, peeled navel orange, soaked walnuts, turmeric, cracked black pepper, and oat milk.",
+      "image": "walnut/walnut-smoothies-orange-turmeric-carrot-walnut-sunshine-blend.webp",
+      "image_alt": "A short glass holds a smooth marigold carrot and orange smoothie with a swirl across the top.",
       "ingredients": [
         "walnut",
         "orange",
@@ -3500,6 +3576,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Caffeine-free ruby afternoon smoothie blending chilled brewed rooibos tea, ripe black plum, raspberries, smooth walnut butter, banana, and chia seeds.",
+      "image": "walnut/walnut-smoothies-plum-raspberry-rooibos-walnut-shake.webp",
+      "image_alt": "A vivid red raspberry, plum, and rooibos smoothie fills a chilled tumbler beside a terracotta linen.",
       "ingredients": [
         "walnut",
         "rooibos",
@@ -3578,6 +3656,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating peach-gold smoothie uniting chilled cantaloupe cubes, soaked walnuts, soft dried apricots, fresh ginger, lemon balm, and oat milk.",
+      "image": "walnut/walnut-smoothies-cantaloupe-apricot-ginger-walnut-silk.webp",
+      "image_alt": "Two clear glasses hold smooth peach-colored cantaloupe and apricot smoothies on a pale wooden tabletop.",
       "ingredients": [
         "walnut",
         "cantaloupe",
@@ -3656,6 +3736,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool, silky horchata-style refreshment blending soaked walnuts with Medjool dates, Ceylon cinnamon, bright orange zest, and a whisper of anise seed, strained smooth.",
+      "image": "walnut/walnut-juices-cinnamon-date-strained-walnut-horchata.webp",
+      "image_alt": "A clear glass of creamy beige walnut horchata is poured over ice beside a matching pitcher.",
       "ingredients": [
         "walnut",
         "date",
@@ -3736,6 +3818,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Golden chilled walnut milk elixir infused with steeped saffron threads, soothing digestive fennel seed, cinnamon, a pinch of black pepper, and Medjool dates.",
+      "image": "walnut/walnut-juices-saffron-fennel-walnut-botanical-cooler.webp",
+      "image_alt": "A sunny yellow saffron and walnut drink fills a short clear glass with ice at the top.",
       "ingredients": [
         "walnut",
         "saffron",
@@ -3823,6 +3907,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Citrus-bright strained cooler blending soaked walnuts with sliced ginger, golden turmeric, and Medjool dates, then swirling in freshly squeezed orange juice.",
+      "image": "walnut/walnut-juices-orange-ginger-turmeric-walnut-agua-fresca.webp",
+      "image_alt": "A glass and pitcher hold bright orange walnut agua fresca, with ice floating at the surface.",
       "ingredients": [
         "walnut",
         "orange",
@@ -3903,6 +3989,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvet pink-ruby evening elixir uniting strained soaked walnut water with tart cherry juice, 100% pomegranate juice, spearmint, and a touch of cinnamon.",
+      "image": "walnut/walnut-juices-tart-cherry-pomegranate-walnut-ruby-cooler.webp",
+      "image_alt": "Two glasses and a pitcher hold a raspberry-colored cherry, pomegranate, and walnut drink with fine foam.",
       "ingredients": [
         "walnut",
         "cherry",
@@ -3981,6 +4069,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing spiced iced chai blending soaked walnuts with chilled strong black tea, ginger, clove, cinnamon, and Medjool dates, strained silky smooth.",
+      "image": "walnut/walnut-juices-spiced-black-tea-walnut-iced-chai-tonic.webp",
+      "image_alt": "A clear pitcher stands behind a tumbler of tan walnut chai tonic poured over ice.",
       "ingredients": [
         "walnut",
         "black tea",
@@ -4067,6 +4157,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soothing caffeine-free afternoon nectar combining chilled chamomile tea, fresh apple juice, lemon balm leaves, and lightly strained soaked walnut water.",
+      "image": "walnut/walnut-juices-chamomile-apple-lemon-balm-walnut-nectar.webp",
+      "image_alt": "Pale golden chamomile and apple walnut nectar fills a small glass and a clear handled pitcher.",
       "ingredients": [
         "walnut",
         "chamomile",
@@ -4145,6 +4237,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Amber herbal cooler blending chilled brewed rooibos tea with soaked walnuts, fragrant orange zest, Ceylon cinnamon, and sweet Medjool dates, strained crystal smooth.",
+      "image": "walnut/walnut-juices-rooibos-cinnamon-orange-walnut-cooler.webp",
+      "image_alt": "Amber rooibos and orange walnut cooler is served over ice in a clear glass beside its pitcher.",
       "ingredients": [
         "walnut",
         "rooibos",
@@ -4225,6 +4319,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp spa-green hydrating press uniting peeled cucumber, celery stalk, fresh spearmint, and lemon with silky strained soaked walnut water.",
+      "image": "walnut/walnut-juices-cucumber-spearmint-celery-walnut-garden-tonic.webp",
+      "image_alt": "A bright green cucumber and celery walnut tonic fills a clear tumbler with ice across the top.",
       "ingredients": [
         "walnut",
         "cucumber",
@@ -4305,6 +4401,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous amber nectar pairing freshly pressed carrot, sweet apple, and ginger juice with light strained soaked walnut water and turmeric.",
+      "image": "walnut/walnut-juices-carrot-apple-ginger-walnut-golden-press.webp",
+      "image_alt": "An orange carrot and apple walnut drink fills a clear glass with a lightly frothy surface.",
       "ingredients": [
         "walnut",
         "carrot",
@@ -4386,6 +4484,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light chocolate-mint refreshment blending soaked walnuts with melted 70% dark chocolate, pitted Medjool dates, fresh peppermint, and cold water, strained silky.",
+      "image": "walnut/walnut-juices-dark-cacao-peppermint-date-walnut-chilled-brew.webp",
+      "image_alt": "A smooth iced chocolate and walnut drink fills a straight clear glass on warm pale stone.",
       "ingredients": [
         "walnut",
         "dark chocolate",
