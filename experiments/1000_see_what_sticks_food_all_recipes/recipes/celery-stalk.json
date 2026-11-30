@@ -11,6 +11,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Soft skillet eggs folded with finely diced celery stalk, sweet onion, olive oil, and freshly cracked black pepper.",
+      "image": "celery-stalk/celery-breakfast-pepper-egg-scramble.webp",
+      "image_alt": "Soft scrambled eggs and diced celery fill a shallow plate topped with chopped fresh parsley.",
       "ingredients": [
         "celery stalk",
         "egg",
@@ -93,6 +95,8 @@
       "cook_minutes": 10,
       "servings": 1,
       "summary": "Warm rolled oats simmered with sauteed celery stalk, tender onion, cracked black pepper, and a soft-cooked egg.",
+      "image": "celery-stalk/celery-breakfast-savory-oat-bowl.webp",
+      "image_alt": "A poached egg with a runny yolk tops a bowl of savory celery and onion oats.",
       "ingredients": [
         "celery stalk",
         "oats",
@@ -186,6 +190,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy mashed avocado topped with crisp diced celery stalk, fresh lemon juice, olive oil, and cracked black pepper.",
+      "image": "celery-stalk/celery-breakfast-avocado-toast.webp",
+      "image_alt": "Diced seasoned celery sits on toast spread with creamy green mashed avocado.",
       "ingredients": [
         "celery stalk",
         "avocado",
@@ -266,6 +272,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Protein-rich cottage cheese layered with crunchy celery stalk, ripe tomato, black pepper, dill, and olive oil.",
+      "image": "celery-stalk/celery-breakfast-cottage-herb-bowl.webp",
+      "image_alt": "Chopped tomato and thin celery slices sit on herbed cottage cheese with olive oil and dill.",
       "ingredients": [
         "celery stalk",
         "cottage cheese",
@@ -344,6 +352,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Golden diced sweet potato pan-roasted with celery stalk, sweet onion, bell pepper, garlic, and cracked black pepper.",
+      "image": "celery-stalk/celery-breakfast-sweet-potato-hash.webp",
+      "image_alt": "Golden sweet potato cubes, sliced celery, diced onion, and red pepper fill a warm skillet hash.",
       "ingredients": [
         "celery stalk",
         "sweet potato",
@@ -434,6 +444,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lightly smashed chickpeas folded with crisp celery stalk, finely diced onion, lemon juice, olive oil, and black pepper.",
+      "image": "celery-stalk/celery-lunch-chickpea-smash.webp",
+      "image_alt": "Chickpea and celery salad sits on a bed of soft greens in a shallow ceramic bowl.",
       "ingredients": [
         "celery stalk",
         "chickpea",
@@ -522,6 +534,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Thinly shaved celery stalk and crisp apple tossed with toasted walnuts, lemon vinaigrette, parsley, and black pepper.",
+      "image": "celery-stalk/celery-lunch-apple-walnut-crunch.webp",
+      "image_alt": "Thin apple sticks, sliced celery, and pieces of toasted walnuts are tossed with chopped parsley.",
       "ingredients": [
         "celery stalk",
         "apple",
@@ -609,6 +623,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Olive-oil tuna tossed with crunchy celery stalk, minced onion, fresh lemon, and black pepper tucked into crisp lettuce leaves.",
+      "image": "celery-stalk/celery-lunch-tuna-herb-wrap.webp",
+      "image_alt": "Three soft lettuce cups are filled with flaked tuna and finely chopped celery and onion.",
       "ingredients": [
         "celery stalk",
         "tuna",
@@ -696,6 +712,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Comforting red lentil soup built on a fragrant base of celery stalk, onion, carrot, garlic, turmeric, and black pepper.",
+      "image": "celery-stalk/celery-lunch-red-lentil-potage.webp",
+      "image_alt": "A shallow ceramic bowl holds a thick golden red lentil potage with small pieces of celery.",
       "ingredients": [
         "celery stalk",
         "lentil",
@@ -799,6 +817,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender braised celery stalk and white beans warmed with onion, garlic, lemon zest, olive oil, and black pepper over toast.",
+      "image": "celery-stalk/celery-lunch-white-bean-tartine.webp",
+      "image_alt": "White beans and sliced celery are piled on warm whole-grain toast topped with fine lemon zest.",
       "ingredients": [
         "celery stalk",
         "white bean",
@@ -895,6 +915,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fast weeknight stir-fry pairing sliced chicken with crisp-tender celery stalk, onion, fresh ginger, garlic, and black pepper.",
+      "image": "celery-stalk/celery-dinner-ginger-chicken-stirfry.webp",
+      "image_alt": "Ginger-glazed chicken strips, sliced celery, and soft sweet onion sit together in a shallow bowl.",
       "ingredients": [
         "celery stalk",
         "chicken",
@@ -991,6 +1013,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Tender baked cod nestled over softly braised celery stalk, sweet onion, garlic, olive oil, lemon, and black pepper.",
+      "image": "celery-stalk/celery-dinner-braised-lemon-cod.webp",
+      "image_alt": "A flaky cod fillet sits on braised celery and onions topped with chopped fresh parsley.",
       "ingredients": [
         "celery stalk",
         "cod",
@@ -1087,6 +1111,8 @@
       "cook_minutes": 28,
       "servings": 3,
       "summary": "One-pan roasted celery stalk, sweet carrots, onion, garlic, and herb-rubbed chicken seasoned with thyme and black pepper.",
+      "image": "celery-stalk/celery-dinner-sheetpan-herb-chicken.webp",
+      "image_alt": "Roasted chicken pieces, carrot rounds, and thick celery slices share a plate flecked with thyme.",
       "ingredients": [
         "celery stalk",
         "chicken",
@@ -1184,6 +1210,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Savory one-skillet rice bowl with crisp celery stalk, browned tofu, sweet onion, bell pepper, garlic, and bold black pepper.",
+      "image": "celery-stalk/celery-dinner-tofu-pepper-rice-skillet.webp",
+      "image_alt": "Golden tofu cubes, celery, and red and yellow pepper pieces are tossed through cooked rice.",
       "ingredients": [
         "celery stalk",
         "tofu",
@@ -1280,6 +1308,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Smooth, easy-to-swallow soup blending sweet celery stalk, tender potato, sauteed onion, garlic, thyme, and black pepper.",
+      "image": "celery-stalk/celery-dinner-velvety-celery-soup.webp",
+      "image_alt": "Cracked black pepper sits on a bowl of smooth pale celery and potato soup.",
       "ingredients": [
         "celery stalk",
         "potato",
@@ -1374,6 +1404,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright green blend of chopped celery stalk, crisp apple, spinach, fresh ginger, lemon juice, and chilled water.",
+      "image": "celery-stalk/celery-smoothie-green-apple-ginger.webp",
+      "image_alt": "A short clear glass holds a smooth vivid green celery, green apple, and ginger smoothie.",
       "ingredients": [
         "celery stalk",
         "apple",
@@ -1452,6 +1484,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing tropical green smoothie with celery stalk, sweet pineapple, cool cucumber, fresh mint, lime, and coconut water.",
+      "image": "celery-stalk/celery-smoothie-pineapple-mint.webp",
+      "image_alt": "Fine foam tops a short glass of bright green celery, pineapple, and mint smoothie.",
       "ingredients": [
         "celery stalk",
         "pineapple",
@@ -1529,6 +1563,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky, filling smoothie blending celery stalk, ripe avocado, Greek yogurt, cucumber, lemon, and a drizzle of honey.",
+      "image": "celery-stalk/celery-smoothie-avocado-yogurt.webp",
+      "image_alt": "A clear tumbler holds a creamy pale green celery, avocado, and Greek yogurt smoothie.",
       "ingredients": [
         "celery stalk",
         "avocado",
@@ -1614,6 +1650,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Mild-tasting purple berry smoothie hiding finely chopped celery stalk with blueberries, oats, banana, cinnamon, and almond milk.",
+      "image": "celery-stalk/celery-smoothie-blueberry-oat.webp",
+      "image_alt": "A short clear glass holds a creamy purple celery, blueberry, and oat smoothie flecked with berries.",
       "ingredients": [
         "celery stalk",
         "blueberry",
@@ -1690,6 +1728,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Naturally sweet ripe pear balanced with crisp celery stalk, baby spinach, bright lime, and a hint of fresh ginger.",
+      "image": "celery-stalk/celery-smoothie-pear-spinach-lime.webp",
+      "image_alt": "A tall clear glass holds a smooth green celery, pear, and spinach smoothie.",
       "ingredients": [
         "celery stalk",
         "pear",
@@ -1768,6 +1808,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean, crisp fresh celery stalk juice brightened with fresh lemon; works in a juicer or blended and strained.",
+      "image": "celery-stalk/celery-juice-classic-lemon.webp",
+      "image_alt": "A clear tumbler holds fresh bright green cold-pressed celery and lemon juice.",
       "ingredients": [
         "celery stalk",
         "lemon",
@@ -1824,6 +1866,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lightly sweet green juice combining celery stalk, apple, cool cucumber, garden mint, and a splash of lemon.",
+      "image": "celery-stalk/celery-juice-apple-cucumber-mint.webp",
+      "image_alt": "Ice floats in a clear glass of bright green celery, apple, and cucumber cooler.",
       "ingredients": [
         "celery stalk",
         "apple",
@@ -1896,6 +1940,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant golden-green juice pairing celery stalk, sweet carrot, fresh ginger, turmeric, lemon, and a pinch of black pepper.",
+      "image": "celery-stalk/celery-juice-carrot-ginger-pepper.webp",
+      "image_alt": "A short glass holds a smooth golden orange celery, carrot, and ginger tonic.",
       "ingredients": [
         "celery stalk",
         "carrot",
@@ -1974,6 +2020,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sweet-tart juice balancing fresh celery stalk with juicy pineapple, fresh ginger, and bright lime.",
+      "image": "celery-stalk/celery-juice-pineapple-lime.webp",
+      "image_alt": "Ice cubes sit in a green-yellow celery, pineapple, and lime refresher in a clear glass.",
       "ingredients": [
         "celery stalk",
         "pineapple",
@@ -2037,6 +2085,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Earthy-crisp ruby juice blending fresh celery stalk, scrubbed red beet, crisp apple, ginger, and fresh lemon.",
+      "image": "celery-stalk/celery-juice-beet-apple-press.webp",
+      "image_alt": "A tall clear glass holds a deep ruby celery, beetroot, and green apple press.",
       "ingredients": [
         "celery stalk",
         "beet",
@@ -2110,6 +2160,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Gentle custard-soft scrambled eggs folded with finely diced celery stalk, flaky cooked salmon, fresh tarragon, black pepper, and extra-virgin olive oil.",
+      "image": "celery-stalk/celery-stalk-syn-breakfast-celery-salmon-tarragon-olive-scramble.webp",
+      "image_alt": "Flaked salmon and softened celery are folded into soft scrambled eggs flecked with fresh tarragon.",
       "ingredients": [
         "celery stalk",
         "salmon",
@@ -2188,6 +2240,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Warm soothing breakfast grain bowl simmering quick pearl barley with finely diced celery stalk, grated ginger, turmeric, black pepper, cilantro, and sesame oil.",
+      "image": "celery-stalk/celery-stalk-syn-breakfast-celery-barley-turmeric-ginger-savory-porridge.webp",
+      "image_alt": "Fresh cilantro tops a bowl of warm golden pearl barley and celery congee.",
       "ingredients": [
         "celery stalk",
         "barley",
@@ -2279,6 +2333,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Silky stovetop frittata combining softened celery stalk, shredded poached chicken, minced sage, thyme, black pepper, and sunflower oil.",
+      "image": "celery-stalk/celery-stalk-syn-breakfast-celery-chicken-sage-sunflower-frittata.webp",
+      "image_alt": "A wedge is cut from a golden frittata flecked with tender celery, shredded chicken, and sage.",
       "ingredients": [
         "celery stalk",
         "chicken",
@@ -2364,6 +2420,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing savory-sweet morning bowl pairing soft cottage cheese with paper-thin celery stalk, sweet cantaloupe, torn spearmint, black pepper, and walnut oil.",
+      "image": "celery-stalk/celery-stalk-syn-breakfast-celery-cantaloupe-spearmint-cottage-bowl.webp",
+      "image_alt": "Cantaloupe cubes, celery slices, and fresh spearmint are piled on a bowl of cottage cheese.",
       "ingredients": [
         "celery stalk",
         "cantaloupe",
@@ -2442,6 +2500,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Lightly toasted whole-grain bread layered with creamy ricotta, finely diced peeled celery stalk, sweet orange segments, fresh basil, and fruity olive oil.",
+      "image": "celery-stalk/celery-stalk-syn-breakfast-celery-orange-basil-ricotta-toast.webp",
+      "image_alt": "Diced celery, orange pieces, and chopped basil sit on toast spread with whipped ricotta.",
       "ingredients": [
         "celery stalk",
         "orange",
@@ -2529,6 +2589,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool satisfying lunch uniting thinly sliced celery stalk, flaky poached salmon, halved red grapes, fresh tarragon, black pepper, and cold-pressed walnut oil.",
+      "image": "celery-stalk/celery-stalk-syn-lunch-celery-salmon-grape-tarragon-walnut-salad.webp",
+      "image_alt": "Flaked salmon, celery slices, and halved red grapes are tossed with tarragon in a shallow bowl.",
       "ingredients": [
         "celery stalk",
         "salmon",
@@ -2614,6 +2676,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Homestyle soothing bowl simmering tender celery stalk, shredded chicken, cooked pearl barley, minced rosemary, thyme, black pepper, and olive oil.",
+      "image": "celery-stalk/celery-stalk-syn-lunch-celery-barley-chicken-rosemary-soup.webp",
+      "image_alt": "Shredded chicken, pearl barley, and sliced celery fill a shallow ceramic bowl of golden rosemary broth.",
       "ingredients": [
         "celery stalk",
         "chicken",
@@ -2704,6 +2768,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lively Mediterranean lunch combining finely diced celery stalk, soft chickpeas, quartered dark cherries, fresh spearmint, tangy sumac, and olive oil.",
+      "image": "celery-stalk/celery-stalk-syn-lunch-celery-cherry-sumac-spearmint-chickpea-bowl.webp",
+      "image_alt": "Dark cherry pieces, chopped celery, and chickpeas are tossed with spearmint and sumac.",
       "ingredients": [
         "celery stalk",
         "cherry",
@@ -2789,6 +2855,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Silky soba noodles tossed with thinly shaved celery stalk, grated fresh ginger, julienned shiso, shredded chicken, and toasted sesame oil.",
+      "image": "celery-stalk/celery-stalk-syn-lunch-celery-ginger-shiso-sesame-noodle-salad.webp",
+      "image_alt": "Chilled soba noodles, shredded chicken, and celery ribbons are tossed with thin strips of fresh shiso.",
       "ingredients": [
         "celery stalk",
         "ginger",
@@ -2874,6 +2942,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Smooth creamy emerald-gold soup simmering celery stalk and potato with turmeric, cumin, black pepper, and cilantro, finished with pumpkin seed oil.",
+      "image": "celery-stalk/celery-stalk-syn-lunch-celery-turmeric-cumin-pumpkin-oil-puree.webp",
+      "image_alt": "A dark pumpkin seed oil swirl and chopped cilantro top smooth golden celery and cumin soup.",
       "ingredients": [
         "celery stalk",
         "turmeric",
@@ -2971,6 +3041,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Silky braised celery stalks simmered in saffron-orange broth with crushed fennel seed and olive oil, topped with gently poached salmon fillets.",
+      "image": "celery-stalk/celery-stalk-syn-dinner-celery-salmon-saffron-fennel-braise.webp",
+      "image_alt": "Two salmon fillets sit over soft braised celery in golden saffron broth.",
       "ingredients": [
         "celery stalk",
         "salmon",
@@ -3054,6 +3126,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Comforting country stew simmering celery stalk, diced chicken, pearl barley, summer savory, thyme, black pepper, and olive oil.",
+      "image": "celery-stalk/celery-stalk-syn-dinner-celery-chicken-barley-summer-savory-pot.webp",
+      "image_alt": "Tender pieces of chicken, pearl barley, and diced celery sit in a lightly thickened savory broth.",
       "ingredients": [
         "celery stalk",
         "chicken",
@@ -3144,6 +3218,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fragrant gentle Chinese-inspired home braise pairing thinly sliced celery stalk, cubed tofu, grated ginger, a floral whisper of Sichuan pepper, cilantro, and rice bran oil.",
+      "image": "celery-stalk/celery-stalk-syn-dinner-celery-sichuan-ginger-rice-bran-tofu-braise.webp",
+      "image_alt": "Soft tofu cubes and sliced celery sit on cooked rice topped with chopped fresh cilantro.",
       "ingredients": [
         "celery stalk",
         "ginger",
@@ -3235,6 +3311,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Warm velvety red lentils cooked with diced celery stalk, turmeric, cumin, black pepper, toasted nigella seed, cilantro, and sunflower oil.",
+      "image": "celery-stalk/celery-stalk-syn-dinner-celery-nigella-cumin-turmeric-lentils.webp",
+      "image_alt": "Golden lentils and tender celery are topped with chopped cilantro and dark nigella seeds.",
       "ingredients": [
         "celery stalk",
         "turmeric",
@@ -3333,6 +3411,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Cozy Tuscan-style bowl simmering soft cannellini beans and tender celery stalk with fresh sage, minced rosemary, black pepper, and cold-pressed walnut oil.",
+      "image": "celery-stalk/celery-stalk-syn-dinner-celery-walnut-oil-sage-white-bean-braise.webp",
+      "image_alt": "White beans and finely diced celery fill a shallow bowl of creamy broth flecked with sage.",
       "ingredients": [
         "celery stalk",
         "sage",
@@ -3424,6 +3504,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Smooth purple-green morning glass blending peeled celery stalk, frozen banana, wild blueberries, grated fresh ginger, and flaxseed oil.",
+      "image": "celery-stalk/celery-stalk-syn-smoothie-celery-banana-blueberry-ginger-smoothie.webp",
+      "image_alt": "A short clear glass holds a thick purple celery, banana, blueberry, and flax smoothie.",
       "ingredients": [
         "celery stalk",
         "banana",
@@ -3500,6 +3582,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hydrating pale-jade blend pairing crisp celery stalk, sweet chilled cantaloupe, fresh spearmint, lemon balm, and mild olive oil.",
+      "image": "celery-stalk/celery-stalk-syn-smoothie-celery-cantaloupe-spearmint-olive-smoothie.webp",
+      "image_alt": "A clear tumbler holds a pale green celery and cantaloupe smoothie with a smooth surface.",
       "ingredients": [
         "celery stalk",
         "cantaloupe",
@@ -3576,6 +3660,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright citrus-garden smoothie uniting peeled celery stalk, sweet orange, golden turmeric, fresh ginger, a pinch of black pepper, and sunflower oil.",
+      "image": "celery-stalk/celery-stalk-syn-smoothie-celery-orange-turmeric-pepper-smoothie.webp",
+      "image_alt": "A short clear glass holds a smooth golden celery, orange, and turmeric smoothie.",
       "ingredients": [
         "celery stalk",
         "orange",
@@ -3659,6 +3745,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp emerald smoothie blending peeled celery stalk, frozen green grapes, fresh sweet basil, cooked chilled barley, and walnut oil.",
+      "image": "celery-stalk/celery-stalk-syn-smoothie-celery-grape-basil-walnut-smoothie.webp",
+      "image_alt": "A short tumbler holds a vivid green celery, grape, and basil smoothie with fine foam.",
       "ingredients": [
         "celery stalk",
         "grape",
@@ -3735,6 +3823,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant sweet-herbal blend pairing peeled celery stalk, frozen dark sweet cherries, tender cilantro, grated ginger, and pumpkin seed oil.",
+      "image": "celery-stalk/celery-stalk-syn-smoothie-celery-cherry-cilantro-pumpkin-oil-smoothie.webp",
+      "image_alt": "A clear glass holds a smooth dark rose celery, cherry, and cilantro smoothie.",
       "ingredients": [
         "celery stalk",
         "cherry",
@@ -3811,6 +3901,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp revitalizing juice pressing celery stalk with fresh orange juice, grated ginger, golden turmeric, and a tiny crack of black pepper.",
+      "image": "celery-stalk/celery-stalk-syn-juice-celery-orange-ginger-turmeric-tonic.webp",
+      "image_alt": "A short glass holds bright golden celery, orange, and ginger tonic with a smooth surface.",
       "ingredients": [
         "celery stalk",
         "orange",
@@ -3881,6 +3973,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cooling jade juice pressing crisp celery stalk, sweet green grapes, fresh spearmint, and fragrant lemon balm leaves.",
+      "image": "celery-stalk/celery-stalk-syn-juice-celery-grape-spearmint-lemon-balm-juice.webp",
+      "image_alt": "A clear glass holds translucent bright green celery, grape, and spearmint juice.",
       "ingredients": [
         "celery stalk",
         "grape",
@@ -3951,6 +4045,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating garden refresher combining celery stalk, ripe sweet cantaloupe, fresh sweet basil, and tender cilantro leaves.",
+      "image": "celery-stalk/celery-stalk-syn-juice-celery-cantaloupe-basil-cilantro-cooler.webp",
+      "image_alt": "A short tumbler holds a smooth yellow-green celery, cantaloupe, and herb press.",
       "ingredients": [
         "celery stalk",
         "cantaloupe",
@@ -4021,6 +4117,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Antioxidant-rich botanical juice pressing celery stalk with fresh blueberries, fragrant shiso leaves, grated ginger, and orange juice.",
+      "image": "celery-stalk/celery-stalk-syn-juice-celery-blueberry-shiso-ginger-press.webp",
+      "image_alt": "A clear glass holds deep violet-red celery, blueberry, and shiso juice with a still surface.",
       "ingredients": [
         "celery stalk",
         "blueberry",
@@ -4091,6 +4189,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp jewel-pink refresher blending strained celery and raspberry juices into chilled mild black tea with a tiny whisper of cinnamon.",
+      "image": "celery-stalk/celery-stalk-syn-juice-celery-raspberry-black-tea-cinnamon-cooler.webp",
+      "image_alt": "A short clear glass holds bright ruby-red celery, raspberry, and black tea cooler.",
       "ingredients": [
         "celery stalk",
         "raspberry",

@@ -11,6 +11,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Warm toasted buckwheat groats simmered in freshly steeped German chamomile tea with tender diced Honeycrisp apple, cinnamon, sweet date, sliced almonds, and a silky swirl of cold-pressed walnut oil.",
+      "image": "chamomile/chamomile-breakfast-apple-cinnamon-buckwheat-porridge.webp",
+      "image_alt": "A stoneware bowl holds apple and cinnamon buckwheat porridge topped with dates and toasted almond slices.",
       "ingredients": [
         "chamomile",
         "buckwheat groats",
@@ -107,6 +109,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender cooked pearl barley warmed in honeyed chamomile-saffron infusion with soft diced apricots, grated ginger, orange zest, and toasted almonds.",
+      "image": "chamomile/chamomile-breakfast-apricot-saffron-barley-bowl.webp",
+      "image_alt": "Golden pearl barley and diced apricots fill a stoneware bowl topped with orange zest and toasted almond slivers.",
       "ingredients": [
         "chamomile",
         "saffron",
@@ -204,6 +208,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook creamy rolled oats soaked overnight in cooled brewed chamomile tea and almond milk with chia seeds, wild blueberries, cinnamon, sliced almonds, and flaxseed oil.",
+      "image": "chamomile/chamomile-breakfast-blueberry-almond-overnight-oats.webp",
+      "image_alt": "A clear jar of blueberry overnight oats is topped with whole blueberries and chopped toasted almonds.",
       "ingredients": [
         "chamomile",
         "almond milk",
@@ -298,6 +304,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Silky golden cornmeal polenta whisked into steeped chamomile-fennel tea and oat milk, folded with ripe mashed banana, chopped date, cinnamon, and roasted almonds.",
+      "image": "chamomile/chamomile-breakfast-banana-fennel-polenta.webp",
+      "image_alt": "Creamy golden polenta with chopped dates is topped with banana slices and toasted sliced almonds.",
       "ingredients": [
         "chamomile",
         "fennel seed",
@@ -401,6 +409,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Juicy blackberries briefly warmed in a fragrant chamomile and whisper-light culinary lavender syrup, layered with creamy cashew yogurt, chia seeds, orange zest, and toasted oats.",
+      "image": "chamomile/chamomile-breakfast-blackberry-lavender-yogurt-parfait.webp",
+      "image_alt": "Blackberry compote and white cashew yogurt swirl together under orange zest, chopped cashews, and toasted oats.",
       "ingredients": [
         "chamomile",
         "culinary lavender",
@@ -490,6 +500,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Sweet cantaloupe cubes softly poached in ginger-scented chamomile tea, spooned warm over crisp sourdough spread with creamy almond butter, cinnamon, and fresh spearmint.",
+      "image": "chamomile/chamomile-breakfast-cantaloupe-ginger-compote-toast.webp",
+      "image_alt": "Glossy cantaloupe cubes and chopped spearmint top a thick slice of almond butter sourdough toast.",
       "ingredients": [
         "chamomile",
         "cantaloupe",
@@ -579,6 +591,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Comforting leftover brown rice transformed into creamy breakfast pudding with brewed chamomile tea, oat milk, sweet dark cherries, warm clove, cinnamon, orange zest, and sliced almonds.",
+      "image": "chamomile/chamomile-breakfast-cherry-clove-brown-rice-pudding.webp",
+      "image_alt": "Dark cherries, orange zest, and golden almond slices top a bowl of creamy brown rice pudding.",
       "ingredients": [
         "chamomile",
         "brown rice",
@@ -673,6 +687,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Savory morning skillet steaming sweet butternut squash cubes in olive oil, thyme, fresh sage, and brewed chamomile tea before folding in soft scrambled eggs and cracked black pepper.",
+      "image": "chamomile/chamomile-breakfast-butternut-sage-savory-scramble.webp",
+      "image_alt": "Soft scrambled eggs with orange butternut squash cubes are flecked with sliced sage and cracked black pepper.",
       "ingredients": [
         "chamomile",
         "butternut squash",
@@ -762,6 +778,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead silky chia pudding whisked with cooled chamomile-anise tea and oat milk, layered with lightly mashed raspberries, ripe banana coins, and finely grated Brazil nut.",
+      "image": "chamomile/chamomile-breakfast-raspberry-anise-chia-pudding.webp",
+      "image_alt": "A clear jar of chia pudding is layered with crushed raspberries and topped with banana and grated Brazil nut.",
       "ingredients": [
         "chamomile",
         "anise seed",
@@ -852,6 +870,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender dairy-free buckwheat crepes whisked with cooled chamomile tea and almond oil, folded warm around sweet orange segments, shaved dark chocolate, cinnamon, and toasted almonds.",
+      "image": "chamomile/chamomile-breakfast-dark-chocolate-orange-buckwheat-crepes.webp",
+      "image_alt": "Folded buckwheat crepes show orange segments and softened dark chocolate, with sliced almonds scattered on top.",
       "ingredients": [
         "chamomile",
         "buckwheat groats",
@@ -949,6 +969,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Restorative clear garden soup pairing olive-oil sautéed carrots, celery stalk, fresh thyme, and pearl barley with fragrant brewed chamomile tea folded in just off the boil.",
+      "image": "chamomile/chamomile-lunch-golden-barley-celery-carrot-broth.webp",
+      "image_alt": "Carrot coins, diced celery, and barley sit in golden clear broth topped with tender celery leaves.",
       "ingredients": [
         "chamomile",
         "barley",
@@ -1043,6 +1065,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant no-cook lunch salad combining tender chickpeas, peppery baby arugula, snipped apricots, ruby sumac, and toasted almonds in a honeyed chamomile-orange olive oil vinaigrette.",
+      "image": "chamomile/chamomile-lunch-apricot-chickpea-arugula-salad.webp",
+      "image_alt": "A shallow bowl of arugula, chickpeas, snipped apricots and orange segments is scattered with toasted almond slices.",
       "ingredients": [
         "chamomile",
         "chickpeas",
@@ -1139,6 +1163,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Delicate shredded poached chicken tossed with crisp apple, finely diced celery stalk, fresh tarragon, and sliced almonds in a silky chamomile-infused walnut oil dressing.",
+      "image": "chamomile/chamomile-lunch-tarragon-chicken-celery-apple-salad.webp",
+      "image_alt": "Shredded chicken, red apple and celery are tossed with tarragon and topped with slivered toasted almonds.",
       "ingredients": [
         "chamomile",
         "chicken",
@@ -1236,6 +1262,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Warm brown rice topped with moist flaked baked salmon, crisp cucumber ribbons, dill seed, and a lightly infused chamomile-fennel olive oil drizzle.",
+      "image": "chamomile/chamomile-lunch-fennel-cucumber-salmon-grain-bowl.webp",
+      "image_alt": "Flaked baked salmon and curled cucumber ribbons sit beside each other over brown rice in a shallow bowl.",
       "ingredients": [
         "chamomile",
         "olive oil",
@@ -1332,6 +1360,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Tender ruby beetroot slices warmed briefly in a chamomile-orange reduction and served over cooked buckwheat groats and baby arugula with cold-pressed walnut oil and cracked black pepper.",
+      "image": "chamomile/chamomile-lunch-roasted-beet-orange-walnut-oil-bowl.webp",
+      "image_alt": "Glossy beetroot slices and orange segments sit over buckwheat and baby arugula in a shallow stoneware bowl.",
       "ingredients": [
         "chamomile",
         "beetroot",
@@ -1427,6 +1457,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Silky golden squash bisque blended with raw cashews, ginger, turmeric, cracked black pepper, and freshly steeped chamomile tea for a soothing spoon-soft midday bowl.",
+      "image": "chamomile/chamomile-lunch-butternut-ginger-turmeric-bisque.webp",
+      "image_alt": "A bowl of velvety golden squash bisque has a fine swirl of oil and specks of cracked pepper.",
       "ingredients": [
         "chamomile",
         "butternut squash",
@@ -1521,6 +1553,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Bright spring grain bowl tossing warm pearl barley, tender steamed asparagus, and marinated artichoke hearts with fresh basil, lemon balm, and a chilled chamomile-olive oil dressing.",
+      "image": "chamomile/chamomile-lunch-artichoke-asparagus-basil-barley.webp",
+      "image_alt": "A shallow bowl of pearl barley holds artichoke hearts and bright green asparagus with fresh herbs.",
       "ingredients": [
         "chamomile",
         "barley",
@@ -1618,6 +1652,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Savory brothy cannellini beans simmered with golden olive-oil sautéed button mushrooms, celery stalk, fresh thyme, rosemary, and a soothing finish of steeped chamomile tea.",
+      "image": "chamomile/chamomile-lunch-mushroom-thyme-white-bean-broth.webp",
+      "image_alt": "Sliced button mushrooms, cannellini beans, and diced celery fill a shallow bowl of herb-flecked golden broth.",
       "ingredients": [
         "chamomile",
         "button mushroom",
@@ -1720,6 +1756,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Warm mashed chickpeas folded with roasted sweet bell pepper, ground coriander, cumin, cool cucumber, and chamomile-infused olive oil inside tender steamed wraps or warm tortillas.",
+      "image": "chamomile/chamomile-lunch-bell-pepper-coriander-chickpea-wrap.webp",
+      "image_alt": "Two halves of a steamed collard wrap show a filling of mashed chickpeas, roasted red pepper, and cucumber.",
       "ingredients": [
         "chamomile",
         "olive oil",
@@ -1815,6 +1853,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Tender-crisp blanched broccoli florets tossed with halved sweet grapes, diced apple, celery stalk, toasted almonds, and dill seed in a bright chamomile-sunflower oil dressing.",
+      "image": "chamomile/chamomile-lunch-grape-broccoli-almond-crunch-salad.webp",
+      "image_alt": "Broccoli florets, halved red grapes, and diced apple and celery are tossed with sliced toasted almonds.",
       "ingredients": [
         "chamomile",
         "broccoli",
@@ -1919,6 +1959,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Remarkably juicy chicken strips poached gently in freshly brewed chamomile tea, sweet orange juice, thyme, and carrot coins, served warm over fluffy brown rice.",
+      "image": "chamomile/chamomile-dinner-citrus-thyme-poached-chicken-rice.webp",
+      "image_alt": "Poached chicken strips and carrot coins rest on brown rice with a glossy citrus jus and orange zest.",
       "ingredients": [
         "chamomile",
         "chicken",
@@ -2007,6 +2049,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Buttery salmon fillets poached softly in golden chamomile and saffron infusion scented with crushed fennel seed, olive oil, and tender asparagus tips.",
+      "image": "chamomile/chamomile-dinner-saffron-fennel-poached-salmon.webp",
+      "image_alt": "Poached salmon fillets and asparagus tips sit in a shallow bowl of golden saffron broth with cracked pepper.",
       "ingredients": [
         "chamomile",
         "saffron",
@@ -2095,6 +2139,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Boneless chicken thighs and sweet carrot batons roasted on one parchment-lined sheet pan with olive oil, rosemary, and coriander seed, finished with a glossy chamomile-apricot glaze.",
+      "image": "chamomile/chamomile-dinner-rosemary-apricot-glazed-chicken-thighs.webp",
+      "image_alt": "Glossy apricot-glazed chicken thighs are served beside roasted carrot batons with flecks of chopped rosemary.",
       "ingredients": [
         "chamomile",
         "chicken",
@@ -2182,6 +2228,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Hearty evening plant-based stew simmering cubed butternut squash, chickpeas, celery stalk, fresh sage, and a hint of cinnamon in vegetable broth enriched with steeped chamomile tea.",
+      "image": "chamomile/chamomile-dinner-sage-butternut-chickpea-stew.webp",
+      "image_alt": "Tender butternut squash cubes, chickpeas, and celery fill a deep bowl of golden, sage-flecked stew.",
       "ingredients": [
         "chamomile",
         "butternut squash",
@@ -2285,6 +2333,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Golden skillet chicken tenders braised with sweet apple wedges, aromatic caraway seeds, fresh thyme, and steeped chamomile tea, spooned over nutty cooked pearl barley.",
+      "image": "chamomile/chamomile-dinner-caraway-apple-braised-chicken-barley.webp",
+      "image_alt": "Skillet chicken tenders and braised red-skinned apple wedges sit on pearl barley with glossy pan juices.",
       "ingredients": [
         "chamomile",
         "chicken",
@@ -2372,6 +2422,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Oven-baked salmon fillets and emerald broccoli florets brushed with a shimmering reduction of chamomile tea, orange juice, fresh ginger, sesame oil, and cracked black pepper.",
+      "image": "chamomile/chamomile-dinner-ginger-orange-glazed-salmon-broccoli.webp",
+      "image_alt": "Orange-glazed salmon fillets and emerald broccoli share a ceramic plate, both finished with fine orange zest.",
       "ingredients": [
         "chamomile",
         "salmon",
@@ -2467,6 +2519,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Savory toasted buckwheat groats steamed in fragrant chamomile-vegetable broth with golden sautéed button mushrooms, celery stalk, fresh tarragon, cracked black pepper, and walnut oil.",
+      "image": "chamomile/chamomile-dinner-mushroom-tarragon-buckwheat-pilaf.webp",
+      "image_alt": "Toasted buckwheat pilaf fills a shallow bowl with sliced golden mushrooms, diced celery, and fresh tarragon.",
       "ingredients": [
         "chamomile",
         "buckwheat groats",
@@ -2564,6 +2618,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Caramelized halved Brussels sprouts and crisp chickpeas roasted in chamomile-infused olive oil with rosemary, ruby cranberries, orange zest, and toasted sliced almonds.",
+      "image": "chamomile/chamomile-dinner-brussels-cranberry-almond-sheet-pan.webp",
+      "image_alt": "Roasted Brussels sprouts and chickpeas are tossed with dried cranberries, toasted almond slices, and orange zest.",
       "ingredients": [
         "chamomile",
         "olive oil",
@@ -2659,6 +2715,8 @@
       "cook_minutes": 30,
       "servings": 3,
       "summary": "Savory sliced lean sirloin gently simmered with sweet carrots, celery stalk, bay leaf, thyme, and freshly steeped chamomile tea for a soft, restorative comfort bowl over warm barley.",
+      "image": "chamomile/chamomile-dinner-beef-carrot-bay-leaf-braise.webp",
+      "image_alt": "Tender beef strips and carrot coins are spooned over pearl barley with celery and glossy braising juices.",
       "ingredients": [
         "chamomile",
         "beef",
@@ -2761,6 +2819,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Briny littleneck clams steamed open in fragrant chamomile tea, olive oil, crushed fennel seed, finely diced celery stalk, cracked black pepper, and torn sweet basil.",
+      "image": "chamomile/chamomile-dinner-clams-fennel-basil-broth.webp",
+      "image_alt": "Open littleneck clams sit in golden broth with torn basil and a slice of crusty bread.",
       "ingredients": [
         "chamomile",
         "clams",
@@ -2857,6 +2917,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Calming caffeine-free twilight smoothie blending chilled brewed German chamomile tea, sweet frozen peaches, ripe banana, creamy almond butter, cinnamon, and chia seeds.",
+      "image": "chamomile/chamomile-smoothie-evening-peach-banana-almond.webp",
+      "image_alt": "A clear glass of thick golden peach and banana smoothie with fine dark speckles.",
       "ingredients": [
         "chamomile",
         "almond milk",
@@ -2943,6 +3005,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep violet antioxidant smoothie blending chilled brewed chamomile tea, oat milk, frozen wild blueberries, ripe banana, chia seeds, sliced almonds, and cold-pressed flaxseed oil.",
+      "image": "chamomile/chamomile-smoothie-blueberry-oat-vanilla-calm.webp",
+      "image_alt": "A clear glass of deep violet blueberry smoothie with a smooth, creamy surface.",
       "ingredients": [
         "chamomile",
         "oat milk",
@@ -3028,6 +3092,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunlit golden smoothie uniting chilled chamomile-saffron infusion, plump soaked apricots, raw cashews, fresh orange juice, and a whisper of fresh ginger.",
+      "image": "chamomile/chamomile-smoothie-apricot-cashew-saffron-cream.webp",
+      "image_alt": "A clear glass of thick golden apricot and saffron smoothie with a softly swirled surface.",
       "ingredients": [
         "chamomile",
         "saffron",
@@ -3117,6 +3183,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Restorative evening blend of chilled German chamomile tea, almond milk, frozen tart cherries, sweet banana, almond butter, chia seed, and warm cinnamon.",
+      "image": "chamomile/chamomile-smoothie-tart-cherry-almond-nightcap.webp",
+      "image_alt": "A clear glass filled with a deep rosy tart cherry smoothie with a silky swirled surface.",
       "ingredients": [
         "chamomile",
         "almond milk",
@@ -3202,6 +3270,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Wholesome orchard smoothie marrying chamomile's apple-blossom perfume with crisp sweet apple, Medjool date, cinnamon, cooked cooled buckwheat groats, oat milk, and culinary almond oil.",
+      "image": "chamomile/chamomile-smoothie-baked-apple-cinnamon-buckwheat.webp",
+      "image_alt": "A glass of creamy tan apple and buckwheat smoothie with fine cinnamon speckles.",
       "ingredients": [
         "chamomile",
         "oat milk",
@@ -3296,6 +3366,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Botanical berry smoothie blending chilled chamomile tea, fresh lemon balm leaves, frozen blackberries, creamy soaked cashews, banana, and chia seeds.",
+      "image": "chamomile/chamomile-smoothie-blackberry-lemon-balm-silky.webp",
+      "image_alt": "A clear glass of thick plum-purple blackberry smoothie with a gently swirled surface.",
       "ingredients": [
         "chamomile",
         "lemon balm",
@@ -3384,6 +3456,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing peachy-orange smoothie blending chilled chamomile tea, sweet frozen cantaloupe cubes, cool fresh spearmint, ginger, banana, and sweet almond oil.",
+      "image": "chamomile/chamomile-smoothie-cantaloupe-spearmint-ginger-glow.webp",
+      "image_alt": "A clear glass filled with creamy peach-orange cantaloupe smoothie with fine green mint flecks.",
       "ingredients": [
         "chamomile",
         "cantaloupe",
@@ -3462,6 +3536,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Indulgent yet nourishing smoothie combining chilled chamomile tea, oat milk, tart frozen raspberries, dark chocolate, almond butter, cinnamon, and sweet Medjool date.",
+      "image": "chamomile/chamomile-smoothie-raspberry-dark-chocolate-date.webp",
+      "image_alt": "A clear glass of thick raspberry and chocolate smoothie with a deep reddish-brown color.",
       "ingredients": [
         "chamomile",
         "oat milk",
@@ -3548,6 +3624,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Glowing golden smoothie pairing chilled chamomile tea with tender steamed carrot, sweet orange, creamy cashews, fresh ginger, turmeric, and a tiny pinch of black pepper.",
+      "image": "chamomile/chamomile-smoothie-carrot-orange-turmeric-velvet.webp",
+      "image_alt": "A clear glass filled with bright orange carrot and citrus smoothie with a velvety surface.",
       "ingredients": [
         "chamomile",
         "carrot",
@@ -3642,6 +3720,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Spa-fresh pale green smoothie blending chilled chamomile tea, frozen green grapes, crisp English cucumber, sweet apple, spearmint, chia seed, and 1 rich Brazil nut.",
+      "image": "chamomile/chamomile-smoothie-grape-cucumber-brazil-nut-zen.webp",
+      "image_alt": "A clear glass of pale green grape and cucumber smoothie with fine green flecks.",
       "ingredients": [
         "chamomile",
         "grape",
@@ -3729,6 +3809,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp chilled orchard cooler pouring freshly pressed apple and orange juices over strong iced chamomile tea steeped with a cinnamon stick and fresh ginger.",
+      "image": "chamomile/chamomile-juice-honey-apple-ginger-cooler.webp",
+      "image_alt": "A tall clear glass holds golden apple and chamomile cooler with plenty of ice.",
       "ingredients": [
         "chamomile",
         "cinnamon",
@@ -3818,6 +3900,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous amber refresher uniting chilled chamomile-saffron tea, sweet orange juice, pure apricot nectar, fresh ginger juice, and bruised lemon balm leaves.",
+      "image": "chamomile/chamomile-juice-orange-apricot-saffron-nectar.webp",
+      "image_alt": "Ice and green lemon balm leaves sit in a glass of golden orange and apricot nectar.",
       "ingredients": [
         "chamomile",
         "saffron",
@@ -3906,6 +3990,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-toned botanical cooler pressing sweet blueberries straight into chilled chamomile tea with apple juice, fresh ginger, lime, and cool spearmint.",
+      "image": "chamomile/chamomile-juice-blueberry-spearmint-sparkler.webp",
+      "image_alt": "Deep violet blueberry and chamomile juice is served over ice in a tall glass.",
       "ingredients": [
         "chamomile",
         "blueberry",
@@ -3991,6 +4077,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ultra-hydrating garden green cooler blending and straining chilled chamomile tea with English cucumber, celery stalk, crisp apple, fresh ginger, and lemon balm.",
+      "image": "chamomile/chamomile-juice-cucumber-celery-lemon-balm-tonic.webp",
+      "image_alt": "A tall clear glass holds pale green cucumber and celery juice over ice.",
       "ingredients": [
         "chamomile",
         "cucumber",
@@ -4078,6 +4166,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Festive ruby spritzer combining clove-and-cinnamon steeped chamomile tea with unsweetened cranberry juice, sweet orange juice, apple juice, and sparkling water.",
+      "image": "chamomile/chamomile-juice-cranberry-orange-clove-spritzer.webp",
+      "image_alt": "Ruby cranberry and orange spritzer fills a tall glass with ice and fine bubbles.",
       "ingredients": [
         "chamomile",
         "clove",
@@ -4165,6 +4255,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky chilled agua fresca blending ripe cantaloupe and orange juice with fragrant chamomile-anise tea, sweet basil leaves, and a bright squeeze of fresh lime.",
+      "image": "chamomile/chamomile-juice-cantaloupe-basil-anise-fresca.webp",
+      "image_alt": "A clear glass of coral-orange cantaloupe agua fresca holds ice beneath a thin layer of foam.",
       "ingredients": [
         "chamomile",
         "anise seed",
@@ -4252,6 +4344,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Soothing deep-purple botanical cooler pressing blackberries and dark grapes into chilled chamomile tea kissed with a delicate whisper of culinary lavender and fresh spearmint.",
+      "image": "chamomile/chamomile-juice-blackberry-lavender-berry-press.webp",
+      "image_alt": "Dark purple blackberry and grape juice is served over ice in a clear glass.",
       "ingredients": [
         "chamomile",
         "culinary lavender",
@@ -4339,6 +4433,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright sunlit morning tonic uniting chilled chamomile-fennel tea with pure carrot juice, crisp apple juice, fresh ginger, and a pinch of golden turmeric.",
+      "image": "chamomile/chamomile-juice-carrot-apple-fennel-sunshine.webp",
+      "image_alt": "Bright orange carrot and apple juice fills a clear glass with ice cubes and a lightly foamy rim.",
       "ingredients": [
         "chamomile",
         "fennel seed",
@@ -4425,6 +4521,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety ruby evening sipper swirling tart cherry juice, pressed raspberries, sweet orange juice, and fresh lemon balm into chilled cinnamon-steeped chamomile tea.",
+      "image": "chamomile/chamomile-juice-tart-cherry-raspberry-evening-elixir.webp",
+      "image_alt": "Ruby red cherry and raspberry juice surrounds ice cubes and green lemon balm leaves.",
       "ingredients": [
         "chamomile",
         "cinnamon",
@@ -4512,6 +4610,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Striking crimson tonic balancing earthy pure beetroot juice with chilled brewed chamomile tea, bright orange juice, crisp apple juice, fresh ginger, and spearmint.",
+      "image": "chamomile/chamomile-juice-beetroot-orange-ginger-ruby-cooler.webp",
+      "image_alt": "Deep crimson beet and orange juice fills a tall glass with ice and bright spearmint leaves.",
       "ingredients": [
         "chamomile",
         "beetroot",

@@ -11,6 +11,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky make-ahead morning pudding blooming chia seeds overnight in cinnamon oat milk, layered with ripe banana, bursting blueberries, sliced almonds, and flaxseed oil.",
+      "image": "chia-seed/chia-seed-breakfast-blueberry-lemon-overnight-pudding.webp",
+      "image_alt": "Creamy chia pudding in a bowl topped with sliced banana, blueberries, and slivered almonds.",
       "ingredients": [
         "chia seed",
         "oat milk",
@@ -103,6 +105,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Comforting stovetop rolled oats simmered with pre-soaked chia seeds, sweet diced apple, fresh ginger, cinnamon, clove, juicy blackberries, and roasted walnut oil.",
+      "image": "chia-seed/chia-seed-breakfast-warm-apple-ginger-chia-oats.webp",
+      "image_alt": "Creamy apple and chia oatmeal topped with blackberries in a shallow stoneware bowl.",
       "ingredients": [
         "chia seed",
         "oats",
@@ -203,6 +207,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Jewel-ruby stovetop raspberry and orange jam naturally thickened with hydrated chia seeds, spread over soft whole-grain toast with creamy almond butter and fresh basil.",
+      "image": "chia-seed/chia-seed-breakfast-raspberry-chia-jam-almond-toast.webp",
+      "image_alt": "Toast spread with almond butter and glossy raspberry chia jam, finished with fine basil ribbons.",
       "ingredients": [
         "chia seed",
         "raspberry",
@@ -298,6 +304,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety café breakfast mousse blending pre-hydrated chia seeds with chilled coffee, dark chocolate, ripe banana, sweet Medjool date, cinnamon, and almond milk.",
+      "image": "chia-seed/chia-seed-breakfast-mocha-dark-chocolate-chia-mousse.webp",
+      "image_alt": "Smooth chocolate espresso mousse with a softly swirled surface in a small stoneware cup.",
       "ingredients": [
         "chia seed",
         "almond milk",
@@ -384,6 +392,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Calming warm breakfast simmering cooked pearl barley in fragrant chamomile tea with chopped apricots, dates, fresh ginger, hydrated chia gel, and sweet almond oil.",
+      "image": "chia-seed/chia-seed-breakfast-apricot-chamomile-barley-bowl.webp",
+      "image_alt": "Warm pearl barley porridge with soft diced apricot, dates, and scattered plump chia seeds.",
       "ingredients": [
         "chia seed",
         "barley",
@@ -472,6 +482,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Naturally egg-free, feather-soft pancakes bound with hydrated chia gel, mashed banana, buckwheat flour, bursting blueberries, ginger, cinnamon, and olive oil.",
+      "image": "chia-seed/chia-seed-breakfast-fluffy-banana-buckwheat-chia-pancakes.webp",
+      "image_alt": "A stack of golden buckwheat pancakes with cooked blueberries showing along the edges.",
       "ingredients": [
         "chia seed",
         "buckwheat groats",
@@ -567,6 +579,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Golden breakfast polenta enriched with pre-soaked chia gel for silky spoonability and topped with olive-oil sautéed button mushrooms, celery, rosemary, and black pepper.",
+      "image": "chia-seed/chia-seed-breakfast-savory-turmeric-tomato-chia-polenta.webp",
+      "image_alt": "Golden polenta topped with sautéed mushrooms, finely cut celery, and flecks of rosemary.",
       "ingredients": [
         "chia seed",
         "cornmeal",
@@ -669,6 +683,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Dreamy overnight breakfast jars soaking chia seeds in homemade lavender-scented cashew-date milk layered with juicy halved sweet cherries and warm cinnamon.",
+      "image": "chia-seed/chia-seed-breakfast-cherry-lavender-cashew-chia-jar.webp",
+      "image_alt": "A clear glass layered with creamy chia pudding and halved dark sweet cherries.",
       "ingredients": [
         "chia seed",
         "cashew",
@@ -756,6 +772,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing summer morning pudding blooming chia seeds in light coconut milk and orange zest, topped with soft cantaloupe cubes, raspberries, dates, and fresh spearmint.",
+      "image": "chia-seed/chia-seed-breakfast-cantaloupe-spearmint-chia-bowl.webp",
+      "image_alt": "Coconut chia pudding topped with cantaloupe cubes, raspberries, chopped dates, and mint ribbons.",
       "ingredients": [
         "chia seed",
         "coconut milk",
@@ -844,6 +862,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Cozy autumn porridge folding pre-hydrated chia seeds into warm brown rice and velvety butternut squash with ginger, cinnamon, clove, and plump cranberries.",
+      "image": "chia-seed/chia-seed-breakfast-butternut-spice-brown-rice-chia.webp",
+      "image_alt": "Thick golden brown rice and squash pudding with cranberry pieces and chia specks.",
       "ingredients": [
         "chia seed",
         "brown rice",
@@ -938,6 +958,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-colored salad pairing tender roasted beetroot, juicy orange, celery, and baby arugula with a glossy sumac-walnut oil dressing naturally emulsified by hydrated chia.",
+      "image": "chia-seed/chia-seed-lunch-citrus-chia-vinaigrette-beet-salad.webp",
+      "image_alt": "Arugula salad with roasted beet rounds, orange segments, sliced celery, and glistening chia dressing.",
       "ingredients": [
         "chia seed",
         "beetroot",
@@ -1033,6 +1055,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Moist, fork-tender salmon cakes held together with hydrated chia gel, finely grated carrot, celery, fresh tarragon, and olive oil served over baby arugula.",
+      "image": "chia-seed/chia-seed-lunch-tender-salmon-tarragon-chia-cakes.webp",
+      "image_alt": "Golden salmon patties with flecks of carrot and tarragon served over baby arugula.",
       "ingredients": [
         "chia seed",
         "salmon",
@@ -1136,6 +1160,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Silky golden soup simmering sweet carrots, apple, fresh ginger, turmeric, and coriander thickened naturally by blending in pre-soaked chia seeds for dairy-free body.",
+      "image": "chia-seed/chia-seed-lunch-velvet-carrot-ginger-chia-soup.webp",
+      "image_alt": "A bowl of silky golden carrot soup topped with finely chopped fresh cilantro.",
       "ingredients": [
         "chia seed",
         "carrot",
@@ -1238,6 +1264,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant Mediterranean bowl tossing tender pearl barley, lightly mashed chickpeas, artichoke hearts, cucumber, and bell pepper in a hydrated chia-basil olive oil emulsion.",
+      "image": "chia-seed/chia-seed-lunch-mediterranean-chickpea-chia-salad-bowl.webp",
+      "image_alt": "Barley and smashed chickpeas tossed with artichokes, cucumber, peppers, and basil in a grain bowl.",
       "ingredients": [
         "chia seed",
         "barley",
@@ -1335,6 +1363,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Savory-sweet handheld wraps combining juicy shredded chicken, crisp apple, celery, baby arugula, olive oil, and jewel-toned hydrated cranberry-rosemary chia jam.",
+      "image": "chia-seed/chia-seed-lunch-cranberry-chia-jam-chicken-wrap.webp",
+      "image_alt": "A soft wrap cut open to show shredded chicken, arugula, apple, and cranberry chia jam.",
       "ingredients": [
         "chia seed",
         "cranberry",
@@ -1436,6 +1466,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Refreshing soba bowl coated in a clingy toasted sesame-ginger dressing thickened with pre-soaked chia seeds alongside crisp-tender broccoli, carrot, bell pepper, cilantro, and shiso.",
+      "image": "chia-seed/chia-seed-lunch-sesame-ginger-chia-slaw-noodles.webp",
+      "image_alt": "Glossy soba noodles tossed with broccoli florets, grated carrot, sliced pepper, and chopped herbs.",
       "ingredients": [
         "chia seed",
         "soba noodles",
@@ -1539,6 +1571,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Autumnal potage simmering sweet butternut squash, apple, celery, fresh thyme, and sage blended with pre-hydrated chia seeds for dairy-free richness.",
+      "image": "chia-seed/chia-seed-lunch-butternut-sage-chia-cream-soup.webp",
+      "image_alt": "A shallow stoneware bowl filled with smooth golden butternut squash soup with a velvety surface.",
       "ingredients": [
         "chia seed",
         "butternut squash",
@@ -1640,6 +1674,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soft baked Mediterranean chickpea patties bound naturally with hydrated chia gel, grated carrot, warming cumin, turmeric, olive oil, and fresh cilantro served with cool cucumber.",
+      "image": "chia-seed/chia-seed-lunch-herb-chia-binder-chickpea-fritters.webp",
+      "image_alt": "Golden chickpea and carrot patties with green cilantro flecks and crisp cucumber slices.",
       "ingredients": [
         "chia seed",
         "chickpeas",
@@ -1744,6 +1780,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing high-protein salad bowl combining shredded chicken, halved sweet red grapes, diced celery, baby arugula, fresh tarragon, and silky hydrated chia-cashew dressing.",
+      "image": "chia-seed/chia-seed-lunch-grape-celery-cashew-chia-salad.webp",
+      "image_alt": "Creamy shredded chicken salad with halved red grapes, diced celery, and a bed of arugula.",
       "ingredients": [
         "chia seed",
         "cashew",
@@ -1840,6 +1878,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Chilled Andalusian-style summer soup blending ripe tomatoes, sweet red bell pepper, cucumber, celery, fresh basil, olive oil, and hydrated chia seeds for lush body.",
+      "image": "chia-seed/chia-seed-lunch-tomato-basil-chia-gazpacho.webp",
+      "image_alt": "A bowl of smooth red gazpacho with a delicate swirl of golden olive oil.",
       "ingredients": [
         "chia seed",
         "tomato",
@@ -1935,6 +1975,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Plush, juicy ground-chicken meatballs bound with hydrated chia gel and simmered directly in a soothing olive-oil tomato, carrot, celery, rosemary, and thyme broth.",
+      "image": "chia-seed/chia-seed-dinner-tender-chicken-rosemary-chia-meatballs.webp",
+      "image_alt": "Tender round chicken meatballs in red tomato broth with diced carrots and celery.",
       "ingredients": [
         "chia seed",
         "chicken",
@@ -2038,6 +2080,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky oven-baked salmon fillets brushed with a ruby hydrated cranberry-orange-thyme chia glaze and roasted beside asparagus to serve over warm brown rice.",
+      "image": "chia-seed/chia-seed-dinner-cranberry-orange-chia-glazed-salmon.webp",
+      "image_alt": "Roasted cranberry-glazed salmon over brown rice with roasted asparagus and flecks of fresh thyme.",
       "ingredients": [
         "chia seed",
         "salmon",
@@ -2132,6 +2176,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Savory skillet stir-fry pairing thinly sliced lean beef, steamed-crisp broccoli, bell pepper, and carrot coins coated in a glossy hydrated chia-ginger sesame sauce over brown rice.",
+      "image": "chia-seed/chia-seed-dinner-ginger-sesame-chia-beef-broccoli.webp",
+      "image_alt": "Glazed strips of beef and bright broccoli, bell pepper, and carrot over brown rice.",
       "ingredients": [
         "chia seed",
         "beef",
@@ -2234,6 +2280,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Fragrant South Indian-inspired golden curry simmering chickpeas and sweet carrots with curry leaf, turmeric, coriander, ginger, and silky blended cashew-chia cream.",
+      "image": "chia-seed/chia-seed-dinner-golden-korma-chickpea-chia-stew.webp",
+      "image_alt": "Chickpeas and diced carrots in a golden creamy stew with dark green curry leaves.",
       "ingredients": [
         "chia seed",
         "chickpeas",
@@ -2336,6 +2384,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Shortcut creamy risotto warming cooked pearl barley with olive-oil sautéed button mushrooms, fragrant sage, thyme, celery leaves, and pre-hydrated chia gel.",
+      "image": "chia-seed/chia-seed-dinner-mushroom-barley-chia-risotto.webp",
+      "image_alt": "Creamy pearl barley risotto with sautéed sliced mushrooms and a scattering of fresh celery leaves.",
       "ingredients": [
         "chia seed",
         "barley",
@@ -2438,6 +2488,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Aromatic coastal supper steaming littleneck clams in golden saffron, fennel seed, celery, and olive oil broth delicately thickened with smooth blended chia velouté.",
+      "image": "chia-seed/chia-seed-dinner-saffron-clams-fennel-chia-veloute.webp",
+      "image_alt": "Open clam shells in golden saffron broth with sliced celery, fresh basil, and orange zest.",
       "ingredients": [
         "chia seed",
         "clams",
@@ -2542,6 +2594,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Fork-tender braised chicken thighs and sweet carrots coated in a luscious Moroccan-spiced dried apricot, ginger, cumin, and hydrated chia pan glaze with fresh cilantro.",
+      "image": "chia-seed/chia-seed-dinner-apricot-cinnamon-chia-glazed-chicken.webp",
+      "image_alt": "Braised chicken and carrots in a glossy apricot glaze with chopped cilantro scattered on top.",
       "ingredients": [
         "chia seed",
         "chicken",
@@ -2652,6 +2706,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Sheet-pan autumn supper caramelizing shredded Brussels sprouts, sweet butternut squash, and apple wedges finished with a glossy hydrated rosemary-walnut oil chia drizzle.",
+      "image": "chia-seed/chia-seed-dinner-roasted-brussels-squash-chia-glaze.webp",
+      "image_alt": "Roasted Brussels sprouts, caramelized squash cubes, and apple wedges with a glossy rosemary chia dressing.",
       "ingredients": [
         "chia seed",
         "brussels sprouts",
@@ -2746,6 +2802,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Bright garden pasta coating whole-wheat penne, tender broccoli, and soft artichoke hearts in an emulsified basil, lemon balm, olive oil, and hydrated chia cream sauce.",
+      "image": "chia-seed/chia-seed-dinner-artichoke-basil-chia-pasta.webp",
+      "image_alt": "Whole wheat penne with broccoli and artichoke hearts coated in a creamy green basil sauce.",
       "ingredients": [
         "chia seed",
         "whole wheat pasta",
@@ -2839,6 +2897,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "One-skillet supper simmering lean ground beef, grated carrots, buckwheat groats, cumin, cinnamon, ginger, and hydrated chia gel into a moist, spoon-tender bowl with cilantro.",
+      "image": "chia-seed/chia-seed-dinner-spiced-beef-buckwheat-chia-skillet.webp",
+      "image_alt": "A bowl of tender buckwheat groats with browned ground beef, grated carrots, and fresh cilantro.",
       "ingredients": [
         "chia seed",
         "beef",
@@ -2948,6 +3008,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ultra-creamy deep-violet smoothie blending fully hydrated chia gel with wild blueberries, frozen banana, cinnamon, cold-pressed flaxseed oil, and oat milk.",
+      "image": "chia-seed/chia-seed-smoothie-wild-blueberry-banana-silk.webp",
+      "image_alt": "A clear glass filled with thick violet blueberry smoothie and fine speckles throughout the blend.",
       "ingredients": [
         "chia seed",
         "blueberry",
@@ -3027,6 +3089,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush Black Forest smoothie combining pre-hydrated chia gel, dark sweet cherries, finely grated dark chocolate, ripe banana, Medjool date, cinnamon, and almond milk.",
+      "image": "chia-seed/chia-seed-smoothie-dark-chocolate-cherry-velvet.webp",
+      "image_alt": "A plain glass of thick, dusky cherry chocolate smoothie with a smooth, creamy surface.",
       "ingredients": [
         "chia seed",
         "cherry",
@@ -3114,6 +3178,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright sunny smoothie whipping pre-soaked chia seeds with juicy apricots, fresh orange, banana, turmeric, grated ginger, cracked black pepper, and coconut water.",
+      "image": "chia-seed/chia-seed-smoothie-golden-turmeric-apricot-glow.webp",
+      "image_alt": "A clear glass filled with a smooth, thick golden apricot and turmeric smoothie.",
       "ingredients": [
         "chia seed",
         "apricot",
@@ -3207,6 +3273,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy morning café shake uniting pre-soaked chia gel, chilled cold-brew coffee, raw cashews, Medjool date, dark chocolate, cinnamon, banana, and oat milk.",
+      "image": "chia-seed/chia-seed-smoothie-cold-brew-date-cashew-chia.webp",
+      "image_alt": "A plain glass of creamy mocha-colored cold-brew date smoothie with a lightly frothy surface.",
       "ingredients": [
         "chia seed",
         "coffee",
@@ -3302,6 +3370,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Calming rosy smoothie pairing pre-hydrated chia seeds steeped in chilled chamomile tea with sweet raspberries, ripe banana, Medjool date, sweet almond oil, and almond milk.",
+      "image": "chia-seed/chia-seed-smoothie-raspberry-chamomile-blush.webp",
+      "image_alt": "A glass filled with a silky raspberry-pink smoothie with a finely textured surface.",
       "ingredients": [
         "chia seed",
         "chamomile",
@@ -3389,6 +3459,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Garden-fresh purple blend combining pre-soaked chia gel, juicy blackberries, wild blueberries, fresh sweet basil leaves, banana, walnut oil, and oat milk.",
+      "image": "chia-seed/chia-seed-smoothie-blackberry-basil-omega-blend.webp",
+      "image_alt": "A clear glass of deep-purple blackberry and blueberry smoothie with fine berry flecks.",
       "ingredients": [
         "chia seed",
         "blackberry",
@@ -3475,6 +3547,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant orange-gold smoothie spinning pre-soaked chia gel with tender steamed carrot, juicy orange, banana, ginger, cinnamon, clove, and unsweetened almond milk.",
+      "image": "chia-seed/chia-seed-smoothie-carrot-orange-clove-silk.webp",
+      "image_alt": "A plain glass filled with a thick, smooth orange carrot and citrus smoothie.",
       "ingredients": [
         "chia seed",
         "carrot",
@@ -3568,6 +3642,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cooling peach-tinted smoothie pairing chilled cantaloupe, peeled cucumber, fresh spearmint, ginger, banana, coconut water, and pre-hydrated chia seeds.",
+      "image": "chia-seed/chia-seed-smoothie-cantaloupe-spearmint-hydrate.webp",
+      "image_alt": "A clear glass of creamy peach-colored cantaloupe smoothie with a lightly frothy surface.",
       "ingredients": [
         "chia seed",
         "cantaloupe",
@@ -3654,6 +3730,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-crimson smoothie blending pre-soaked chia seeds with cooked beetroot, tart cranberries, crisp sweet apple, orange juice, grated ginger, and cinnamon.",
+      "image": "chia-seed/chia-seed-smoothie-beetroot-cranberry-apple-ruby.webp",
+      "image_alt": "A clear glass filled with a thick, vivid magenta beet and cranberry smoothie.",
       "ingredients": [
         "chia seed",
         "beetroot",
@@ -3748,6 +3826,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety autumn chai shake whipping pre-soaked chia seeds in chilled black tea with cooked butternut squash, banana, Medjool date, cinnamon, ginger, and clove.",
+      "image": "chia-seed/chia-seed-smoothie-butternut-black-tea-chai-chia.webp",
+      "image_alt": "A plain glass of thick amber butternut squash chai smoothie with a velvety surface.",
       "ingredients": [
         "chia seed",
         "black tea",
@@ -3842,6 +3922,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Traditional invigorating chia fresca (iskiate) blooming chia seeds fully in chilled water, fresh orange and lime juice, grated ginger, date syrup, and bruised spearmint.",
+      "image": "chia-seed/chia-seed-juice-classic-citrus-spearmint-iskiate.webp",
+      "image_alt": "An iced glass of orange-lime chia fresca with suspended chia seeds and bruised mint leaves.",
       "ingredients": [
         "chia seed",
         "orange",
@@ -3929,6 +4011,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-blue botanical chia fresca suspending fully hydrated chia pearls in strained wild blueberry-apple juice infused with garden lemon balm, ginger, and cinnamon.",
+      "image": "chia-seed/chia-seed-juice-blueberry-lemon-balm-chia-cooler.webp",
+      "image_alt": "A chilled glass of dark purple blueberry-apple refresher with ice and tiny hydrated chia seeds.",
       "ingredients": [
         "chia seed",
         "blueberry",
@@ -4013,6 +4097,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Festive crimson refresher blooming chia seeds in tangy cranberry, sweet apple, and fresh orange juices lightly scented with muddled garden rosemary and cinnamon.",
+      "image": "chia-seed/chia-seed-juice-cranberry-rosemary-orange-fresca.webp",
+      "image_alt": "An iced glass of ruby cranberry and orange fresca with tiny chia seeds suspended throughout.",
       "ingredients": [
         "chia seed",
         "cranberry",
@@ -4098,6 +4184,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cooling peach-tinted agua fresca straining fresh cantaloupe, cucumber, sweet basil, and ginger juice over fully bloomed hydrating chia pearls.",
+      "image": "chia-seed/chia-seed-juice-cantaloupe-cucumber-basil-chia.webp",
+      "image_alt": "A glass of iced peach-orange cantaloupe and cucumber agua fresca flecked with hydrated chia.",
       "ingredients": [
         "chia seed",
         "cantaloupe",
@@ -4182,6 +4270,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Tranquil evening refresher blooming chia seeds in chilled chamomile-lavender infusion blended with tart cherry juice, sweet apple juice, and subtle date.",
+      "image": "chia-seed/chia-seed-juice-tart-cherry-chamomile-moon-fresca.webp",
+      "image_alt": "A clear glass of dark ruby cherry and chamomile cooler dotted with hydrated chia seeds.",
       "ingredients": [
         "chia seed",
         "cherry",
@@ -4260,6 +4350,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Aromatic iced spiced tea infusing black tea with fresh ginger, cinnamon, and clove, chilled with fresh orange juice, date sweetness, and softly hydrated chia pearls.",
+      "image": "chia-seed/chia-seed-juice-spiced-iced-black-tea-chia.webp",
+      "image_alt": "An iced glass of amber spiced tea with orange juice and suspended hydrated chia seeds.",
       "ingredients": [
         "chia seed",
         "black tea",
@@ -4347,6 +4439,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunlit pressed carrot, apple, and orange tonic enlivened with turmeric, ginger, and a whisper of black pepper, resting 15 minutes with chia seeds for silky hydration.",
+      "image": "chia-seed/chia-seed-juice-carrot-apple-turmeric-chia-tonic.webp",
+      "image_alt": "A clear glass of bright orange carrot and apple tonic with ice and hydrated chia.",
       "ingredients": [
         "chia seed",
         "carrot",
@@ -4439,6 +4533,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp ruby-herb cooler blending and straining juicy red grapes, celery stalk, crisp apple, shiso leaves, and ginger, then blooming hydrating chia seeds until pearl-soft.",
+      "image": "chia-seed/chia-seed-juice-grape-shiso-celery-chia-elixir.webp",
+      "image_alt": "An iced glass of deep red grape and celery juice with suspended hydrated chia seeds.",
       "ingredients": [
         "chia seed",
         "grape",
@@ -4525,6 +4621,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep ruby refresher straining sweet beetroot, raspberries, orange juice, ginger, and lemony sumac over chia seeds bloomed into silky hydrating pearls.",
+      "image": "chia-seed/chia-seed-juice-beet-raspberry-sumac-chia-cooler.webp",
+      "image_alt": "A clear glass of ruby beet and raspberry juice with ice and suspended chia seeds.",
       "ingredients": [
         "chia seed",
         "beetroot",
@@ -4610,6 +4708,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety dairy-free spiced horchata straining silky cashew-date-cinnamon-anise milk and blooming chia seeds inside until soft and sippably rich.",
+      "image": "chia-seed/chia-seed-juice-cinnamon-anise-cashew-chia-horchata.webp",
+      "image_alt": "A chilled glass of ivory cashew horchata with ice and tiny hydrated chia seeds.",
       "ingredients": [
         "chia seed",
         "cashew",

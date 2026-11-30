@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Creamy rolled oats simmered with tart dried cherries so they turn juicy and plump, finished with toasted almonds and cinnamon.",
+      "image": "cherry/cherry-breakfast-warm-almond-oats.webp",
+      "image_alt": "Creamy oatmeal with plump dried cherries is topped with toasted almond slices and a dusting of cinnamon.",
       "ingredients": [
         "cherry",
         "oats",
@@ -88,6 +90,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Thick Greek yogurt topped with warm-plumped dried cherries, chopped walnuts, orange zest, and a light drizzle of honey.",
+      "image": "cherry/cherry-breakfast-soaked-yogurt-bowl.webp",
+      "image_alt": "A bowl of Greek yogurt is topped with plump dried cherries, chopped walnuts, orange zest, and honey.",
       "ingredients": [
         "cherry",
         "greek yogurt",
@@ -165,6 +169,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead soaked oats with plump dried cherries, shaved dark chocolate, chia seeds, cocoa, and almond milk.",
+      "image": "cherry/cherry-breakfast-dark-chocolate-overnight-oats.webp",
+      "image_alt": "An open glass jar holds chocolate overnight oats studded with dried cherries and topped with dark chocolate shavings.",
       "ingredients": [
         "cherry",
         "oats",
@@ -241,6 +247,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Warm whole-grain toast spread with lemon ricotta and topped with finely chopped plumped dried cherries, olive oil, and thyme.",
+      "image": "cherry/cherry-breakfast-ricotta-cherry-toast.webp",
+      "image_alt": "Whole-grain toast is spread with ricotta and dotted with finely chopped cherries, fresh thyme, and olive oil.",
       "ingredients": [
         "cherry",
         "ricotta",
@@ -319,6 +327,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Cozy breakfast grain bowl warming pre-cooked barley with diced apple, dried cherries, milk, cinnamon, and toasted walnuts.",
+      "image": "cherry/cherry-breakfast-baked-barley-porridge.webp",
+      "image_alt": "A bowl of creamy barley porridge holds diced apple and softened dried cherries beneath a sprinkle of chopped walnuts.",
       "ingredients": [
         "cherry",
         "barley",
@@ -398,6 +408,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fluffy cooled quinoa tossed with tart dried cherries, crisp diced celery stalk, toasted walnuts, parsley, olive oil, and lemon.",
+      "image": "cherry/cherry-lunch-wild-rice-pecan-salad.webp",
+      "image_alt": "A shallow bowl holds fluffy quinoa salad with dark dried cherries, diced celery, parsley, and toasted walnuts.",
       "ingredients": [
         "cherry",
         "quinoa",
@@ -493,6 +505,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender shredded chicken folded into lemon-yogurt dressing with sweet-tart dried cherries, diced celery stalk, tarragon, and black pepper.",
+      "image": "cherry/cherry-lunch-poached-chicken-tarragon-salad.webp",
+      "image_alt": "Two lettuce cups hold shredded poached chicken salad with dried cherries and finely chopped celery.",
       "ingredients": [
         "cherry",
         "chicken",
@@ -580,6 +594,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp baby spinach and creamy chickpeas tossed with ruby dried cherries, thinly sliced red onion, olive oil, lemon, and black pepper.",
+      "image": "cherry/cherry-lunch-spinach-chickpea-salad.webp",
+      "image_alt": "A stoneware bowl holds baby spinach, chickpeas, red onion slivers, and chopped dried cherries.",
       "ingredients": [
         "cherry",
         "spinach",
@@ -666,6 +682,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Tender brown or green lentils tossed warm with roasted sweet carrots, plump dried cherries, thyme, olive oil, and lemon.",
+      "image": "cherry/cherry-lunch-lentil-herb-bowl.webp",
+      "image_alt": "Roasted carrot coins, plump dried cherries, and chopped parsley are folded into a bowl of warm lentils.",
       "ingredients": [
         "cherry",
         "lentil",
@@ -759,6 +777,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Soft whole-grain wrap filled with whipped cottage cheese, finely diced crisp apple, plumped dried cherries, baby spinach, and walnuts.",
+      "image": "cherry/cherry-lunch-cottage-apple-wrap.webp",
+      "image_alt": "Two whole-grain wrap halves reveal creamy cottage cheese, diced apple, dark cherries, and green spinach leaves.",
       "ingredients": [
         "cherry",
         "cottage cheese",
@@ -842,6 +862,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Golden pan-seared chicken finished in a glossy savory reduction of sweet onion, rosemary, garlic, lemon, and plumped dried cherries.",
+      "image": "cherry/cherry-dinner-rosemary-chicken-pan-sauce.webp",
+      "image_alt": "Golden skillet chicken is spooned with a glossy pan glaze of softened dried cherries, onion, and rosemary.",
       "ingredients": [
         "cherry",
         "chicken",
@@ -941,6 +963,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender oven-baked salmon topped with a warm Mediterranean relish of plumped dried cherries, olive oil, parsley, lemon, and walnuts.",
+      "image": "cherry/cherry-dinner-salmon-cherry-walnut-crust.webp",
+      "image_alt": "A baked salmon fillet is topped with a bright relish of plumped dried cherries, herbs, and chopped walnuts.",
       "ingredients": [
         "cherry",
         "salmon",
@@ -1035,6 +1059,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Earthy one-pan grain supper with browned mushrooms, sweet onion, garlic, thyme, cooked barley, and juicy dried cherries.",
+      "image": "cherry/cherry-dinner-barley-mushroom-pilaf.webp",
+      "image_alt": "Tender pearl barley is tossed with browned mushroom slices and plump dried cherries in a shallow bowl.",
       "ingredients": [
         "cherry",
         "barley",
@@ -1129,6 +1155,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Caramelized roasted squash and crispy chickpeas tossed straight from the oven with sage, onion, lemon, olive oil, and dried cherries.",
+      "image": "cherry/cherry-dinner-roasted-squash-chickpeas.webp",
+      "image_alt": "Roasted orange squash, golden chickpeas, red onion, and softened dried cherries fill a shallow stoneware bowl.",
       "ingredients": [
         "cherry",
         "squash",
@@ -1223,6 +1251,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Fragrant Moroccan-inspired one-pot chickpea and tomato stew gently sweetened with plump dried cherries, onion, cumin, and cinnamon.",
+      "image": "cherry/cherry-dinner-moroccan-chickpea-stew.webp",
+      "image_alt": "Tomato and chickpea stew with plump dried cherries is spooned over a bed of fluffy couscous.",
       "ingredients": [
         "cherry",
         "chickpea",
@@ -1316,6 +1346,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich cherry-chocolate blend made with warm-soaked dried cherries, unsweetened cocoa, banana, rolled oats, and almond milk.",
+      "image": "cherry/cherry-smoothie-chocolate-oat.webp",
+      "image_alt": "A tall clear glass holds a thick, cocoa-brown cherry and oat smoothie on pale linen.",
       "ingredients": [
         "cherry",
         "dark chocolate",
@@ -1385,6 +1417,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Nutty, subtly sweet smoothie blending plumped dried cherries, creamy almond butter, Greek yogurt, vanilla, and chilled milk.",
+      "image": "cherry/cherry-smoothie-almond-vanilla-shake.webp",
+      "image_alt": "A plain glass holds a pale pink cherry and almond butter smoothie with fine flecks.",
       "ingredients": [
         "cherry",
         "almond butter",
@@ -1454,6 +1488,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Balanced berry-green blend combining plumped dried cherries, sweet apple, baby spinach, grated ginger, lemon, and chilled water.",
+      "image": "cherry/cherry-smoothie-spinach-ginger.webp",
+      "image_alt": "A clear tumbler holds a ruby cherry, spinach, and ginger smoothie with a lightly foamy surface.",
       "ingredients": [
         "cherry",
         "spinach",
@@ -1532,6 +1568,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Calm, naturally sweet evening sip blending warm-plumped dried tart cherries, ripe banana, rolled oats, cinnamon, and warm or chilled oat milk.",
+      "image": "cherry/cherry-smoothie-evening-oat-milk.webp",
+      "image_alt": "A clear tumbler holds a smooth mauve cherry and banana oat smoothie on pale linen.",
       "ingredients": [
         "cherry",
         "banana",
@@ -1601,6 +1639,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep ruby-purple smoothie pairing plumped dried cherries with blueberries, plain Greek yogurt, lemon juice, and cold water.",
+      "image": "cherry/cherry-smoothie-berry-yogurt-swirl.webp",
+      "image_alt": "A tall clear glass holds a thick, deep purple cherry and blueberry smoothie with a lightly frothy surface.",
       "ingredients": [
         "cherry",
         "blueberry",
@@ -1670,6 +1710,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Bright jewel-red refresher made by simmering dried cherries briefly, straining clear, and chilling with fresh lime and mint.",
+      "image": "cherry/cherry-juice-steeped-lime-cooler.webp",
+      "image_alt": "Fresh mint leaves float on a chilled ruby cherry and lime cooler in a clear tumbler.",
       "ingredients": [
         "cherry",
         "lime",
@@ -1739,6 +1781,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Ruby steeped dried-cherry infusion blended with freshly squeezed sweet orange juice and zesty grated ginger.",
+      "image": "cherry/cherry-juice-ginger-orange-press.webp",
+      "image_alt": "A clear tumbler holds a vivid red cherry and orange tonic poured over ice.",
       "ingredients": [
         "cherry",
         "orange",
@@ -1803,6 +1847,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Freshly pressed apple juice infused with simmered dried cherries, a pinch of cinnamon, and bright lemon.",
+      "image": "cherry/cherry-juice-spiced-apple-cider-press.webp",
+      "image_alt": "A cold ruby apple and cherry press is served over ice in a plain tumbler.",
       "ingredients": [
         "cherry",
         "apple",
@@ -1873,6 +1919,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Earthy-sweet juice combining freshly pressed beet and crisp celery stalk with tangy steeped dried-cherry nectar and lemon.",
+      "image": "cherry/cherry-juice-beet-lemon-refresher.webp",
+      "image_alt": "Deep crimson cherry and beet juice with a fine ring of bubbles fills a clear tumbler.",
       "ingredients": [
         "cherry",
         "beet",
@@ -1943,6 +1991,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Crisp botanical cooler steeping dried tart cherries with calming lemon balm leaves, fresh lemon, and chilled water.",
+      "image": "cherry/cherry-juice-hibiscus-cherry-spritz.webp",
+      "image_alt": "A clear glass of ruby cherry and lemon balm cooler is topped with ice cubes.",
       "ingredients": [
         "cherry",
         "lemon balm",
@@ -2005,6 +2055,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Velvety rolled oats simmered with mashed banana, halved dark cherries, ground cinnamon, melted 70% dark chocolate, and cold-pressed walnut oil.",
+      "image": "cherry/cherry-syn-breakfast-cherry-banana-dark-choc-walnut-oats.webp",
+      "image_alt": "A bowl of creamy chocolate oats is topped with glossy dark cherry halves and a drizzle of walnut oil.",
       "ingredients": [
         "cherry",
         "banana",
@@ -2091,6 +2143,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Wholesome quick-cooking barley gently simmered with sweet cherries, blueberries, orange zest, cinnamon, and cold-pressed flaxseed oil.",
+      "image": "cherry/cherry-syn-breakfast-cherry-blueberry-barley-cinnamon-porridge.webp",
+      "image_alt": "Creamy barley porridge is dotted with dark cherries, whole blueberries, and bright strands of orange zest.",
       "ingredients": [
         "cherry",
         "blueberry",
@@ -2175,6 +2229,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Dark sweet cherries softly simmered with a splash of brewed coffee, cinnamon, and a pinch of clove, served warm over yogurt with walnut oil.",
+      "image": "cherry/cherry-syn-breakfast-cherry-coffee-clove-yogurt-bowl.webp",
+      "image_alt": "Softened dark cherries in glossy espresso syrup top thick Greek yogurt in a stoneware bowl.",
       "ingredients": [
         "cherry",
         "coffee",
@@ -2252,6 +2308,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Warm toasted whole-grain bread spread with silky ricotta and crowned with saffron-orange macerated cherries, raspberries, and fruity olive oil.",
+      "image": "cherry/cherry-syn-breakfast-cherry-raspberry-saffron-ricotta-toast.webp",
+      "image_alt": "A slice of whole-grain toast is spread with ricotta and topped with glossy cherries and fresh raspberries.",
       "ingredients": [
         "cherry",
         "raspberry",
@@ -2338,6 +2396,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Tender cherries gently poached in mild black tea with fresh ginger and ground anise seed, served over soft cottage cheese with pumpkin seed oil.",
+      "image": "cherry/cherry-syn-breakfast-cherry-black-tea-anise-ginger-compote.webp",
+      "image_alt": "A stoneware bowl of cottage cheese is topped with glistening poached cherry halves and a light drizzle of oil.",
       "ingredients": [
         "cherry",
         "black tea",
@@ -2415,6 +2475,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender shredded chicken salad tossed with quartered dark cherries, finely diced celery stalk, fresh tarragon, black pepper, and cold-pressed walnut oil.",
+      "image": "cherry/cherry-syn-lunch-cherry-chicken-celery-tarragon-salad.webp",
+      "image_alt": "Shredded poached chicken, quartered cherries, diced celery, and tarragon are piled over tender salad greens.",
       "ingredients": [
         "cherry",
         "chicken",
@@ -2500,6 +2562,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ruby Levantine grain bowl pairing tender pearl barley, halved sweet cherries, diced celery stalk, fresh spearmint, sumac, and olive oil.",
+      "image": "cherry/cherry-syn-lunch-cherry-barley-sumac-spearmint-salad.webp",
+      "image_alt": "Pearl barley is tossed with halved dark cherries, diced celery, spearmint, and a dusting of ground sumac.",
       "ingredients": [
         "cherry",
         "barley",
@@ -2585,6 +2649,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light omega-3 lunch layering poached salmon, quartered cherries, torn sweet basil, grated ginger, sliced celery stalk, and extra-virgin olive oil.",
+      "image": "cherry/cherry-syn-lunch-cherry-salmon-basil-olive-oil-bowl.webp",
+      "image_alt": "Flaked salmon, quartered cherries, celery crescents, and torn basil are layered over baby spinach in a stoneware bowl.",
       "ingredients": [
         "cherry",
         "salmon",
@@ -2669,6 +2735,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Cozy autumn-toned warm barley tossed with softly sautéed cherries, halved red grapes, minced sage, black pepper, and pumpkin seed oil.",
+      "image": "cherry/cherry-syn-lunch-cherry-grape-sage-pumpkin-oil-barley.webp",
+      "image_alt": "A shallow bowl holds warm pearl barley with halved cherries, red grapes, and flecks of sage.",
       "ingredients": [
         "cherry",
         "grape",
@@ -2747,6 +2815,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Japanese-inspired bowl pairing tender shredded chicken, chopped sweet cherries, ribboned shiso, grated ginger, and toasted sesame oil over soft rice.",
+      "image": "cherry/cherry-syn-lunch-cherry-shiso-sesame-chicken-bowl.webp",
+      "image_alt": "Shredded chicken and chopped cherries sit over tender rice beneath a mound of bright green shiso ribbons.",
       "ingredients": [
         "cherry",
         "chicken",
@@ -2825,6 +2895,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky baked salmon fillets glazed with a savory reduction of dark cherries, fresh thyme, minced rosemary, black pepper, orange juice, and olive oil.",
+      "image": "cherry/cherry-syn-dinner-cherry-salmon-thyme-rosemary-glaze.webp",
+      "image_alt": "A baked salmon fillet is glazed with dark cherry halves and scattered with thyme and rosemary.",
       "ingredients": [
         "cherry",
         "salmon",
@@ -2909,6 +2981,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Moroccan-inspired tender chicken gently simmered with sweet cherries, saffron threads, cinnamon, cumin, cilantro, and olive oil.",
+      "image": "cherry/cherry-syn-dinner-cherry-chicken-cinnamon-saffron-tagine.webp",
+      "image_alt": "Golden saffron chicken pieces simmered with plump cherries are finished with chopped cilantro in a shallow bowl.",
       "ingredients": [
         "cherry",
         "chicken",
@@ -3000,6 +3074,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Hearty vegetarian dinner simmering cooked barley, finely diced celery stalk, halved cherries, fresh sage, black pepper, and cold-pressed walnut oil.",
+      "image": "cherry/cherry-syn-dinner-cherry-barley-celery-sage-pilaf.webp",
+      "image_alt": "A shallow stoneware bowl holds pearl barley pilaf with glossy cherry halves, diced celery, and flecks of sage.",
       "ingredients": [
         "cherry",
         "barley",
@@ -3085,6 +3161,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Rich homestyle turkey skillet simmered with dark cherries, a whisper of 70% dark chocolate, cumin, a gentle pinch of cayenne, cinnamon, and sunflower oil.",
+      "image": "cherry/cherry-syn-dinner-cherry-dark-choc-cayenne-turkey-bowl.webp",
+      "image_alt": "A bowl holds crumbly ground turkey and softened dark cherries coated in a glossy, dark sauce.",
       "ingredients": [
         "cherry",
         "dark chocolate",
@@ -3176,6 +3254,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Aromatic braised chickpeas with diced celery stalk, sweet cherries, golden turmeric, grated ginger, crushed fennel seed, black pepper, and olive oil.",
+      "image": "cherry/cherry-syn-dinner-cherry-turmeric-ginger-fennel-chickpeas.webp",
+      "image_alt": "Golden turmeric-braised chickpeas, soft cherry halves, and diced celery fill a shallow stoneware bowl.",
       "ingredients": [
         "cherry",
         "celery stalk",
@@ -3267,6 +3347,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep-ruby velvet smoothie uniting frozen dark cherries, wild blueberries, ripe banana, ground cinnamon, and cold-pressed flaxseed oil.",
+      "image": "cherry/cherry-syn-smoothie-cherry-banana-blueberry-flax-smoothie.webp",
+      "image_alt": "A thick, deep ruby cherry and blueberry smoothie fills a clear tumbler on pale linen.",
       "ingredients": [
         "cherry",
         "blueberry",
@@ -3342,6 +3424,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush berry-cacao blend pairing dark sweet cherries, raspberries, finely chopped dark chocolate, grated ginger, and cold-pressed walnut oil.",
+      "image": "cherry/cherry-syn-smoothie-cherry-dark-choc-raspberry-walnut-smoothie.webp",
+      "image_alt": "A clear glass holds a thick, deep burgundy cherry, raspberry, and cacao smoothie on linen.",
       "ingredients": [
         "cherry",
         "raspberry",
@@ -3419,6 +3503,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Smooth morning mocha-cherry glass blending frozen cherries, ripe banana, chilled coffee, cinnamon, and a gentle teaspoon of mild olive oil.",
+      "image": "cherry/cherry-syn-smoothie-cherry-coffee-banana-cinnamon-smoothie.webp",
+      "image_alt": "A tall, plain glass holds a mocha-colored cherry and banana smoothie with a frothy surface.",
       "ingredients": [
         "cherry",
         "banana",
@@ -3494,6 +3580,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant sunset-ruby smoothie pairing sweet cherries, juicy orange, turmeric, a pinch of black pepper, fresh ginger, and sunflower oil.",
+      "image": "cherry/cherry-syn-smoothie-cherry-orange-turmeric-pepper-smoothie.webp",
+      "image_alt": "A bright ruby cherry and orange smoothie fills a clear glass on a light tabletop.",
       "ingredients": [
         "cherry",
         "orange",
@@ -3576,6 +3664,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Calming evening-friendly smoothie uniting tart-sweet cherries, fresh spearmint, lemon balm leaves, soft chilled barley, and flaxseed oil.",
+      "image": "cherry/cherry-syn-smoothie-cherry-spearmint-lemon-balm-barley-smoothie.webp",
+      "image_alt": "A clear glass holds a thick mauve cherry and barley smoothie with tiny dark flecks.",
       "ingredients": [
         "cherry",
         "spearmint",
@@ -3651,6 +3741,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-bright pressed juice blending sweet dark cherries, fresh orange juice, grated ginger, and a warm whisper of cinnamon.",
+      "image": "cherry/cherry-syn-juice-cherry-orange-ginger-cinnamon-press.webp",
+      "image_alt": "A short glass holds ruby cherry and orange juice with a fine line of bubbles.",
       "ingredients": [
         "cherry",
         "orange",
@@ -3713,6 +3805,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp purple-ruby refresher combining pitted cherries, sweet purple grapes, celery stalk, and cooling fresh spearmint.",
+      "image": "cherry/cherry-syn-juice-cherry-celery-grape-spearmint-juice.webp",
+      "image_alt": "A clear tumbler holds dark purple cherry and grape juice with a pale pink froth.",
       "ingredients": [
         "cherry",
         "celery stalk",
@@ -3783,6 +3877,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Smooth iced black tea infused with strained dark cherry nectar, fresh lemon balm leaves, and a tiny pinch of clove.",
+      "image": "cherry/cherry-syn-juice-cherry-black-tea-clove-lemon-balm-iced.webp",
+      "image_alt": "Ice and lemon balm leaves float in a clear tumbler of deep amber-red black tea and cherry cooler.",
       "ingredients": [
         "cherry",
         "black tea",
@@ -3852,6 +3948,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunset-colored anti-inflammatory juice pressing dark cherries and sweet cantaloupe with turmeric, fresh ginger, and a tiny crack of black pepper.",
+      "image": "cherry/cherry-syn-juice-cherry-turmeric-black-pepper-cantaloupe-tonic.webp",
+      "image_alt": "A clear tumbler holds vivid orange cherry and cantaloupe tonic with a soft layer of froth.",
       "ingredients": [
         "cherry",
         "cantaloupe",
@@ -3928,6 +4026,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Aromatic ruby garden press combining dark cherries, fresh raspberries, fragrant shiso, sweet basil, and chilled water.",
+      "image": "cherry/cherry-syn-juice-cherry-raspberry-shiso-basil-spritz.webp",
+      "image_alt": "A clear glass of deep crimson cherry and raspberry juice sits on sunlit matte stone.",
       "ingredients": [
         "cherry",
         "raspberry",
