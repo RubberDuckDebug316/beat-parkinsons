@@ -11,6 +11,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Warm toasted rye slices spread thick with lemon-bright smashed edamame and creamy avocado, finished with toasted sesame oil, sesame seeds, and cracked black pepper.",
+      "image": "edamame/edamame-breakfast-smashed-avocado-sesame-rye-toast.webp",
+      "image_alt": "A slice of toasted rye holds a thick edamame and avocado mash sprinkled with toasted sesame seeds.",
       "ingredients": [
         "edamame",
         "rye bread",
@@ -108,6 +110,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Silky rolled oats simmered into a soothing ginger-shiitake porridge folded with sweet pre-shelled edamame, savory white miso, scallions, and toasted sesame oil.",
+      "image": "edamame/edamame-breakfast-ginger-miso-oat-congee.webp",
+      "image_alt": "A bowl of thick oat congee holds sliced shiitake and edamame beneath chopped scallions.",
       "ingredients": [
         "edamame",
         "oats",
@@ -202,6 +206,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Steaming brown rice tossed with ginger-tamari glazed edamame, crisp cucumber coins, fragrant shredded shiso leaves, and nutty toasted sesame seeds.",
+      "image": "edamame/edamame-breakfast-japanese-brown-rice-shiso-bowl.webp",
+      "image_alt": "Brown rice is topped with shelled edamame, cucumber slices, shiso ribbons, and toasted sesame seeds.",
       "ingredients": [
         "edamame",
         "brown rice",
@@ -294,6 +300,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Toasty buckwheat groats simmered with turmeric and garlic, then tossed with tender pre-shelled edamame, silky baby kale, olive oil, and bright lemon juice.",
+      "image": "edamame/edamame-breakfast-turmeric-buckwheat-kale-skillet.webp",
+      "image_alt": "Cooked turmeric buckwheat groats are mixed with wilted kale and bright shelled edamame in a ceramic bowl.",
       "ingredients": [
         "edamame",
         "buckwheat groats",
@@ -387,6 +395,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Soft whole-wheat flatbread layered with cool garlic-lemon yogurt, warm olive-oil crushed edamame, diced cucumber, and feathery fresh dill weed.",
+      "image": "edamame/edamame-breakfast-herbed-yogurt-dill-flatbread.webp",
+      "image_alt": "Warm flatbread with a layer of white herbed yogurt is topped with crushed edamame, diced cucumber, and dill.",
       "ingredients": [
         "edamame",
         "yogurt",
@@ -491,6 +501,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender olive-oil-sautéed sweet potato cubes, red bell pepper, and sweet onion dusted with toasted cumin, tossed with vibrant edamame and fresh cilantro.",
+      "image": "edamame/edamame-breakfast-sweet-potato-cumin-hash.webp",
+      "image_alt": "A stoneware bowl holds sweet potato hash with red bell pepper, shelled edamame, and chopped cilantro.",
       "ingredients": [
         "edamame",
         "sweet potato",
@@ -583,6 +595,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Comforting pearl barley warmed in savory ginger-carrot broth with crisp celery stalk, pre-shelled edamame, a splash of tamari, and fragrant sesame oil.",
+      "image": "edamame/edamame-breakfast-ginger-barley-broth-porridge.webp",
+      "image_alt": "Pearl barley, carrot, celery, and edamame fill a bowl of warm ginger broth topped with sliced scallions.",
       "ingredients": [
         "edamame",
         "barley",
@@ -676,6 +690,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Levantine-inspired morning pita spread with garlicky crushed edamame, juicy chopped tomato, lemony crimson sumac, fresh thyme, and toasted sesame seeds.",
+      "image": "edamame/edamame-breakfast-sumac-tomato-crushed-edamame-pita.webp",
+      "image_alt": "Crushed edamame and diced tomatoes top a warm pita round dusted with sumac, thyme, and sesame.",
       "ingredients": [
         "edamame",
         "tomato",
@@ -778,6 +794,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Fluffy turmeric-tinted crumbled tofu sautéed with meaty shiitake mushrooms, tender baby spinach, sweet pre-shelled edamame, garlic, and cracked black pepper.",
+      "image": "edamame/edamame-breakfast-turmeric-tofu-shiitake-scramble.webp",
+      "image_alt": "A ceramic bowl holds golden turmeric tofu scramble with shiitake mushrooms, spinach, and shelled edamame.",
       "ingredients": [
         "edamame",
         "tofu",
@@ -871,6 +889,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Fragrant morning rye toasts topped with cool spearmint-and-lemon smashed edamame, finely chopped toasted walnuts, and a silky thread of olive oil.",
+      "image": "edamame/edamame-breakfast-mint-walnut-edamame-rye-crostini.webp",
+      "image_alt": "Two slices of toasted rye carry crushed edamame with spearmint and a scattering of chopped walnuts.",
       "ingredients": [
         "edamame",
         "rye bread",
@@ -968,6 +988,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Aromatic rolled oats tempered with crackling cumin, fresh curry leaves, ginger, grated carrot, and tender edamame, finished with bright lemon juice.",
+      "image": "edamame/edamame-breakfast-curry-leaf-carrot-oat-upma.webp",
+      "image_alt": "Savory oat upma with turmeric, grated carrot, tender edamame, and curry leaves fills a stoneware bowl.",
       "ingredients": [
         "edamame",
         "oats",
@@ -1066,6 +1088,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Steaming brown rice crowned with quick-wilted garlic-sesame baby spinach, tender matchstick carrots, warm pre-shelled edamame, tamari, and toasted sesame seeds.",
+      "image": "edamame/edamame-breakfast-korean-sesame-spinach-rice-bowl.webp",
+      "image_alt": "A mound of garlicky spinach, carrots, and shelled edamame is sprinkled with sesame over warm brown rice.",
       "ingredients": [
         "edamame",
         "brown rice",
@@ -1158,6 +1182,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Creamy olive-oil cornmeal polenta topped with garlicky burst cherry tomatoes, sweet pre-shelled edamame, torn fresh basil, and toasted pumpkin seeds.",
+      "image": "edamame/edamame-breakfast-basil-tomato-cornmeal-grits.webp",
+      "image_alt": "Warm tomato and edamame sauté sits over creamy yellow polenta with basil and toasted pumpkin seeds.",
       "ingredients": [
         "edamame",
         "cornmeal",
@@ -1253,6 +1279,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Sweet olive-oil-softened leeks and fragrant rosemary simmered lightly with pre-shelled edamame, peppery arugula, and lemon zest alongside warm rye toast.",
+      "image": "edamame/edamame-breakfast-rosemary-leek-edamame-skillet.webp",
+      "image_alt": "Soft braised leeks, edamame, and wilted arugula are served alongside two pieces of rye toast.",
       "ingredients": [
         "edamame",
         "leek",
@@ -1349,6 +1377,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Cool creamy unsweetened yogurt topped with warm olive-oil edamame, crisp cucumber, ruby pomegranate arils, chopped pistachios, dill weed, and tangy sumac.",
+      "image": "edamame/edamame-breakfast-pistachio-pomegranate-yogurt-bowl.webp",
+      "image_alt": "Yogurt is topped with lightly crushed edamame, cucumber, chopped pistachios, pomegranate arils, dill, and sumac.",
       "ingredients": [
         "edamame",
         "yogurt",
@@ -1443,6 +1473,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Crisp-edged egg-free buckwheat griddle cake studded with finely chopped broccoli, pre-shelled edamame, ginger, and scallions, served with a quick sesame-tamari dip.",
+      "image": "edamame/edamame-breakfast-broccoli-ginger-buckwheat-pancake.webp",
+      "image_alt": "A browned buckwheat pancake flecked with edamame and scallions is served with a small bowl of tamari sauce.",
       "ingredients": [
         "edamame",
         "buckwheat flour",
@@ -1539,6 +1571,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Tender buckwheat soba noodles tossed with sweet pre-shelled edamame, crisp cucumber and carrot ribbons, toasted sesame oil, fresh ginger, and savory tamari.",
+      "image": "edamame/edamame-lunch-crunchy-cucumber-sesame-soba-bowl.webp",
+      "image_alt": "A bowl of chilled soba holds edamame, cucumber half moons, thin carrot strips, and toasted sesame.",
       "ingredients": [
         "edamame",
         "soba noodles",
@@ -1631,6 +1665,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Chewy pearl barley and bright pre-shelled edamame tossed with ripe diced tomato, crisp cucumber, feathery fresh dill weed, garlic, lemon juice, and olive oil.",
+      "image": "edamame/edamame-lunch-mediterranean-barley-tomato-dill-salad.webp",
+      "image_alt": "Pearl barley is tossed with diced tomato, cucumber, shelled edamame, and fresh dill in a bowl.",
       "ingredients": [
         "edamame",
         "barley",
@@ -1733,6 +1769,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Lush emerald soup blending tender broccoli florets and pre-shelled edamame with sweet sautéed onion, garlic, fragrant basil leaves, olive oil, and bright lemon.",
+      "image": "edamame/edamame-lunch-velvety-broccoli-edamame-basil-soup.webp",
+      "image_alt": "A plain stoneware bowl holds a completely smooth bright green purée of broccoli, edamame, and basil.",
       "ingredients": [
         "edamame",
         "broccoli",
@@ -1826,6 +1864,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Cool crisp romaine lettuce leaves filled with chunky avocado-edamame salad, sweet red bell pepper, fresh cilantro, lime juice, and toasted pumpkin seeds.",
+      "image": "edamame/edamame-lunch-avocado-edamame-romaine-boats.webp",
+      "image_alt": "Three romaine leaves cradle a green avocado and edamame salad with diced red pepper and pumpkin seeds.",
       "ingredients": [
         "edamame",
         "romaine lettuce",
@@ -1920,6 +1960,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Earthy tender beetroot and vibrant pre-shelled edamame layered over warm quinoa and peppery arugula, finished with fragrant walnut oil, thyme, lemon, and toasted walnuts.",
+      "image": "edamame/edamame-lunch-roasted-beet-walnut-edamame-bowl.webp",
+      "image_alt": "Diced beetroot, shelled edamame, and chopped walnuts are arranged over arugula and quinoa in a wide bowl.",
       "ingredients": [
         "edamame",
         "beetroot",
@@ -2014,6 +2056,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Restorative clear ginger-garlic broth brimming with sweet carrot coins, silky ribboned kale, plump pre-shelled edamame, white miso, scallions, and toasted sesame oil.",
+      "image": "edamame/edamame-lunch-ginger-carrot-miso-kale-soup.webp",
+      "image_alt": "Carrot rounds, shelled edamame, kale, and scallions float in a clear golden ginger miso broth.",
       "ingredients": [
         "edamame",
         "carrot",
@@ -2108,6 +2152,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Ultra-creamy emerald hummus blending pre-shelled edamame, tender chickpeas, nutty tahini, cumin, garlic, and lemon, served alongside crisp cucumber spears and warm pita.",
+      "image": "edamame/edamame-lunch-whipped-edamame-chickpea-hummus-plate.webp",
+      "image_alt": "Smooth green edamame and chickpea hummus with an olive oil swirl sits beside cucumber rounds and pita wedges.",
       "ingredients": [
         "edamame",
         "chickpeas",
@@ -2210,6 +2256,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Crisp shredded cabbage and sweet carrot tossed with pre-shelled edamame, fresh basil, cilantro, roasted cashews, and a zippy lime-ginger sesame dressing.",
+      "image": "edamame/edamame-lunch-crunchy-cabbage-cashew-basil-slaw.webp",
+      "image_alt": "Shredded cabbage, carrot, and edamame are tossed with basil and cilantro under chopped cashews.",
       "ingredients": [
         "edamame",
         "cabbage",
@@ -2311,6 +2359,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Warm Italian-style pearl barley sautéed with tender quartered artichokes, pre-shelled edamame, ribboned kale, rosemary, garlic, lemon, and fruity olive oil.",
+      "image": "edamame/edamame-lunch-tuscan-kale-barley-artichoke-bowl.webp",
+      "image_alt": "Pearl barley, artichoke hearts, cooked kale, and shelled edamame are tossed together in a stoneware bowl.",
       "ingredients": [
         "edamame",
         "barley",
@@ -2406,6 +2456,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Crisp chilled cucumber chunks and tender pre-shelled edamame dressed in warm toasted Sichuan pepper-infused sesame oil, garlic, rice vinegar, cilantro, and sesame seeds.",
+      "image": "edamame/edamame-lunch-sichuan-pepper-smashed-cucumber-salad.webp",
+      "image_alt": "Smashed cucumber and shelled edamame are dressed with chopped cilantro and sesame seeds on a shallow plate.",
       "ingredients": [
         "edamame",
         "cucumber",
@@ -2500,6 +2552,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Soft whole-wheat wraps rolled with cumin-warmed sweet potato, tender pre-shelled edamame, baby spinach, and a creamy garlicky lemon-tahini drizzle.",
+      "image": "edamame/edamame-lunch-warm-sweet-potato-tahini-wrap.webp",
+      "image_alt": "A whole wheat wrap shows warm sweet potato, tender edamame, spinach, and creamy tahini at one end.",
       "ingredients": [
         "edamame",
         "sweet potato",
@@ -2601,6 +2655,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Golden red lentils simmered gently with turmeric, cumin, coriander seed, ginger, and diced tomato, folded with sweet pre-shelled edamame and fresh cilantro.",
+      "image": "edamame/edamame-lunch-turmeric-red-lentil-edamame-dal.webp",
+      "image_alt": "A bowl of golden red lentil dal holds diced tomato and tender edamame beneath fresh cilantro.",
       "ingredients": [
         "edamame",
         "red lentils",
@@ -2700,6 +2756,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Classic deli-style smashed salad sandwich crafted from tender pre-shelled edamame, creamy avocado, finely diced celery stalk, fresh dill weed, and lemon on soft rye bread.",
+      "image": "edamame/edamame-lunch-smashed-edamame-dill-rye-sandwich.webp",
+      "image_alt": "Two diagonally cut rye sandwich halves reveal cucumber rounds and thick smashed edamame and dill spread.",
       "ingredients": [
         "edamame",
         "rye bread",
@@ -2792,6 +2850,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Seasoned brown rice layered with savory tamari-glazed shiitake mushrooms, pre-shelled edamame, creamy avocado, crisp cucumber, pickled-style ginger, and crumbled nori.",
+      "image": "edamame/edamame-lunch-shiitake-brown-rice-sushi-bowl.webp",
+      "image_alt": "Brown rice supports separate piles of shiitake, avocado, edamame, and diced cucumber under sesame and snipped nori.",
       "ingredients": [
         "edamame",
         "brown rice",
@@ -2893,6 +2953,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fluffy toasted buckwheat groats and pre-shelled edamame folded into heaps of fresh parsley and spearmint with diced tomato, ruby pomegranate arils, lemon, and olive oil.",
+      "image": "edamame/edamame-lunch-pomegranate-mint-buckwheat-tabbouleh.webp",
+      "image_alt": "A bowl of buckwheat tabbouleh holds edamame, chopped mint and parsley, diced tomatoes, and pomegranate arils.",
       "ingredients": [
         "edamame",
         "buckwheat groats",
@@ -2984,6 +3046,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Silky pale-green soup uniting tender asparagus spears, sweet leeks, and pre-shelled edamame with delicate fresh tarragon, olive oil, lemon juice, and cracked black pepper.",
+      "image": "edamame/edamame-lunch-spring-asparagus-tarragon-puree-soup.webp",
+      "image_alt": "A ceramic bowl holds a velvety green purée of spring asparagus, edamame, and tarragon.",
       "ingredients": [
         "edamame",
         "asparagus",
@@ -3078,6 +3142,8 @@
       "cook_minutes": 12,
       "servings": 3,
       "summary": "Crisp-tender broccoli florets, velvety shiitake mushrooms, and sweet pre-shelled edamame glazed in ginger-garlic tamari and toasted sesame oil over warm brown rice.",
+      "image": "edamame/edamame-dinner-ginger-garlic-broccoli-shiitake-stir-fry.webp",
+      "image_alt": "A bowl of brown rice is topped with glossy broccoli, shiitake, edamame, and toasted sesame seeds.",
       "ingredients": [
         "edamame",
         "broccoli",
@@ -3177,6 +3243,8 @@
       "cook_minutes": 32,
       "servings": 3,
       "summary": "Golden pearl barley slowly simmered with fragrant saffron threads, sweet leeks, lightly toasted fennel seed, pre-shelled edamame, olive oil, and bright lemon zest.",
+      "image": "edamame/edamame-dinner-saffron-fennel-barley-risotto.webp",
+      "image_alt": "A shallow bowl holds creamy saffron barley risotto with bright shelled edamame and fine lemon zest.",
       "ingredients": [
         "edamame",
         "barley",
@@ -3273,6 +3341,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Caramelized ginger-miso roasted eggplant wedges served over warm brown rice with sweet pre-shelled edamame, scallions, toasted sesame oil, and sesame seeds.",
+      "image": "edamame/edamame-dinner-miso-roasted-eggplant-edamame-rice.webp",
+      "image_alt": "Miso glazed eggplant, edamame, and chopped scallions are folded through brown rice and sprinkled with sesame.",
       "ingredients": [
         "edamame",
         "eggplant",
@@ -3375,6 +3445,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Fragrant golden curry simmering tender sweet potato, ginger, turmeric, cumin, and coriander seed in light coconut milk, finished with pre-shelled edamame, spinach, and cilantro.",
+      "image": "edamame/edamame-dinner-coconut-turmeric-sweet-potato-curry.webp",
+      "image_alt": "Golden coconut curry holds sweet potato cubes, wilted spinach, and edamame beneath chopped fresh cilantro.",
       "ingredients": [
         "edamame",
         "sweet potato",
@@ -3473,6 +3545,8 @@
       "cook_minutes": 26,
       "servings": 3,
       "summary": "Caramelized autumn tray bake of halved Brussels sprouts, sweet butternut squash, garlic, and rosemary tossed at the finish with pre-shelled edamame, walnuts, and olive oil.",
+      "image": "edamame/edamame-dinner-sheet-pan-brussels-butternut-rosemary.webp",
+      "image_alt": "Roasted Brussels sprout halves, butternut squash, edamame, and toasted walnut pieces fill a warm stoneware plate.",
       "ingredients": [
         "edamame",
         "brussels sprouts",
@@ -3566,6 +3640,8 @@
       "cook_minutes": 12,
       "servings": 3,
       "summary": "Springy whole-grain noodles tossed with seared shiitake mushrooms, tender bok choy, pre-shelled edamame, ginger, garlic, toasted sesame oil, tamari, and aromatic Sichuan pepper.",
+      "image": "edamame/edamame-dinner-sichuan-garlic-shiitake-noodles.webp",
+      "image_alt": "Glossy whole grain noodles are tossed with tender shiitake, bok choy, and bright green shelled edamame.",
       "ingredients": [
         "edamame",
         "whole wheat noodles",
@@ -3666,6 +3742,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Warm North African stew simmering sweet carrots, onion, plump chickpeas, dried apricots, cinnamon, and cumin, brightened at the finish with pre-shelled edamame and fresh cilantro.",
+      "image": "edamame/edamame-dinner-moroccan-cinnamon-apricot-chickpea-tagine.webp",
+      "image_alt": "Carrot rounds, chickpeas, soft apricots, and shelled edamame sit in a tagine topped with cilantro.",
       "ingredients": [
         "edamame",
         "chickpeas",
@@ -3767,6 +3845,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Tender whole-wheat pasta tossed with dairy-free sweet basil-walnut pesto, juicy skillet-blistered cherry tomatoes, pre-shelled edamame, lemon zest, and cracked black pepper.",
+      "image": "edamame/edamame-dinner-basil-walnut-pesto-roasted-tomato-pasta.webp",
+      "image_alt": "Whole-wheat penne coated in basil-walnut pesto is tossed with shelled edamame and blistered cherry tomato halves.",
       "ingredients": [
         "edamame",
         "whole wheat pasta",
@@ -3869,6 +3949,8 @@
       "cook_minutes": 12,
       "servings": 3,
       "summary": "Steaming brown rice crowned with distinct warm mounds of sautéed button mushrooms, garlicky spinach, sweet shredded carrots, and sesame-tamari pre-shelled edamame.",
+      "image": "edamame/edamame-dinner-korean-bibimbap-warm-bowl.webp",
+      "image_alt": "Brown rice is topped with separate mounds of mushrooms, shredded carrot, spinach, and sesame edamame.",
       "ingredients": [
         "edamame",
         "brown rice",
@@ -3968,6 +4050,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Lush emerald puréed spinach simmered with sweet onion, tomato, ginger, cumin, coriander seed, and turmeric, studded throughout with tender pre-shelled edamame.",
+      "image": "edamame/edamame-dinner-spiced-palak-edamame-spinach-stew.webp",
+      "image_alt": "Shelled edamame sits in a thick green spinach stew with bits of softened tomato.",
       "ingredients": [
         "edamame",
         "spinach",
@@ -4075,6 +4159,8 @@
       "cook_minutes": 30,
       "servings": 4,
       "summary": "Sweet halved bell peppers baked until fork-tender around a savory filling of brown rice, pre-shelled edamame, diced tomatoes, sautéed onion, garlic, oregano, and parsley.",
+      "image": "edamame/edamame-dinner-mediterranean-stuffed-bell-peppers.webp",
+      "image_alt": "Two baked red pepper halves hold a savory filling of brown rice, edamame, and tomato.",
       "ingredients": [
         "edamame",
         "bell pepper",
@@ -4177,6 +4263,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Crisp-seared okra slices and juicy tomatoes tempered with fragrant curry leaves, ginger, cumin, and turmeric, tossed with pre-shelled edamame over warm brown rice.",
+      "image": "edamame/edamame-dinner-spiced-okra-tomato-curry-leaf-skillet.webp",
+      "image_alt": "Seared okra, softened tomato, and shelled edamame with curry leaves are served over brown rice.",
       "ingredients": [
         "edamame",
         "okra",
@@ -4276,6 +4364,8 @@
       "cook_minutes": 28,
       "servings": 4,
       "summary": "Nutty toasted buckwheat groats baked in aromatic broth with golden butternut squash, sweet onion, fragrant fresh sage, pre-shelled edamame, and toasted pumpkin seeds.",
+      "image": "edamame/edamame-dinner-sage-butternut-buckwheat-bake.webp",
+      "image_alt": "Buckwheat pilaf with butternut squash and shelled edamame is topped with toasted pumpkin seeds.",
       "ingredients": [
         "edamame",
         "buckwheat groats",
@@ -4369,6 +4459,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Bright Greek-inspired skillet tossing tender pearl barley with quartered artichokes, baby spinach, pre-shelled edamame, garlic, olive oil, lemon, and abundant fresh dill weed.",
+      "image": "edamame/edamame-dinner-lemon-artichoke-dill-barley-skillet.webp",
+      "image_alt": "Tender barley is tossed with quartered artichoke hearts, wilted spinach, shelled edamame, and chopped fresh dill.",
       "ingredients": [
         "edamame",
         "barley",
@@ -4470,6 +4562,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Golden baked tofu cubes roasted alongside crisp-tender broccoli, sweet red bell pepper, and pre-shelled edamame in a savory ginger-garlic tamari sesame glaze.",
+      "image": "edamame/edamame-dinner-ginger-tamari-baked-tofu-broccoli-tray.webp",
+      "image_alt": "Golden tofu cubes, roasted broccoli, red pepper, and shelled edamame are scattered with toasted sesame seeds.",
       "ingredients": [
         "edamame",
         "tofu",
@@ -4572,6 +4666,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Jewel-toned brown rice pilaf scented with cinnamon and cumin, folded with tender roasted eggplant, bright pre-shelled edamame, fresh spearmint, pistachios, and pomegranate arils.",
+      "image": "edamame/edamame-dinner-spiced-eggplant-pistachio-pomegranate-pilaf.webp",
+      "image_alt": "Brown rice pilaf with roasted eggplant and shelled edamame is topped with pistachios and pomegranate arils.",
       "ingredients": [
         "edamame",
         "brown rice",
@@ -4673,6 +4769,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Sautéed button mushrooms, sweet onion, garlic, and pre-shelled edamame coated in a lush dairy-free thyme-cashew cream sauce served over fluffy buckwheat groats.",
+      "image": "edamame/edamame-dinner-creamy-cashew-mushroom-thyme-skillet.webp",
+      "image_alt": "Sautéed mushrooms and shelled edamame in thyme-cashew cream are served on cooked buckwheat.",
       "ingredients": [
         "edamame",
         "button mushroom",
@@ -4774,6 +4872,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Deeply comforting miso-ginger vegetable stew loaded with velvety sweet potato chunks, sweet carrots, tender lacinato kale, plump pre-shelled edamame, scallions, and sesame oil.",
+      "image": "edamame/edamame-dinner-hearty-kale-sweet-potato-miso-stew.webp",
+      "image_alt": "Sweet potato, carrots, kale, and shelled edamame sit in miso broth topped with sliced scallions.",
       "ingredients": [
         "edamame",
         "sweet potato",

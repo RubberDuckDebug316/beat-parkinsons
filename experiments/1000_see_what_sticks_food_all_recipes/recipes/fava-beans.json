@@ -11,6 +11,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Warm, velvety mashed Egyptian fava beans steeped with roasted cumin, garlic, bright lemon juice, fruity extra-virgin olive oil, diced tomato, and fresh parsley alongside warm pita.",
+      "image": "fava-beans/fava-beans-breakfast-classic-egyptian-ful-medames.webp",
+      "image_alt": "Mashed fava beans are topped with diced tomato and parsley and served with warm pita.",
       "ingredients": [
         "fava beans",
         "cumin",
@@ -106,6 +108,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Tender mashed warm fava beans crowned with cool lemon-tahini unsweetened yogurt, crimson sumac, olive oil, and fragrant spearmint with soft whole-wheat pita.",
+      "image": "fava-beans/fava-beans-breakfast-levantine-tahini-yogurt-ful.webp",
+      "image_alt": "Lemon-tahini yogurt, red sumac, and spearmint top a bowl of mashed fava beans beside pita.",
       "ingredients": [
         "fava beans",
         "yogurt",
@@ -208,6 +212,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Sautéed sweet onion, juicy tomato, cumin, and ground coriander seed simmered into rustic mashed fava beans and garnished with fresh cilantro for dipping warm flatbread.",
+      "image": "fava-beans/fava-beans-breakfast-yemeni-tomato-coriander-foul.webp",
+      "image_alt": "Rustic fava bean and tomato mash is topped with cilantro and served with warm flatbread.",
       "ingredients": [
         "fava beans",
         "tomato",
@@ -309,6 +315,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Toasted whole-grain rye piled with bright green double-peeled fava beans mashed coarsely with fruity olive oil, fresh spearmint, lemon zest, garlic, and cracked black pepper.",
+      "image": "fava-beans/fava-beans-breakfast-sicilian-fava-mint-rye-tartine.webp",
+      "image_alt": "Toasted rye is spread with a coarse green fava bean and spearmint mash.",
       "ingredients": [
         "fava beans",
         "rye bread",
@@ -397,6 +405,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Traditional Moroccan breakfast bowl of split dried fava beans simmered with garlic and cumin until cloud-soft, puréed smooth, and drizzled with olive oil, lemon, and cayenne.",
+      "image": "fava-beans/fava-beans-breakfast-moroccan-bissara-morning-soup.webp",
+      "image_alt": "Smooth golden fava soup is finished with olive oil, ground spices, and chopped cilantro.",
       "ingredients": [
         "fava beans",
         "garlic",
@@ -485,6 +495,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Creamy rolled oats simmered with golden turmeric, garlic, and tender double-peeled fava beans, showered with abundant fresh dill weed, olive oil, and chopped walnuts.",
+      "image": "fava-beans/fava-beans-breakfast-persian-dill-turmeric-fava-oat-bowl.webp",
+      "image_alt": "Turmeric oats with tender fava beans are topped with chopped walnuts and fresh dill.",
       "ingredients": [
         "fava beans",
         "oats",
@@ -578,6 +590,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Lush green morning toast layering warm mashed double-peeled fava beans and ripe avocado with bright lime juice, chopped cilantro, garlic, olive oil, and toasted pumpkin seeds.",
+      "image": "fava-beans/fava-beans-breakfast-avocado-smashed-fava-cilantro-toast.webp",
+      "image_alt": "Rye toast holds mashed fava beans and avocado topped with cilantro and toasted pumpkin seeds.",
       "ingredients": [
         "fava beans",
         "avocado",
@@ -672,6 +686,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fragrant mashed fava beans warmed with sweet onion, grated ginger, cumin, coriander seed, and juicy tomato, served warm with tender whole-wheat flatbread.",
+      "image": "fava-beans/fava-beans-breakfast-ethiopian-spiced-ful-flatbread.webp",
+      "image_alt": "Mashed spiced fava beans are topped with diced tomato and red onion beside warm flatbread.",
       "ingredients": [
         "fava beans",
         "onion",
@@ -766,6 +782,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Caramelized sweet potato dice and sweet onion sautéed with fresh rosemary and garlic, folded with tender double-peeled fava beans and silky wilted baby kale.",
+      "image": "fava-beans/fava-beans-breakfast-sweet-potato-rosemary-fava-hash.webp",
+      "image_alt": "Caramelized sweet potato cubes, green fava beans, and wilted kale share a ceramic plate.",
       "ingredients": [
         "fava beans",
         "sweet potato",
@@ -858,6 +876,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Aegean silky spread of split peeled fava beans simmered slowly with sweet onion and garlic, whipped smooth with lemon juice and olive oil, and crowned with fresh dill weed.",
+      "image": "fava-beans/fava-beans-breakfast-turkish-dill-olive-oil-fava-spread.webp",
+      "image_alt": "A plate of silky fava bean spread is topped with fresh dill and served with pita.",
       "ingredients": [
         "fava beans",
         "onion",
@@ -945,6 +965,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Nutty toasted buckwheat groats cooked in one skillet with silky olive-oil leeks, fresh thyme, garlic, tender double-peeled fava beans, and a bright squeeze of lemon.",
+      "image": "fava-beans/fava-beans-breakfast-buckwheat-leek-thyme-fava-skillet.webp",
+      "image_alt": "Toasted buckwheat groats are tossed with soft leeks, green fava beans, and flecks of fresh thyme.",
       "ingredients": [
         "fava beans",
         "buckwheat groats",
@@ -1038,6 +1060,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Creamy cumin-scented mashed fava beans ribboned with sweet roasted red bell pepper, finely chopped toasted walnuts, ruby pomegranate arils, and fruity olive oil.",
+      "image": "fava-beans/fava-beans-breakfast-muhammara-walnut-mashed-ful.webp",
+      "image_alt": "Mashed fava beans are ribboned with roasted red pepper relish, walnuts, and pomegranate beside warm pita.",
       "ingredients": [
         "fava beans",
         "bell pepper",
@@ -1135,6 +1159,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Gentle, spoon-soft pearl barley porridge enriched with mashed peeled fava beans, grated carrot, warming fresh ginger, golden turmeric, scallions, and olive oil.",
+      "image": "fava-beans/fava-beans-breakfast-turmeric-ginger-barley-fava-congee.webp",
+      "image_alt": "A bowl of golden barley and fava porridge is topped with sliced green scallions.",
       "ingredients": [
         "fava beans",
         "barley",
@@ -1228,6 +1254,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Soft warm whole-wheat flatbread topped with lemony mashed peeled fava beans, quick-wilted garlicky baby spinach, extra-virgin olive oil, cracked pepper, and toasted sesame seeds.",
+      "image": "fava-beans/fava-beans-breakfast-garlicky-spinach-smashed-fava-flatbread.webp",
+      "image_alt": "Warm flatbread is topped with mashed fava beans, wilted spinach, and toasted sesame seeds.",
       "ingredients": [
         "fava beans",
         "spinach",
@@ -1322,6 +1350,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Thick unsweetened yogurt swirled with warm olive-oil crushed fava beans, diced crisp cucumber, bright fresh spearmint, chopped pistachios, tangy sumac, and lemon zest.",
+      "image": "fava-beans/fava-beans-breakfast-pistachio-mint-yogurt-fava-bowl.webp",
+      "image_alt": "Crushed fava beans and diced cucumber sit on yogurt with mint, pistachios, sumac, and olive oil.",
       "ingredients": [
         "fava beans",
         "yogurt",
@@ -1416,6 +1446,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Comforting Baghdad-style morning bowl of torn whole-wheat pita steeped in warm cumin-garlic fava bean broth, topped with tender peeled fava beans, sumac, spearmint, and olive oil.",
+      "image": "fava-beans/fava-beans-breakfast-iraqi-bagilla-brothy-flatbread-bowl.webp",
+      "image_alt": "Torn pita sits in fava bean broth topped with tender beans, spearmint, and sumac.",
       "ingredients": [
         "fava beans",
         "pita bread",
@@ -1511,6 +1543,8 @@
       "cook_minutes": 26,
       "servings": 3,
       "summary": "Cloud-smooth Southern Italian split fava bean purée topped with silky olive-oil braised lacinato kale, sweet garlic, fresh lemon juice, and cracked black pepper.",
+      "image": "fava-beans/fava-beans-lunch-apulian-fave-e-cicoria-braised-kale.webp",
+      "image_alt": "Garlicky braised kale sits in the center of a smooth yellow fava bean purée.",
       "ingredients": [
         "fava beans",
         "kale",
@@ -1599,6 +1633,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Spring Roman vegetable braise uniting tender quartered artichokes, sweet leeks, double-peeled fava beans, silky ribboned romaine lettuce, fresh spearmint, lemon, and olive oil.",
+      "image": "fava-beans/fava-beans-lunch-roman-vignarola-artichoke-romaine-bowl.webp",
+      "image_alt": "Tender artichoke quarters, green fava beans, leeks, and wilted romaine sit in a shallow ceramic bowl.",
       "ingredients": [
         "fava beans",
         "artichoke",
@@ -1692,6 +1728,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Bright green double-peeled fava beans tossed with crisp romaine lettuce, ripe tomato, diced cucumber, fresh spearmint, toasted pita strips, olive oil, lemon, and ruby sumac.",
+      "image": "fava-beans/fava-beans-lunch-levantine-fattoush-fava-sumac-salad.webp",
+      "image_alt": "Fattoush combines crisp romaine, tomatoes, cucumber, and green fava beans beneath toasted pita pieces.",
       "ingredients": [
         "fava beans",
         "romaine lettuce",
@@ -1793,6 +1831,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Satisfying pearl barley folded with tender double-peeled fava beans, crisp cucumber, juicy tomato, fragrant dill weed, grated garlic, lemon juice, and fruity olive oil.",
+      "image": "fava-beans/fava-beans-lunch-greek-dill-fava-barley-salad.webp",
+      "image_alt": "Pearl barley salad holds peeled fava beans, diced cucumber and tomato, and chopped fresh dill.",
       "ingredients": [
         "fava beans",
         "barley",
@@ -1886,6 +1926,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Jewel-magenta spread whipping canned peeled fava beans with sweet cooked beetroot, tahini, cumin, garlic, and lemon juice, slathered onto rye bread with fresh dill weed.",
+      "image": "fava-beans/fava-beans-lunch-ruby-beetroot-fava-hummus-tartine.webp",
+      "image_alt": "A thick magenta beetroot and fava bean spread tops rye toast with fresh dill.",
       "ingredients": [
         "fava beans",
         "beetroot",
@@ -1989,6 +2031,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Fragrant Southern Spanish midday soup simmering double-peeled fava beans in sweet onion-garlic tomato broth scented with toasted cumin, extra-virgin olive oil, and fresh spearmint.",
+      "image": "fava-beans/fava-beans-lunch-andalusian-habas-mint-tomato-soup.webp",
+      "image_alt": "Tender green fava beans and chopped spearmint sit in a lightly thickened tomato broth.",
       "ingredients": [
         "fava beans",
         "tomato",
@@ -2082,6 +2126,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Golden saffron-infused quinoa layered with sweet fennel-seed roasted carrots, tender double-peeled fava beans, chopped fresh parsley, bright lemon juice, and olive oil.",
+      "image": "fava-beans/fava-beans-lunch-saffron-roasted-carrot-fava-quinoa-bowl.webp",
+      "image_alt": "Roasted carrot slices top golden saffron quinoa with green fava beans and chopped parsley.",
       "ingredients": [
         "fava beans",
         "quinoa",
@@ -2175,6 +2221,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Tender oven-baked emerald fava bean patties bright with parsley, cilantro, leek, cumin, and coriander seed, tucked into warm pita with crisp cucumber and lemony tahini.",
+      "image": "fava-beans/fava-beans-lunch-baked-egyptian-taameya-tahini-pita.webp",
+      "image_alt": "Baked green fava bean patties and cucumber slices fill pita drizzled with creamy tahini.",
       "ingredients": [
         "fava beans",
         "parsley",
@@ -2283,6 +2331,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Soft whole-wheat wraps filled with creamy lemon-mashed peeled fava beans and ripe avocado, sweet bell pepper strips, baby spinach, and aromatic fresh dill weed.",
+      "image": "fava-beans/fava-beans-lunch-creamy-avocado-fava-dill-wrap.webp",
+      "image_alt": "Two wrap halves show creamy fava and avocado mash, red bell pepper, and baby spinach.",
       "ingredients": [
         "fava beans",
         "avocado",
@@ -2375,6 +2425,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Nourishing Italian vegetable soup simmering diced carrot, celery stalk, sweet onion, rosemary, diced tomato, cooked pearl barley, and plump double-peeled fava beans.",
+      "image": "fava-beans/fava-beans-lunch-tuscan-rosemary-fava-barley-minestrone.webp",
+      "image_alt": "A warm minestrone holds green fava beans, pearl barley, carrots, celery, and diced tomato.",
       "ingredients": [
         "fava beans",
         "celery stalk",
@@ -2467,6 +2519,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Aromatic brown rice warmed with golden saffron threads, sweet sautéed onion, abundant fresh dill weed, and tender double-peeled fava beans, served with cool unsweetened yogurt.",
+      "image": "fava-beans/fava-beans-lunch-persian-baghali-dill-saffron-rice-bowl.webp",
+      "image_alt": "Saffron brown rice with fava beans and dill is topped with a dollop of yogurt.",
       "ingredients": [
         "fava beans",
         "brown rice",
@@ -2552,6 +2606,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender roasted asparagus spears and buttery double-peeled fava beans tossed over baby arugula with fresh tarragon, chopped toasted walnuts, lemon juice, and cold-pressed walnut oil.",
+      "image": "fava-beans/fava-beans-lunch-warm-asparagus-fava-tarragon-salad.webp",
+      "image_alt": "Roasted asparagus and green fava beans sit on arugula with tarragon and chopped walnuts.",
       "ingredients": [
         "fava beans",
         "asparagus",
@@ -2646,6 +2702,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Tender shredded napa cabbage and sweet carrot tossed in bright lime-cilantro olive oil, topped with warm cumin-pan-seared peeled fava beans and toasted pumpkin seeds.",
+      "image": "fava-beans/fava-beans-lunch-spiced-cabbage-carrot-fava-slaw-bowl.webp",
+      "image_alt": "Warm cumin-spiced fava beans top shredded cabbage and carrot slaw with toasted pumpkin seeds.",
       "ingredients": [
         "fava beans",
         "cabbage",
@@ -2738,6 +2796,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Silky roasted eggplant flesh whipped together with peeled fava beans, sesame tahini, roasted garlic, and lemon juice, topped with pomegranate arils, olive oil, and parsley.",
+      "image": "fava-beans/fava-beans-lunch-roasted-eggplant-fava-tahini-mezze.webp",
+      "image_alt": "A smooth eggplant and fava dip is topped with pomegranate arils, parsley, and olive oil.",
       "ingredients": [
         "fava beans",
         "eggplant",
@@ -2833,6 +2893,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Velvety amber soup blending sweet butternut squash and peeled fava beans with sautéed onion, fresh ginger, golden turmeric, olive oil, and toasted pumpkin seeds.",
+      "image": "fava-beans/fava-beans-lunch-golden-butternut-ginger-fava-veloute.webp",
+      "image_alt": "Toasted pumpkin seeds float on smooth golden butternut squash and fava soup.",
       "ingredients": [
         "fava beans",
         "butternut squash",
@@ -2925,6 +2987,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Andean-inspired salad bowl tossing fluffy quinoa and tender double-peeled fava beans with sweet red bell pepper, diced tomato, crisp red onion, fresh cilantro, lime, and olive oil.",
+      "image": "fava-beans/fava-beans-lunch-peruvian-habas-quinoa-cilantro-bowl.webp",
+      "image_alt": "Quinoa and green fava beans are tossed with diced tomato, red pepper, onion, and cilantro.",
       "ingredients": [
         "fava beans",
         "quinoa",
@@ -3017,6 +3081,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Classic Aegean olive-oil stew simmering double-peeled fava beans gently with sweet onion, diced tomato, garlic, and lemon juice, finished with fresh dill weed and cool unsweetened yogurt.",
+      "image": "fava-beans/fava-beans-dinner-turkish-zeytinyagli-bakla-braised-fava.webp",
+      "image_alt": "A dollop of yogurt sits on warm braised fava beans, diced tomatoes, and fresh dill.",
       "ingredients": [
         "fava beans",
         "onion",
@@ -3111,6 +3177,8 @@
       "cook_minutes": 30,
       "servings": 4,
       "summary": "Ancient Sicilian peasant stew simmering split peeled fava beans with sweet onion, crushed fennel seeds, garlic, and rosemary until half-melted into a velvety olive-oil soup with rye toast.",
+      "image": "fava-beans/fava-beans-dinner-sicilian-maccu-fennel-fava-stew.webp",
+      "image_alt": "A bowl of soft Sicilian fava bean stew is served with crisp slices of rye toast.",
       "ingredients": [
         "fava beans",
         "fennel seed",
@@ -3206,6 +3274,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Aromatic Levantine weeknight stew of tender double-peeled fava beans braised in garlic-coriander olive oil, brightened with abundant fresh cilantro and lemon over warm brown rice.",
+      "image": "fava-beans/fava-beans-dinner-lebanese-cilantro-garlic-fava-stew.webp",
+      "image_alt": "Tender fava beans braised with garlic and cilantro are served over warm brown rice.",
       "ingredients": [
         "fava beans",
         "cilantro",
@@ -3298,6 +3368,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Savory wok-braised double-peeled fava beans and seared shiitake mushrooms coated in fragrant ginger, garlic, toasted Sichuan pepper, sesame oil, and tamari over brown rice.",
+      "image": "fava-beans/fava-beans-dinner-sichuan-garlic-shiitake-fava-skillet.webp",
+      "image_alt": "Glazed fava beans and seared shiitake mushrooms are served on brown rice with sliced scallions.",
       "ingredients": [
         "fava beans",
         "shiitake mushroom",
@@ -3398,6 +3470,8 @@
       "cook_minutes": 26,
       "servings": 4,
       "summary": "Aromatic Moroccan pot simmering cubed sweet potato, sweet onion, dried apricots, Ceylon cinnamon, and cumin with tender peeled fava beans and bright fresh cilantro.",
+      "image": "fava-beans/fava-beans-dinner-moroccan-sweet-potato-apricot-fava-tagine.webp",
+      "image_alt": "Sweet potato cubes, soft apricots, and fava beans fill a warm tagine topped with chopped cilantro.",
       "ingredients": [
         "fava beans",
         "sweet potato",
@@ -3499,6 +3573,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Tender little ear-shaped whole-grain pasta coated in a creamy lemon-garlic crushed fava bean emulsion with soft broccoli florets, sweet basil, olive oil, and black pepper.",
+      "image": "fava-beans/fava-beans-dinner-italian-orecchiette-crushed-fava-broccoli.webp",
+      "image_alt": "Orecchiette is coated in creamy crushed fava sauce with broccoli, whole fava beans, and basil.",
       "ingredients": [
         "fava beans",
         "whole wheat pasta",
@@ -3594,6 +3670,8 @@
       "cook_minutes": 30,
       "servings": 4,
       "summary": "Plump peeled fava beans baked until jammy in a Mediterranean tomato, carrot, and sweet onion sauce perfumed with oregano, a warm hint of cinnamon, olive oil, and parsley.",
+      "image": "fava-beans/fava-beans-dinner-greek-baked-fava-oregano-tomato-casserole.webp",
+      "image_alt": "A tomato-baked fava bean casserole with diced carrots is topped with chopped fresh parsley.",
       "ingredients": [
         "fava beans",
         "tomato",
@@ -3695,6 +3773,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Fragrant Punjabi-style masala simmering tender seared okra and buttery peeled fava beans in an aromatic ginger-onion tomato sauce with turmeric, cumin, coriander seed, and cilantro.",
+      "image": "fava-beans/fava-beans-dinner-indian-spiced-fava-okra-masala.webp",
+      "image_alt": "Sliced okra and peeled fava beans are cooked in a spiced tomato sauce with cilantro.",
       "ingredients": [
         "fava beans",
         "okra",
@@ -3802,6 +3882,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Golden Catalan-inspired braise uniting quartered artichokes, sweet red bell pepper, onion, garlic, and double-peeled fava beans in fragrant saffron olive-oil broth.",
+      "image": "fava-beans/fava-beans-dinner-spanish-saffron-artichoke-bell-pepper-fava.webp",
+      "image_alt": "Artichoke hearts, red pepper strips, and fava beans sit in golden saffron broth beneath chopped parsley.",
       "ingredients": [
         "fava beans",
         "artichoke",
@@ -3896,6 +3978,8 @@
       "cook_minutes": 32,
       "servings": 4,
       "summary": "Earthy seared button mushrooms, sweet leeks, and fragrant sage simmered with pearl barley until creamy, folded with buttery double-peeled fava beans and cracked black pepper.",
+      "image": "fava-beans/fava-beans-dinner-creamy-mushroom-sage-fava-barley.webp",
+      "image_alt": "Creamy pearl barley holds sautéed mushrooms, soft leeks, green fava beans, and flecks of sage.",
       "ingredients": [
         "fava beans",
         "barley",
@@ -3990,6 +4074,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Cumin-braised double-peeled fava beans nestled into warm brown rice and crowned with cool garlicky unsweetened yogurt, fragrant spearmint, toasted walnuts, and olive oil.",
+      "image": "fava-beans/fava-beans-dinner-syrian-yogurt-garlic-fava-rice-bowl.webp",
+      "image_alt": "Spiced fava beans over brown rice are draped with garlic yogurt, spearmint, and chopped walnuts.",
       "ingredients": [
         "fava beans",
         "yogurt",
@@ -4084,6 +4170,8 @@
       "cook_minutes": 26,
       "servings": 3,
       "summary": "Golden roasted Brussels sprouts and sweet butternut squash tossed with fresh thyme, garlic, double-peeled fava beans, toasted walnuts, olive oil, and bright lemon zest.",
+      "image": "fava-beans/fava-beans-dinner-sheet-pan-brussels-butternut-thyme-fava.webp",
+      "image_alt": "Roasted Brussels sprouts and butternut squash share a plate with green fava beans and toasted walnuts.",
       "ingredients": [
         "fava beans",
         "brussels sprouts",
@@ -4178,6 +4266,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Deeply fragrant Iranian-style herb stew simmering sautéed onion, turmeric, saffron, silky baby spinach, parsley, abundant dill weed, and double-peeled fava beans in tart lemon broth.",
+      "image": "fava-beans/fava-beans-dinner-persian-khoresht-spinach-dill-fava-stew.webp",
+      "image_alt": "Peeled fava beans sit in a green herb stew with wilted spinach, parsley, and dill.",
       "ingredients": [
         "fava beans",
         "spinach",
@@ -4278,6 +4368,8 @@
       "cook_minutes": 28,
       "servings": 4,
       "summary": "Custard-tender roasted eggplant halves filled with savory cumin-tomato mashed peeled fava beans and crowned with chopped pistachios, ruby pomegranate arils, and fresh parsley.",
+      "image": "fava-beans/fava-beans-dinner-roasted-eggplant-stuffed-spiced-fava.webp",
+      "image_alt": "Roasted eggplant halves hold tomato and fava filling topped with pistachios, pomegranate seeds, and parsley.",
       "ingredients": [
         "fava beans",
         "eggplant",
@@ -4380,6 +4472,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Toasty buckwheat groats simmered in one skillet with caramelized grated carrots, sweet onion, cumin, ground coriander seed, buttery double-peeled fava beans, and fresh cilantro.",
+      "image": "fava-beans/fava-beans-dinner-buckwheat-caramelized-carrot-fava-pilaf.webp",
+      "image_alt": "Toasted buckwheat pilaf is tossed with caramelized grated carrot, peeled fava beans, and chopped cilantro.",
       "ingredients": [
         "fava beans",
         "buckwheat groats",
@@ -4472,6 +4566,8 @@
       "cook_minutes": 12,
       "servings": 3,
       "summary": "Steaming ginger-garlic miso noodle bowls combining springy buckwheat soba, ribboned tender kale, plump double-peeled fava beans, sliced scallions, and toasted sesame oil.",
+      "image": "fava-beans/fava-beans-dinner-miso-ginger-kale-fava-soba-bowl.webp",
+      "image_alt": "Soba noodles, leafy kale, and green fava beans fill a miso broth topped with sliced scallions.",
       "ingredients": [
         "fava beans",
         "soba noodles",
@@ -4566,6 +4662,8 @@
       "cook_minutes": 26,
       "servings": 4,
       "summary": "Thick Tuscan ribollita-style supper simmering sweet carrots, celery stalk, diced tomato, lacinato kale, pearl barley, and half-mashed peeled fava beans with fragrant rosemary and olive oil.",
+      "image": "fava-beans/fava-beans-dinner-tuscan-fava-barley-kale-ribollita.webp",
+      "image_alt": "A thick Tuscan soup holds fava beans, pearl barley, diced carrots, tomato, and ribbons of kale.",
       "ingredients": [
         "fava beans",
         "barley",
@@ -4668,6 +4766,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Velvety dairy-free curry blending soaked cashews into a golden ginger-turmeric sauce simmered with sweet potato, red bell pepper, buttery double-peeled fava beans, and fresh cilantro.",
+      "image": "fava-beans/fava-beans-dinner-creamy-cashew-turmeric-sweet-potato-fava-curry.webp",
+      "image_alt": "Sweet potato and fava beans fill a golden cashew curry topped with chopped fresh cilantro.",
       "ingredients": [
         "fava beans",
         "sweet potato",

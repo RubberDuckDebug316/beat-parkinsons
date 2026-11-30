@@ -11,6 +11,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Toasted dark rye bread layered with tangy lemon-dill Greek yogurt, tender flaked poached salmon, crisp cucumber ribbons, and feathery fresh dill fronds.",
+      "image": "dill-weed/dill-weed-breakfast-nordic-rye-salmon-yogurt-toast.webp",
+      "image_alt": "Flaked poached salmon, cucumber ribbons, and fresh dill top dark rye toast spread with lemon yogurt.",
       "ingredients": ["dill weed", "rye bread", "salmon", "yogurt", "cucumber", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 3, "unit": "tbsp", "item": "fresh dill weed", "note": "finely snipped, plus whole fronds for topping"},
@@ -43,6 +45,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Golden egg-free chickpea-flour morning flatbread inspired by Persian kuku sabzi, packed with fresh dill weed, tender baby spinach, turmeric, and finely chopped walnuts.",
+      "image": "dill-weed/dill-weed-breakfast-persian-herb-chickpea-skillet.webp",
+      "image_alt": "A golden chickpea flour flatbread flecked with spinach and dill is cut into wedges on a plate.",
       "ingredients": ["dill weed", "chickpeas", "spinach", "walnut", "turmeric", "onion", "olive oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.5, "unit": "cup", "item": "fresh dill weed", "note": "finely chopped"},
@@ -75,6 +79,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Eastern European savory kasha breakfast simmering toasty buckwheat groats with olive-oil browned button mushrooms, sweet onion, black pepper, and abundant fresh dill weed.",
+      "image": "dill-weed/dill-weed-breakfast-savory-buckwheat-mushroom-dill-bowl.webp",
+      "image_alt": "Toasty buckwheat groats are tossed with browned button mushrooms, soft onion, and chopped fresh dill.",
       "ingredients": ["dill weed", "buckwheat groats", "button mushroom", "onion", "garlic", "olive oil", "black pepper"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.33, "unit": "cup", "item": "fresh dill weed", "note": "finely chopped"},
@@ -107,6 +113,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Crisp whole-grain toast spread with creamy lemon-dill avocado mash, warm garlicky cannellini beans, toasted pumpkin seeds, and fresh dill fronds.",
+      "image": "dill-weed/dill-weed-breakfast-mediterranean-dill-white-bean-avocado-toast.webp",
+      "image_alt": "Warm cannellini beans and fresh dill top a slice of whole-grain toast spread with mashed avocado.",
       "ingredients": ["dill weed", "avocado", "cannellini beans", "whole grain bread", "lemon", "garlic", "pumpkin seed", "olive oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 3, "unit": "tbsp", "item": "fresh dill weed", "note": "chopped"},
@@ -140,6 +148,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Plush savory rolled oats simmered soft in golden broth and finished with skillet-blistered cherry tomatoes, fruity olive oil, lemon zest, and fresh dill weed.",
+      "image": "dill-weed/dill-weed-breakfast-savory-oats-roasted-tomato-dill.webp",
+      "image_alt": "A bowl of savory oats is topped with blistered cherry tomatoes, pumpkin seeds, lemon zest, and dill.",
       "ingredients": ["dill weed", "oats", "tomato", "olive oil", "garlic", "lemon", "pumpkin seed"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 3, "unit": "tbsp", "item": "fresh dill weed", "note": "finely snipped"},
@@ -172,6 +182,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool Mediterranean breakfast bowl pairing thick plain Greek yogurt with finely diced cucumber, crushed toasted walnuts, extra-virgin olive oil, lemon zest, and feathery dill weed.",
+      "image": "dill-weed/dill-weed-breakfast-greek-yogurt-cucumber-walnut-dill-bowl.webp",
+      "image_alt": "A creamy Greek yogurt bowl holds diced cucumber, crushed toasted walnuts, chopped dill, and olive oil.",
       "ingredients": ["dill weed", "yogurt", "cucumber", "walnut", "olive oil", "lemon", "black pepper"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 2, "unit": "tbsp", "item": "fresh dill weed", "note": "finely chopped"},
@@ -204,6 +216,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Cloud-soft crumbled tofu warmed in olive oil with golden turmeric, cracked black pepper, sweet bell pepper, wilted baby spinach, and fresh snipped dill weed.",
+      "image": "dill-weed/dill-weed-breakfast-silken-tofu-turmeric-dill-scramble.webp",
+      "image_alt": "Golden crumbled tofu is tossed with diced red pepper, wilted spinach, and snipped fresh dill.",
       "ingredients": ["dill weed", "tofu", "spinach", "bell pepper", "turmeric", "black pepper", "olive oil", "lemon"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.25, "unit": "cup", "item": "fresh dill weed", "note": "finely chopped"},
@@ -237,6 +251,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Golden diced sweet potatoes and silky sliced leeks sautéed in olive oil with plump chickpeas, bright lemon juice, and fresh dill weed.",
+      "image": "dill-weed/dill-weed-breakfast-sweet-potato-leek-dill-hash.webp",
+      "image_alt": "Golden sweet potato cubes, sliced leeks, and chickpeas are tossed together with chopped fresh dill.",
       "ingredients": ["dill weed", "sweet potato", "leek", "chickpeas", "olive oil", "lemon", "garlic"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.25, "unit": "cup", "item": "fresh dill weed", "note": "chopped"},
@@ -269,6 +285,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender egg-free savory oat pancakes whisked with tangy probiotic kefir, chia seeds, sweet onion, and snipped fresh dill weed, served with cool yogurt.",
+      "image": "dill-weed/dill-weed-breakfast-kefir-oat-savory-dill-pancakes.webp",
+      "image_alt": "Golden savory oat pancakes are stacked beneath a dollop of yogurt and a scattering of snipped dill.",
       "ingredients": ["dill weed", "oats", "kefir", "chia seed", "olive oil", "onion", "yogurt"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 3, "unit": "tbsp", "item": "fresh dill weed", "note": "finely chopped"},
@@ -301,6 +319,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Earthy roasted ruby beetroot layered over toasted rye bread smeared with silky sesame-tahini yogurt, bright lemon, cracked black pepper, and fresh dill weed.",
+      "image": "dill-weed/dill-weed-breakfast-roasted-beet-tahini-rye-tartine.webp",
+      "image_alt": "Roasted beetroot slices and feathery dill top dark rye toast spread with creamy tahini yogurt.",
       "ingredients": ["dill weed", "rye bread", "beetroot", "yogurt", "sesame seed", "lemon", "black pepper"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 3, "unit": "tbsp", "item": "fresh dill weed", "note": "finely snipped"},
@@ -333,6 +353,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous magenta cold soup inspired by Polish chłodnik, swirling grated sweet beetroot and crisp cucumber into tangy kefir, yogurt, lemon juice, and loads of fresh dill weed.",
+      "image": "dill-weed/dill-weed-lunch-polish-chilled-beet-kefir-chlodnik.webp",
+      "image_alt": "A bowl of chilled magenta beetroot and kefir soup holds diced cucumber beneath fresh dill fronds.",
       "ingredients": ["dill weed", "beetroot", "kefir", "yogurt", "cucumber", "lemon", "garlic"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.33, "unit": "cup", "item": "fresh dill weed", "note": "finely chopped"},
@@ -365,6 +387,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Homestyle Greek spanakorizo simmering pre-cooked brown rice gently in olive oil, sweet onion, wilted spinach, fresh lemon juice, and generous fragrant dill weed.",
+      "image": "dill-weed/dill-weed-lunch-greek-spanakorizo-brown-rice.webp",
+      "image_alt": "Tender brown rice and wilted spinach are tossed with lemon zest and chopped fresh dill.",
       "ingredients": ["dill weed", "brown rice", "spinach", "onion", "garlic", "olive oil", "lemon"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.5, "unit": "cup", "item": "fresh dill weed", "note": "finely chopped"},
@@ -397,6 +421,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy plant-based chickpea salad mashed with tahini, lemon juice, finely diced celery stalk, romaine lettuce, and abundant fresh dill weed rolled in soft wraps.",
+      "image": "dill-weed/dill-weed-lunch-smashed-chickpea-dill-celery-wrap.webp",
+      "image_alt": "Soft whole-wheat wrap halves reveal creamy smashed chickpeas, diced celery, dill, and bright romaine inside.",
       "ingredients": ["dill weed", "chickpeas", "celery stalk", "sesame seed", "lemon", "romaine lettuce", "olive oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.33, "unit": "cup", "item": "fresh dill weed", "note": "finely chopped"},
@@ -429,6 +455,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Nourishing Nordic lunch bowl pairing nutty pearl barley and gentle lemon-poached salmon with crisp lemon-tossed cucumbers, flaxseed oil, and fresh dill weed.",
+      "image": "dill-weed/dill-weed-lunch-nordic-poached-salmon-cucumber-barley-bowl.webp",
+      "image_alt": "Flaked poached salmon and quick-pickled cucumber top a bowl of pearl barley, arugula, and fresh dill.",
       "ingredients": ["dill weed", "salmon", "barley", "cucumber", "lemon", "flaxseed oil", "arugula"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.33, "unit": "cup", "item": "fresh dill weed", "note": "chopped, plus sprigs"},
@@ -461,6 +489,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Turkish cacık lunch bowl combining chilled yogurt, cool grated cucumber, gentle garlic, toasted walnuts, spearmint, fruity olive oil, and abundant fresh dill weed.",
+      "image": "dill-weed/dill-weed-lunch-turkish-cacik-cucumber-walnut-bowl.webp",
+      "image_alt": "Grated cucumber and dill are stirred through cool yogurt topped with crushed walnuts and glistening olive oil.",
       "ingredients": ["dill weed", "yogurt", "cucumber", "garlic", "walnut", "spearmint", "olive oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.33, "unit": "cup", "item": "fresh dill weed", "note": "finely chopped"},
@@ -493,6 +523,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Springtime Mediterranean salad tossing tender artichoke hearts, peeled fava beans, crisp romaine ribbons, shaved carrot, lemon juice, olive oil, and feathery dill weed.",
+      "image": "dill-weed/dill-weed-lunch-artichoke-fava-bean-dill-salad.webp",
+      "image_alt": "Artichoke hearts, peeled fava beans, romaine ribbons, and shaved carrots are tossed in lemon and dill dressing.",
       "ingredients": ["dill weed", "artichoke", "fava beans", "romaine lettuce", "carrot", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.33, "unit": "cup", "item": "fresh dill weed", "note": "roughly chopped"},
@@ -525,6 +557,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Silky pale-green vegetable soup blending tender zucchini, sweet braised leeks, garlic, and olive oil into a velvety bowl finished with lemon juice and fresh dill weed.",
+      "image": "dill-weed/dill-weed-lunch-velvety-zucchini-leek-dill-soup.webp",
+      "image_alt": "A bowl of smooth pale green zucchini and leek soup is topped with a yogurt swirl and dill.",
       "ingredients": ["dill weed", "zucchini", "leek", "garlic", "olive oil", "lemon", "yogurt"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.5, "unit": "cup", "item": "fresh dill weed", "note": "chopped, divided"},
@@ -557,6 +591,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Mayo-free Scandinavian open-faced lunch piling olive-oil tuna, velvety mashed cannellini beans, crisp celery, lemon juice, and fresh dill weed onto dark rye toast.",
+      "image": "dill-weed/dill-weed-lunch-tuna-white-bean-dill-rye-sandwich.webp",
+      "image_alt": "Flaked tuna, creamy mashed white beans, diced celery, and feathery dill top a slice of dark rye toast.",
       "ingredients": ["dill weed", "tuna", "cannellini beans", "rye bread", "celery stalk", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 3, "unit": "tbsp", "item": "fresh dill weed", "note": "finely chopped"},
@@ -589,6 +625,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Sweet cumin-roasted carrots nestled over tender green lentils with ruby pomegranate arils, creamy lemon-tahini sauce, and abundant feathery fresh dill weed.",
+      "image": "dill-weed/dill-weed-lunch-roasted-carrot-lentil-dill-tahini-bowl.webp",
+      "image_alt": "Cumin-roasted carrots rest on green lentils with creamy tahini, pomegranate arils, and chopped fresh dill.",
       "ingredients": ["dill weed", "carrot", "lentil", "pomegranate arils", "sesame seed", "cumin", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.33, "unit": "cup", "item": "fresh dill weed", "note": "roughly chopped"},
@@ -622,6 +660,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Balanced Greek-inspired lunch bowl layering fluffy quinoa, tender shredded chicken, juicy tomatoes, crisp cucumbers, olive oil, and homemade fresh dill tzatziki.",
+      "image": "dill-weed/dill-weed-lunch-chicken-cucumber-quinoa-tzatziki-bowl.webp",
+      "image_alt": "Shredded chicken, diced cucumber, tomatoes, and dill quinoa surround a generous dollop of creamy tzatziki.",
       "ingredients": ["dill weed", "chicken", "quinoa", "yogurt", "cucumber", "tomato", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.33, "unit": "cup", "item": "fresh dill weed", "note": "finely chopped"},
@@ -655,6 +695,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Fragrant interpretation of Persian baghali polo tossing warm golden saffron brown rice with buttery peeled fava beans, sweet onion, olive oil, and generous fresh dill weed.",
+      "image": "dill-weed/dill-weed-dinner-persian-baghali-polo-fava-dill-rice.webp",
+      "image_alt": "Golden saffron brown rice is mixed with peeled fava beans, soft onion, and finely chopped dill.",
       "ingredients": ["dill weed", "brown rice", "fava beans", "saffron", "onion", "olive oil", "garlic"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.75, "unit": "cup", "item": "fresh dill weed", "note": "finely chopped"},
@@ -687,6 +729,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist slow-roasted salmon fillets nestled alongside tender asparagus spears with olive oil, thin lemon slices, garlic, and a lush finishing blanket of fresh dill weed.",
+      "image": "dill-weed/dill-weed-dinner-sheet-pan-lemon-dill-salmon-asparagus.webp",
+      "image_alt": "Two baked salmon fillets are topped with thin lemon slices and chopped dill beside roasted asparagus.",
       "ingredients": ["dill weed", "salmon", "asparagus", "lemon", "olive oil", "garlic", "black pepper"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.33, "unit": "cup", "item": "fresh dill weed", "note": "sprigs plus chopped fronds"},
@@ -719,6 +763,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Velvety ruby Eastern European vegetable borscht simmering shredded beetroot, sweet carrots, tender white beans, and tomato paste in fragrant broth crowned with yogurt and dill weed.",
+      "image": "dill-weed/dill-weed-dinner-ukrainian-beet-cabbage-dill-borscht.webp",
+      "image_alt": "Shredded beetroot, carrots, and white cannellini beans fill a bowl of ruby borscht topped with chopped dill.",
       "ingredients": ["dill weed", "beetroot", "carrot", "cannellini beans", "onion", "garlic", "tomato", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.5, "unit": "cup", "item": "fresh dill weed", "note": "finely chopped"},
@@ -753,6 +799,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Classic Greek fricassee-style skillet braise simmering tender chicken thighs with silky leeks, artichoke hearts, fresh lemon juice, and abundant dill weed.",
+      "image": "dill-weed/dill-weed-dinner-greek-braised-chicken-artichoke-dill.webp",
+      "image_alt": "Braised chicken pieces, tender leeks, and artichoke hearts sit in lemon pan juices flecked with dill.",
       "ingredients": ["dill weed", "chicken", "artichoke", "leek", "lemon", "olive oil", "garlic"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.5, "unit": "cup", "item": "fresh dill weed", "note": "finely chopped"},
@@ -785,6 +833,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Egg-free twist on Greek avgolemono swirling smooth sesame tahini and fresh lemon juice into warm chicken, carrot, pearl barley, and fresh dill weed broth.",
+      "image": "dill-weed/dill-weed-dinner-creamy-lemon-dill-tahini-barley-soup.webp",
+      "image_alt": "Shredded chicken, barley, diced carrot, and fresh dill fill a bowl of creamy lemon-tahini broth.",
       "ingredients": ["dill weed", "chicken", "barley", "carrot", "sesame seed", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.33, "unit": "cup", "item": "fresh dill weed", "note": "finely chopped"},
@@ -817,6 +867,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender oven-baked salmon fillets served over nutty buckwheat groats and baby spinach with a cool cucumber, lemon, and feathery fresh dill weed yogurt sauce.",
+      "image": "dill-weed/dill-weed-dinner-baked-salmon-buckwheat-dill-sauce.webp",
+      "image_alt": "Baked salmon rests on buckwheat and wilted spinach beneath a spoonful of cucumber and dill yogurt.",
       "ingredients": ["dill weed", "salmon", "buckwheat groats", "yogurt", "cucumber", "spinach", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.33, "unit": "cup", "item": "fresh dill weed", "note": "finely chopped"},
@@ -850,6 +902,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Deeply savory plant-based supper pairing meaty sliced shiitake mushrooms, sweet onions, toasted walnut halves, and fluffy buckwheat groats showered in fresh dill weed.",
+      "image": "dill-weed/dill-weed-dinner-eastern-european-shiitake-buckwheat-dill.webp",
+      "image_alt": "Tender shiitake slices and caramelized onions are tossed with buckwheat, chopped walnuts, and fresh dill.",
       "ingredients": ["dill weed", "shiitake mushroom", "buckwheat groats", "onion", "garlic", "walnut", "olive oil", "black pepper"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.5, "unit": "cup", "item": "fresh dill weed", "note": "chopped"},
@@ -883,6 +937,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Sweet halved bell peppers braised stove-top until meltingly tender with a fragrant Greek filling of brown rice, cooked lentils, ripe tomato, spearmint, olive oil, and dill weed.",
+      "image": "dill-weed/dill-weed-dinner-mediterranean-stuffed-bell-peppers-dill.webp",
+      "image_alt": "Tender bell pepper halves hold brown rice and lentils in tomato sauce with a scattering of chopped dill.",
       "ingredients": ["dill weed", "bell pepper", "brown rice", "lentil", "tomato", "onion", "spearmint", "olive oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.5, "unit": "cup", "item": "fresh dill weed", "note": "finely chopped, divided"},
@@ -916,6 +972,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Nordic coastal supper steaming scrubbed mussels in a delicate aromatic broth of olive oil, sweet leeks, garlic, lemon juice, and abundant fresh dill fronds.",
+      "image": "dill-weed/dill-weed-dinner-steamed-mussels-leek-garlic-dill-broth.webp",
+      "image_alt": "Open mussels sit in lemon and leek broth with chopped dill and slices of dark rye bread.",
       "ingredients": ["dill weed", "mussels", "leek", "garlic", "lemon", "olive oil", "rye bread"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.5, "unit": "cup", "item": "fresh dill weed", "note": "chopped, plus whole stems for steaming"},
@@ -948,6 +1006,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Golden coriander-roasted cauliflower florets and chickpeas tossed with fluffy quinoa, crushed pistachios, fresh lemon juice, olive oil, and generous feathery dill weed.",
+      "image": "dill-weed/dill-weed-dinner-roasted-cauliflower-chickpea-dill-pilaf.webp",
+      "image_alt": "Golden roasted cauliflower and chickpeas are folded into quinoa with chopped pistachios and fresh dill.",
       "ingredients": ["dill weed", "cauliflower", "chickpeas", "quinoa", "pistachio", "coriander seed", "lemon", "olive oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.5, "unit": "cup", "item": "fresh dill weed", "note": "roughly chopped"},
@@ -981,6 +1041,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Frothy Turkish ayran-inspired savory probiotic smoothie blending chilled plain kefir, peeled crisp cucumber, fresh lemon juice, olive oil, and feathery dill weed.",
+      "image": "dill-weed/dill-weed-smoothies-savory-kefir-cucumber-dill-ayran.webp",
+      "image_alt": "A clear glass holds a pale green cucumber and kefir smoothie with fine froth and dill flecks.",
       "ingredients": ["dill weed", "kefir", "cucumber", "lemon", "olive oil", "black pepper"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 3, "unit": "tbsp", "item": "fresh dill weed", "note": "fronds and tender tips"},
@@ -1012,6 +1074,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy drinkable twist on Persian mast-o-khiar blending plain Greek yogurt, cool cucumber, soaked walnuts, fresh spearmint, cold water, and fragrant fresh dill weed.",
+      "image": "dill-weed/dill-weed-smoothies-persian-yogurt-walnut-cucumber-dill.webp",
+      "image_alt": "A short glass holds a creamy pale cucumber, walnut, and dill yogurt smoothie over two ice cubes.",
       "ingredients": ["dill weed", "yogurt", "cucumber", "walnut", "spearmint", "water"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 2, "unit": "tbsp", "item": "fresh dill weed", "note": "tender fronds"},
@@ -1043,6 +1107,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush dairy-free savory green smoothie whipping ripe avocado, baby spinach, crisp cucumber, bright lemon juice, cold water, and fresh dill weed into velvet perfection.",
+      "image": "dill-weed/dill-weed-smoothies-avocado-lemon-spinach-dill-green.webp",
+      "image_alt": "A tall clear glass holds a velvety green avocado, spinach, and cucumber smoothie with fine herb flecks.",
       "ingredients": ["dill weed", "avocado", "spinach", "cucumber", "lemon", "flaxseed oil", "water"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 2, "unit": "tbsp", "item": "fresh dill weed"},
@@ -1075,6 +1141,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp orchard-meets-garden smoothie blending tart green apple, baby spinach, fresh ginger, oat milk, flaxseed oil, lemon juice, and tender dill fronds.",
+      "image": "dill-weed/dill-weed-smoothies-green-apple-ginger-dill-oat-smoothie.webp",
+      "image_alt": "A plain clear glass holds a bright green apple and spinach oat smoothie with a smooth top.",
       "ingredients": ["dill weed", "apple", "spinach", "ginger", "lemon", "flaxseed oil", "oat milk"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 2, "unit": "tbsp", "item": "fresh dill weed", "note": "tender fronds"},
@@ -1107,6 +1175,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Drinkable crimson blend inspired by Eastern European beet soup, uniting chilled cooked beetroot, probiotic kefir, lemon juice, walnut oil, and fresh dill weed.",
+      "image": "dill-weed/dill-weed-smoothies-roasted-beet-kefir-dill-velvet.webp",
+      "image_alt": "A short clear tumbler holds a vivid ruby beetroot and kefir smoothie with a smooth surface.",
       "ingredients": ["dill weed", "beetroot", "kefir", "lemon", "walnut oil", "cucumber"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 2, "unit": "tbsp", "item": "fresh dill weed"},
@@ -1138,6 +1208,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Light, naturally sweet botanical smoothie uniting ripe juicy pear, peeled celery stalk, almond milk, fresh lemon, cold-pressed flaxseed oil, and feathery dill weed.",
+      "image": "dill-weed/dill-weed-smoothies-pear-celery-dill-flax-smoothie.webp",
+      "image_alt": "A short clear tumbler holds a pale green pear and celery smoothie flecked with blended dill.",
       "ingredients": ["dill weed", "pear", "celery stalk", "almond milk", "lemon", "flaxseed oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 2, "unit": "tbsp", "item": "fresh dill weed", "note": "tender fronds"},
@@ -1169,6 +1241,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny cooling summer smoothie pairing sweet chilled cantaloupe and crisp cucumber with Greek yogurt, spearmint leaves, lemon juice, and fresh dill weed.",
+      "image": "dill-weed/dill-weed-smoothies-cantaloupe-cucumber-mint-dill-smoothie.webp",
+      "image_alt": "A clear glass holds a creamy peach-colored cantaloupe and cucumber smoothie with fine green flecks.",
       "ingredients": ["dill weed", "cantaloupe", "cucumber", "yogurt", "spearmint", "lemon"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 1.5, "unit": "tbsp", "item": "fresh dill weed", "note": "tender tips"},
@@ -1200,6 +1274,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant golden smoothie blending tender steamed carrot, juicy peeled navel orange, Greek yogurt, grated ginger, turmeric, and aromatic fresh dill weed.",
+      "image": "dill-weed/dill-weed-smoothies-carrot-orange-turmeric-dill-smoothie.webp",
+      "image_alt": "A short clear glass holds a bright orange carrot and yogurt smoothie with a velvety surface.",
       "ingredients": ["dill weed", "carrot", "orange", "yogurt", "ginger", "turmeric", "olive oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 1.5, "unit": "tbsp", "item": "fresh dill weed", "note": "finely snipped"},
@@ -1232,6 +1308,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp jade green smoothie blending frozen seedless green grapes, tender arugula, creamy avocado, fresh lemon juice, cold water, and fragrant fresh dill weed.",
+      "image": "dill-weed/dill-weed-smoothies-green-grape-arugula-avocado-dill.webp",
+      "image_alt": "A clear glass holds a vividly green grape, arugula, and avocado smoothie with a smooth surface.",
       "ingredients": ["dill weed", "grape", "arugula", "avocado", "lemon", "water"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 2, "unit": "tbsp", "item": "fresh dill weed"},
@@ -1263,6 +1341,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Scandinavian midsummer blend pairing ripe strawberries, crisp cucumber, plain Greek yogurt, oat milk, flaxseed oil, and a delicate whisper of fresh dill weed.",
+      "image": "dill-weed/dill-weed-smoothies-strawberry-cucumber-yogurt-dill.webp",
+      "image_alt": "A clear tumbler holds a pale pink strawberry, cucumber, and yogurt smoothie flecked with blended fruit.",
       "ingredients": ["dill weed", "strawberry", "cucumber", "yogurt", "oat milk", "flaxseed oil"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 1, "unit": "tbsp", "item": "fresh dill weed", "note": "tender fronds only"},
@@ -1294,6 +1374,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ultra-refreshing translucent garden agua fresca blending peeled cucumber, fresh lemon juice, crisp cold water, a touch of green apple, and fragrant fresh dill weed.",
+      "image": "dill-weed/dill-weed-juices-cucumber-lemon-dill-agua-fresca.webp",
+      "image_alt": "Pale green cucumber and lemon agua fresca is served over ice with a feathery dill sprig.",
       "ingredients": ["dill weed", "cucumber", "lemon", "apple", "water"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.25, "unit": "cup", "item": "fresh dill weed", "note": "tender sprigs"},
@@ -1324,6 +1406,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp green morning press pairing hydrating celery stalks and tart green apple with zesty grated fresh ginger, lemon juice, and lively fresh dill weed.",
+      "image": "dill-weed/dill-weed-juices-celery-apple-ginger-dill-press.webp",
+      "image_alt": "A short glass holds chilled green celery and apple juice with clear ice cubes at the surface.",
       "ingredients": ["dill weed", "celery stalk", "apple", "ginger", "lemon"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.25, "unit": "cup", "item": "fresh dill weed"},
@@ -1354,6 +1438,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-toned fresh juice pressing earthy ruby beetroot, crisp sweet apple, cooling cucumber, fresh lemon juice, and aromatic dill weed.",
+      "image": "dill-weed/dill-weed-juices-beetroot-apple-lemon-dill-ruby.webp",
+      "image_alt": "A clear tumbler holds deep ruby beetroot and apple juice served over ice with fine surface bubbles.",
       "ingredients": ["dill weed", "beetroot", "apple", "cucumber", "lemon"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 3, "unit": "tbsp", "item": "fresh dill weed"},
@@ -1384,6 +1470,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky melon-garden juice pressing ripe cantaloupe, peeled cucumber, fresh spearmint leaves, lemon juice, and feathery dill weed, strained completely smooth.",
+      "image": "dill-weed/dill-weed-juices-cantaloupe-cucumber-spearmint-dill.webp",
+      "image_alt": "A tall clear glass holds golden cantaloupe and cucumber juice served over ice with no garnish.",
       "ingredients": ["dill weed", "cantaloupe", "cucumber", "spearmint", "lemon"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 2, "unit": "tbsp", "item": "fresh dill weed"},
@@ -1414,6 +1502,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp Mediterranean savory press blending chilled low-sodium tomato juice, celery stalk, cucumber, fresh lemon juice, olive oil, cracked black pepper, and fresh dill weed.",
+      "image": "dill-weed/dill-weed-juices-tomato-celery-black-pepper-dill-gazpacho.webp",
+      "image_alt": "Iced tomato and celery tonic has a smooth brick-red color in a short clear glass.",
       "ingredients": ["dill weed", "tomato", "celery stalk", "cucumber", "lemon", "olive oil", "black pepper"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 3, "unit": "tbsp", "item": "fresh dill weed"},
@@ -1446,6 +1536,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous pale-green botanical juice pressing chilled seedless green grapes, cool cucumber, calming lemon balm leaves, lemon juice, and fresh dill weed.",
+      "image": "dill-weed/dill-weed-juices-green-grape-cucumber-lemon-balm-dill.webp",
+      "image_alt": "A short clear tumbler holds pale green grape and cucumber juice with clear ice cubes.",
       "ingredients": ["dill weed", "grape", "cucumber", "lemon balm", "lemon", "water"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 2, "unit": "tbsp", "item": "fresh dill weed"},
@@ -1477,6 +1569,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny citrus-root press combining sweet carrots, juicy peeled navel orange, fresh grated ginger, a pinch of turmeric, and bright fresh dill weed.",
+      "image": "dill-weed/dill-weed-juices-carrot-orange-ginger-dill-press.webp",
+      "image_alt": "A clear tumbler holds golden carrot, orange, and ginger juice poured over two clear ice cubes.",
       "ingredients": ["dill weed", "carrot", "orange", "ginger", "turmeric"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 2, "unit": "tbsp", "item": "fresh dill weed"},
@@ -1507,6 +1601,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean, lightly sweet pressed orchard juice uniting ripe juicy pear, crisp celery stalks, fresh lemon juice, cold water, and fragrant fresh dill weed.",
+      "image": "dill-weed/dill-weed-juices-pear-celery-lemon-dill-orchard.webp",
+      "image_alt": "A clear glass of pale pear and celery juice is served over ice on a stone tabletop.",
       "ingredients": ["dill weed", "pear", "celery stalk", "lemon", "water"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 3, "unit": "tbsp", "item": "fresh dill weed"},
@@ -1537,6 +1633,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-red Persian-inspired garden refresher blending crisp cucumber, fresh pomegranate arils, lemon juice, cold water, and feathery fresh dill weed, strained smooth.",
+      "image": "dill-weed/dill-weed-juices-pomegranate-cucumber-dill-spritz.webp",
+      "image_alt": "A clear glass holds red pomegranate and cucumber juice over ice with a small dill sprig on the rim.",
       "ingredients": ["dill weed", "pomegranate arils", "cucumber", "lemon", "water"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 2, "unit": "tbsp", "item": "fresh dill weed"},
@@ -1567,6 +1665,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Grounded root-and-herb tonic pressing sweet beetroot, crisp carrot, hydrating celery stalk, zesty ginger, lemon juice, and abundant fresh dill weed.",
+      "image": "dill-weed/dill-weed-juices-beet-carrot-celery-ginger-dill-tonic.webp",
+      "image_alt": "A clear glass holds deep crimson beetroot, carrot, and celery juice with ice cubes on top.",
       "ingredients": ["dill weed", "beetroot", "carrot", "celery stalk", "ginger", "lemon"],
       "ingredient_details": [
         {"key": "dill weed", "amount": 0.25, "unit": "cup", "item": "fresh dill weed"},

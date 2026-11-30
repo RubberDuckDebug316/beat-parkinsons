@@ -11,6 +11,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Warm toasted rye bread piled high with silky oven-charred eggplant mashed with sesame tahini, lemon juice, roasted garlic, extra-virgin olive oil, and bright ruby sumac.",
+      "image": "eggplant/eggplant-breakfast-smoky-baba-ghanoush-rye-toast.webp",
+      "image_alt": "A slice of rye toast holds creamy roasted eggplant and tahini topped with sumac and chopped parsley.",
       "ingredients": [
         "eggplant",
         "rye bread",
@@ -107,6 +109,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Crisp-edged savory chickpea-flour pancake tinted with turmeric and black pepper, folded over tender olive-oil sautéed eggplant, sweet cherry tomatoes, and fresh basil.",
+      "image": "eggplant/eggplant-breakfast-turmeric-chickpea-flour-eggplant-socca.webp",
+      "image_alt": "A golden chickpea pancake is folded around tender eggplant, cherry tomatoes, and torn fresh basil.",
       "ingredients": [
         "eggplant",
         "chickpeas",
@@ -203,6 +207,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Caramelized white-miso and toasted-sesame Japanese eggplant nestled over steaming warm brown rice with freshly grated ginger, crisp scallions, and toasted sesame seeds.",
+      "image": "eggplant/eggplant-breakfast-miso-glazed-eggplant-brown-rice-bowl.webp",
+      "image_alt": "Miso-glazed Japanese eggplant halves sit on brown rice with sliced scallions and toasted sesame seeds.",
       "ingredients": [
         "eggplant",
         "brown rice",
@@ -289,6 +295,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Comforting savory steel-cut oat porridge crowned with smoky mashed eggplant simmered with vine tomato, fresh ginger, cumin, turmeric, olive oil, and bright cilantro.",
+      "image": "eggplant/eggplant-breakfast-spiced-baingan-bharta-oat-porridge.webp",
+      "image_alt": "Mashed smoky eggplant and tomato top savory steel-cut oats scattered with chopped fresh cilantro.",
       "ingredients": [
         "eggplant",
         "oats",
@@ -382,6 +390,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Shakshuka-inspired spiced crushed-tomato morning pan bubbling with silky olive-oil eggplant, sweet red bell pepper, hearty chickpeas, garlic, and warm rye toast for dipping.",
+      "image": "eggplant/eggplant-breakfast-shakshuka-eggplant-chickpea-skillet.webp",
+      "image_alt": "A glossy tomato, eggplant, and chickpea skillet stew is served with toasted rye dipping strips.",
       "ingredients": [
         "eggplant",
         "bell pepper",
@@ -477,6 +487,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Toasty whole-grain flatbread swiped with cool garlic-mint yogurt and crowned with caramelized olive-oil eggplant slices, crushed walnuts, and jewel-like pomegranate arils.",
+      "image": "eggplant/eggplant-breakfast-herbed-yogurt-roasted-eggplant-flatbread.webp",
+      "image_alt": "Flatbread spread with garlic yogurt holds roasted eggplant, pomegranate arils, crushed walnuts, and fresh mint.",
       "ingredients": [
         "eggplant",
         "yogurt",
@@ -572,6 +584,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Nutty warm buckwheat groats tossed in a bright Sicilian-leaning morning hash with olive-oil caramelized eggplant, crisp-tender celery stalk, ripe tomato, basil, and pumpkin seeds.",
+      "image": "eggplant/eggplant-breakfast-savory-buckwheat-groats-caponata-hash.webp",
+      "image_alt": "Buckwheat, caramelized eggplant, celery, and tomato are tossed with chopped basil and toasted pumpkin seeds.",
       "ingredients": [
         "eggplant",
         "buckwheat groats",
@@ -665,6 +679,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Spoon-soft yellow cornmeal polenta enriched with fruity olive oil and topped with a velvety morning ragout of rosemary-garlic eggplant and creamy white beans.",
+      "image": "eggplant/eggplant-breakfast-soft-polenta-rosemary-eggplant-ragout.webp",
+      "image_alt": "A mound of rosemary eggplant and white bean ragout sits in the center of creamy polenta.",
       "ingredients": [
         "eggplant",
         "cornmeal",
@@ -760,6 +776,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Cloud-soft morning crumble of turmeric-infused soft tofu folded with caramelized diced eggplant, sweet onion, fragrant fresh thyme, extra-virgin olive oil, and cracked black pepper.",
+      "image": "eggplant/eggplant-breakfast-soft-tofu-eggplant-thyme-scramble.webp",
+      "image_alt": "Golden turmeric tofu curds are folded with caramelized eggplant, sweet onion, and fresh thyme.",
       "ingredients": [
         "eggplant",
         "tofu",
@@ -846,6 +864,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Inspired by Turkish breakfast skillets, this glossy pan simmers silky diced eggplant, sweet green bell pepper, ripe tomato, and silken tofu in olive oil with gentle cayenne warmth.",
+      "image": "eggplant/eggplant-breakfast-turkish-menemen-inspired-eggplant-tofu.webp",
+      "image_alt": "Silken tofu ribbons sit in a tomato, eggplant, and bell pepper stew scattered with chopped parsley.",
       "ingredients": [
         "eggplant",
         "bell pepper",
@@ -942,6 +962,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Warm, softly simmered golden millet porridge crowned with skillet-browned thyme-sumac eggplant, bright lemon juice, toasted crushed walnuts, and fragrant walnut oil.",
+      "image": "eggplant/eggplant-breakfast-millet-porridge-zaatar-eggplant-walnut.webp",
+      "image_alt": "Thyme and sumac seasoned eggplant sits over warm millet topped with crushed walnuts.",
       "ingredients": [
         "eggplant",
         "millet",
@@ -1035,6 +1057,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Cozy broth-warmed pearl barley folded with velvety garlic-roasted eggplant, crisp olive-oil fried sage leaves, cracked black pepper, and toasted pumpkin seeds.",
+      "image": "eggplant/eggplant-breakfast-barley-breakfast-risotto-eggplant-sage.webp",
+      "image_alt": "Glossy pearl barley and roasted eggplant are topped with crisp sage, pumpkin seeds, and lemon zest.",
       "ingredients": [
         "eggplant",
         "barley",
@@ -1128,6 +1152,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Inspired by Georgian badrijani nigvzit, crisp rye toast is layered with silky oven-roasted eggplant ribbons, aromatic walnut-coriander-garlic paste, cilantro, and pomegranate arils.",
+      "image": "eggplant/eggplant-breakfast-georgian-walnut-eggplant-rye-tartine.webp",
+      "image_alt": "Rye toast holds roasted eggplant ribbons and walnut paste topped with cilantro and pomegranate.",
       "ingredients": [
         "eggplant",
         "walnut",
@@ -1223,6 +1249,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Velvety ginger-scented brown rice congee crowned with melt-in-your-mouth steamed eggplant ribbons dressed in garlic, toasted sesame oil, tamari, and sliced scallions.",
+      "image": "eggplant/eggplant-breakfast-sesame-ginger-steamed-eggplant-congee.webp",
+      "image_alt": "Steamed eggplant ribbons and sliced scallions top a warm bowl of ginger and sesame congee.",
       "ingredients": [
         "eggplant",
         "brown rice",
@@ -1310,6 +1338,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Fragrant cumin-garlic Moroccan zaalouk of stewed silky eggplant and ripe tomatoes spooned over warm pearl barley and tender lemon-wilted baby kale.",
+      "image": "eggplant/eggplant-breakfast-moroccan-zaalouk-warm-barley-bowl.webp",
+      "image_alt": "Warm Moroccan eggplant and tomato zaalouk crowns pearl barley tossed with wilted baby kale.",
       "ingredients": [
         "eggplant",
         "tomato",
@@ -1403,6 +1433,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Savory golden chickpea-flour griddle cakes fragrant with toasted curry leaves, turmeric, ginger, and coriander seed, folded around tender caramelized diced eggplant and cilantro.",
+      "image": "eggplant/eggplant-breakfast-curry-leaf-eggplant-chickpea-besan-chilla.webp",
+      "image_alt": "Golden chickpea flour chillas are folded around tender diced eggplant and fragrant curry leaves.",
       "ingredients": [
         "eggplant",
         "chickpeas",
@@ -1497,6 +1529,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Classic Sicilian agrodolce caponata simmering olive-oil browned eggplant, crisp-tender celery stalk, ripe tomatoes, and toasted almonds with basil over crunchy rye croutons.",
+      "image": "eggplant/eggplant-lunch-sicilian-sweet-sour-caponata-rye-bowl.webp",
+      "image_alt": "Sweet and sour eggplant caponata sits over toasted rye croutons topped with basil and sliced almonds.",
       "ingredients": [
         "eggplant",
         "celery stalk",
@@ -1593,6 +1627,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Inspired by fattet makdous, cumin-roasted eggplant and warm chickpeas are layered with tangy garlic yogurt, ruby sumac, toasted walnuts, and crisp whole-grain flatbread shards.",
+      "image": "eggplant/eggplant-lunch-levantine-fattet-makdous-chickpea-yogurt.webp",
+      "image_alt": "Roasted eggplant and chickpeas are topped with garlic yogurt, sumac, and walnuts beside crisp flatbread.",
       "ingredients": [
         "eggplant",
         "chickpeas",
@@ -1687,6 +1723,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Silky dairy-free midday soup blending oven-caramelized eggplant, jammy vine tomatoes, roasted garlic, fragrant basil, and unsweetened oat milk into a rich crimson velvet.",
+      "image": "eggplant/eggplant-lunch-roasted-eggplant-tomato-basil-bisque.webp",
+      "image_alt": "A smooth brick-red roasted eggplant and tomato bisque fills a shallow ceramic bowl.",
       "ingredients": [
         "eggplant",
         "tomato",
@@ -1779,6 +1817,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Refreshing 100% buckwheat soba noodles tossed with crisp cucumber ribbons, ginger-tamari dressing, shiso or scallions, toasted sesame seeds, and warm miso-glazed eggplant.",
+      "image": "eggplant/eggplant-lunch-japanese-nasu-dengaku-soba-salad.webp",
+      "image_alt": "Buckwheat soba and cucumber are topped with miso-glazed eggplant, slivered shiso, and sesame seeds.",
       "ingredients": [
         "eggplant",
         "buckwheat groats",
@@ -1873,6 +1913,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Sun-warmed Provençal stew of silky olive-oil eggplant, sweet red bell pepper, zucchini, ripe tomato, thyme, rosemary, and creamy white beans bright with fresh basil.",
+      "image": "eggplant/eggplant-lunch-provencal-ratatouille-white-bean-bowl.webp",
+      "image_alt": "A bowl of herbed ratatouille holds eggplant, zucchini, sweet peppers, and creamy white beans.",
       "ingredients": [
         "eggplant",
         "bell pepper",
@@ -1968,6 +2010,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Golden, deeply comforting red lentil soup enriched with silky roasted eggplant, sweet grated carrot, cumin, turmeric, olive oil, and a lively squeeze of fresh lemon.",
+      "image": "eggplant/eggplant-lunch-smoky-eggplant-red-lentil-turmeric-soup.webp",
+      "image_alt": "A bowl of thick golden red lentil soup holds tender chunks of roasted eggplant.",
       "ingredients": [
         "eggplant",
         "lentils",
@@ -2062,6 +2106,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Cloud-soft steamed eggplant hand-torn into delicate strips and dressed in garlic, toasted sesame oil, tamari, and scallions, paired with bright edamame over warm brown rice.",
+      "image": "eggplant/eggplant-lunch-korean-gaji-namul-steamed-eggplant-rice.webp",
+      "image_alt": "Steamed eggplant strips and bright shelled edamame sit on brown rice with scallions and sesame.",
       "ingredients": [
         "eggplant",
         "brown rice",
@@ -2156,6 +2202,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Soft whole-grain wraps spread with lemony chickpea hummus and rolled around tender olive-oil roasted eggplant strips, sweet red bell pepper, baby arugula, and crisp cucumber.",
+      "image": "eggplant/eggplant-lunch-mediterranean-grilled-eggplant-hummus-wrap.webp",
+      "image_alt": "Two whole-grain wrap halves show roasted eggplant, pepper, cucumber, and arugula layered over hummus.",
       "ingredients": [
         "eggplant",
         "chickpeas",
@@ -2248,6 +2296,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Inspired by Turkish imam bayildi, halved baby eggplants braise meltingly tender in fragrant olive oil beneath caramelized sweet onions, garlic, vine tomatoes, and parsley over warm pearl barley.",
+      "image": "eggplant/eggplant-lunch-turkish-imam-bayildi-barley-plate.webp",
+      "image_alt": "Braised eggplant halves stuffed with caramelized onion and tomatoes sit over pearl barley.",
       "ingredients": [
         "eggplant",
         "onion",
@@ -2344,6 +2394,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Lively skillet bowl tossing silky Japanese eggplant, golden tofu cubes, crisp red bell pepper, garlic, and abundant fresh sweet basil in ginger-tamari sesame glaze over brown rice.",
+      "image": "eggplant/eggplant-lunch-thai-basil-garlic-eggplant-tofu-stir-fry.webp",
+      "image_alt": "Golden tofu, eggplant, red peppers, and glossy basil are served over warm brown rice.",
       "ingredients": [
         "eggplant",
         "tofu",
@@ -2440,6 +2492,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Hands-off sheet-pan harvest bowl pairing caramelized cumin eggplant and golden sweet potato cubes with lemon-massaged baby kale, sesame tahini drizzle, and toasted pumpkin seeds.",
+      "image": "eggplant/eggplant-lunch-spiced-eggplant-sweet-potato-kale-hash.webp",
+      "image_alt": "Roasted eggplant, sweet potato, and wilted kale are drizzled with tahini and scattered with pumpkin seeds.",
       "ingredients": [
         "eggplant",
         "sweet potato",
@@ -2532,6 +2586,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Hearty plant-based Italian ragù simmering finely diced browned eggplant and tender brown lentils in crushed tomatoes, sweet carrot, garlic, and rosemary over creamy olive-oil polenta.",
+      "image": "eggplant/eggplant-lunch-italian-eggplant-lentil-bolognese-polenta.webp",
+      "image_alt": "A rich eggplant, lentil, and tomato ragù sits in the center of creamy golden polenta.",
       "ingredients": [
         "eggplant",
         "lentils",
@@ -2626,6 +2682,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Inspired by Persian kashke bademjan, roasted mashed eggplant infused with saffron, caramelized onion, garlic, and fragrant dried mint is swirled with tangy plain yogurt and walnuts.",
+      "image": "eggplant/eggplant-lunch-persian-kashke-bademjan-yogurt-walnut-plate.webp",
+      "image_alt": "Yogurt, caramelized onions, and walnuts top warm mashed eggplant served with a piece of flatbread.",
       "ingredients": [
         "eggplant",
         "onion",
@@ -2723,6 +2781,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender braised Japanese eggplant glazed in aromatic ginger, garlic, black vinegar, and lightly tingly toasted Sichuan pepper oil draped over steaming 100% buckwheat soba noodles.",
+      "image": "eggplant/eggplant-lunch-sichuan-garlic-ginger-eggplant-noodle-bowl.webp",
+      "image_alt": "Glossy braised Japanese eggplant batons and sliced scallions top a bowl of warm buckwheat soba.",
       "ingredients": [
         "eggplant",
         "buckwheat groats",
@@ -2817,6 +2877,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Silky Aegean-style lemon-olive-oil fava bean purée crowned with oregano-roasted eggplant cubes, burst cherry tomatoes, peppery baby arugula, and sweet red onion.",
+      "image": "eggplant/eggplant-lunch-greek-roasted-eggplant-fava-bean-salad.webp",
+      "image_alt": "Lemon fava purée is topped with roasted eggplant, cherry tomatoes, arugula, and thin red onion.",
       "ingredients": [
         "eggplant",
         "fava beans",
@@ -2911,6 +2973,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Aromatic everyday Indian skillet simmering tender diced eggplant and sweet sliced carrots in a gentle coriander-cumin-ginger tomato masala served over fluffy golden millet.",
+      "image": "eggplant/eggplant-lunch-punjabi-baingan-masala-carrot-millet-bowl.webp",
+      "image_alt": "Tender diced eggplant and carrots in tomato masala sit over fluffy golden millet topped with cilantro.",
       "ingredients": [
         "eggplant",
         "carrot",
@@ -3003,6 +3067,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Effortless single-pan dinner baking flaky lemon-thyme salmon directly over olive-oil caramelized eggplant, sweet bell pepper, burst cherry tomatoes, and fragrant garlic.",
+      "image": "eggplant/eggplant-dinner-herb-baked-salmon-eggplant-ratatouille.webp",
+      "image_alt": "Lemon and thyme salmon rests on a medley of roasted eggplant, peppers, and burst cherry tomatoes.",
       "ingredients": [
         "eggplant",
         "salmon",
@@ -3099,6 +3165,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Inspired by Greek moussaka flavors without heavy dairy bechamel, lean lamb simmers with warm cinnamon, garlic, crushed tomatoes, and silky roasted eggplant over warm pearl barley.",
+      "image": "eggplant/eggplant-dinner-greek-cinnamon-lamb-eggplant-skillet.webp",
+      "image_alt": "A thick ground lamb and roasted eggplant tomato sauce is spooned over warm pearl barley.",
       "ingredients": [
         "eggplant",
         "lamb",
@@ -3192,6 +3260,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Tender boneless chicken thighs braised gently in one skillet with caramelized sweet onion, silky eggplant cubes, ripe tomato, fresh rosemary, thyme, and olive oil.",
+      "image": "eggplant/eggplant-dinner-mediterranean-chicken-eggplant-rosemary-braise.webp",
+      "image_alt": "Braised chicken, tender eggplant cubes, sweet onion, and tomato sit in a glossy herb gravy.",
       "ingredients": [
         "eggplant",
         "chicken",
@@ -3287,6 +3357,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Coastal Sicilian-inspired supper folding silky olive-oil eggplant, garlic, crushed tomatoes, flaky olive-oil tuna, and torn fresh basil through tender 100% buckwheat noodles.",
+      "image": "eggplant/eggplant-dinner-sicilian-tuna-caponata-buckwheat-pasta.webp",
+      "image_alt": "Buckwheat pasta is tossed with flaky tuna, roasted eggplant, tomatoes, and torn fresh basil.",
       "ingredients": [
         "eggplant",
         "tuna",
@@ -3381,6 +3453,8 @@
       "cook_minutes": 30,
       "servings": 2,
       "summary": "A dairy-free tribute to Sultan's Delight pairing tender cumin-tomato braised lean beef strips over a luscious purée of roasted smoky eggplant whipped with olive oil and oat milk.",
+      "image": "eggplant/eggplant-dinner-turkish-hunkar-begendi-beef-smoky-eggplant.webp",
+      "image_alt": "A serving of tender tomato-braised beef rests in the center of silky smoked eggplant purée.",
       "ingredients": [
         "eggplant",
         "beef",
@@ -3477,6 +3551,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Aromatic Moroccan one-pot stew simmering silky eggplant, sweet carrots, chickpeas, saffron, cinnamon, and jewel-like dried apricots finished with toasted almonds and cilantro.",
+      "image": "eggplant/eggplant-dinner-moroccan-chickpea-eggplant-apricot-tagine.webp",
+      "image_alt": "A golden saffron tagine of eggplant, chickpeas, carrots, and apricots is topped with toasted almonds.",
       "ingredients": [
         "eggplant",
         "chickpeas",
@@ -3572,6 +3648,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Omega-3-rich mackerel fillets broiled under a savory ginger-miso glaze alongside caramelized sesame Japanese eggplant, tender baby bok choy, and steaming brown rice.",
+      "image": "eggplant/eggplant-dinner-japanese-miso-ginger-mackerel-glazed-eggplant.webp",
+      "image_alt": "Broiled mackerel and glazed eggplant sit beside brown rice and baby bok choy scattered with scallions.",
       "ingredients": [
         "eggplant",
         "mackerel",
@@ -3667,6 +3745,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Beloved Karnataka-style vangi bath tossing tender seared slender eggplants with toasted coriander seed, cumin, cinnamon, crackling curry leaves, cashews, lemon, and warm brown rice.",
+      "image": "eggplant/eggplant-dinner-south-indian-vangi-bath-spiced-eggplant-rice.webp",
+      "image_alt": "Spiced brown rice is tossed with tender eggplant strips, toasted cashews, and curry leaves.",
       "ingredients": [
         "eggplant",
         "brown rice",
@@ -3759,6 +3839,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Bubbling oven-baked layers of silky olive-oil eggplant, garlicky tomato-basil marinara, creamy mashed white beans, and a savory toasted walnut-rye herb crumb.",
+      "image": "eggplant/eggplant-dinner-italian-baked-eggplant-white-bean-marinara.webp",
+      "image_alt": "Layers of roasted eggplant, white beans, and red marinara are baked under a golden walnut and rye crumble.",
       "ingredients": [
         "eggplant",
         "white beans",
@@ -3856,6 +3938,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "All the fragrant joy of upside-down Levantine maqluba without the tricky flip: golden roasted eggplant, warm turmeric-cinnamon chicken thighs, fluffy brown rice, toasted almonds, and cool yogurt.",
+      "image": "eggplant/eggplant-dinner-middle-eastern-spiced-chicken-eggplant-maqluba-bowl.webp",
+      "image_alt": "Golden spiced chicken and roasted eggplant rounds sit over brown rice with toasted almonds and plain yogurt.",
       "ingredients": [
         "eggplant",
         "chicken",
@@ -3949,6 +4033,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Inspired by egusi-style West African garden-egg stews, silky eggplant and tender sweet potato simmer in a velvety ginger-tomato broth thickened with ground toasted pumpkin seeds and baby kale.",
+      "image": "eggplant/eggplant-dinner-west-african-walnut-pumpkin-seed-eggplant-stew.webp",
+      "image_alt": "A thick tomato stew of tender eggplant, sweet potato, and wilted kale sits on brown rice.",
       "ingredients": [
         "eggplant",
         "pumpkin seed",
@@ -4042,6 +4128,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Fragrant Southeast Asian-style curry simmering tender chicken thighs, silky baby eggplant, crisp bell pepper, fresh ginger, cilantro, and sweet basil in light coconut-lime broth.",
+      "image": "eggplant/eggplant-dinner-thai-green-herb-eggplant-chicken-curry.webp",
+      "image_alt": "Light coconut chicken curry with tender eggplant, bell peppers, and basil is spooned over brown rice.",
       "ingredients": [
         "eggplant",
         "chicken",
@@ -4138,6 +4226,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Sweet coastal mussels steamed open in an aromatic fennel-seed, garlic, and vine-tomato broth brimming with velvety olive-oil eggplant and served with toasted rye bread.",
+      "image": "eggplant/eggplant-dinner-italian-mussels-tomato-fennel-eggplant-stew.webp",
+      "image_alt": "Open mussels sit in tomato and eggplant broth with chopped parsley and toasted rye slices.",
       "ingredients": [
         "eggplant",
         "mussels",
@@ -4233,6 +4323,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Rustic Spanish terracotta-style skillet simmering caramelized eggplant, chickpeas, sweet red bell pepper, garlic, saffron, and sweet smoked paprika finished with lemon and parsley.",
+      "image": "eggplant/eggplant-dinner-spanish-smoked-paprika-eggplant-chickpea-cazuela.webp",
+      "image_alt": "Eggplant, red peppers, and chickpeas fill a terracotta bowl beside crusty whole-grain bread.",
       "ingredients": [
         "eggplant",
         "chickpeas",
@@ -4327,6 +4419,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Deeply umami skillet tossing thinly sliced tender beef, thoroughly seared shiitake caps, and silky Japanese eggplant in a savory miso-ginger-sesame glaze over warm brown rice.",
+      "image": "eggplant/eggplant-dinner-korean-doenjang-beef-eggplant-shiitake-skillet.webp",
+      "image_alt": "Thinly sliced beef, seared shiitake mushrooms, and glossy eggplant sit over a bed of brown rice.",
       "ingredients": [
         "eggplant",
         "beef",
@@ -4422,6 +4516,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Inspired by Persian khoresh bademjan, oven-browned eggplant halves settle into a golden saffron-turmeric stew of tender yellow split lentils, bright sumac, onion, and tomato over brown rice.",
+      "image": "eggplant/eggplant-dinner-persian-khoresh-bademjan-lentil-saffron-stew.webp",
+      "image_alt": "Roasted eggplant halves sit in saffron and yellow lentil stew over warm brown rice.",
       "ingredients": [
         "eggplant",
         "lentils",
@@ -4518,6 +4614,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Deeply savory plant-based dinner combining silky browned eggplant, thoroughly seared shiitake caps, wilted baby kale, garlic, and fresh thyme over nutty warm pearl barley.",
+      "image": "eggplant/eggplant-dinner-roasted-eggplant-shiitake-barley-kale-ragout.webp",
+      "image_alt": "Roasted eggplant, browned shiitake mushrooms, and wilted kale top a bowl of warm pearl barley.",
       "ingredients": [
         "eggplant",
         "shiitake mushroom",
@@ -4611,6 +4709,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Crisp-seared garlic and dill-seed salmon fillets resting over a warm, velvety lemon-tahini smoked eggplant purée alongside tender olive-oil roasted asparagus spears.",
+      "image": "eggplant/eggplant-dinner-garlic-herb-salmon-smoky-baba-ghanoush-plate.webp",
+      "image_alt": "Pan-seared salmon rests over smoky eggplant purée alongside tender roasted asparagus spears.",
       "ingredients": [
         "eggplant",
         "salmon",
