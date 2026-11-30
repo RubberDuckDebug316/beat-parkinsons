@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Soothing stovetop rolled oats simmered with diced ripe pear, freshly grated ginger, cinnamon, milk, and chopped walnuts.",
+      "image": "ginger/ginger-breakfast-pear-oats.webp",
+      "image_alt": "Creamy oats with diced pear are served warm in a stoneware bowl topped with chopped walnuts.",
       "ingredients": [
         "ginger",
         "oats",
@@ -88,6 +90,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Velvety Asian-style warm rice porridge simmered with plenty of freshly grated ginger, savory broth, scallions, and a drop of toasted sesame oil.",
+      "image": "ginger/ginger-breakfast-savory-rice-congee.webp",
+      "image_alt": "A soft poached egg and sliced scallions top pale ginger rice congee with a sesame oil sheen.",
       "ingredients": [
         "ginger",
         "rice",
@@ -166,6 +170,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool plain Greek yogurt layered with juicy diced peaches, toasted oats, and bright honey stirred with freshly grated ginger.",
+      "image": "ginger/ginger-breakfast-peach-ginger-yogurt-bowl.webp",
+      "image_alt": "Fresh peach pieces and toasted oats top Greek yogurt streaked with shiny ginger honey.",
       "ingredients": [
         "ginger",
         "greek yogurt",
@@ -243,6 +249,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Cloud-soft scrambled eggs scented lightly with freshly grated ginger, scallions, wilted baby spinach, and toasted sesame oil.",
+      "image": "ginger/ginger-breakfast-ginger-spinach-egg-scramble.webp",
+      "image_alt": "Soft scrambled eggs are folded around wilted spinach and scattered with green scallion slices.",
       "ingredients": [
         "ginger",
         "egg",
@@ -320,6 +328,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead velvety oats stirred with pure pumpkin puree, oat milk, chia seeds, freshly grated ginger, cinnamon, and maple syrup.",
+      "image": "ginger/ginger-breakfast-pumpkin-ginger-overnight-oats.webp",
+      "image_alt": "A clear jar of golden pumpkin and ginger overnight oats has a plain, softly set surface.",
       "ingredients": [
         "ginger",
         "oats",
@@ -403,6 +413,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Bright orange cafe-favorite soup simmering carrots, onion, vegetable broth, and generous freshly grated ginger into a silky dairy-free puree.",
+      "image": "ginger/ginger-lunch-velvet-carrot-ginger-soup.webp",
+      "image_alt": "Smooth vivid orange carrot and ginger soup sits in a pale bowl with a gentle ladle swirl.",
       "ingredients": [
         "ginger",
         "carrot",
@@ -481,6 +493,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Clear Japanese restorative broth infused with freshly grated ginger, mild white miso, buckwheat soba noodles, baby spinach, and soft silken tofu.",
+      "image": "ginger/ginger-lunch-miso-ginger-tofu-soba-bowl.webp",
+      "image_alt": "Soba noodles, cubes of silken tofu, and wilted spinach sit in miso broth topped with sliced scallions.",
       "ingredients": [
         "ginger",
         "miso",
@@ -566,6 +580,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook colorful protein bowl layering fluffy quinoa, shelled edamame, diced cucumber, shredded carrot, avocado, and fresh ginger-rice vinegar dressing.",
+      "image": "ginger/ginger-lunch-ginger-sesame-edamame-quinoa-bowl.webp",
+      "image_alt": "Edamame, diced avocado, grated carrot, and quinoa are tossed with a glossy ginger and sesame dressing.",
       "ingredients": [
         "ginger",
         "quinoa",
@@ -649,6 +665,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Clear, soothing broth brimming with tender shredded poached chicken, soft jasmine rice, baby bok choy, garlic, and generous freshly grated ginger.",
+      "image": "ginger/ginger-lunch-ginger-poached-chicken-rice-soup.webp",
+      "image_alt": "Shredded poached chicken, bok choy, and sliced scallions sit in a bowl of pale ginger rice soup.",
       "ingredients": [
         "ginger",
         "chicken",
@@ -734,6 +752,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing midday salad tossing chickpeas, cool diced cucumber, mandarin orange segments, and baby spinach in bright olive-oil ginger-lime dressing.",
+      "image": "ginger/ginger-lunch-ginger-lime-cucumber-chickpea-salad.webp",
+      "image_alt": "Chickpeas, cucumber cubes, and sweet orange segments are tossed with green leaves and ginger lime dressing.",
       "ingredients": [
         "ginger",
         "chickpea",
@@ -818,6 +838,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky oven-baked salmon brushed generously with freshly grated ginger, garlic, reduced-sodium soy sauce, and honey alongside tender roasted broccoli.",
+      "image": "ginger/ginger-dinner-ginger-soy-glazed-salmon-broccoli.webp",
+      "image_alt": "A glossy ginger soy glazed salmon fillet is plated with caramelized broccoli florets.",
       "ingredients": [
         "ginger",
         "salmon",
@@ -903,6 +925,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Juicy boneless chicken thighs gently braised in chicken broth, freshly grated ginger, garlic, soy sauce, and tender snow peas or green beans.",
+      "image": "ginger/ginger-dinner-ginger-scallion-braised-chicken.webp",
+      "image_alt": "Braised chicken thighs and tender green beans are topped with sliced scallions in a shallow bowl.",
       "ingredients": [
         "ginger",
         "chicken",
@@ -989,6 +1013,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Soothing golden plant-based lentil stew perfumed generously with freshly grated ginger, mild turmeric, light coconut milk, and wilted baby spinach.",
+      "image": "ginger/ginger-dinner-ginger-coconut-red-lentil-dal.webp",
+      "image_alt": "Golden coconut lentil dal with wilted spinach sits beside warm white rice in a bowl.",
       "ingredients": [
         "ginger",
         "red lentils",
@@ -1073,6 +1099,8 @@
       "cook_minutes": 10,
       "servings": 3,
       "summary": "Fast one-pan egg-roll-in-a-bowl supper sautéing lean ground turkey, shredded Napa cabbage, shredded carrots, soy sauce, and generous fresh ginger.",
+      "image": "ginger/ginger-dinner-ginger-turkey-cabbage-bowls.webp",
+      "image_alt": "Ground turkey, soft cabbage ribbons, and shredded carrot are spooned over jasmine rice.",
       "ingredients": [
         "ginger",
         "ground turkey",
@@ -1157,6 +1185,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Silky steamed white fish fillets crowned with freshly grated ginger, bright lime juice, soy sauce, and tender baby bok choy over warm rice.",
+      "image": "ginger/ginger-dinner-steamed-cod-ginger-lime-rice.webp",
+      "image_alt": "Steamed cod sits over white rice with baby bok choy and a glossy ginger soy finish.",
       "ingredients": [
         "ginger",
         "cod",
@@ -1242,6 +1272,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Zesty tropical glass blending sweet frozen mango, Greek yogurt, orange juice, banana, and invigorating freshly grated ginger.",
+      "image": "ginger/ginger-smoothie-mango-ginger-sunshine.webp",
+      "image_alt": "A smooth bright yellow mango and ginger yogurt smoothie fills a clear glass on pale wood.",
       "ingredients": [
         "ginger",
         "mango",
@@ -1311,6 +1343,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean, digestion-friendly green smoothie uniting sweet frozen pineapple, baby spinach, coconut water, lime juice, and freshly grated ginger.",
+      "image": "ginger/ginger-smoothie-pineapple-spinach-ginger.webp",
+      "image_alt": "A fresh green pineapple, spinach, and ginger smoothie fills a glass with a thin layer of foam.",
       "ingredients": [
         "ginger",
         "pineapple",
@@ -1380,6 +1414,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Gut-friendly cultured glass blending plain kefir, sweet frozen peaches, rolled oats, honey, and warming freshly grated ginger.",
+      "image": "ginger/ginger-smoothie-peach-oat-ginger-kefir.webp",
+      "image_alt": "A pale peach oat and ginger kefir smoothie sits in a straight clear glass on pale stone.",
       "ingredients": [
         "ginger",
         "peach",
@@ -1449,6 +1485,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Antioxidant purple dairy-free smoothie pairing frozen blueberries, juicy pear, oat milk, lemon, and bright freshly grated ginger.",
+      "image": "ginger/ginger-smoothie-blueberry-pear-ginger.webp",
+      "image_alt": "A purple blueberry and pear ginger smoothie fills a clear glass with fine berry flecks.",
       "ingredients": [
         "ginger",
         "blueberry",
@@ -1519,6 +1557,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety orange morning shake combining sweet carrot juice, almond milk, frozen banana, rolled oats, cinnamon, and freshly grated ginger.",
+      "image": "ginger/ginger-smoothie-carrot-banana-ginger.webp",
+      "image_alt": "A smooth orange carrot, banana, and ginger oat shake fills a glass on a pale wood table.",
       "ingredients": [
         "ginger",
         "carrot",
@@ -1595,6 +1635,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Homemade clean ginger ale steeping freshly grated ginger briefly in warm honey water, straining bright, and topping with lemon juice and fizz.",
+      "image": "ginger/ginger-juice-fresh-lemon-honey-ginger-cooler.webp",
+      "image_alt": "A tall clear glass holds pale sparkling lemon and ginger press with several ice cubes.",
       "ingredients": [
         "ginger",
         "lemon",
@@ -1672,6 +1714,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Juice-bar classic shaking carrot juice, freshly squeezed orange juice, lemon, and pressed fresh grated ginger juice over ice.",
+      "image": "ginger/ginger-juice-carrot-orange-ginger-press.webp",
+      "image_alt": "A bright orange carrot and ginger press is served over ice in a short clear tumbler.",
       "ingredients": [
         "ginger",
         "carrot",
@@ -1742,6 +1786,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Traditional hydrating orchard tonic steeping freshly grated ginger with pure apple juice, maple syrup, apple cider vinegar, and cold water.",
+      "image": "ginger/ginger-juice-apple-ginger-switchel.webp",
+      "image_alt": "Golden amber apple and ginger switchel fills a tall glass with plenty of clear ice.",
       "ingredients": [
         "ginger",
         "apple",
@@ -1818,6 +1864,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean emerald-gold juice blending chopped cucumber, pure pineapple juice, lime, and freshly grated ginger, strained silky over ice.",
+      "image": "ginger/ginger-juice-pineapple-cucumber-ginger-spa.webp",
+      "image_alt": "A green cucumber, pineapple, and ginger press is served in a clear glass over ice.",
       "ingredients": [
         "ginger",
         "cucumber",
@@ -1887,6 +1935,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-red sparkling mocktail combining 100% tart cherry juice, freshly pressed ginger juice, lime, and bubbly water over ice.",
+      "image": "ginger/ginger-juice-tart-cherry-ginger-spritz.webp",
+      "image_alt": "A tall clear glass holds ruby cherry and ginger spritz with bubbles among the ice.",
       "ingredients": [
         "ginger",
         "cherry",
@@ -1957,6 +2007,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Soothing golden rolled oats gently cooked with grated fresh ginger, turmeric, a pinch of black pepper, mashed ripe banana, blueberries, and flaxseed oil.",
+      "image": "ginger/ginger-syn-breakfast-ginger-turmeric-banana-blueberry-oats.webp",
+      "image_alt": "Fresh blueberries crown creamy golden banana and ginger oats in a pale ceramic bowl.",
       "ingredients": [
         "ginger",
         "turmeric",
@@ -2048,6 +2100,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Comforting quick-cooking barley infused with generous grated fresh ginger, ground cinnamon, bright orange zest, dark cherries, and cold-pressed walnut oil.",
+      "image": "ginger/ginger-syn-breakfast-ginger-barley-orange-cinnamon-porridge.webp",
+      "image_alt": "A bowl of warm pearl barley porridge is finished with orange zest and a glossy oil drizzle.",
       "ingredients": [
         "ginger",
         "barley",
@@ -2131,6 +2185,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Classic restorative breakfast rice-or-barley congee rich with julienned fresh ginger, finely diced celery stalk, flaked salmon, cilantro, and toasted sesame oil.",
+      "image": "ginger/ginger-syn-breakfast-ginger-salmon-celery-sesame-congee.webp",
+      "image_alt": "Soft rice congee is topped with flaked salmon and chopped cilantro in a stoneware bowl.",
       "ingredients": [
         "ginger",
         "salmon",
@@ -2214,6 +2270,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Whipped whole-milk ricotta topped with raspberries warmed in ginger-steeped mild black tea, a pinch of clove, and fruity olive oil.",
+      "image": "ginger/ginger-syn-breakfast-ginger-black-tea-clove-raspberry-ricotta.webp",
+      "image_alt": "Warm ginger-poached raspberries and pink syrup are spooned over creamy whipped ricotta with a glossy finish.",
       "ingredients": [
         "ginger",
         "black tea",
@@ -2289,6 +2347,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Soft banana-oat griddle cakes spiced with grated fresh ginger, cinnamon, finely chopped 70% dark chocolate, and sunflower oil.",
+      "image": "ginger/ginger-syn-breakfast-ginger-dark-choc-banana-sunflower-cakes.webp",
+      "image_alt": "Golden gingerbread banana griddle cakes with dark chocolate flecks sit beside fresh strawberries and yogurt.",
       "ingredients": [
         "ginger",
         "banana",
@@ -2374,6 +2434,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Steaming aromatic chicken soup brightened with generous fresh ginger, finely diced celery stalk, pearl barley, golden turmeric, black pepper, cilantro, and sesame oil.",
+      "image": "ginger/ginger-syn-lunch-ginger-chicken-celery-barley-soothing-soup.webp",
+      "image_alt": "Shredded chicken, soft pearl barley, diced celery, and cilantro fill a bowl of golden ginger broth.",
       "ingredients": [
         "ginger",
         "chicken",
@@ -2471,6 +2533,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright no-cook midday bowl layering flaky poached salmon, warm soft rice, sweet orange segments, grated fresh ginger, ribboned shiso, and toasted sesame oil.",
+      "image": "ginger/ginger-syn-lunch-ginger-salmon-orange-shiso-rice-bowl.webp",
+      "image_alt": "Flaked salmon and juicy orange segments are served on rice beneath fine ribbons of shiso.",
       "ingredients": [
         "ginger",
         "salmon",
@@ -2548,6 +2612,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety no-cook chilled golden soup blending ripe cantaloupe, celery stalk, fresh orange juice, generous grated ginger, spearmint, and olive oil.",
+      "image": "ginger/ginger-syn-lunch-ginger-cantaloupe-celery-chilled-gazpacho.webp",
+      "image_alt": "A bowl of smooth chilled cantaloupe and ginger soup is topped with torn spearmint and an oil drizzle.",
       "ingredients": [
         "ginger",
         "cantaloupe",
@@ -2625,6 +2691,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Tender soba noodles tossed with pan-warmed soft tofu, generous grated ginger, a gentle floral pinch of Sichuan pepper, celery stalk, cilantro, and rice bran oil.",
+      "image": "ginger/ginger-syn-lunch-ginger-tofu-sichuan-rice-bran-noodle-bowl.webp",
+      "image_alt": "Cubes of tofu, sliced celery, and chopped cilantro are tossed with brown soba noodles and pepper.",
       "ingredients": [
         "ginger",
         "sichuan pepper",
@@ -2709,6 +2777,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Silky bright-orange puree simmering sweet carrots with generous fresh ginger, turmeric, cumin, black pepper, and olive oil, finished with pumpkin seed oil.",
+      "image": "ginger/ginger-syn-lunch-ginger-turmeric-carrot-pumpkin-oil-soup.webp",
+      "image_alt": "Smooth orange carrot and ginger purée is finished with dark green pumpkin seed oil.",
       "ingredients": [
         "ginger",
         "turmeric",
@@ -2798,6 +2868,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Flaky baked salmon fillets topped with generous grated ginger, fresh orange juice, a floral pinch of Sichuan pepper, rice bran oil, and fresh shiso.",
+      "image": "ginger/ginger-syn-dinner-ginger-salmon-sichuan-orange-rice-bran-bake.webp",
+      "image_alt": "A golden ginger-crusted salmon fillet sits on barley with shiso ribbons and fine orange zest.",
       "ingredients": [
         "ginger",
         "salmon",
@@ -2874,6 +2946,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender diced chicken simmered in fragrant mild black tea with generous fresh ginger, crushed anise seed, thinly sliced celery stalk, and rice bran oil.",
+      "image": "ginger/ginger-syn-dinner-ginger-chicken-black-tea-anise-braise.webp",
+      "image_alt": "Tender chicken and sliced celery in a light ginger sauce are spooned over pearl barley.",
       "ingredients": [
         "ginger",
         "chicken",
@@ -2957,6 +3031,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Delicate white cod gently poached in golden broth infused with generous grated fresh ginger, saffron threads, crushed fennel seed, celery stalk, and sesame oil.",
+      "image": "ginger/ginger-syn-dinner-ginger-cod-fennel-saffron-broth.webp",
+      "image_alt": "White poached cod rests in golden saffron and ginger broth with tender slices of celery.",
       "ingredients": [
         "ginger",
         "saffron",
@@ -3040,6 +3116,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Velvety red lentils and small-diced butternut squash gently simmered with generous grated ginger, turmeric, cumin, black pepper, toasted nigella seed, and sunflower oil.",
+      "image": "ginger/ginger-syn-dinner-ginger-turmeric-nigella-lentil-squash-stew.webp",
+      "image_alt": "A bowl of red lentil and squash stew is topped with green cilantro and black nigella seeds.",
       "ingredients": [
         "ginger",
         "turmeric",
@@ -3144,6 +3222,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Savory-sweet turkey skillet simmered with generous fresh ginger, halved dark cherries, minced sage, celery stalk, cooked barley, and walnut oil.",
+      "image": "ginger/ginger-syn-dinner-ginger-cherry-sage-turkey-barley-bowl.webp",
+      "image_alt": "Crumbled turkey and soft dark cherries sit on warm pearl barley with flecks of sage.",
       "ingredients": [
         "ginger",
         "cherry",
@@ -3243,6 +3323,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant purple morning smoothie uniting grated fresh ginger, frozen banana, wild blueberries, ground cinnamon, oat milk, and cold-pressed flaxseed oil.",
+      "image": "ginger/ginger-syn-smoothie-ginger-banana-blueberry-flax-smoothie.webp",
+      "image_alt": "A deep violet blueberry, banana, and ginger smoothie fills a clear glass on pale oak.",
       "ingredients": [
         "ginger",
         "banana",
@@ -3318,6 +3400,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous sunrise smoothie blending peeled sweet orange, chilled cantaloupe, generous grated ginger, golden turmeric, a pinch of black pepper, yogurt, and olive oil.",
+      "image": "ginger/ginger-syn-smoothie-ginger-orange-turmeric-cantaloupe-smoothie.webp",
+      "image_alt": "A smooth golden orange and cantaloupe ginger smoothie fills a plain glass on warm stone.",
       "ingredients": [
         "ginger",
         "orange",
@@ -3400,6 +3484,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich berry-cacao shake combining frozen dark cherries, finely chopped 70% dark chocolate, grated fresh ginger, milk, and cold-pressed walnut oil.",
+      "image": "ginger/ginger-syn-smoothie-ginger-cherry-dark-choc-walnut-smoothie.webp",
+      "image_alt": "A deep burgundy cherry, chocolate, and ginger smoothie fills a clear tumbler with fine foam.",
       "ingredients": [
         "ginger",
         "cherry",
@@ -3469,6 +3555,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp rosy botanical smoothie pairing frozen raspberries, grated fresh ginger, cooling spearmint, calming lemon balm, yogurt, and sunflower oil.",
+      "image": "ginger/ginger-syn-smoothie-ginger-raspberry-spearmint-lemon-balm-smoothie.webp",
+      "image_alt": "A rose pink raspberry and ginger smoothie with tiny berry flecks fills a straight-sided glass.",
       "ingredients": [
         "ginger",
         "raspberry",
@@ -3552,6 +3640,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hydrating emerald smoothie blending frozen green grapes, peeled celery stalk, grated fresh ginger, chilled soft cooked barley, and pumpkin seed oil.",
+      "image": "ginger/ginger-syn-smoothie-ginger-celery-grape-barley-smoothie.webp",
+      "image_alt": "A creamy green grape, celery, barley, and ginger smoothie fills a clear glass on pale stone.",
       "ingredients": [
         "ginger",
         "grape",
@@ -3628,6 +3718,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic vibrant golden press combining generous freshly grated ginger, fresh-squeezed orange juice, turmeric, and a tiny crack of black pepper.",
+      "image": "ginger/ginger-syn-juice-ginger-orange-turmeric-black-pepper-shot-press.webp",
+      "image_alt": "A bright golden orange, turmeric, and ginger press fills a short glass with a faint foam rim.",
       "ingredients": [
         "ginger",
         "orange",
@@ -3690,6 +3782,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating emerald juice pressing crisp celery stalk, sweet green grapes, fresh ginger, and cooling spearmint leaves.",
+      "image": "ginger/ginger-syn-juice-ginger-celery-grape-spearmint-press.webp",
+      "image_alt": "A deep green celery, grape, and ginger press fills a clear tumbler with a pale rim.",
       "ingredients": [
         "ginger",
         "celery stalk",
@@ -3760,6 +3854,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-purple tonic pressing fresh blueberries with grated ginger, fragrant shiso, calming lemon balm, and fresh orange juice.",
+      "image": "ginger/ginger-syn-juice-ginger-blueberry-shiso-lemon-balm-tonic.webp",
+      "image_alt": "A dark ruby blueberry and ginger press fills a short glass with fine bubbles near the edge.",
       "ingredients": [
         "ginger",
         "blueberry",
@@ -3836,6 +3932,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Crisp alcohol-free iced ginger chai steeping mild black tea with fresh ginger, cinnamon, and clove, brightened with fresh orange juice.",
+      "image": "ginger/ginger-syn-juice-ginger-black-tea-cinnamon-clove-iced-chai.webp",
+      "image_alt": "Amber black tea and ginger chai fills a low clear tumbler with ice visible at the surface.",
       "ingredients": [
         "ginger",
         "black tea",
@@ -3906,6 +4004,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky golden cooler combining chilled strained barley water, ripe cantaloupe, grated fresh ginger, and fresh sweet basil leaves.",
+      "image": "ginger/ginger-syn-juice-ginger-barley-water-cantaloupe-basil-cooler.webp",
+      "image_alt": "A clear glass holds golden cantaloupe and barley water with a thin frothy rim.",
       "ingredients": [
         "ginger",
         "barley",
@@ -3968,6 +4068,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Baked apple oats with ground ginger and a light maple sweetness.",
+      "image": "ginger/ginger-breakfast-ground-ginger-apple-oat-bake.webp",
+      "image_alt": "A square baking dish holds golden ginger oat bake with chunks of apple visible on top.",
       "ingredients": [
         "ginger",
         "oats",
@@ -4061,6 +4163,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Carrot and white bean soup with a gentle ginger warmth.",
+      "image": "ginger/ginger-lunch-ground-ginger-carrot-bean-soup.webp",
+      "image_alt": "A stoneware bowl holds velvety orange carrot and white bean soup with a soft spiral.",
       "ingredients": [
         "ginger",
         "carrot",
@@ -4148,6 +4252,8 @@
       "cook_minutes": 17,
       "servings": 2,
       "summary": "A savory chickpea skillet with carrots, apricots and ground ginger.",
+      "image": "ginger/ginger-dinner-apricot-chickpea-skillet.webp",
+      "image_alt": "Chickpeas, diced carrot, and tender apricot pieces are spooned over couscous in a ceramic bowl.",
       "ingredients": [
         "ginger",
         "chickpeas",
@@ -4250,6 +4356,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Frozen pineapple and coconut yogurt with a measured pinch of ground ginger.",
+      "image": "ginger/ginger-smoothies-ground-ginger-pineapple-coconut.webp",
+      "image_alt": "A pale yellow pineapple and coconut ginger smoothie fills a clear tumbler with a lightly foamy surface.",
       "ingredients": [
         "ginger",
         "pineapple",
@@ -4319,6 +4427,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sweet orange and crisp fennel juice with a light ground ginger finish.",
+      "image": "ginger/ginger-juices-ground-ginger-orange-fennel.webp",
+      "image_alt": "A glass of bright orange and fennel juice holds a smooth orange surface with fine bubbles.",
       "ingredients": [
         "ginger",
         "orange",

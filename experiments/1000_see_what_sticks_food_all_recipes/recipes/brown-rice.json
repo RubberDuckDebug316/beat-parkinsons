@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Comforting warm breakfast porridge simmering cooked brown rice with mashed banana, cinnamon, fresh ginger, blueberries, sliced almonds, and flaxseed oil.",
+      "image": "brown-rice/brown-rice-breakfast-blueberry-cinnamon-porridge.webp",
+      "image_alt": "Blueberries, banana slices, and toasted almond slices top a bowl of creamy cinnamon brown rice porridge.",
       "ingredients": [
         "brown rice",
         "oat milk",
@@ -103,6 +105,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Silky Asian-style savory rice porridge simmering cooked brown rice in broth until spoon-soft with freshly grated ginger, carrot, celery, tender chicken, cilantro, and sesame oil.",
+      "image": "brown-rice/brown-rice-breakfast-ginger-chicken-congee.webp",
+      "image_alt": "Shredded chicken and soft vegetables sit in a bowl of brown rice congee topped with cilantro.",
       "ingredients": [
         "brown rice",
         "chicken",
@@ -205,6 +209,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Café-inspired morning rice pudding uniting warm brown rice, brewed coffee, melted dark chocolate, sweet Medjool dates, mashed banana, cinnamon, and juicy raspberries.",
+      "image": "brown-rice/brown-rice-breakfast-dark-chocolate-coffee-pudding.webp",
+      "image_alt": "Raspberries and pieces of dark chocolate top a bowl of espresso and brown rice pudding.",
       "ingredients": [
         "brown rice",
         "almond milk",
@@ -298,6 +304,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Earthy savory morning porridge simmering cooked brown rice into soft congee crowned with olive-oil sautéed button mushrooms, rosemary, thyme, celery leaves, and baby arugula.",
+      "image": "brown-rice/brown-rice-breakfast-savory-mushroom-thyme-congee.webp",
+      "image_alt": "Sliced mushrooms and celery leaves sit on soft brown rice congee with wilted greens.",
       "ingredients": [
         "brown rice",
         "button mushroom",
@@ -400,6 +408,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Autumn-spiced brown rice breakfast bowl simmering tender diced sweet apple with cinnamon, clove, ginger, blackberries, oat milk, and fragrant roasted walnut oil.",
+      "image": "brown-rice/brown-rice-breakfast-spiced-apple-walnut-oil-bowl.webp",
+      "image_alt": "Soft apple cubes and blackberries sit in a bowl of warm spiced brown rice.",
       "ingredients": [
         "brown rice",
         "apple",
@@ -491,6 +501,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Mediterranean morning rice bowl gently warming cooked brown rice with jammy diced apricots, sweet Medjool dates, bright orange zest, cinnamon, almond milk, and sliced almonds.",
+      "image": "brown-rice/brown-rice-breakfast-apricot-orange-almond-rice.webp",
+      "image_alt": "Stewed apricot pieces, orange zest, and toasted almond slices top a bowl of soft brown rice.",
       "ingredients": [
         "brown rice",
         "apricot",
@@ -585,6 +597,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Savory one-pan breakfast folding warm cooked brown rice with lightly mashed golden turmeric-cumin chickpeas, sweet red bell pepper, olive oil, and fresh cilantro.",
+      "image": "brown-rice/brown-rice-breakfast-turmeric-chickpea-breakfast-skillet.webp",
+      "image_alt": "Golden turmeric rice, chickpeas, and red pepper pieces fill a bowl topped with chopped cilantro.",
       "ingredients": [
         "brown rice",
         "chickpeas",
@@ -679,6 +693,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Traditional nourishing Japanese breakfast bowl pairing warm steamed brown rice with flaky tender salmon, shaved carrot, crisp cucumber, grated ginger, toasted sesame oil, and shiso.",
+      "image": "brown-rice/brown-rice-breakfast-salmon-shiso-sesame-bowl.webp",
+      "image_alt": "Flaked salmon, shredded carrots, thin cucumber slices, and ribbons of shiso sit over brown rice.",
       "ingredients": [
         "brown rice",
         "salmon",
@@ -766,6 +782,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead chilled breakfast pudding soaking cooked brown rice overnight in whipped chamomile-lavender cashew cream layered with sweet cherries and cinnamon.",
+      "image": "brown-rice/brown-rice-breakfast-chamomile-cherry-overnight-rice.webp",
+      "image_alt": "Halved sweet cherries sit on layers of chilled brown rice and cashew cream in a glass jar.",
       "ingredients": [
         "brown rice",
         "chamomile",
@@ -853,6 +871,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Aromatic harvest morning bowl simmering cooked brown rice and mashed butternut squash with chai-steeped black tea, oat milk, dates, cinnamon, ginger, clove, and cranberries.",
+      "image": "brown-rice/brown-rice-breakfast-butternut-cranberry-chai-rice.webp",
+      "image_alt": "Soft butternut squash and dried cranberries are folded into a warm bowl of spiced brown rice porridge.",
       "ingredients": [
         "brown rice",
         "butternut squash",
@@ -952,6 +972,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Sunlit Mediterranean grain bowl pairing warm brown rice with tender chickpeas, quartered artichoke hearts, cucumber, sweet bell pepper, fresh basil, tangy sumac, and olive oil.",
+      "image": "brown-rice/brown-rice-lunch-mediterranean-chickpea-artichoke-bowl.webp",
+      "image_alt": "Chickpeas, artichoke quarters, diced pepper, cucumber, and basil sit on a base of cooked brown rice.",
       "ingredients": [
         "brown rice",
         "chickpeas",
@@ -1048,6 +1070,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Naturally creamy dairy-free soup using cooked brown rice blended right into simmered sweet carrots, apple, fresh ginger, coriander seed, turmeric, olive oil, and cilantro.",
+      "image": "brown-rice/brown-rice-lunch-velvet-carrot-ginger-rice-bisque.webp",
+      "image_alt": "Chopped cilantro tops a smooth golden bowl of carrot, apple, and ginger bisque.",
       "ingredients": [
         "brown rice",
         "carrot",
@@ -1149,6 +1173,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Colorful no-cook grain salad pairing tender brown rice with ruby roasted beetroot, juicy orange segments, baby arugula, celery, cumin, sumac, and roasted walnut oil.",
+      "image": "brown-rice/brown-rice-lunch-ruby-beet-orange-arugula-bowl.webp",
+      "image_alt": "Roasted beetroot pieces, orange segments, and arugula are tossed with brown rice in a ceramic bowl.",
       "ingredients": [
         "brown rice",
         "beetroot",
@@ -1243,6 +1269,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Bright Nordic-inspired lunch bowl layering warm brown rice with gentle poached salmon, tender asparagus, crisp cucumber, arugula, crushed dill seed, and lemon olive oil.",
+      "image": "brown-rice/brown-rice-lunch-poached-salmon-asparagus-dill-bowl.webp",
+      "image_alt": "Flaked salmon, asparagus, cucumber cubes, and arugula sit on brown rice with a lemon-dill dressing.",
       "ingredients": [
         "brown rice",
         "salmon",
@@ -1336,6 +1364,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Zesty skillet bowl tossing finely minced chicken, sweet bell pepper, grated carrot, ginger, toasted sesame oil, fresh basil, cilantro, and chopped cashews over warm brown rice.",
+      "image": "brown-rice/brown-rice-lunch-thai-basil-chicken-cashew-bowl.webp",
+      "image_alt": "Ground chicken, red pepper, and chopped cashews sit on brown rice with fresh basil and cilantro.",
       "ingredients": [
         "brown rice",
         "chicken",
@@ -1439,6 +1469,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Aromatic stovetop pilaf warming cooked brown rice with golden sautéed button mushrooms, grated carrot, fresh sage, thyme, celery leaves, olive oil, and black pepper.",
+      "image": "brown-rice/brown-rice-lunch-mushroom-sage-pilaf-skillet.webp",
+      "image_alt": "Sliced button mushrooms and chopped celery leaves are tossed through brown rice pilaf with sage.",
       "ingredients": [
         "brown rice",
         "button mushroom",
@@ -1540,6 +1572,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic picnic-ready grain salad combining shredded chicken, halved sweet red grapes, finely diced celery, sliced almonds, fresh tarragon, baby arugula, olive oil, and brown rice.",
+      "image": "brown-rice/brown-rice-lunch-chicken-red-grape-tarragon-salad.webp",
+      "image_alt": "Shredded chicken, halved red grapes, brown rice, and sliced almonds are mounded over fresh arugula.",
       "ingredients": [
         "brown rice",
         "chicken",
@@ -1641,6 +1675,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Cozy sheet-pan grain bowl tossing tender spiced butternut squash, chickpeas, and sweet bell pepper in turmeric, cumin, and olive oil over warm brown rice with fresh cilantro.",
+      "image": "brown-rice/brown-rice-lunch-roasted-squash-cumin-chickpea-bowl.webp",
+      "image_alt": "Roasted butternut squash, chickpeas, and peppers sit over brown rice with chopped cilantro.",
       "ingredients": [
         "brown rice",
         "butternut squash",
@@ -1734,6 +1770,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Nourishing green-and-gold bowl pairing warm brown rice, tender steamed broccoli, and sweet carrots with velvety lemon-thyme cashew cream infused with pre-hydrated chia seeds.",
+      "image": "brown-rice/brown-rice-lunch-broccoli-cashew-crema-rice-bowl.webp",
+      "image_alt": "Steamed broccoli and carrot slices sit on brown rice with a creamy cashew and chia drizzle.",
       "ingredients": [
         "brown rice",
         "broccoli",
@@ -1826,6 +1864,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cooling bento-style bowl uniting room-temperature brown rice, creamy avocado, diced cucumber, grated carrot, celery, sweet bell pepper, fresh shiso, and ginger-sesame dressing.",
+      "image": "brown-rice/brown-rice-lunch-cucumber-shiso-sesame-avocado-bowl.webp",
+      "image_alt": "Diced avocado, sliced vegetables, and fresh shiso are arranged in separate piles over brown rice.",
       "ingredients": [
         "brown rice",
         "cucumber",
@@ -1930,6 +1970,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Shortcut coastal paella infusing cooked brown rice with steeped golden saffron, crushed fennel seed, bell pepper, celery, olive oil, and briny steamed clams topped with basil and orange zest.",
+      "image": "brown-rice/brown-rice-dinner-saffron-clams-fennel-paella.webp",
+      "image_alt": "Open clams, diced red pepper, and fresh basil sit in a shallow pan of saffron brown rice paella.",
       "ingredients": [
         "brown rice",
         "clams",
@@ -2040,6 +2082,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "One-pot spiced pilaf folding cooked brown rice and tender chickpeas with fresh curry leaves, golden turmeric, coriander, ginger, sweet carrots, toasted cashews, and sesame oil.",
+      "image": "brown-rice/brown-rice-dinner-curry-leaf-korma-chickpea-pilaf.webp",
+      "image_alt": "Chickpeas, carrot cubes, curry leaves, and chopped cashews are tossed through golden brown rice.",
       "ingredients": [
         "brown rice",
         "chickpeas",
@@ -2147,6 +2191,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Vibrant Brazilian-inspired one-pot supper simmering tender chicken bites, sweet bell pepper, ginger, cumin, and sunset-red annatto in coconut broth folded with brown rice and cilantro.",
+      "image": "brown-rice/brown-rice-dinner-bahia-annatto-chicken-rice-pot.webp",
+      "image_alt": "Tender chicken pieces and diced peppers sit in a saucy golden rice bowl topped with cilantro and lime.",
       "ingredients": [
         "brown rice",
         "chicken",
@@ -2247,6 +2293,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Aromatic skillet dinner pairing thinly sliced lean beef, crisp-tender broccoli, carrot ribbons, bell pepper, ginger, subtle Sichuan pepper, and toasted sesame oil folded with brown rice.",
+      "image": "brown-rice/brown-rice-dinner-ginger-sesame-beef-broccoli-skillet.webp",
+      "image_alt": "Shaved beef, broccoli florets, and carrots are tossed with glossy brown rice in a shallow bowl.",
       "ingredients": [
         "brown rice",
         "beef",
@@ -2347,6 +2395,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender oven-baked rosemary-thyme salmon and roasted asparagus served over warm olive-oil brown rice perfumed with fresh garden lemon balm and cracked black pepper.",
+      "image": "brown-rice/brown-rice-dinner-rosemary-salmon-lemon-balm-rice.webp",
+      "image_alt": "A baked herb salmon fillet and tender asparagus tips sit on lemon balm brown rice.",
       "ingredients": [
         "brown rice",
         "salmon",
@@ -2442,6 +2492,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Velvety weeknight risotto uniting cooked brown rice, caramelized shredded Brussels sprouts, sautéed button mushrooms, sage, rosemary, olive oil, and smooth cashew cream.",
+      "image": "brown-rice/brown-rice-dinner-brussels-mushroom-sage-risotto.webp",
+      "image_alt": "Mushroom slices and shredded Brussels sprouts fill a bowl of creamy sage brown rice risotto.",
       "ingredients": [
         "brown rice",
         "brussels sprouts",
@@ -2544,6 +2596,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Fragrant spiced skillet pilaf braising small lean beef cubes with sweet carrots, dried apricots, cinnamon, cumin, ginger, cilantro, and sliced almonds folded with brown rice.",
+      "image": "brown-rice/brown-rice-dinner-moroccan-apricot-beef-pilaf.webp",
+      "image_alt": "Braised beef pieces and stewed apricots are folded into brown rice topped with sliced almonds and cilantro.",
       "ingredients": [
         "brown rice",
         "beef",
@@ -2652,6 +2706,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Soothing Italian broth soup brimming with cooked brown rice, tender chickpeas, artichoke hearts, diced carrot, celery, crushed tomato, bay leaf, rosemary, and extra-virgin olive oil.",
+      "image": "brown-rice/brown-rice-dinner-tuscan-bay-leaf-artichoke-soup.webp",
+      "image_alt": "Artichoke quarters, chickpeas, and brown rice fill a chunky tomato minestrone in a shallow ceramic bowl.",
       "ingredients": [
         "brown rice",
         "chickpeas",
@@ -2762,6 +2818,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Comforting autumn casserole baking bite-sized chicken, tender butternut squash, diced apple, jewel cranberries, rosemary, thyme, olive oil, and warm broth right over brown rice.",
+      "image": "brown-rice/brown-rice-dinner-cranberry-rosemary-chicken-bake.webp",
+      "image_alt": "Roasted chicken, butternut squash, apple, and cranberries are folded through a bowl of baked brown rice.",
       "ingredients": [
         "brown rice",
         "chicken",
@@ -2863,6 +2921,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Dairy-free comfort-food classic swirling cooked brown rice, steamed broccoli, and chopped artichoke hearts in velvet thyme-basil cashew cream warmed until bubbling.",
+      "image": "brown-rice/brown-rice-dinner-creamy-broccoli-basil-rice-casserole.webp",
+      "image_alt": "Broccoli florets and artichoke quarters sit in creamy brown rice topped with torn fresh basil.",
       "ingredients": [
         "brown rice",
         "broccoli",
@@ -2958,6 +3018,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush purple breakfast smoothie spinning soft cooked brown rice with wild blueberries, frozen ripe banana, cinnamon, cold-pressed flaxseed oil, and unsweetened almond milk.",
+      "image": "brown-rice/brown-rice-smoothie-blueberry-banana-velvet.webp",
+      "image_alt": "A clear glass holds a creamy purple blueberry and banana smoothie blended with brown rice.",
       "ingredients": [
         "brown rice",
         "blueberry",
@@ -3034,6 +3096,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich malt-style smoothie pairing soft cooked brown rice, pitted sweet cherries, finely grated dark chocolate, ripe banana, Medjool date, cinnamon, and oat milk.",
+      "image": "brown-rice/brown-rice-smoothie-dark-chocolate-cherry-malt.webp",
+      "image_alt": "A dark cherry and chocolate brown rice shake fills a short clear tumbler with fine bubbles.",
       "ingredients": [
         "brown rice",
         "cherry",
@@ -3118,6 +3182,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny dairy-free lassi spinning soft cooked brown rice, coconut water, ripe apricots, peeled orange, frozen banana, warming turmeric, fresh ginger, and black pepper.",
+      "image": "brown-rice/brown-rice-smoothie-golden-turmeric-apricot-lassi.webp",
+      "image_alt": "A clear tumbler holds smooth golden apricot and turmeric lassi made with brown rice.",
       "ingredients": [
         "brown rice",
         "apricot",
@@ -3208,6 +3274,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Frothy café horchata shake uniting cooked brown rice, chilled cold-brew coffee, Medjool date, finely grated dark chocolate, frozen banana, cinnamon, and almond milk.",
+      "image": "brown-rice/brown-rice-smoothie-cold-brew-horchata-mocha.webp",
+      "image_alt": "A tall glass holds a light brown coffee and brown rice smoothie with a fine froth.",
       "ingredients": [
         "brown rice",
         "coffee",
@@ -3292,6 +3360,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Soothing pink blend uniting chilled brewed chamomile tea, cooked brown rice, frozen raspberries, banana, Medjool date, sweet almond oil, and oat milk.",
+      "image": "brown-rice/brown-rice-smoothie-chamomile-raspberry-cloud.webp",
+      "image_alt": "A glass of pink raspberry and brown rice smoothie has a smooth surface and tiny speckles.",
       "ingredients": [
         "brown rice",
         "chamomile",
@@ -3377,6 +3447,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright spiced creamsicle spinning soft cooked brown rice with steamed sweet carrot, peeled orange, frozen banana, ginger, cinnamon, and a warm pinch of clove.",
+      "image": "brown-rice/brown-rice-smoothie-carrot-orange-clove-creamsicle.webp",
+      "image_alt": "A short glass holds a smooth orange carrot, ginger, and brown rice smoothie.",
       "ingredients": [
         "brown rice",
         "carrot",
@@ -3467,6 +3539,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Antioxidant-rich violet smoothie spinning cooked brown rice, blanched almonds, frozen blackberries, blueberries, sweet basil leaves, banana, and roasted walnut oil.",
+      "image": "brown-rice/brown-rice-smoothie-blackberry-basil-almond.webp",
+      "image_alt": "A short clear glass holds a dark purple blackberry, blueberry, and brown rice smoothie.",
       "ingredients": [
         "brown rice",
         "almond",
@@ -3557,6 +3631,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cooling peach-gold shake blending chilled cantaloupe, peeled cucumber, fresh spearmint, ginger, frozen banana, coconut water, and silky cooked brown rice.",
+      "image": "brown-rice/brown-rice-smoothie-cantaloupe-spearmint-cooler.webp",
+      "image_alt": "Fine foam covers a light orange cantaloupe, cucumber, and brown rice smoothie in a clear glass.",
       "ingredients": [
         "brown rice",
         "cantaloupe",
@@ -3640,6 +3716,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-crimson smoothie balancing cooked beetroot and tart cranberries with sweet apple, fresh orange juice, ginger, cinnamon, and creamy cooked brown rice.",
+      "image": "brown-rice/brown-rice-smoothie-beetroot-cranberry-apple.webp",
+      "image_alt": "A brilliant magenta beetroot, cranberry, and brown rice smoothie fills a clear tumbler.",
       "ingredients": [
         "brown rice",
         "beetroot",
@@ -3731,6 +3809,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Spiced autumn chai smoothie spinning chilled strong black tea with cooked brown rice, velvety butternut squash, banana, Medjool date, cinnamon, ginger, and clove.",
+      "image": "brown-rice/brown-rice-smoothie-butternut-black-tea-chai.webp",
+      "image_alt": "A glass of thick golden-brown butternut and chai rice smoothie has a subtle swirl on top.",
       "ingredients": [
         "brown rice",
         "butternut squash",
@@ -3822,6 +3902,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Authentic aromatic horchata made from lightly toasted brown rice, almonds, cinnamon, anise seed, bright orange zest, and sweet Medjool dates blended and strained over ice.",
+      "image": "brown-rice/brown-rice-juice-classic-toasted-cinnamon-horchata.webp",
+      "image_alt": "A short glass holds creamy pale toasted brown rice horchata served over ice.",
       "ingredients": [
         "brown rice",
         "almond",
@@ -3908,6 +3990,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Crisp nutty Korean toasted brown rice infusion (hyeonmi-cha) steeped with fresh ginger and cinnamon, chilled and brightened with crisp apple juice, lemon, and spearmint.",
+      "image": "brown-rice/brown-rice-juice-korean-hyeonmi-ginger-apple.webp",
+      "image_alt": "Ice cubes and bruised spearmint leaves sit in a clear tumbler of golden toasted rice and apple tea.",
       "ingredients": [
         "brown rice",
         "apple",
@@ -3993,6 +4077,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky golden strained brown rice milk infused with steeped saffron threads, soft sweet apricots, fresh ginger, cinnamon, and Medjool date.",
+      "image": "brown-rice/brown-rice-juice-saffron-apricot-rice-milk.webp",
+      "image_alt": "Ice cubes float in a tall glass of golden saffron, apricot, and brown rice milk.",
       "ingredients": [
         "brown rice",
         "saffron",
@@ -4080,6 +4166,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Genmaicha-inspired iced black tea steeping golden toasted brown rice alongside black tea, fresh ginger, cinnamon, and whole cloves mellowed with subtle Medjool date.",
+      "image": "brown-rice/brown-rice-juice-iced-chai-toasted-rice-latte.webp",
+      "image_alt": "A tall glass holds amber spiced black tea and roasted brown rice cooler over ice.",
       "ingredients": [
         "brown rice",
         "black tea",
@@ -4166,6 +4254,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Calming floral evening cooler swirling strained homemade brown rice milk with chilled chamomile-lavender infusion, crisp apple juice, cinnamon, and Medjool date.",
+      "image": "brown-rice/brown-rice-juice-chamomile-lavender-rice-moon-milk.webp",
+      "image_alt": "A short glass holds a smooth pale beige chamomile, apple, and brown rice milk cooler.",
       "ingredients": [
         "brown rice",
         "chamomile",
@@ -4252,6 +4342,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mexican café horchata marrying smooth cold-brew coffee with freshly strained dark chocolate-cinnamon brown rice milk, Medjool date sweetness, and a hint of cayenne.",
+      "image": "brown-rice/brown-rice-juice-cold-brew-cacao-horchata.webp",
+      "image_alt": "Chocolate brown rice horchata swirls through iced cold brew coffee in a clear glass.",
       "ingredients": [
         "brown rice",
         "coffee",
@@ -4337,6 +4429,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunny citrus-carrot cooler swirling strained silky homemade brown rice milk with fresh orange juice, carrot juice, warming turmeric, grated ginger, and cracked black pepper.",
+      "image": "brown-rice/brown-rice-juice-orange-carrot-turmeric-rice-cooler.webp",
+      "image_alt": "A short glass holds vivid orange carrot and turmeric brown rice milk cooler over ice.",
       "ingredients": [
         "brown rice",
         "orange",
@@ -4421,6 +4515,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing summer melon agua fresca straining ripe cantaloupe, peeled cucumber, fresh lemon balm, ginger, date, and velvety cooked brown rice milk.",
+      "image": "brown-rice/brown-rice-juice-cantaloupe-lemon-balm-horchata.webp",
+      "image_alt": "Ice cubes sit in a cloudy peach-colored cantaloupe and brown rice agua fresca.",
       "ingredients": [
         "brown rice",
         "cantaloupe",
@@ -4506,6 +4602,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sparkling jewel-ruby cooler layering muddled rosemary, tart cranberry, sweet apple, and orange juice with lightly strained cinnamon brown rice milk and sparkling water.",
+      "image": "brown-rice/brown-rice-juice-cranberry-rosemary-rice-spritz.webp",
+      "image_alt": "Pale brown rice milk swirls through a red cranberry and orange spritz with ice.",
       "ingredients": [
         "brown rice",
         "cranberry",
@@ -4591,6 +4689,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Botanical Japanese-Korean fusion tonic pairing chilled toasted brown rice tea (hyeonmi-cha) with strained red grape, celery stalk, crisp apple, fresh shiso, and ginger.",
+      "image": "brown-rice/brown-rice-juice-grape-shiso-toasted-rice-cooler.webp",
+      "image_alt": "Ice cubes sit in a red grape, shiso, and toasted brown rice cooler in a clear glass.",
       "ingredients": [
         "brown rice",
         "grape",

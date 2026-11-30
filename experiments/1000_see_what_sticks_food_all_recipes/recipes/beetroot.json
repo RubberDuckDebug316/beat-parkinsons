@@ -11,6 +11,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Colorful skillet hash combining diced pre-cooked beetroot, tender sweet potato, finely diced celery, caraway, fresh thyme, olive oil, and lid-steamed soft eggs.",
+      "image": "beetroot/beetroot-breakfast-ruby-sweet-potato-caraway-egg-hash.webp",
+      "image_alt": "Two softly set eggs sit among browned sweet potato and beetroot cubes flecked with caraway.",
       "ingredients": [
         "beetroot",
         "sweet potato",
@@ -104,6 +106,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Velvety rose-crimson rolled oats simmered in oat milk with finely grated cooked beetroot, mashed banana, melted dark chocolate, cinnamon, almonds, and flaxseed oil.",
+      "image": "beetroot/beetroot-breakfast-red-velvet-dark-chocolate-banana-oats.webp",
+      "image_alt": "Sliced almonds top a deep burgundy bowl of beetroot and chocolate oats with a glossy drizzle.",
       "ingredients": [
         "beetroot",
         "oats",
@@ -198,6 +202,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fluffy stovetop-steamed egg frittata studded with sweet diced cooked beetroot, wilted baby arugula, finely minced rosemary, thyme, dill seed, and olive oil.",
+      "image": "beetroot/beetroot-breakfast-arugula-rosemary-dill-seed-frittata.webp",
+      "image_alt": "A golden frittata studded with beetroot cubes and wilted arugula sits on a shallow plate.",
       "ingredients": [
         "beetroot",
         "egg",
@@ -291,6 +297,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Jewel-red morning porridge warming cooked buckwheat groats and finely diced beetroot in oat milk with sweet apple, ginger, cinnamon, chia seeds, and walnut oil.",
+      "image": "beetroot/beetroot-breakfast-spiced-apple-ginger-buckwheat-bowl.webp",
+      "image_alt": "Soft apple pieces and shredded beetroot dot a bowl of rosy buckwheat porridge.",
       "ingredients": [
         "beetroot",
         "buckwheat groats",
@@ -384,6 +392,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead pink overnight oats whisking pureed or finely grated beetroot with oat milk, rolled oats, chia seeds, raspberries, dates, cinnamon, almonds, and flaxseed oil.",
+      "image": "beetroot/beetroot-breakfast-ruby-raspberry-chia-overnight-oats.webp",
+      "image_alt": "Fresh raspberries and sliced almonds top a pink bowl of beetroot and chia overnight oats.",
       "ingredients": [
         "beetroot",
         "oats",
@@ -484,6 +494,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Plant-based savory breakfast warming tender lightly smashed chickpeas and sweet diced cooked beetroot in olive oil with turmeric, cumin, coriander seed, black pepper, and cilantro.",
+      "image": "beetroot/beetroot-breakfast-golden-turmeric-chickpea-skillet.webp",
+      "image_alt": "Golden chickpeas, roasted beetroot cubes, and chopped cilantro fill a shallow ceramic bowl.",
       "ingredients": [
         "beetroot",
         "chickpeas",
@@ -578,6 +590,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Naturally rose-tinted tender griddle cakes blending cooked beetroot, rolled oats, ripe banana, oat milk, cinnamon, ginger, and almond oil, served with warm blueberries.",
+      "image": "beetroot/beetroot-breakfast-pink-banana-almond-oil-blender-pancakes.webp",
+      "image_alt": "Warm blueberries top a stack of pink beetroot and banana oat pancakes on a ceramic plate.",
       "ingredients": [
         "beetroot",
         "oats",
@@ -671,6 +685,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Toasted whole-grain bread spread with olive-oil mashed cooked beetroot, layered with softly scrambled egg, fresh spearmint, tangy sumac, nigella seed, and black pepper.",
+      "image": "beetroot/beetroot-breakfast-levantine-beet-egg-sumac-toast.webp",
+      "image_alt": "Soft scrambled eggs sprinkled with sumac and nigella seeds sit on toast spread with beetroot mash.",
       "ingredients": [
         "beetroot",
         "whole grain bread",
@@ -767,6 +783,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Comforting gluten-free porridge warming cooked quinoa with finely grated cooked beetroot, oat milk, snipped apricots, cinnamon, clove, cashew butter, and walnut oil.",
+      "image": "beetroot/beetroot-breakfast-apricot-cashew-spiced-quinoa-bowl.webp",
+      "image_alt": "Stewed apricot pieces are folded into creamy beetroot quinoa with a light walnut oil drizzle.",
       "ingredients": [
         "beetroot",
         "quinoa",
@@ -860,6 +878,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Delicate French-style folded omelet filled with olive-oil softened finely diced celery, sweet grated beetroot, fragrant fresh tarragon, thyme, and black pepper.",
+      "image": "beetroot/beetroot-breakfast-grated-beet-celery-tarragon-omelet.webp",
+      "image_alt": "Grated beetroot and celery peek from a folded golden omelet sprinkled with fresh tarragon.",
       "ingredients": [
         "beetroot",
         "egg",
@@ -948,6 +968,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Deep ruby comforting borscht simmering pre-cooked beetroot, tender carrot, celery stalk, caraway, dill seed, bay leaf, and olive oil in savory vegetable broth.",
+      "image": "beetroot/beetroot-lunch-velvety-ruby-borscht-carrot-caraway.webp",
+      "image_alt": "A bowl of ruby borscht holds diced beetroot, soft carrot slices, and celery in red broth.",
       "ingredients": [
         "beetroot",
         "carrot",
@@ -1049,6 +1071,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright bistro salad layering tender sliced cooked beetroot, juicy navel orange segments, baby arugula, fresh thyme, toasted almonds, black pepper, and walnut oil.",
+      "image": "beetroot/beetroot-lunch-roasted-beet-orange-arugula-walnut-oil-salad.webp",
+      "image_alt": "Orange segments, sliced beetroot, and toasted almonds are arranged over fresh arugula in a shallow bowl.",
       "ingredients": [
         "beetroot",
         "orange",
@@ -1135,6 +1159,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Whipped magenta beetroot-chickpea hummus perfumed with olive oil, cumin, coriander seed, and lemon, served beside peeled cucumber, celery, cilantro, and warm brown rice.",
+      "image": "beetroot/beetroot-lunch-creamy-ruby-chickpea-cumin-hummus-bowl.webp",
+      "image_alt": "Diced cucumber, celery, and cilantro top smooth magenta beetroot hummus with a light drizzle of olive oil.",
       "ingredients": [
         "beetroot",
         "chickpeas",
@@ -1238,6 +1264,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Hearty autumn lunch folding diced cooked beetroot, crisp diced apple, and fragrant skillet-warmed sage into tender pearl barley with arugula, olive oil, and walnut oil.",
+      "image": "beetroot/beetroot-lunch-pearl-barley-apple-sage-autumn-salad.webp",
+      "image_alt": "Cooked barley, cubes of beetroot and apple, and wilted arugula are tossed together in a bowl.",
       "ingredients": [
         "beetroot",
         "barley",
@@ -1332,6 +1360,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing pale-pink chilled soup inspired by Baltic saltibarsciai, blending cooked beetroot, peeled cucumber, coconut milk, vegetable broth, spearmint, and dill seed.",
+      "image": "beetroot/beetroot-lunch-chilled-lithuanian-cucumber-spearmint-soup.webp",
+      "image_alt": "Chopped cucumber, celery, and spearmint sit in the center of a smooth pink beetroot bisque.",
       "ingredients": [
         "beetroot",
         "cucumber",
@@ -1427,6 +1457,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Omega-rich lunch bowl uniting warm cooked brown rice, sweet diced cooked beetroot, flaky salmon, peppery baby arugula, orange zest, fresh tarragon, and olive oil.",
+      "image": "beetroot/beetroot-lunch-flaked-salmon-tarragon-brown-rice-bowl.webp",
+      "image_alt": "Flaked salmon and orange zest sit with cubed beetroot and arugula over cooked brown rice.",
       "ingredients": [
         "beetroot",
         "salmon",
@@ -1520,6 +1552,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Luminous sunset-crimson bisque blending tender simmered carrots and cooked beetroot with fresh ginger, golden turmeric, black pepper, coconut milk, olive oil, and cilantro.",
+      "image": "beetroot/beetroot-lunch-sweet-carrot-ginger-turmeric-velvet-soup.webp",
+      "image_alt": "A coconut milk swirl and chopped cilantro top a bowl of smooth ruby beetroot and carrot soup.",
       "ingredients": [
         "beetroot",
         "carrot",
@@ -1620,6 +1654,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Savory no-cook Mediterranean bowl combining diced cooked beetroot, tender artichoke hearts, rinsed chickpeas, torn fresh basil, tangy sumac, black pepper, and olive oil.",
+      "image": "beetroot/beetroot-lunch-mediterranean-artichoke-chickpea-basil-salad.webp",
+      "image_alt": "Artichoke quarters, chickpeas, and beetroot cubes fill a shallow salad bowl with torn basil.",
       "ingredients": [
         "beetroot",
         "artichoke",
@@ -1715,6 +1751,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Balanced midday bowl combining shredded tender chicken, diced cooked beetroot, warm brown rice, crisp diced apple, delicate celery leaves, fresh thyme, and olive oil.",
+      "image": "beetroot/beetroot-lunch-tender-chicken-celery-leaf-apple-grain-bowl.webp",
+      "image_alt": "Shredded chicken, cooked grains, beetroot, and diced apple are topped with chopped celery leaves.",
       "ingredients": [
         "beetroot",
         "chicken",
@@ -1818,6 +1856,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Earthy Eastern European lunch skillet sauteing pre-sliced button mushrooms with olive oil, caraway, and thyme, then folding in cooked buckwheat groats and ruby beetroot.",
+      "image": "beetroot/beetroot-lunch-mushroom-buckwheat-caraway-pilaf.webp",
+      "image_alt": "Browned button mushroom slices sit on a warm bowl of buckwheat and diced beetroot.",
       "ingredients": [
         "beetroot",
         "buckwheat groats",
@@ -1910,6 +1950,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Easy one-pan supper roasting sweet carrots, pre-cooked beetroot wedges, and flaky salmon fillets with olive oil, fresh orange juice, rosemary, thyme, and black pepper.",
+      "image": "beetroot/beetroot-dinner-sheet-pan-orange-rosemary-beet-carrot-salmon.webp",
+      "image_alt": "A roasted salmon fillet sits beside tender carrots and beetroot with scattered fresh rosemary.",
       "ingredients": [
         "beetroot",
         "salmon",
@@ -2003,6 +2045,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Jewel-colored one-pot braise cooking tender chicken thigh pieces with pre-cubed butternut squash, ruby beetroot, fresh rosemary, sage, olive oil, and savory broth.",
+      "image": "beetroot/beetroot-dinner-braised-rosemary-chicken-butternut-beet-skillet.webp",
+      "image_alt": "Braised chicken pieces, orange squash cubes, and dark beetroot cubes sit in a glossy red sauce.",
       "ingredients": [
         "beetroot",
         "chicken",
@@ -2098,6 +2142,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Hearty Eastern European dinner stewing extra-lean ground beef, sweet carrot, cooked pearl barley, caraway, bay leaf, olive oil, and tender diced beetroot in beef broth.",
+      "image": "beetroot/beetroot-dinner-cozy-beef-caraway-barley-skillet-stew.webp",
+      "image_alt": "Shredded lean beef, pearl barley, beetroot cubes, and carrot pieces fill a bowl of thick ruby stew.",
       "ingredients": [
         "beetroot",
         "beef",
@@ -2197,6 +2243,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Fragrant South Indian-inspired crimson curry simmering diced beetroot and tender chickpeas in light coconut milk with turmeric, cumin, coriander seed, ginger, and curry leaves over brown rice.",
+      "image": "beetroot/beetroot-dinner-velvety-chickpea-curry-leaf-coconut-curry.webp",
+      "image_alt": "Magenta beetroot and chickpea curry with green curry leaves sits over cooked brown rice.",
       "ingredients": [
         "beetroot",
         "chickpeas",
@@ -2311,6 +2359,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized autumn vegetable supper roasting shaved Brussels sprouts, apple slices, and cooked beetroot with olive oil, thyme, and sage, finished with toasted almonds and walnut oil.",
+      "image": "beetroot/beetroot-dinner-sheet-pan-brussels-apple-walnut-oil-roast.webp",
+      "image_alt": "Roasted beetroot, shaved Brussels sprouts, and apple wedges sit under sliced toasted almonds on a warm platter.",
       "ingredients": [
         "beetroot",
         "brussels sprouts",
@@ -2412,6 +2462,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Striking magenta skillet risotto simmering cooked brown rice in vegetable broth with pureed cooked beetroot, smooth cashew butter, olive oil, thyme, black pepper, and baby arugula.",
+      "image": "beetroot/beetroot-dinner-creamy-thyme-cashew-brown-rice-risotto.webp",
+      "image_alt": "Deep pink brown rice risotto with wilted arugula holds a light swirl of cashew butter.",
       "ingredients": [
         "beetroot",
         "brown rice",
@@ -2504,6 +2556,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fast colorful weeknight stir-fry uniting pan-steamed broccoli, sweet bell pepper, and diced cooked beetroot with grated ginger, rice bran oil, sesame oil, cilantro, and buckwheat.",
+      "image": "beetroot/beetroot-dinner-ginger-sesame-broccoli-bell-pepper-buckwheat.webp",
+      "image_alt": "Broccoli, beetroot cubes, and yellow bell pepper strips sit over buckwheat groats with chopped cilantro.",
       "ingredients": [
         "beetroot",
         "broccoli",
@@ -2605,6 +2659,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Aromatic single-dish dinner baking tender chicken pieces beside quartered artichoke hearts and cooked beetroot with crushed fennel seed, rosemary, orange juice, and olive oil.",
+      "image": "beetroot/beetroot-dinner-mediterranean-artichoke-fennel-baked-chicken.webp",
+      "image_alt": "Baked chicken pieces, beetroot wedges, and artichoke quarters sit in reddish pan juices.",
       "ingredients": [
         "beetroot",
         "chicken",
@@ -2699,6 +2755,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Fragrant Tbilisi-inspired dinner folding finely chopped beetroot and tender chickpeas with toasted coriander seed, cumin, abundant cilantro, and roasted walnut oil over brown rice.",
+      "image": "beetroot/beetroot-dinner-georgian-pkhali-coriander-walnut-rice-bowl.webp",
+      "image_alt": "A spoonful of beetroot and chickpeas flecked with chopped cilantro sits atop cooked brown rice.",
       "ingredients": [
         "beetroot",
         "chickpeas",
@@ -2793,6 +2851,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Spring-bright dinner pairing warm cooked quinoa, diced ruby beetroot, and pan-steamed asparagus tips with summer savory, sweet basil, olive oil, cashew butter, and walnut oil.",
+      "image": "beetroot/beetroot-dinner-herbed-asparagus-summer-savory-quinoa-bowl.webp",
+      "image_alt": "Beetroot cubes, asparagus tips, cashew pieces, and sliced basil are tossed through cooked quinoa.",
       "ingredients": [
         "beetroot",
         "asparagus",
@@ -2895,6 +2955,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep purple-crimson antioxidant smoothie blending pre-cooked beetroot, frozen blueberries, ripe banana, chilled oat milk, warm cinnamon, chia seeds, and flaxseed oil.",
+      "image": "beetroot/beetroot-smoothies-ruby-blueberry-banana-cinnamon.webp",
+      "image_alt": "A clear tumbler holds a thick purple-red beetroot, blueberry, and banana smoothie with a level surface.",
       "ingredients": [
         "beetroot",
         "oat milk",
@@ -2979,6 +3041,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Decadent crimson-cocoa smoothie combining cooked beetroot, frozen pitted cherries, shaved dark chocolate, banana, almond butter, almond milk, cinnamon, and flaxseed oil.",
+      "image": "beetroot/beetroot-smoothies-red-velvet-dark-chocolate-cherry-almond.webp",
+      "image_alt": "A tall clear glass holds a thick burgundy beetroot, chocolate, and cherry smoothie.",
       "ingredients": [
         "beetroot",
         "almond milk",
@@ -3070,6 +3134,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous magenta-coral morning blend combining cooked beetroot, peeled navel orange, ripe banana, chilled oat milk, grated ginger, turmeric, black pepper, and chia seeds.",
+      "image": "beetroot/beetroot-smoothies-bright-orange-ginger-turmeric-sunrise.webp",
+      "image_alt": "A clear tumbler holds a vivid pink beetroot and orange smoothie with fine bubbles on top.",
       "ingredients": [
         "beetroot",
         "orange",
@@ -3162,6 +3228,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-berry smoothie blending cooked beetroot, raspberries, blackberries, pitted Medjool dates, fresh orange juice, almond milk, chia seeds, and flaxseed oil.",
+      "image": "beetroot/beetroot-smoothies-lush-raspberry-blackberry-date-velvet.webp",
+      "image_alt": "A glossy ruby beetroot and mixed berry smoothie fills a short clear glass.",
       "ingredients": [
         "beetroot",
         "almond milk",
@@ -3255,6 +3323,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Orchard-inspired ruby smoothie blending cooked beetroot, peeled sweet apple, banana, chilled oat milk, cinnamon, ginger, almond butter, and roasted walnut oil.",
+      "image": "beetroot/beetroot-smoothies-crisp-apple-walnut-oil-cinnamon-blend.webp",
+      "image_alt": "A rosy beetroot and apple smoothie sits in a clear tumbler with a smooth opaque surface.",
       "ingredients": [
         "beetroot",
         "apple",
@@ -3347,6 +3417,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light, hydrating coral-pink smoothie whirling cooked beetroot with chilled sweet cantaloupe, coconut water, fresh spearmint leaves, ginger, banana, and chia seeds.",
+      "image": "beetroot/beetroot-smoothies-cantaloupe-spearmint-coconut-cooler.webp",
+      "image_alt": "Small bubbles cover the bright coral surface of a beetroot and cantaloupe smoothie in a tall glass.",
       "ingredients": [
         "beetroot",
         "cantaloupe",
@@ -3431,6 +3503,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lush stone-fruit smoothie blending cooked beetroot with sweet apricots, smooth cashew butter, pitted date, oat milk, cinnamon, ginger, and a whisper of ground clove.",
+      "image": "beetroot/beetroot-smoothies-cozy-apricot-cashew-clove-ginger.webp",
+      "image_alt": "A clear tumbler holds a smooth rose-red beetroot, apricot, and cashew smoothie near its rim.",
       "ingredients": [
         "beetroot",
         "apricot",
@@ -3524,6 +3598,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright tangy-sweet ruby smoothie combining cooked beetroot, cranberries, seedless sweet red grapes, ripe banana, chilled oat milk, fresh lemon balm, chia, and flaxseed oil.",
+      "image": "beetroot/beetroot-smoothies-crimson-cranberry-grape-lemon-balm.webp",
+      "image_alt": "A vivid crimson beetroot, cranberry, and red grape smoothie fills a glass with a smooth surface.",
       "ingredients": [
         "beetroot",
         "cranberry",
@@ -3615,6 +3691,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Root-to-citrus vitality smoothie blending cooked beetroot and tender steamed carrot with peeled orange, cashew butter, oat milk, grated ginger, turmeric, and black pepper.",
+      "image": "beetroot/beetroot-smoothies-sweet-carrot-orange-cashew-velvet.webp",
+      "image_alt": "A beetroot, carrot, and orange smoothie deepens to ruby red in a short tumbler.",
       "ingredients": [
         "beetroot",
         "carrot",
@@ -3707,6 +3785,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Smooth morning pick-me-up blending cooked beetroot, chilled brewed coffee, oat milk, dark chocolate, banana, Medjool date, smooth almond butter, and warm cinnamon.",
+      "image": "beetroot/beetroot-smoothies-mocha-espresso-dark-chocolate-oat.webp",
+      "image_alt": "A tall glass holds a dark red beetroot mocha smoothie with fine foam across the surface.",
       "ingredients": [
         "beetroot",
         "coffee",
@@ -3799,6 +3879,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Beloved nitrate-rich ruby juice pressing crisp beetroot, sweet carrots, peeled navel orange, fresh ginger root, turmeric, and a tiny pinch of cracked black pepper.",
+      "image": "beetroot/beetroot-juices-classic-nitrate-carrot-orange-ginger-press.webp",
+      "image_alt": "A clear glass holds deep ruby beetroot and carrot juice with a light layer of foam.",
       "ingredients": [
         "beetroot",
         "carrot",
@@ -3879,6 +3961,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing garden-fresh ruby press uniting beetroot, sweet crisp apple, hydrating celery stalk, fresh spearmint leaves, zesty ginger, and a squeeze of lemon.",
+      "image": "beetroot/beetroot-juices-crisp-apple-celery-spearmint-garden-press.webp",
+      "image_alt": "A thin ring of bubbles rims a clear tumbler filled with beetroot, apple, and celery juice.",
       "ingredients": [
         "beetroot",
         "apple",
@@ -3958,6 +4042,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Thirst-quenching coral-ruby tonic blending sweet cantaloupe, peeled cucumber, tender beetroot, green shiso leaves, fresh ginger, and lime, strained silk-smooth.",
+      "image": "beetroot/beetroot-juices-cucumber-cantaloupe-shiso-cooling-press.webp",
+      "image_alt": "Coral-red beetroot, cucumber, and cantaloupe juice fills a short glass on a pale tabletop.",
       "ingredients": [
         "beetroot",
         "cantaloupe",
@@ -4043,6 +4129,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Warmly spiced garnet cooler steeping cinnamon and clove in water, chilled and blended smoothly with tender cooked beetroot, tart cherry juice, pressed apple, and orange.",
+      "image": "beetroot/beetroot-juices-crimson-tart-cherry-cinnamon-clove-tonic.webp",
+      "image_alt": "Ice cubes float in a short glass of deep red beetroot and tart cherry tonic.",
       "ingredients": [
         "beetroot",
         "cherry",
@@ -4128,6 +4216,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Polyphenol-rich dark berry press blending cooked beetroot, fresh blueberries, sweet red grape juice, orange juice, fresh lemon balm, and ginger, strained crisp and clear.",
+      "image": "beetroot/beetroot-juices-blueberry-grape-lemon-balm-elixir.webp",
+      "image_alt": "A deep violet beetroot, blueberry, and grape juice fills a short glass with a still surface.",
       "ingredients": [
         "beetroot",
         "blueberry",
@@ -4213,6 +4303,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Crisp harvest tonic uniting crushed anise-cinnamon infusion with tender beetroot, unsweetened cranberry juice, fresh pressed apple juice, orange, and ginger.",
+      "image": "beetroot/beetroot-juices-cranberry-apple-anise-autumn-press.webp",
+      "image_alt": "A clear tumbler holds a dark red beetroot, cranberry, and apple press with a level surface.",
       "ingredients": [
         "beetroot",
         "cranberry",
@@ -4305,6 +4397,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Zesty morning wellness press combining fresh carrot and orange juices with cooked beetroot, fresh ginger, turmeric, cracked black pepper, and a gentle whisper of cayenne.",
+      "image": "beetroot/beetroot-juices-golden-ruby-turmeric-carrot-cayenne-tonic.webp",
+      "image_alt": "A small clear glass holds a bright ruby beetroot and carrot tonic with a thin edge of bubbles.",
       "ingredients": [
         "beetroot",
         "carrot",
@@ -4390,6 +4484,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Gentle afternoon ruby refresher blending chilled chamomile tea with cooked beetroot, fresh raspberries, sweet pressed apple, orange juice, and cool spearmint.",
+      "image": "beetroot/beetroot-juices-soothing-raspberry-chamomile-orange-cooler.webp",
+      "image_alt": "A short tumbler holds strained ruby beetroot and raspberry cooler with a fine line of bubbles.",
       "ingredients": [
         "beetroot",
         "chamomile",
@@ -4475,6 +4571,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Savory-bright garden juice uniting tender beetroot, crisp celery stalk, peeled cucumber, sweet green apple, fresh sweet basil leaves, ginger, and lemon.",
+      "image": "beetroot/beetroot-juices-celery-cucumber-fresh-basil-hydration-press.webp",
+      "image_alt": "Three ice cubes float in deep red beetroot, celery, and cucumber juice in a clear tumbler.",
       "ingredients": [
         "beetroot",
         "celery stalk",
@@ -4561,6 +4659,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Elegant alcohol-free ruby spritz combining delicately steeped culinary lavender and lemon balm water with cooked beetroot, strained blackberries, apricot nectar, and orange.",
+      "image": "beetroot/beetroot-juices-blackberry-apricot-lavender-spritz.webp",
+      "image_alt": "A rounded glass holds deep red beetroot, blackberry, and apricot juice with fine surface bubbles.",
       "ingredients": [
         "beetroot",
         "blackberry",

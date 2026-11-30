@@ -11,6 +11,11 @@ uses
 const
   CRecipesSchema = 'parkinsons-oracle-recipes-1';
   CDefaultRecipeCollapseCount = 10;
+  CRecipeImageMaxBytes = 81920; // 80 KB strict ceiling (target 20-45 KB at 640x480 WebP)
+  CRecipeImageMinWidth = 480;
+  CRecipeImageMaxWidth = 1280;
+  CRecipeImageMinHeight = 360;
+  CRecipeImageMaxHeight = 960;
 
 type
   TRecipeStrings = array of String;
@@ -55,6 +60,8 @@ type
     FSteps: TRecipeStrings;
     FTips: TRecipeStrings;
     FTags: TRecipeStrings;
+    FImage: String;
+    FImageAlt: String;
   public
     property Id: String read FId write FId;
     property Title: String read FTitle write FTitle;
@@ -71,8 +78,12 @@ type
     property Steps: TRecipeStrings read FSteps write FSteps;
     property Tips: TRecipeStrings read FTips write FTips;
     property Tags: TRecipeStrings read FTags write FTags;
+    property Image: String read FImage write FImage;
+    property ImageAlt: String read FImageAlt write FImageAlt;
 
     function TotalMinutes: Integer;
+    function EffectiveImageAlt: String;
+    function CanonicalImagePath(const AExt: String = '.webp'): String;
     function HasCoreIngredient(const AIngredient: String): Boolean;
     function HasIngredient(const AIngredient: String): Boolean;
     function MatchesAllIngredients(const AIngredients: TRecipeStrings): Boolean;
@@ -117,6 +128,8 @@ type
     procedure LoadFromFile(const AFilePath: String; AAppend: Boolean = False);
     procedure LoadFromDirectory(const ADirectory: String);
     procedure SaveToFile(const AFilePath: String; AFormatted: Boolean = True);
+    procedure BindAndValidateImages(const AImagesDir: String; out ABoundCount: Integer;
+      out ATotalBytes: Int64);
     {$ENDIF}
     property Schema: String read FSchema;
     property Count: Integer read GetCount;
@@ -144,6 +157,14 @@ type
   end;
 
 function NormalizeRecipeIngredient(const AValue: String): String;
+function RecipeCoreSlug(const ACoreIngredient: String): String;
+function CanonicalRecipeImagePath(const ACoreIngredient, ARecipeId: String;
+  const AExt: String = '.webp'): String;
+function IsValidRecipeImagePath(const APath: String): Boolean;
+{$IFNDEF PAS2JS}
+function ValidateRecipeImageFile(const AFullPath: String; out AWidth, AHeight: Integer;
+  out ABytes: Int64; out AError: String): Boolean;
+{$ENDIF}
 function RecipeCategoryKey(ACategory: TRecipeCategory): String;
 function RecipeCategoryLabel(ACategory: TRecipeCategory): String;
 function TryParseRecipeCategory(const AText: String; out ACategory: TRecipeCategory): Boolean;
@@ -724,6 +745,97 @@ begin
     Result := Copy(Result, 1, LLen - 1);
 end;
 
+function RecipeCoreSlug(const ACoreIngredient: String): String;
+var
+  LNorm: String;
+  LIndex: Integer;
+  LCh: Char;
+  LLastDash: Boolean;
+begin
+  Result := '';
+  LNorm := LowerCase(Trim(NormalizeRecipeIngredient(ACoreIngredient)));
+  LLastDash := True;
+  for LIndex := 1 to Length(LNorm) do
+  begin
+    LCh := LNorm[LIndex];
+    if ((LCh >= 'a') and (LCh <= 'z')) or ((LCh >= '0') and (LCh <= '9')) then
+    begin
+      Result := Result + LCh;
+      LLastDash := False;
+    end
+    else if not LLastDash then
+    begin
+      Result := Result + '-';
+      LLastDash := True;
+    end;
+  end;
+  if (Result <> '') and (Result[Length(Result)] = '-') then
+    Delete(Result, Length(Result), 1);
+end;
+
+function CanonicalRecipeImagePath(const ACoreIngredient, ARecipeId: String;
+  const AExt: String): String;
+var
+  LCoreSlug: String;
+  LId: String;
+  LExt: String;
+begin
+  Result := '';
+  LCoreSlug := RecipeCoreSlug(ACoreIngredient);
+  LId := LowerCase(Trim(ARecipeId));
+  LExt := LowerCase(Trim(AExt));
+  if (LCoreSlug = '') or (LId = '') then
+    Exit;
+  if (LExt <> '.webp') and (LExt <> '.jpg') then
+    LExt := '.webp';
+  Result := LCoreSlug + '/' + LId + LExt;
+end;
+
+function IsValidRecipeImageSegment(const ASeg: String): Boolean;
+var
+  LIndex: Integer;
+  LCh: Char;
+begin
+  Result := False;
+  if (ASeg = '') or (Length(ASeg) > 110) then
+    Exit;
+  if (ASeg[1] = '-') or (ASeg[Length(ASeg)] = '-') then
+    Exit;
+  for LIndex := 1 to Length(ASeg) do
+  begin
+    LCh := ASeg[LIndex];
+    if not (((LCh >= 'a') and (LCh <= 'z')) or ((LCh >= '0') and (LCh <= '9')) or (LCh = '-')) then
+      Exit;
+  end;
+  Result := True;
+end;
+
+function IsValidRecipeImagePath(const APath: String): Boolean;
+var
+  LSlash: Integer;
+  LCore: String;
+  LFile: String;
+  LStem: String;
+begin
+  Result := False;
+  if (APath = '') or (Length(APath) > 160) then
+    Exit;
+  LSlash := Pos('/', APath);
+  if (LSlash <= 1) or (LSlash >= Length(APath)) then
+    Exit;
+  LCore := Copy(APath, 1, LSlash - 1);
+  LFile := Copy(APath, LSlash + 1, MaxInt);
+  if Pos('/', LFile) > 0 then
+    Exit;
+  if EndsStr('.webp', LFile) then
+    LStem := Copy(LFile, 1, Length(LFile) - 5)
+  else if EndsStr('.jpg', LFile) then
+    LStem := Copy(LFile, 1, Length(LFile) - 4)
+  else
+    Exit;
+  Result := IsValidRecipeImageSegment(LCore) and IsValidRecipeImageSegment(LStem);
+end;
+
 function RecipeCategoryKey(ACategory: TRecipeCategory): String;
 begin
   Result := CCategoryKeys[ACategory];
@@ -1154,6 +1266,19 @@ begin
   Result := FPrepMinutes + FCookMinutes;
 end;
 
+function TRecipe.EffectiveImageAlt: String;
+begin
+  if Trim(FImageAlt) <> '' then
+    Result := Trim(FImageAlt)
+  else
+    Result := FTitle;
+end;
+
+function TRecipe.CanonicalImagePath(const AExt: String): String;
+begin
+  Result := CanonicalRecipeImagePath(FCoreIngredient, FId, AExt);
+end;
+
 function TRecipe.HasCoreIngredient(const AIngredient: String): Boolean;
 var
   LQuery: String;
@@ -1217,6 +1342,8 @@ begin
   Result.FSteps := CopyStrings(FSteps);
   Result.FTips := CopyStrings(FTips);
   Result.FTags := CopyStrings(FTags);
+  Result.FImage := FImage;
+  Result.FImageAlt := FImageAlt;
 end;
 
 function TRecipe.ToJSON: TJSONObject;
@@ -1233,6 +1360,10 @@ begin
       Result.Add('cook_minutes', FCookMinutes);
     Result.Add('servings', FServings);
     Result.Add('summary', FSummary);
+    if FImage <> '' then
+      Result.Add('image', FImage);
+    if FImageAlt <> '' then
+      Result.Add('image_alt', FImageAlt);
     Result.Add('ingredients', StringsToJSONArray(FIngredients));
     if Length(FIngredientDetails) > 0 then
       Result.Add('ingredient_details', DetailsToJSONArray(FIngredientDetails));
@@ -1254,6 +1385,7 @@ var
   LEffortText: String;
   LCategory: TRecipeCategory;
   LEffort: TRecipeEffort;
+  LImage: String;
 begin
   if AObject = nil then
     raise EConvertError.Create('Recipe JSON object cannot be nil.');
@@ -1276,6 +1408,11 @@ begin
     Result.FCookMinutes := Max(0, ReadOptionalInt(AObject, 'cook_minutes', 0));
     Result.FServings := Max(1, ReadOptionalInt(AObject, 'servings', 1));
     Result.FSummary := ReadRequiredString(AObject, 'summary');
+    LImage := ReadOptionalString(AObject, 'image');
+    if (LImage <> '') and not IsValidRecipeImagePath(LImage) then
+      raise EConvertError.Create('Invalid recipe image path for ' + Result.FId + ': ' + LImage);
+    Result.FImage := LImage;
+    Result.FImageAlt := ReadOptionalString(AObject, 'image_alt');
     Result.FIngredients := ReadStringArray(AObject, 'ingredients', True, True);
     if not ContainsTextItem(Result.FIngredients, Result.FCoreIngredient) then
       AppendTextItem(Result.FIngredients, Result.FCoreIngredient);
@@ -1916,6 +2053,10 @@ begin
     LRecipe.FCookMinutes := Max(0, JSReadInt(LEntry, 'cook_minutes', 0));
     LRecipe.FServings := Max(1, JSReadInt(LEntry, 'servings', 1));
     LRecipe.FSummary := JSReadString(LEntry, 'summary');
+    LRecipe.FImage := JSReadString(LEntry, 'image');
+    if (LRecipe.FImage <> '') and not IsValidRecipeImagePath(LRecipe.FImage) then
+      LRecipe.FImage := '';
+    LRecipe.FImageAlt := JSReadString(LEntry, 'image_alt');
     LRecipe.FIngredients := JSReadStrings(LEntry, 'ingredients', True);
     if not ContainsTextItem(LRecipe.FIngredients, LRecipe.FCoreIngredient) then
       AppendTextItem(LRecipe.FIngredients, LRecipe.FCoreIngredient);
@@ -1982,6 +2123,238 @@ begin
     LStream.SaveToFile(AFilePath);
   finally
     LStream.Free;
+  end;
+end;
+
+function ReadWebPDimensions(const ABuf: TBytes; out AWidth, AHeight: Integer): Boolean;
+var
+  LChunk: String;
+  LBits: LongWord;
+begin
+  Result := False;
+  AWidth := 0;
+  AHeight := 0;
+  if Length(ABuf) < 30 then
+    Exit;
+  if (ABuf[0] <> Ord('R')) or (ABuf[1] <> Ord('I')) or (ABuf[2] <> Ord('F')) or
+    (ABuf[3] <> Ord('F')) or (ABuf[8] <> Ord('W')) or (ABuf[9] <> Ord('E')) or
+    (ABuf[10] <> Ord('B')) or (ABuf[11] <> Ord('P')) then
+    Exit;
+  SetString(LChunk, PAnsiChar(@ABuf[12]), 4);
+  if LChunk = 'VP8X' then
+  begin
+    AWidth := 1 + Integer(ABuf[24]) + (Integer(ABuf[25]) shl 8) + (Integer(ABuf[26]) shl 16);
+    AHeight := 1 + Integer(ABuf[27]) + (Integer(ABuf[28]) shl 8) + (Integer(ABuf[29]) shl 16);
+    Exit((AWidth > 0) and (AHeight > 0));
+  end;
+  if LChunk = 'VP8 ' then
+  begin
+    if (ABuf[23] <> $9D) or (ABuf[24] <> $01) or (ABuf[25] <> $2A) then
+      Exit;
+    AWidth := (Integer(ABuf[26]) or (Integer(ABuf[27]) shl 8)) and $3FFF;
+    AHeight := (Integer(ABuf[28]) or (Integer(ABuf[29]) shl 8)) and $3FFF;
+    Exit((AWidth > 0) and (AHeight > 0));
+  end;
+  if LChunk = 'VP8L' then
+  begin
+    if ABuf[20] <> $2F then
+      Exit;
+    LBits := LongWord(ABuf[21]) or (LongWord(ABuf[22]) shl 8) or
+      (LongWord(ABuf[23]) shl 16) or (LongWord(ABuf[24]) shl 24);
+    AWidth := Integer(LBits and $3FFF) + 1;
+    AHeight := Integer((LBits shr 14) and $3FFF) + 1;
+    Exit((AWidth > 0) and (AHeight > 0));
+  end;
+end;
+
+function ReadJpegDimensions(const ABuf: TBytes; out AWidth, AHeight: Integer): Boolean;
+var
+  LPos: Integer;
+  LMarker: Byte;
+  LSegLen: Integer;
+begin
+  Result := False;
+  AWidth := 0;
+  AHeight := 0;
+  if (Length(ABuf) < 4) or (ABuf[0] <> $FF) or (ABuf[1] <> $D8) then
+    Exit;
+  LPos := 2;
+  while LPos + 3 < Length(ABuf) do
+  begin
+    while (LPos < Length(ABuf)) and (ABuf[LPos] <> $FF) do
+      Inc(LPos);
+    while (LPos < Length(ABuf)) and (ABuf[LPos] = $FF) do
+      Inc(LPos);
+    if LPos >= Length(ABuf) then
+      Exit;
+    LMarker := ABuf[LPos];
+    Inc(LPos);
+    if (LMarker = $D9) or (LMarker = $DA) then
+      Exit;
+    if ((LMarker >= $D0) and (LMarker <= $D7)) or (LMarker = $01) then
+      Continue;
+    if LPos + 1 >= Length(ABuf) then
+      Exit;
+    LSegLen := (Integer(ABuf[LPos]) shl 8) or Integer(ABuf[LPos + 1]);
+    if LSegLen < 2 then
+      Exit;
+    if ((LMarker >= $C0) and (LMarker <= $C3)) or ((LMarker >= $C5) and (LMarker <= $C7)) or
+      ((LMarker >= $C9) and (LMarker <= $CB)) or ((LMarker >= $CD) and (LMarker <= $CF)) then
+    begin
+      if LPos + 6 >= Length(ABuf) then
+        Exit;
+      AHeight := (Integer(ABuf[LPos + 3]) shl 8) or Integer(ABuf[LPos + 4]);
+      AWidth := (Integer(ABuf[LPos + 5]) shl 8) or Integer(ABuf[LPos + 6]);
+      Exit((AWidth > 0) and (AHeight > 0));
+    end;
+    Inc(LPos, LSegLen);
+  end;
+end;
+
+function ValidateRecipeImageFile(const AFullPath: String; out AWidth, AHeight: Integer;
+  out ABytes: Int64; out AError: String): Boolean;
+var
+  LStream: TFileStream;
+  LReadLen: Integer;
+  LBuf: TBytes;
+  LLower: String;
+  LRatio: Double;
+begin
+  Result := False;
+  AWidth := 0;
+  AHeight := 0;
+  ABytes := 0;
+  AError := '';
+  if not FileExists(AFullPath) then
+  begin
+    AError := 'Recipe image file not found: ' + AFullPath;
+    Exit;
+  end;
+  LStream := TFileStream.Create(AFullPath, fmOpenRead or fmShareDenyNone);
+  try
+    ABytes := LStream.Size;
+    if ABytes <= 0 then
+    begin
+      AError := 'Recipe image file is empty: ' + AFullPath;
+      Exit;
+    end;
+    if ABytes > CRecipeImageMaxBytes then
+    begin
+      AError := 'Recipe image exceeds ' + IntToStr(CRecipeImageMaxBytes) + ' byte budget (' +
+        IntToStr(ABytes) + ' bytes): ' + AFullPath;
+      Exit;
+    end;
+    LReadLen := Min(Integer(ABytes), 65536);
+    SetLength(LBuf, LReadLen);
+    if LStream.Read(LBuf[0], LReadLen) <> LReadLen then
+    begin
+      AError := 'Unable to read recipe image header: ' + AFullPath;
+      Exit;
+    end;
+  finally
+    LStream.Free;
+  end;
+
+  LLower := LowerCase(AFullPath);
+  if EndsStr('.webp', LLower) then
+  begin
+    if not ReadWebPDimensions(LBuf, AWidth, AHeight) then
+    begin
+      AError := 'Invalid WebP image header: ' + AFullPath;
+      Exit;
+    end;
+  end
+  else if EndsStr('.jpg', LLower) then
+  begin
+    if not ReadJpegDimensions(LBuf, AWidth, AHeight) then
+    begin
+      AError := 'Invalid JPEG image header: ' + AFullPath;
+      Exit;
+    end;
+  end
+  else
+  begin
+    AError := 'Unsupported recipe image extension (use .webp or .jpg): ' + AFullPath;
+    Exit;
+  end;
+
+  if (AWidth < CRecipeImageMinWidth) or (AWidth > CRecipeImageMaxWidth) or
+    (AHeight < CRecipeImageMinHeight) or (AHeight > CRecipeImageMaxHeight) then
+  begin
+    AError := 'Recipe image dimensions out of range (' + IntToStr(AWidth) + 'x' +
+      IntToStr(AHeight) + '; expected 4:3 between 480x360 and 1280x960, target 640x480): ' +
+      AFullPath;
+    Exit;
+  end;
+  LRatio := AWidth / AHeight;
+  if Abs(LRatio - (4.0 / 3.0)) > 0.05 then
+  begin
+    AError := 'Recipe image must use 4:3 landscape aspect ratio (got ' + IntToStr(AWidth) + 'x' +
+      IntToStr(AHeight) + '): ' + AFullPath;
+    Exit;
+  end;
+  Result := True;
+end;
+
+procedure TRecipeCatalog.BindAndValidateImages(const AImagesDir: String;
+  out ABoundCount: Integer; out ATotalBytes: Int64);
+var
+  LRoot: String;
+  LHasRoot: Boolean;
+  LIndex: Integer;
+  LRecipe: TRecipe;
+  LRel: String;
+  LCandWebp: String;
+  LCandJpg: String;
+  LFull: String;
+  LW, LH: Integer;
+  LBytes: Int64;
+  LError: String;
+begin
+  ABoundCount := 0;
+  ATotalBytes := 0;
+  LRoot := IncludeTrailingPathDelimiter(AImagesDir);
+  LHasRoot := DirectoryExists(LRoot);
+  for LIndex := 0 to High(FRecipes) do
+  begin
+    LRecipe := FRecipes[LIndex];
+    LRel := Trim(LRecipe.FImage);
+    if LRel <> '' then
+    begin
+      if not IsValidRecipeImagePath(LRel) then
+        raise EConvertError.Create('Invalid recipe image path on ' + LRecipe.Id + ': ' + LRel);
+      LFull := LRoot + StringReplace(LRel, '/', PathDelim, [rfReplaceAll]);
+      if not ValidateRecipeImageFile(LFull, LW, LH, LBytes, LError) then
+        raise EConvertError.Create(LError);
+      Inc(ABoundCount);
+      Inc(ATotalBytes, LBytes);
+    end
+    else if LHasRoot then
+    begin
+      LCandWebp := LRecipe.CanonicalImagePath('.webp');
+      LFull := LRoot + StringReplace(LCandWebp, '/', PathDelim, [rfReplaceAll]);
+      if FileExists(LFull) then
+      begin
+        if not ValidateRecipeImageFile(LFull, LW, LH, LBytes, LError) then
+          raise EConvertError.Create(LError);
+        LRecipe.FImage := LCandWebp;
+        Inc(ABoundCount);
+        Inc(ATotalBytes, LBytes);
+      end
+      else
+      begin
+        LCandJpg := LRecipe.CanonicalImagePath('.jpg');
+        LFull := LRoot + StringReplace(LCandJpg, '/', PathDelim, [rfReplaceAll]);
+        if FileExists(LFull) then
+        begin
+          if not ValidateRecipeImageFile(LFull, LW, LH, LBytes, LError) then
+            raise EConvertError.Create(LError);
+          LRecipe.FImage := LCandJpg;
+          Inc(ABoundCount);
+          Inc(ATotalBytes, LBytes);
+        end;
+      end;
+    end;
   end;
 end;
 {$ENDIF}

@@ -263,6 +263,14 @@ if [[ "${SKIP_WEB}" -eq 0 && "${SKIP_PAS2JS}" -eq 0 ]]; then
       "-Fu${ORACLE_DIR}" "-Fu${WFC_SRC}" \
       "-FU${TOOLS_OUT}/units" "-FE${TOOLS_OUT}/bin" "${ORACLE_DIR}/recipes.embed.lpr"
     "${TOOLS_OUT}/bin/recipes.embed" "${REPO_ROOT}" "${WEB_OUT}/recipes.json"
+    RECIPE_IMAGES_SRC="${REPO_ROOT}/experiments/1000_see_what_sticks_food_all_recipes/images"
+    if [[ -d "${RECIPE_IMAGES_SRC}" ]]; then
+      while IFS= read -r -d '' img_file; do
+        rel_path="${img_file#${RECIPE_IMAGES_SRC}/}"
+        mkdir -p "${WEB_OUT}/recipes/images/$(dirname "${rel_path}")"
+        cp -f "${img_file}" "${WEB_OUT}/recipes/images/${rel_path}"
+      done < <(find "${RECIPE_IMAGES_SRC}" -type f \( -name '*.webp' -o -name '*.jpg' \) -print0)
+    fi
 
     "${FPC_BIN}" -Mdelphi -Sa -Cr -Co -Ci -gl \
       "-Fu${ORACLE_DIR}" "-Fu${WFC_SRC}" \

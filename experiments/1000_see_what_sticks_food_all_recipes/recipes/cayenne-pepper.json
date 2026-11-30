@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Velvety chocolate rolled oats lifted by cinnamon, ripe sliced banana, and just a mild warming pinch of ground cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-breakfast-mayan-cocoa-oats.webp",
+      "image_alt": "Banana slices top a bowl of creamy chocolate oats with a faint dusting of spice.",
       "ingredients": ["cayenne pepper", "oats", "milk", "cocoa powder", "cinnamon", "banana"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "tiny pinch (1/16 tsp) ground cayenne pepper" },
@@ -42,6 +44,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Whole-grain toast spread with cool mashed avocado and lime, topped with a soft-cooked egg and a gentle dusting of ground cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-breakfast-avocado-lime-egg-toast.webp",
+      "image_alt": "A soft egg with a runny yolk sits on avocado toast dusted with cayenne pepper.",
       "ingredients": ["cayenne pepper", "avocado", "egg", "whole grain bread", "lime", "olive oil"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "pinch (1/16 tsp) ground cayenne pepper" },
@@ -73,6 +77,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender skillet sweet potatoes and black beans lightly spiced with cumin and a gentle pinch of cayenne, topped with softly set eggs.",
+      "image": "cayenne-pepper/cayenne-pepper-breakfast-sweet-potato-egg-hash.webp",
+      "image_alt": "Two softly set eggs sit among cubes of sweet potato and black beans in a shallow bowl.",
       "ingredients": ["cayenne pepper", "sweet potato", "black beans", "egg", "cumin", "olive oil"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.125, "unit": "tsp", "item": "ground cayenne pepper" },
@@ -104,6 +110,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Inspired by Mexican sweet-chili fruit cups: cool Greek yogurt and juicy mango topped with lime zest, rolled oats, and a whisper of cayenne honey.",
+      "image": "cayenne-pepper/cayenne-pepper-breakfast-mango-honey-yogurt.webp",
+      "image_alt": "Diced mango and toasted oats sit on Greek yogurt drizzled with warm cayenne honey.",
       "ingredients": ["cayenne pepper", "greek yogurt", "mango", "lime", "honey", "oats"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "tiny pinch (1/16 tsp) ground cayenne pepper" },
@@ -135,6 +143,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Soothing North African shakshuka simmering sweet diced bell pepper and crushed tomatoes with garlic, olive oil, and a mild pinch of cayenne.",
+      "image": "cayenne-pepper/cayenne-pepper-breakfast-shakshuka-mild-eggs.webp",
+      "image_alt": "Four softly set eggs sit in a chunky red tomato and bell pepper sauce.",
       "ingredients": ["cayenne pepper", "egg", "tomato", "bell pepper", "garlic", "olive oil", "cumin"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.125, "unit": "tsp", "item": "ground cayenne pepper" },
@@ -167,6 +177,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Silky, nourishing soup blending sweet potatoes, creamy natural peanut butter, tomato, ginger, and a gentle warming pinch of cayenne.",
+      "image": "cayenne-pepper/cayenne-pepper-lunch-sweet-potato-peanut-soup.webp",
+      "image_alt": "Wilted spinach is folded through a smooth orange sweet potato and peanut soup.",
       "ingredients": ["cayenne pepper", "sweet potato", "peanut butter", "tomato", "ginger", "vegetable broth", "spinach"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.125, "unit": "tsp", "item": "ground cayenne pepper" },
@@ -199,6 +211,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Velvety pantry red lentil and sweet carrot soup infused with garlic, cumin, lemon, and a gentle spark of ground cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-lunch-golden-red-lentil-soup.webp",
+      "image_alt": "A shallow ceramic bowl holds smooth orange carrot and red lentil soup with a slight ladle swirl.",
       "ingredients": ["cayenne pepper", "red lentils", "carrot", "onion", "cumin", "vegetable broth", "lemon"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.125, "unit": "tsp", "item": "ground cayenne pepper" },
@@ -231,6 +245,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright no-cook midday bowl layering fluffy quinoa, black beans, juicy mango, avocado, and an olive oil-lime vinaigrette with a mild cayenne sparkle.",
+      "image": "cayenne-pepper/cayenne-pepper-lunch-mango-black-bean-quinoa-bowl.webp",
+      "image_alt": "Black beans, ripe mango, and avocado cubes are arranged on cooked quinoa with lime dressing.",
       "ingredients": ["cayenne pepper", "quinoa", "black beans", "mango", "avocado", "lime", "olive oil"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.125, "unit": "tsp", "item": "ground cayenne pepper" },
@@ -263,6 +279,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Skillet chickpeas glazed lightly with honey, olive oil, lemon, and a mild pinch of cayenne tucked with cool avocado and spinach inside soft wraps.",
+      "image": "cayenne-pepper/cayenne-pepper-lunch-honey-cayenne-chickpea-wrap.webp",
+      "image_alt": "Two cut whole-wheat wrap halves show spiced chickpeas, baby spinach, and creamy avocado.",
       "ingredients": ["cayenne pepper", "chickpea", "avocado", "spinach", "honey", "olive oil", "tortilla"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.125, "unit": "tsp", "item": "ground cayenne pepper" },
@@ -295,6 +313,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Tender shredded poached chicken warmed in a gentle smoked-paprika, thyme, honey, and cayenne broth over soft rice and sweet corn.",
+      "image": "cayenne-pepper/cayenne-pepper-lunch-cajun-mild-chicken-rice-bowl.webp",
+      "image_alt": "Shredded chicken and corn sit over warm cooked rice topped with overlapping slices of avocado.",
       "ingredients": ["cayenne pepper", "chicken", "rice", "corn", "paprika", "chicken broth", "avocado"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.125, "unit": "tsp", "item": "ground cayenne pepper" },
@@ -327,6 +347,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky oven-baked salmon fillets brushed with honey, olive oil, lime juice, garlic, and a gentle pinch of cayenne alongside tender roasted zucchini.",
+      "image": "cayenne-pepper/cayenne-pepper-dinner-honey-cayenne-baked-salmon.webp",
+      "image_alt": "A honey-glazed baked salmon fillet sits beside softened zucchini half-moons on a pale plate.",
       "ingredients": ["cayenne pepper", "salmon", "zucchini", "honey", "lime", "olive oil", "garlic"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.125, "unit": "tsp", "item": "ground cayenne pepper" },
@@ -359,6 +381,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Cozy weeknight chili simmering lean ground turkey, sweet potato cubes, black beans, crushed tomatoes, cumin, and a mellow pinch of cayenne.",
+      "image": "cayenne-pepper/cayenne-pepper-dinner-mild-turkey-sweet-potato-chili.webp",
+      "image_alt": "Crumbled turkey, black beans, and soft sweet potato cubes fill a thick dark red chili.",
       "ingredients": ["cayenne pepper", "ground turkey", "sweet potato", "black beans", "tomato", "cumin", "onion"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.125, "unit": "tsp", "item": "ground cayenne pepper" },
@@ -391,6 +415,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Melt-in-your-mouth white fish poached in soothing light coconut milk, ginger, garlic, baby spinach, lime, and a delicate whisper of cayenne.",
+      "image": "cayenne-pepper/cayenne-pepper-dinner-creamy-coconut-cayenne-cod.webp",
+      "image_alt": "A poached cod fillet sits in pale coconut broth with wilted spinach over warm rice.",
       "ingredients": ["cayenne pepper", "cod", "coconut milk", "ginger", "garlic", "spinach", "lime"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.125, "unit": "tsp", "item": "ground cayenne pepper" },
@@ -423,6 +449,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Sheet-pan roasted chicken thighs and cubed butternut squash coated in pure maple syrup, olive oil, thyme, and a gentle touch of cayenne.",
+      "image": "cayenne-pepper/cayenne-pepper-dinner-maple-cayenne-roasted-squash-chicken.webp",
+      "image_alt": "Maple-glazed roasted chicken thighs sit beside caramelized butternut squash cubes on a ceramic plate.",
       "ingredients": ["cayenne pepper", "chicken", "butternut squash", "maple syrup", "olive oil", "thyme"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.125, "unit": "tsp", "item": "ground cayenne pepper" },
@@ -454,6 +482,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Mild, comforting twist on Roman tomato pasta simmering chickpeas, garlic, olive oil, crushed tomatoes, baby spinach, and a tiny whisper of cayenne.",
+      "image": "cayenne-pepper/cayenne-pepper-dinner-creamy-tomato-chickpea-pasta.webp",
+      "image_alt": "Short pasta, chickpeas, and wilted spinach are tossed in red tomato sauce with grated Parmesan.",
       "ingredients": ["cayenne pepper", "pasta", "chickpea", "tomato", "garlic", "olive oil", "spinach"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.125, "unit": "tsp", "item": "ground cayenne pepper" },
@@ -486,6 +516,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety Mexican-chocolate inspired smoothie uniting frozen banana, cocoa powder, cinnamon, oat milk, and a whisper-soft pinch of cayenne.",
+      "image": "cayenne-pepper/cayenne-pepper-smoothie-mayan-chocolate-banana.webp",
+      "image_alt": "A short clear glass holds a smooth chocolate-brown cocoa, banana, and cayenne smoothie.",
       "ingredients": ["cayenne pepper", "banana", "cocoa powder", "cinnamon", "oat milk", "vanilla"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "tiny pinch (1/16 tsp) ground cayenne pepper" },
@@ -517,6 +549,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Inspired by Mexican mangonadas: luscious frozen mango blended with Greek yogurt, milk, fresh lime juice, and a gentle pinch of cayenne.",
+      "image": "cayenne-pepper/cayenne-pepper-smoothie-mango-lime-spark.webp",
+      "image_alt": "A clear tumbler holds a thick golden mango, lime, and cayenne smoothie.",
       "ingredients": ["cayenne pepper", "mango", "greek yogurt", "milk", "lime", "honey"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "tiny pinch (1/16 tsp) ground cayenne pepper" },
@@ -548,6 +582,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Energizing dairy-free blend pairing frozen pineapple, banana, coconut water, fresh ginger, and a tiny warming pinch of cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-smoothie-pineapple-ginger-glow.webp",
+      "image_alt": "A lightly foamed bright yellow pineapple, ginger, and cayenne smoothie fills a short glass.",
       "ingredients": ["cayenne pepper", "pineapple", "banana", "coconut water", "ginger", "lime"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "tiny pinch (1/16 tsp) ground cayenne pepper" },
@@ -579,6 +615,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep ruby smoothie uniting frozen dark cherries, almond milk, plain yogurt, unsweetened cocoa, and a whisper of cayenne.",
+      "image": "cayenne-pepper/cayenne-pepper-smoothie-cherry-cocoa-spice.webp",
+      "image_alt": "A deep burgundy dark cherry, cocoa, and cayenne smoothie sits in a clear tumbler.",
       "ingredients": ["cayenne pepper", "cherry", "cocoa powder", "almond milk", "greek yogurt", "banana"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "tiny pinch (1/16 tsp) ground cayenne pepper" },
@@ -610,6 +648,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant orange smoothie blending frozen peaches, sweet carrot juice, oat milk, turmeric, and a tiny mild pinch of ground cayenne.",
+      "image": "cayenne-pepper/cayenne-pepper-smoothie-orange-carrot-cayenne.webp",
+      "image_alt": "A tall glass holds a smooth bright orange carrot, peach, and cayenne smoothie.",
       "ingredients": ["cayenne pepper", "peach", "carrot", "oat milk", "turmeric"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "tiny pinch (1/16 tsp) ground cayenne pepper" },
@@ -640,6 +680,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright, hydrating classic citrus tonic shaking freshly squeezed lemon juice, pure maple syrup, chilled water, and a gentle pinch of ground cayenne.",
+      "image": "cayenne-pepper/cayenne-pepper-juice-lemon-maple-cayenne-tonic.webp",
+      "image_alt": "Ice floats in a short glass of pale yellow lemon, maple, and cayenne tonic.",
       "ingredients": ["cayenne pepper", "lemon", "maple syrup", "water", "ice"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "tiny pinch (1/16 tsp) ground cayenne pepper" },
@@ -670,6 +712,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sweet, ultra-hydrating strained watermelon juice brightened with fresh lime juice and a whisper-light pinch of ground cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-juice-watermelon-lime-cayenne.webp",
+      "image_alt": "A short glass holds bright pink-red watermelon and lime agua fresca over floating ice cubes.",
       "ingredients": ["cayenne pepper", "watermelon", "lime", "water", "ice"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "tiny pinch (1/16 tsp) ground cayenne pepper" },
@@ -700,6 +744,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sweet golden pineapple juice shaken briskly with chilled water, fresh lime, ginger juice, and a delicate warming pinch of cayenne.",
+      "image": "cayenne-pepper/cayenne-pepper-juice-pineapple-ginger-cayenne.webp",
+      "image_alt": "Ice cubes sit in a short tumbler of bright yellow pineapple and ginger press.",
       "ingredients": ["cayenne pepper", "pineapple", "ginger", "lime", "water", "ice"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "tiny pinch (1/16 tsp) ground cayenne pepper" },
@@ -731,6 +777,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Juice-bar favorite citrus press shaking fresh sweet orange juice, lemon, turmeric, and a whisper of cayenne pepper over ice.",
+      "image": "cayenne-pepper/cayenne-pepper-juice-orange-turmeric-cayenne.webp",
+      "image_alt": "A clear tumbler holds bright orange and turmeric juice with a few floating ice cubes.",
       "ingredients": ["cayenne pepper", "orange", "lemon", "turmeric", "water", "ice"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "tiny pinch (1/16 tsp) ground cayenne pepper" },
@@ -762,6 +810,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp low-sodium tomato and celery juice woken up cleanly with fresh lemon juice, black pepper, and a gentle pinch of ground cayenne.",
+      "image": "cayenne-pepper/cayenne-pepper-juice-savory-tomato-celery-cayenne.webp",
+      "image_alt": "A crisp celery stalk rests in a short glass of red tomato juice over ice.",
       "ingredients": ["cayenne pepper", "tomato", "celery stalk", "lemon", "black pepper", "ice"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "tiny pinch (1/16 tsp) ground cayenne pepper" },
@@ -793,6 +843,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Creamy rolled oats naturally sweetened with mashed ripe banana, warmed with cinnamon and a gentle pinch of cayenne pepper, swirled with dark chocolate and cold-pressed flaxseed oil.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-breakfast-mayan-dark-choc-banana.webp",
+      "image_alt": "Banana slices sit on chocolate and cinnamon oats with a light sheen of flaxseed oil.",
       "ingredients": ["cayenne pepper", "dark chocolate", "banana", "cinnamon", "flaxseed oil", "oats", "milk"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper", "note": "gentle pinch" },
@@ -825,6 +877,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Savory golden quick barley simmered with softened celery stalk, turmeric, cracked black pepper, extra-virgin olive oil, and a tiny warm pinch of cayenne pepper, topped with soft eggs.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-breakfast-turmeric-barley-olive.webp",
+      "image_alt": "A soft egg with a runny yolk tops a bowl of golden turmeric barley and celery.",
       "ingredients": ["cayenne pepper", "turmeric", "barley", "celery stalk", "olive oil", "black pepper", "egg", "vegetable broth"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper", "note": "gentle pinch" },
@@ -858,6 +912,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Mexican cafe de olla-inspired rolled oats simmered with brewed coffee, cinnamon, mashed banana, and a soft pinch of cayenne pepper, finished with melted dark chocolate and cherries.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-breakfast-coffee-cinnamon-cherry.webp",
+      "image_alt": "Halved sweet cherries sit on warm chocolate and coffee oats in a shallow bowl.",
       "ingredients": ["cayenne pepper", "coffee", "cinnamon", "dark chocolate", "cherry", "banana", "oats", "milk"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -891,6 +947,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Mexican fruit-cup inspired Greek yogurt bowl layering juicy cantaloupe, blueberries, sweet orange, chopped spearmint, walnut oil, and a delicate citrusy pinch of cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-breakfast-cantaloupe-orange-mint.webp",
+      "image_alt": "Cantaloupe cubes and blueberries sit on Greek yogurt with orange zest and chopped spearmint.",
       "ingredients": ["cayenne pepper", "cantaloupe", "orange", "spearmint", "walnut oil", "blueberry", "greek yogurt"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper", "note": "very light dusting" },
@@ -923,6 +981,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Cloud-soft scrambled eggs folded in olive oil with flaked salmon, ground cumin, golden turmeric, fresh cilantro, and a mellow warming pinch of cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-breakfast-cumin-cilantro-salmon-eggs.webp",
+      "image_alt": "Soft scrambled eggs with flaked salmon and fresh cilantro fill a shallow bowl.",
       "ingredients": ["cayenne pepper", "cumin", "cilantro", "salmon", "olive oil", "turmeric", "egg"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -955,6 +1015,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Warm Southwest-inspired pearl barley tossed with shredded chicken, crisp celery stalk, cumin, extra-virgin olive oil, fresh cilantro, and a mellow pinch of cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-lunch-chicken-cumin-cilantro-barley.webp",
+      "image_alt": "Shredded poached chicken and diced celery are tossed with warm barley and fresh cilantro.",
       "ingredients": ["cayenne pepper", "chicken", "cumin", "cilantro", "olive oil", "barley", "celery stalk", "lime"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.125, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -988,6 +1050,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Velvety golden butternut squash and celery soup simmered with turmeric, cumin, fresh ginger, cracked black pepper, and a gentle pinch of cayenne pepper, finished with pumpkin seed oil.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-lunch-turmeric-ginger-pumpkin-soup.webp",
+      "image_alt": "A thin green pumpkin seed oil swirl tops a smooth golden bowl of spiced squash soup.",
       "ingredients": ["cayenne pepper", "turmeric", "ginger", "cumin", "black pepper", "celery stalk", "pumpkin seed oil", "butternut squash", "vegetable broth"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1022,6 +1086,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook coastal rice bowl combining warm rice, flaky cooked salmon, crisp celery stalk, grated ginger, sweet orange juice, toasted sesame oil, fresh cilantro, and a soft pinch of cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-lunch-salmon-sesame-ginger-orange.webp",
+      "image_alt": "Flaked salmon and sliced celery sit over rice with orange zest and fresh cilantro.",
       "ingredients": ["cayenne pepper", "salmon", "sesame oil", "ginger", "orange", "cilantro", "celery stalk", "rice"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1055,6 +1121,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Warm tender lentils simmered lightly with olive oil, diced celery stalk, cumin, and a whisper of cayenne pepper, finished off the heat with tangy sumac, fresh cilantro, and flaxseed oil.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-lunch-sumac-celery-lentil-flax.webp",
+      "image_alt": "Lentils and diced celery fill a shallow bowl topped with fresh cilantro and ruby sumac.",
       "ingredients": ["cayenne pepper", "cumin", "sumac", "celery stalk", "olive oil", "flaxseed oil", "cilantro", "lentils"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1088,6 +1156,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool chicken salad uniting tender diced chicken, halved sweet grapes, crisp celery stalk, fresh basil, orange juice, walnut oil, and a delicate brightening pinch of cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-lunch-grape-basil-walnut-chicken.webp",
+      "image_alt": "Diced chicken and halved red grapes in creamy dressing are piled over soft butter lettuce.",
       "ingredients": ["cayenne pepper", "chicken", "grape", "basil", "walnut oil", "celery stalk", "orange", "greek yogurt"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1121,6 +1191,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Moist baked salmon glazed with sweet orange juice, grated ginger, rice bran oil, toasted sesame oil, and a gentle warming pinch of cayenne pepper, finished with fresh cilantro.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-dinner-salmon-sesame-ginger-orange.webp",
+      "image_alt": "Two baked salmon fillets with orange glaze and chopped cilantro sit on a ceramic plate.",
       "ingredients": ["cayenne pepper", "salmon", "sesame oil", "ginger", "orange", "cilantro", "rice bran oil"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1153,6 +1225,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Golden one-skillet supper braising tender chicken bites and quick pearl barley with extra-virgin olive oil, cumin, turmeric, cracked black pepper, a mild pinch of cayenne pepper, and fresh cilantro.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-dinner-chicken-cumin-olive-barley.webp",
+      "image_alt": "Golden pearl barley and tender chicken pieces are topped with chopped fresh cilantro.",
       "ingredients": ["cayenne pepper", "chicken", "cumin", "turmeric", "black pepper", "olive oil", "barley", "cilantro", "chicken broth"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.125, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1187,6 +1261,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Mediterranean plant-based stew simmering cannellini beans, quick barley, and celery stalk in olive oil with rosemary, fresh thyme, black pepper, and a subtle warm pinch of cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-dinner-rosemary-thyme-bean-barley.webp",
+      "image_alt": "Creamy white beans, pearl barley, and soft celery sit in a warm herb broth.",
       "ingredients": ["cayenne pepper", "rosemary", "thyme", "olive oil", "barley", "celery stalk", "black pepper", "white beans", "vegetable broth"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1221,6 +1297,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Light golden skillet chicken gently sautéed in sunflower oil with thinly sliced celery stalk, grated ginger, turmeric, a gentle pinch of cayenne pepper, and fragrant fresh basil.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-dinner-ginger-sunflower-chicken.webp",
+      "image_alt": "Ginger chicken strips, sliced celery, and wilted basil sit in yellow pan juices over rice.",
       "ingredients": ["cayenne pepper", "chicken", "ginger", "celery stalk", "basil", "sunflower oil", "turmeric", "rice"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1254,6 +1332,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Mediterranean skillet salmon poached gently in saffron-orange broth with crushed fennel seed, thinly sliced celery stalk, extra-virgin olive oil, and a tiny warm pinch of cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-dinner-saffron-fennel-olive-salmon.webp",
+      "image_alt": "Two poached salmon fillets sit in golden saffron broth with soft sliced celery.",
       "ingredients": ["cayenne pepper", "salmon", "saffron", "fennel seed", "orange", "olive oil", "celery stalk"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1286,6 +1366,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky Mayan-inspired shake blending ripe banana, chopped 70% dark chocolate, cinnamon, a mild warming pinch of cayenne pepper, oat milk, and cold-pressed flaxseed oil.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-smoothie-mayan-dark-choc-banana.webp",
+      "image_alt": "A clear tumbler holds a creamy cocoa-brown banana, chocolate, and cayenne smoothie.",
       "ingredients": ["cayenne pepper", "dark chocolate", "banana", "cinnamon", "flaxseed oil", "oat milk"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper", "note": "tiny pinch" },
@@ -1317,6 +1399,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Mocha-cherry velvet smoothie blending pitted dark cherries, chilled brewed coffee, 70% dark chocolate, ripe banana, cinnamon, and a soft warming pinch of cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-smoothie-cherry-dark-choc-coffee.webp",
+      "image_alt": "A frothy chocolate-brown dark cherry and coffee smoothie fills a tall clear glass.",
       "ingredients": ["cayenne pepper", "cherry", "dark chocolate", "coffee", "cinnamon", "banana", "milk"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1349,6 +1433,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Golden citrus-spice smoothie blending peeled sweet orange, frozen banana, Greek yogurt, turmeric, grated ginger, cracked black pepper, and a gentle pinch of cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-smoothie-turmeric-orange-ginger.webp",
+      "image_alt": "A short tumbler holds a thick golden turmeric, orange, and banana yogurt smoothie.",
       "ingredients": ["cayenne pepper", "turmeric", "ginger", "orange", "banana", "black pepper", "greek yogurt"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1381,6 +1467,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep-berry cocoa smoothie blending blueberries, raspberries, ripe banana, 70% dark chocolate, cold-pressed walnut oil, and a delicate brightening pinch of cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-smoothie-blueberry-raspberry-cocoa.webp",
+      "image_alt": "A dark purple blueberry, raspberry, and cocoa smoothie fills a tall clear glass.",
       "ingredients": ["cayenne pepper", "blueberry", "raspberry", "dark chocolate", "walnut oil", "banana", "oat milk"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1413,6 +1501,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hydrating sweet cantaloupe smoothie blended with orange juice, grated ginger, fresh spearmint, plain kefir, cold-pressed flaxseed oil, and a feather-light pinch of cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-smoothie-cantaloupe-ginger-spearmint.webp",
+      "image_alt": "A clear tumbler holds a pale orange cantaloupe and ginger smoothie with light foam.",
       "ingredients": ["cayenne pepper", "cantaloupe", "ginger", "spearmint", "orange", "flaxseed oil", "kefir"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1445,6 +1535,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp golden morning press blending sweet orange juice, chopped celery stalk, grated ginger, turmeric, a bioavailable pinch of black pepper, and a gentle pinch of cayenne pepper, strained silky.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-juice-turmeric-ginger-orange-celery.webp",
+      "image_alt": "Ice cubes rise above a golden orange, ginger, turmeric, and celery press in a clear glass.",
       "ingredients": ["cayenne pepper", "turmeric", "ginger", "orange", "celery stalk", "black pepper", "ice"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1477,6 +1569,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sun-bright agua fresca blending juicy cantaloupe, sweet orange juice, fresh spearmint, ginger, and a tiny whisper of mild cayenne pepper, strained cleanly over ice.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-juice-cantaloupe-spearmint-orange.webp",
+      "image_alt": "Ice floats in a clear tumbler of bright orange cantaloupe and spearmint cooler.",
       "ingredients": ["cayenne pepper", "cantaloupe", "orange", "ginger", "spearmint", "water", "ice"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1509,6 +1603,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Ruby chilled spice press infusing cinnamon, clove, and a delicate pinch of cayenne pepper in hot water, strained crystal clear into 100% tart cherry and sweet orange juice.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-juice-cherry-cinnamon-clove-tonic.webp",
+      "image_alt": "A short clear glass holds bright red tart cherry and spiced orange tonic over ice.",
       "ingredients": ["cayenne pepper", "cherry", "cinnamon", "clove", "orange", "water", "ice"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1541,6 +1637,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Deep-purple botanical press combining 100% grape juice with a strained warm infusion of fresh lemon balm, spearmint, ginger, and a mellow pinch of cayenne pepper.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-juice-grape-lemon-balm-ginger.webp",
+      "image_alt": "A tall glass holds dark purple grape, ginger, and lemon balm press with ice.",
       "ingredients": ["cayenne pepper", "grape", "ginger", "lemon balm", "spearmint", "water", "ice"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },
@@ -1573,6 +1671,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Crisp iced citrus tea-juice steeping black tea with cinnamon, sliced ginger, and a whisper of cayenne pepper, strained sparkling clear over freshly squeezed sweet orange juice.",
+      "image": "cayenne-pepper/cayenne-pepper-syn-juice-black-tea-orange-ginger.webp",
+      "image_alt": "Ice floats at the top of a tall amber glass of black tea and orange press.",
       "ingredients": ["cayenne pepper", "black tea", "orange", "ginger", "cinnamon", "ice"],
       "ingredient_details": [
         { "key": "cayenne pepper", "amount": 0.0625, "unit": "tsp", "item": "mild ground cayenne pepper" },

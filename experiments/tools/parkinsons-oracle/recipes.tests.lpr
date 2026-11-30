@@ -80,12 +80,20 @@ var
   LCore: String;
   LRoundCelery: TRecipe;
   LCandidates: TRecipeIngredientCandidates;
+  LImagesDir: String;
+  LBoundImages: Integer;
+  LImageBytes: Int64;
+  LImgClone: TRecipe;
+  LImgCatalog: TRecipeCatalog;
+  LImgRoundTrip: TRecipeCatalog;
 begin
   LRepo := '.';
   if ParamCount >= 1 then
     LRepo := ParamStr(1);
   LDir := IncludeTrailingPathDelimiter(ExpandFileName(LRepo)) +
     'experiments' + PathDelim + '1000_see_what_sticks_food_all_recipes' + PathDelim + 'recipes';
+  LImagesDir := IncludeTrailingPathDelimiter(ExpandFileName(LRepo)) +
+    'experiments' + PathDelim + '1000_see_what_sticks_food_all_recipes' + PathDelim + 'images';
 
   LCatalog := TRecipeCatalog.Create;
   try
@@ -422,6 +430,56 @@ begin
     LCandidates := LCatalog.SuggestExtraIngredients('anise seed', nil, rcAll, 'salm', 5);
     Check((Length(LCandidates) >= 1) and (LCandidates[0].Name = 'salmon') and
       (LCandidates[0].CatalogCount > 0), 'Catalog-wide look-ahead finds real ingredient "salmon".');
+
+    // Verify canonical recipe image referencing schema, validation, and JSON round-trip.
+    Check(RecipeCoreSlug('celery stalk') = 'celery-stalk', 'RecipeCoreSlug normalizes spaces to hyphen.');
+    Check(RecipeCoreSlug('walnuts') = 'walnut', 'RecipeCoreSlug normalizes ingredient aliases.');
+    Check(CanonicalRecipeImagePath('celery stalk', LCelery[0].Id) =
+      'celery-stalk/' + LCelery[0].Id + '.webp',
+      'CanonicalRecipeImagePath produces <core-slug>/<recipe-id>.webp.');
+    Check(IsValidRecipeImagePath('walnut/walnut-breakfast-creamy-walnut-butter-banana-cinnamon-oats.webp'),
+      'Accepts valid canonical .webp recipe image path.');
+    Check(IsValidRecipeImagePath('celery-stalk/celery-dish-01.jpg'),
+      'Accepts valid .jpg recipe image path.');
+    Check(not IsValidRecipeImagePath('../secret.webp'), 'Rejects parent traversal in image path.');
+    Check(not IsValidRecipeImagePath('/walnut/dish.webp'), 'Rejects leading slash in image path.');
+    Check(not IsValidRecipeImagePath('https://example.com/dish.webp'), 'Rejects external URL in image path.');
+    Check(not IsValidRecipeImagePath('walnut/dish.png'), 'Rejects unapproved .png extension in image path.');
+    Check(not IsValidRecipeImagePath('walnut/nested/dish.webp'), 'Rejects nested directory in image path.');
+    Check(not IsValidRecipeImagePath('Walnut/Dish.webp'), 'Rejects uppercase letters in image path.');
+
+    // Verify every recipe in the catalog produces a valid canonical image path and binds cleanly.
+    for I := 0 to LCatalog.Count - 1 do
+      Check(IsValidRecipeImagePath(LCatalog.Items[I].CanonicalImagePath),
+        'Canonical image path is valid for ' + LCatalog.Items[I].Id);
+    LCatalog.BindAndValidateImages(LImagesDir, LBoundImages, LImageBytes);
+    Check(LBoundImages >= 0, 'BindAndValidateImages completes cleanly across catalog.');
+
+    // Verify JSON round-trip preserves explicit image and image_alt fields.
+    LImgCatalog := TRecipeCatalog.Create;
+    LImgRoundTrip := TRecipeCatalog.Create;
+    try
+      LImgClone := LCelery[0].Clone;
+      LImgClone.Image := LImgClone.CanonicalImagePath;
+      LImgClone.ImageAlt := 'Finished bowl of savory celery dish garnished with herbs';
+      LImgCatalog.Add(LImgClone);
+      LImgRoundTrip.LoadFromJSONString(LImgCatalog.ToJSONString(False));
+      Check(LImgRoundTrip.Count = 1, 'Image round-trip preserves recipe count.');
+      Check(LImgRoundTrip.Items[0].Image = LImgClone.CanonicalImagePath,
+        'Image round-trip preserves image path.');
+      Check(LImgRoundTrip.Items[0].ImageAlt =
+        'Finished bowl of savory celery dish garnished with herbs',
+        'Image round-trip preserves image_alt.');
+      Check(LImgRoundTrip.Items[0].EffectiveImageAlt =
+        'Finished bowl of savory celery dish garnished with herbs',
+        'EffectiveImageAlt prefers explicit image_alt.');
+      LImgRoundTrip.Items[0].ImageAlt := '';
+      Check(LImgRoundTrip.Items[0].EffectiveImageAlt = LImgRoundTrip.Items[0].Title,
+        'EffectiveImageAlt falls back to recipe title when blank.');
+    finally
+      LImgRoundTrip.Free;
+      LImgCatalog.Free;
+    end;
 
     WriteLn(GChecks, ' recipe model and WFC checks passed.');
   finally

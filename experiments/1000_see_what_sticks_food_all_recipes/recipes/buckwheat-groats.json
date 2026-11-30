@@ -11,6 +11,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Nutty toasted buckwheat groats simmered in oat milk with tender diced sweet apple, chopped dates, cinnamon, ginger, sliced almonds, and flaxseed oil.",
+      "image": "buckwheat-groats/buckwheat-groats-breakfast-toasted-kasha-apple-cinnamon-porridge.webp",
+      "image_alt": "Soft apple pieces and sliced almonds top warm toasted buckwheat porridge dusted with cinnamon.",
       "ingredients": [
         "buckwheat groats",
         "oat milk",
@@ -106,6 +108,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook raw buckwheat groats soaked overnight in oat milk with chia seeds and cinnamon, crowned with sweet blueberries, sliced banana, almonds, and flaxseed oil.",
+      "image": "buckwheat-groats/buckwheat-groats-breakfast-overnight-blueberry-banana-chia-bowl.webp",
+      "image_alt": "Blueberries, sliced banana, and chopped almonds sit on a creamy bowl of soaked buckwheat and chia.",
       "ingredients": [
         "buckwheat groats",
         "oat milk",
@@ -200,6 +204,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Warm cooked toasted buckwheat groats sauteed in olive oil with aromatic caraway, finely diced celery stalk, fresh thyme, black pepper, and softly set eggs.",
+      "image": "buckwheat-groats/buckwheat-groats-breakfast-savory-kasha-egg-caraway-skillet.webp",
+      "image_alt": "Three soft eggs sit in a dark skillet filled with toasted buckwheat and caraway.",
       "ingredients": [
         "buckwheat groats",
         "egg",
@@ -286,6 +292,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Velvety stovetop buckwheat porridge scented with warm cinnamon and clove, swirled with softened dried apricots, melted dark chocolate, cashews, and almond oil.",
+      "image": "buckwheat-groats/buckwheat-groats-breakfast-spiced-apricot-dark-chocolate-porridge.webp",
+      "image_alt": "Diced apricots and chopped cashews sit on soft buckwheat porridge streaked with melted dark chocolate.",
       "ingredients": [
         "buckwheat groats",
         "oat milk",
@@ -381,6 +389,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soothing golden breakfast congee slowly simmering buckwheat groats in vegetable broth with turmeric, fresh ginger, black pepper, sesame oil, cilantro, and soft egg.",
+      "image": "buckwheat-groats/buckwheat-groats-breakfast-golden-turmeric-ginger-congee.webp",
+      "image_alt": "Soft-boiled egg halves and chopped cilantro sit on a bowl of golden buckwheat congee.",
       "ingredients": [
         "buckwheat groats",
         "vegetable broth",
@@ -475,6 +485,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Tender oven-baked buckwheat groat custard steeped in oat milk with juicy raspberries, chopped dates, cinnamon, chia seeds, sliced almonds, and walnut oil.",
+      "image": "buckwheat-groats/buckwheat-groats-breakfast-baked-raspberry-date-walnut-oil-kasha.webp",
+      "image_alt": "Raspberries and sliced almonds are baked into a golden dish of buckwheat and dates.",
       "ingredients": [
         "buckwheat groats",
         "oat milk",
@@ -567,6 +579,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant morning bowl simmering toasted buckwheat in almond milk with cinnamon, ginger, clove, anise seed, diced ripe pear, and velvety cashew swirl.",
+      "image": "buckwheat-groats/buckwheat-groats-breakfast-chai-spiced-pear-cashew-bowl.webp",
+      "image_alt": "Soft pear pieces sit in a bowl of toasted buckwheat porridge swirled with cashew cream.",
       "ingredients": [
         "buckwheat groats",
         "almond milk",
@@ -660,6 +674,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Earthy skillet breakfast pairing warm buckwheat groats with olive-oil browned button mushrooms, finely minced rosemary, wilted peppery arugula, and soft egg.",
+      "image": "buckwheat-groats/buckwheat-groats-breakfast-mushroom-arugula-rosemary-hash.webp",
+      "image_alt": "A poached egg tops a hash of buckwheat groats, wilted arugula, and sliced mushrooms.",
       "ingredients": [
         "buckwheat groats",
         "button mushroom",
@@ -745,6 +761,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright cold breakfast bowl combining soaked raw buckwheat groats, orange zest and segments, juicy blackberries, almond milk, chia seeds, cinnamon, and flaxseed oil.",
+      "image": "buckwheat-groats/buckwheat-groats-breakfast-orange-blackberry-almond-crunch-bowl.webp",
+      "image_alt": "Orange segments, fresh blackberries, and toasted sliced almonds sit on a creamy soaked buckwheat bowl.",
       "ingredients": [
         "buckwheat groats",
         "almond milk",
@@ -839,6 +857,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Cozy ruby-flecked kasha simmered in oat milk with mashed ripe banana, tart cranberries, ginger, cinnamon, chopped Brazil nuts, and walnut oil.",
+      "image": "buckwheat-groats/buckwheat-groats-breakfast-cranberry-banana-brazil-nut-kasha.webp",
+      "image_alt": "Finely chopped Brazil nuts top a bowl of warm buckwheat porridge with soft cranberries.",
       "ingredients": [
         "buckwheat groats",
         "oat milk",
@@ -934,6 +954,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Classic deli-inspired comfort bowl folding tender toasted buckwheat groats into deeply browned button mushrooms, sweet celery, caraway, thyme, and olive oil.",
+      "image": "buckwheat-groats/buckwheat-groats-lunch-kasha-mushroom-caraway-varnishkes-bowl.webp",
+      "image_alt": "Browned button mushroom slices and tender celery are folded into cooked buckwheat groats.",
       "ingredients": [
         "buckwheat groats",
         "button mushroom",
@@ -1026,6 +1048,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Mediterranean grain salad tossing cooled buckwheat groats with tender chickpeas, peeled diced cucumber, spearmint, cilantro, olive oil, and tangy sumac.",
+      "image": "buckwheat-groats/buckwheat-groats-lunch-levantine-chickpea-cucumber-sumac-salad.webp",
+      "image_alt": "Chickpeas, diced cucumber, and chopped herbs fill a buckwheat salad lightly dusted with sumac.",
       "ingredients": [
         "buckwheat groats",
         "chickpeas",
@@ -1121,6 +1145,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Jewel-toned lunch bowl pairing warm buckwheat groats with tender vacuum-packed beetroot, juicy orange segments, baby arugula, thyme, sliced almonds, and walnut oil.",
+      "image": "buckwheat-groats/buckwheat-groats-lunch-roasted-beetroot-arugula-walnut-oil-bowl.webp",
+      "image_alt": "Beetroot cubes, orange segments, and toasted almonds are layered over warm buckwheat and arugula.",
       "ingredients": [
         "buckwheat groats",
         "beetroot",
@@ -1214,6 +1240,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant lunch pilaf simmering shredded carrot and finely diced sweet bell pepper with toasted cumin, coriander seed, olive oil, cooked buckwheat, and bright cilantro.",
+      "image": "buckwheat-groats/buckwheat-groats-lunch-spiced-cumin-carrot-bell-pepper-pilaf.webp",
+      "image_alt": "Red pepper, shredded carrots, and fresh cilantro are mixed into warm buckwheat pilaf.",
       "ingredients": [
         "buckwheat groats",
         "carrot",
@@ -1307,6 +1335,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Restorative lunchtime soup simmering bite-sized chicken, thinly sliced celery stalk, sweet carrot, fragrant tarragon, thyme, olive oil, and plump buckwheat groats.",
+      "image": "buckwheat-groats/buckwheat-groats-lunch-poached-chicken-celery-tarragon-broth-soup.webp",
+      "image_alt": "Poached chicken, soft carrot rounds, celery, and buckwheat groats sit in a clear tarragon broth.",
       "ingredients": [
         "buckwheat groats",
         "chicken",
@@ -1409,6 +1439,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Light umami lunch bowl layering steamed buckwheat groats with flaky salmon, ribboned fresh shiso, cool diced cucumber, grated ginger, and toasted sesame oil.",
+      "image": "buckwheat-groats/buckwheat-groats-lunch-japanese-flaked-salmon-shiso-sesame-bowl.webp",
+      "image_alt": "Flaked salmon, diced cucumber, and fresh shiso ribbons sit over a bowl of cooked buckwheat.",
       "ingredients": [
         "buckwheat groats",
         "salmon",
@@ -1503,6 +1535,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Autumnal warm grain salad combining fork-tender pan-steamed butternut squash, fragrant sage, toasted buckwheat groats, tart cranberries, baby arugula, and pumpkin seed oil.",
+      "image": "buckwheat-groats/buckwheat-groats-lunch-butternut-sage-cranberry-grain-bowl.webp",
+      "image_alt": "Roasted butternut cubes, cranberries, and arugula are tossed through cooked buckwheat in a shallow bowl.",
       "ingredients": [
         "buckwheat groats",
         "butternut squash",
@@ -1597,6 +1631,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Nourishing midday bowl pairing tender steamed broccoli florets and warm buckwheat groats with a 2-minute whisked turmeric, ginger, black pepper, olive oil, and cashew sauce.",
+      "image": "buckwheat-groats/buckwheat-groats-lunch-silky-broccoli-turmeric-cashew-bowl.webp",
+      "image_alt": "Steamed broccoli florets sit over buckwheat groats with a generous drizzle of golden cashew sauce.",
       "ingredients": [
         "buckwheat groats",
         "broccoli",
@@ -1688,6 +1724,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Savory pantry-friendly salad combining tender marinated artichoke hearts, cooked buckwheat groats, finely diced celery stalk, sweet basil, cumin, sumac, and olive oil.",
+      "image": "buckwheat-groats/buckwheat-groats-lunch-roasted-artichoke-basil-olive-oil-salad.webp",
+      "image_alt": "Artichoke quarters, diced celery, and torn basil are tossed with buckwheat groats in a shallow bowl.",
       "ingredients": [
         "buckwheat groats",
         "artichoke",
@@ -1782,6 +1820,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Rustic Italian-style vegetable minestrone simmering buckwheat groats, tender chickpeas, carrot, celery stalk, tomatoes, fennel seed, rosemary, and olive oil.",
+      "image": "buckwheat-groats/buckwheat-groats-lunch-chickpea-fennel-rosemary-minestrone.webp",
+      "image_alt": "Chickpeas, small vegetables, and buckwheat groats fill a thick red minestrone in a shallow bowl.",
       "ingredients": [
         "buckwheat groats",
         "chickpeas",
@@ -1891,6 +1931,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky olive-oil seared salmon fillets served over warm buckwheat groats folded with tender asparagus tips, fresh thyme, garlic, lemon zest, and cracked black pepper.",
+      "image": "buckwheat-groats/buckwheat-groats-dinner-lemon-thyme-salmon-asparagus-pilaf.webp",
+      "image_alt": "Two seared salmon pieces sit over warm buckwheat groats and asparagus with flecks of thyme.",
       "ingredients": [
         "buckwheat groats",
         "salmon",
@@ -1977,6 +2019,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Succulent boneless chicken thighs gently braised in broth with bay leaf, finely minced rosemary, sweet carrots, celery, olive oil, and toasted buckwheat groats.",
+      "image": "buckwheat-groats/buckwheat-groats-dinner-braised-rosemary-chicken-carrot-kasha.webp",
+      "image_alt": "Braised chicken, carrots, and celery are folded into a bowl of soft buckwheat pilaf.",
       "ingredients": [
         "buckwheat groats",
         "chicken",
@@ -2078,6 +2122,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Savory Eastern European skillet supper combining lean ground beef, browned button mushrooms, aromatic caraway, thyme, olive oil, and fluffy cooked buckwheat groats.",
+      "image": "buckwheat-groats/buckwheat-groats-dinner-beef-mushroom-caraway-kasha-ragout.webp",
+      "image_alt": "Cooked buckwheat and crumbled beef are folded together in a finely chopped mushroom ragout.",
       "ingredients": [
         "buckwheat groats",
         "beef",
@@ -2170,6 +2216,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Velvety spiced supper simmering pre-cubed butternut squash, tender chickpeas, turmeric, cumin, coriander seed, ginger, and curry leaves over warm buckwheat groats.",
+      "image": "buckwheat-groats/buckwheat-groats-dinner-golden-curry-chickpea-butternut-stew.webp",
+      "image_alt": "Golden butternut squash, chickpeas, and curry leaves in a thick stew sit over cooked buckwheat.",
       "ingredients": [
         "buckwheat groats",
         "butternut squash",
@@ -2291,6 +2339,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Caramelized shaved Brussels sprouts and sweet apple wedges roasted with olive oil, sage, and thyme, tossed over warm buckwheat groats with roasted walnut oil.",
+      "image": "buckwheat-groats/buckwheat-groats-dinner-sheet-pan-brussels-apple-sage-kasha.webp",
+      "image_alt": "Roasted Brussels sprouts and tender apple wedges are folded into warm cooked buckwheat groats.",
       "ingredients": [
         "buckwheat groats",
         "brussels sprouts",
@@ -2384,6 +2434,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Coastal Mediterranean supper steaming littleneck clams in a fragrant saffron, fennel seed, celery, thyme, and olive oil broth ladled over warm buckwheat groats.",
+      "image": "buckwheat-groats/buckwheat-groats-dinner-steamed-clams-saffron-fennel-buckwheat.webp",
+      "image_alt": "Opened clam shells and golden saffron broth sit over cooked buckwheat groats in a ceramic bowl.",
       "ingredients": [
         "buckwheat groats",
         "clams",
@@ -2486,6 +2538,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fast weeknight skillet tossing pan-steamed broccoli florets and sweet bell pepper with fresh ginger, rice bran oil, toasted sesame oil, cooked buckwheat, and cilantro.",
+      "image": "buckwheat-groats/buckwheat-groats-dinner-ginger-sesame-broccoli-bell-pepper-stirfry.webp",
+      "image_alt": "Broccoli florets and yellow pepper strips are tossed with buckwheat groats and fresh cilantro.",
       "ingredients": [
         "buckwheat groats",
         "broccoli",
@@ -2578,6 +2632,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Aromatic Caucasus-inspired dinner combining warm buckwheat groats and diced cooked beetroot with a lush coriander seed, cumin, cilantro, garlic, and walnut oil dressing.",
+      "image": "buckwheat-groats/buckwheat-groats-dinner-georgian-beetroot-coriander-walnut-bowl.webp",
+      "image_alt": "Beetroot cubes and chopped cilantro sit in a warm buckwheat bowl with walnut oil dressing.",
       "ingredients": [
         "buckwheat groats",
         "beetroot",
@@ -2671,6 +2727,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Juicy oven-baked chicken nestled beside tender artichoke hearts, fresh rosemary, basil, lemon, and olive oil, spooned over warm buckwheat groats.",
+      "image": "buckwheat-groats/buckwheat-groats-dinner-baked-herb-chicken-artichoke-pilaf.webp",
+      "image_alt": "Baked chicken and artichoke quarters sit over buckwheat groats with thin ribbons of fresh basil.",
       "ingredients": [
         "buckwheat groats",
         "chicken",
@@ -2764,6 +2822,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Creamy risotto-style buckwheat groats slowly simmered in warm vegetable broth with golden button mushrooms, aromatic summer savory, thyme, olive oil, and walnut oil.",
+      "image": "buckwheat-groats/buckwheat-groats-dinner-velvety-mushroom-summer-savory-risotto.webp",
+      "image_alt": "Browned mushroom slices and soft buckwheat groats sit in a creamy bowl of savory risotto.",
       "ingredients": [
         "buckwheat groats",
         "button mushroom",
@@ -2856,6 +2916,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Thick, spoon-smooth purple smoothie blending overnight-soaked raw buckwheat groats with sweet blueberries, ripe banana, oat milk, cinnamon, chia seeds, and flaxseed oil.",
+      "image": "buckwheat-groats/buckwheat-groats-smoothies-velvety-blueberry-banana-cinnamon.webp",
+      "image_alt": "A creamy purple blueberry, banana, and buckwheat smoothie fills a clear glass with a level top.",
       "ingredients": [
         "buckwheat groats",
         "oat milk",
@@ -2942,6 +3004,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Rich cafe-style smoothie blending soaked raw buckwheat groats, chilled brewed coffee, oat milk, melted dark chocolate or cacao, sweet dates, banana, cinnamon, and almond.",
+      "image": "buckwheat-groats/buckwheat-groats-smoothies-dark-chocolate-date-mocha-shake.webp",
+      "image_alt": "Fine foam covers a light brown dark chocolate and buckwheat mocha shake in a clear glass.",
       "ingredients": [
         "buckwheat groats",
         "oat milk",
@@ -3035,6 +3099,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cozy autumn-in-a-glass smoothie blending crisp sweet apple, soaked buckwheat groats, almond milk, fresh ginger, cinnamon, a pinch of clove, Medjool date, and walnut oil.",
+      "image": "buckwheat-groats/buckwheat-groats-smoothies-spiced-apple-pie-ginger-almond.webp",
+      "image_alt": "A short tumbler holds a pale beige apple, ginger, and buckwheat smoothie.",
       "ingredients": [
         "buckwheat groats",
         "almond milk",
@@ -3129,6 +3195,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant berry smoothie combining soaked raw buckwheat groats, juicy raspberries, blackberries, sweet banana, fresh orange juice, oat milk, chia seeds, and flaxseed oil.",
+      "image": "buckwheat-groats/buckwheat-groats-smoothies-ruby-raspberry-blackberry-chia-velvet.webp",
+      "image_alt": "A clear glass holds a smooth ruby raspberry, blackberry, and buckwheat smoothie.",
       "ingredients": [
         "buckwheat groats",
         "oat milk",
@@ -3221,6 +3289,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunshine-yellow smoothie blending soaked buckwheat groats, sweet ripe or softened apricots, oat milk, silky cashew butter, turmeric, ginger, cinnamon, and black pepper.",
+      "image": "buckwheat-groats/buckwheat-groats-smoothies-golden-turmeric-apricot-cashew-lassi.webp",
+      "image_alt": "A short glass holds a smooth golden apricot, turmeric, and buckwheat smoothie.",
       "ingredients": [
         "buckwheat groats",
         "oat milk",
@@ -3314,6 +3384,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety dark-berry recovery smoothie blending frozen pitted cherries, soaked buckwheat groats, almond milk, dark chocolate, almond butter, banana, cinnamon, and flaxseed oil.",
+      "image": "buckwheat-groats/buckwheat-groats-smoothies-cherry-dark-chocolate-almond-recovery.webp",
+      "image_alt": "A tall clear glass holds a smooth dark burgundy cherry, chocolate, and buckwheat smoothie.",
       "ingredients": [
         "buckwheat groats",
         "almond milk",
@@ -3406,6 +3478,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous citrus smoothie blending fresh orange, tender steamed carrot, soaked raw buckwheat groats, cashew butter, banana, ginger, turmeric, and chilled oat milk.",
+      "image": "buckwheat-groats/buckwheat-groats-smoothies-orange-creamsicle-carrot-cashew.webp",
+      "image_alt": "A clear tumbler holds a vivid orange carrot, orange, and buckwheat smoothie.",
       "ingredients": [
         "buckwheat groats",
         "orange",
@@ -3499,6 +3573,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating warm-weather smoothie blending juicy cantaloupe, peeled cucumber, soaked buckwheat groats, coconut water, fresh spearmint, banana, and chia seeds.",
+      "image": "buckwheat-groats/buckwheat-groats-smoothies-cantaloupe-spearmint-cucumber-silk.webp",
+      "image_alt": "Foamy pale coral cantaloupe, spearmint, and buckwheat smoothie fills a tall clear glass.",
       "ingredients": [
         "buckwheat groats",
         "cantaloupe",
@@ -3584,6 +3660,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety autumn-pie smoothie combining soft roasted butternut squash, soaked buckwheat groats, oat milk, Medjool dates, cinnamon, ginger, clove, and walnut oil.",
+      "image": "buckwheat-groats/buckwheat-groats-smoothies-roasted-butternut-date-chai-smoothie.webp",
+      "image_alt": "A short glass holds a thick golden-brown butternut and buckwheat chai smoothie.",
       "ingredients": [
         "buckwheat groats",
         "butternut squash",
@@ -3677,6 +3755,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright jewel-pink smoothie balancing tart cranberries with sweet seedless red grapes, soaked buckwheat groats, oat milk, banana, fragrant lemon balm, chia, and flaxseed oil.",
+      "image": "buckwheat-groats/buckwheat-groats-smoothies-cranberry-grape-lemon-balm-smoothie.webp",
+      "image_alt": "A bright pink cranberry, grape, and buckwheat smoothie with a smooth surface fills a clear tumbler.",
       "ingredients": [
         "buckwheat groats",
         "oat milk",
@@ -3769,6 +3849,8 @@
       "cook_minutes": 8,
       "servings": 3,
       "summary": "Traditional golden toasted buckwheat tea (sobacha) steeped with fresh ginger, cinnamon stick, and clove, then chilled and brightened with fresh orange juice.",
+      "image": "buckwheat-groats/buckwheat-groats-juices-chilled-sobacha-orange-ginger-cinnamon.webp",
+      "image_alt": "Ice cubes float in a short glass of amber toasted buckwheat tea with orange and ginger.",
       "ingredients": [
         "buckwheat groats",
         "water",
@@ -3846,6 +3928,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Crisp orchard cooler combining chilled nutty sobacha with fresh-pressed sweet apple juice, crushed spearmint leaves, ginger, and a bright squeeze of lemon.",
+      "image": "buckwheat-groats/buckwheat-groats-juices-sparkling-sobacha-apple-spearmint-cooler.webp",
+      "image_alt": "Fresh spearmint leaves and ice sit in a golden apple and buckwheat tea cooler.",
       "ingredients": [
         "buckwheat groats",
         "water",
@@ -3924,6 +4008,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Deep violet hydrating tonic uniting chilled toasted buckwheat infusion with muddled strained blueberry juice, fragrant lemon balm, fresh ginger, and orange.",
+      "image": "buckwheat-groats/buckwheat-groats-juices-iced-sobacha-blueberry-lemon-balm-tonic.webp",
+      "image_alt": "A clear tumbler holds a ruby blueberry and toasted buckwheat tea with a smooth surface.",
       "ingredients": [
         "buckwheat groats",
         "water",
@@ -4001,6 +4087,8 @@
       "cook_minutes": 8,
       "servings": 3,
       "summary": "Festive ruby refresher marrying spiced cinnamon-clove sobacha with tart unsweetened cranberry juice, sweet pressed apple juice, and bright orange peel.",
+      "image": "buckwheat-groats/buckwheat-groats-juices-ruby-cranberry-sobacha-clove-spritz.webp",
+      "image_alt": "A curl of orange peel sits atop ice in a bright red cranberry and buckwheat tea tonic.",
       "ingredients": [
         "buckwheat groats",
         "water",
@@ -4085,6 +4173,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Luminous amber morning press blending fresh carrot and orange juices with chilled toasted buckwheat tea, grated ginger, turmeric, and a tiny pinch of black pepper.",
+      "image": "buckwheat-groats/buckwheat-groats-juices-golden-turmeric-carrot-sobacha-press.webp",
+      "image_alt": "Bright orange carrot, turmeric, and toasted buckwheat tea fills a short clear glass.",
       "ingredients": [
         "buckwheat groats",
         "water",
@@ -4169,6 +4259,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Spa-worthy chilled tonic uniting nutty sobacha with strained juicy cantaloupe and peeled cucumber nectar, fresh green shiso, spearmint, and a splash of lime.",
+      "image": "buckwheat-groats/buckwheat-groats-juices-cucumber-cantaloupe-sobacha-shiso-cooler.webp",
+      "image_alt": "Ice cubes float in a cloudy green-gold cucumber, cantaloupe, and toasted buckwheat tea cooler.",
       "ingredients": [
         "buckwheat groats",
         "water",
@@ -4253,6 +4345,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Calming dusk-colored refresher blending toasted buckwheat and chamomile flower infusion with strained sweet grape and blackberry juice, cinnamon, and orange.",
+      "image": "buckwheat-groats/buckwheat-groats-juices-purple-grape-blackberry-chamomile-sobacha.webp",
+      "image_alt": "A short clear glass holds a dark purple grape, blackberry, and toasted buckwheat tea tonic.",
       "ingredients": [
         "buckwheat groats",
         "chamomile",
@@ -4338,6 +4432,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Delicate floral-fruit cooler pairing toasted buckwheat infusion scented with a whisper of culinary lavender and lemon balm alongside apricot nectar and strained raspberry.",
+      "image": "buckwheat-groats/buckwheat-groats-juices-raspberry-apricot-lavender-sobacha.webp",
+      "image_alt": "A clear glass holds smooth coral-red raspberry and apricot nectar with chilled toasted buckwheat tea.",
       "ingredients": [
         "buckwheat groats",
         "water",
@@ -4423,6 +4519,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Revitalizing light green press uniting chilled ginger-infused sobacha with strained crisp celery stalk, peeled cucumber, sweet apple, and fresh spearmint.",
+      "image": "buckwheat-groats/buckwheat-groats-juices-celery-apple-ginger-sobacha-press.webp",
+      "image_alt": "A short tumbler holds a bright green celery, apple, and buckwheat tea press.",
       "ingredients": [
         "buckwheat groats",
         "water",
@@ -4509,6 +4607,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Soothing crimson evening sipper steeping toasted buckwheat groats with chamomile, crushed anise seed, and cinnamon, then swirling in tart cherry and orange juices.",
+      "image": "buckwheat-groats/buckwheat-groats-juices-tart-cherry-anise-chamomile-sobacha.webp",
+      "image_alt": "Ice cubes sit in an amber-red glass of tart cherry and toasted buckwheat tea.",
       "ingredients": [
         "buckwheat groats",
         "water",

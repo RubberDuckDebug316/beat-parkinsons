@@ -11,6 +11,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Cozy spiced rolled oats simmered in oat milk with tender finely shredded carrot, chopped Medjool dates, cinnamon, ginger, clove, sliced almonds, and walnut oil.",
+      "image": "carrot/carrot-breakfast-warm-carrot-cake-date-walnut-oil-oats.webp",
+      "image_alt": "Sliced almonds and pieces of dates sit on a bowl of creamy oats with shredded carrot.",
       "ingredients": [
         "carrot",
         "oats",
@@ -110,6 +112,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender stovetop-covered egg frittata folding olive-oil softened shredded carrot, finely diced celery, baby spinach, fresh thyme, rosemary, and black pepper.",
+      "image": "carrot/carrot-breakfast-golden-carrot-spinach-thyme-soft-frittata.webp",
+      "image_alt": "A golden round frittata holds shredded carrot and folded baby spinach with fine thyme flecks.",
       "ingredients": [
         "carrot",
         "egg",
@@ -203,6 +207,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant morning bowl inspired by traditional Indian gajar halwa, simmering shredded carrot and cooked quinoa in oat milk with apricots, cinnamon, clove, cashew butter, and almond oil.",
+      "image": "carrot/carrot-breakfast-halwa-spiced-quinoa-cashew-apricot-porridge.webp",
+      "image_alt": "A swirl of cashew butter lies across warm carrot, apricot, and spiced quinoa porridge.",
       "ingredients": [
         "carrot",
         "quinoa",
@@ -302,6 +308,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Plant-based warm morning skillet cooking thinly sliced carrot and sweet potato with lightly smashed chickpeas, olive oil, cumin, coriander seed, black pepper, and cilantro.",
+      "image": "carrot/carrot-breakfast-savory-sweet-potato-cumin-chickpea-hash.webp",
+      "image_alt": "Chickpeas, sweet potato cubes, and sliced carrots fill a breakfast hash topped with fresh cilantro.",
       "ingredients": [
         "carrot",
         "sweet potato",
@@ -395,6 +403,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Zero-cook morning jars combining finely grated carrot, rolled oats, mashed banana, chia seeds, cinnamon, ginger, oat milk, sliced almonds, and flaxseed oil.",
+      "image": "carrot/carrot-breakfast-overnight-carrot-cake-banana-chia-oats.webp",
+      "image_alt": "Banana slices and sliced almonds sit on carrot and chia overnight oats in a glass jar.",
       "ingredients": [
         "carrot",
         "oats",
@@ -494,6 +504,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Plush silver-dollar griddle cakes blending rolled oats, soft grated carrot, peeled sweet apple, ripe banana, oat milk, cinnamon, almond oil, and shaved dark chocolate.",
+      "image": "carrot/carrot-breakfast-apple-dark-chocolate-almond-oil-pancakes.webp",
+      "image_alt": "Small pancakes flecked with carrot and dark chocolate are stacked loosely on a pale ceramic plate.",
       "ingredients": [
         "carrot",
         "oats",
@@ -588,6 +600,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Lightly toasted whole-grain bread crowned with olive-oil braised shredded carrots, crushed caraway, tender scrambled eggs, fresh celery leaves, and black pepper.",
+      "image": "carrot/carrot-breakfast-savory-celery-leaf-caraway-soft-egg-toast.webp",
+      "image_alt": "Carrot and soft scrambled eggs are piled on warm toast topped with chopped celery leaves.",
       "ingredients": [
         "carrot",
         "whole grain bread",
@@ -676,6 +690,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Hands-off baked breakfast custard combining cooked buckwheat groats, shredded carrot, oat milk, chopped dates, tart cranberries, ginger, cinnamon, Brazil nuts, and walnut oil.",
+      "image": "carrot/carrot-breakfast-baked-carrot-cake-buckwheat-cranberry-pot.webp",
+      "image_alt": "A shallow baking dish holds golden buckwheat, shredded carrots, cranberries, and chopped Brazil nuts.",
       "ingredients": [
         "carrot",
         "buckwheat groats",
@@ -777,6 +793,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Soothing morning congee simmering cooked brown rice and finely diced carrot in vegetable broth with turmeric, grated ginger, black pepper, soft egg, sesame oil, and cilantro.",
+      "image": "carrot/carrot-breakfast-golden-turmeric-ginger-brown-rice-congee.webp",
+      "image_alt": "Two soft-boiled egg halves and chopped cilantro sit on golden brown rice and carrot congee.",
       "ingredients": [
         "carrot",
         "brown rice",
@@ -877,6 +895,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Bright, fiber-rich morning bowl warming cooked pearl barley and shredded carrot in oat milk with fresh orange zest, juicy blueberries, chia seeds, cinnamon, and flaxseed oil.",
+      "image": "carrot/carrot-breakfast-orange-zested-blueberry-chia-barley-bowl.webp",
+      "image_alt": "Orange segments and blueberries top a bowl of creamy pearl barley with shredded carrot.",
       "ingredients": [
         "carrot",
         "barley",
@@ -969,6 +989,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Silky sunlit soup simmering sweet carrot coins with fresh ginger, golden turmeric, olive oil, cracked black pepper, vegetable broth, light coconut milk, and cilantro.",
+      "image": "carrot/carrot-lunch-velvety-roasted-carrot-ginger-turmeric-bisque.webp",
+      "image_alt": "Chopped cilantro and a coconut milk swirl top a smooth bowl of golden carrot and ginger soup.",
       "ingredients": [
         "carrot",
         "vegetable broth",
@@ -1061,6 +1083,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refined French-style lunch salad tossing delicate shaved carrot ribbons with baby arugula, sweet navel orange, fresh tarragon, sliced almonds, olive oil, and walnut oil.",
+      "image": "carrot/carrot-lunch-french-bistro-shaved-carrot-orange-tarragon-salad.webp",
+      "image_alt": "Wide carrot ribbons and fresh arugula are topped with orange segments and sliced almonds.",
       "ingredients": [
         "carrot",
         "arugula",
@@ -1154,6 +1178,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Fragrant North African lunch braising sweet carrot coins and tender chickpeas with olive oil, cumin, coriander seed, a hint of cinnamon, orange juice, cilantro, and spearmint.",
+      "image": "carrot/carrot-lunch-moroccan-warm-carrot-chickpea-coriander-bowl.webp",
+      "image_alt": "Spiced carrot rounds and chickpeas fill a shallow bowl with chopped cilantro and spearmint.",
       "ingredients": [
         "carrot",
         "chickpeas",
@@ -1255,6 +1281,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Timeless restorative pot simmering sweet carrots, thinly sliced celery stalk, tender chicken pieces, cooked pearl barley, fresh thyme, bay leaf, olive oil, and black pepper.",
+      "image": "carrot/carrot-lunch-comforting-chicken-celery-bay-leaf-barley-soup.webp",
+      "image_alt": "Tender chicken, carrot rounds, sliced celery, and cooked pearl barley sit in a clear golden broth.",
       "ingredients": [
         "carrot",
         "chicken",
@@ -1355,6 +1383,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Hearty plant-protein lunch soup simmering sweet carrots and quick-cooking red lentils with olive oil, crushed fennel seed, finely minced rosemary, turmeric, and black pepper.",
+      "image": "carrot/carrot-lunch-golden-red-lentil-fennel-rosemary-soup.webp",
+      "image_alt": "Tender carrot coins sit in a bowl of thick golden red lentil soup flecked with rosemary.",
       "ingredients": [
         "carrot",
         "red lentils",
@@ -1448,6 +1478,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Clean Japanese-inspired lunch bowl layering warm brown rice with tender ginger-steamed carrots, flaky salmon, cool diced cucumber, fresh green shiso, rice bran oil, and sesame oil.",
+      "image": "carrot/carrot-lunch-ginger-sesame-carrot-flaked-salmon-shiso-bowl.webp",
+      "image_alt": "Flaked salmon, shredded ginger carrots, and diced cucumber sit on brown rice with ribboned shiso.",
       "ingredients": [
         "carrot",
         "salmon",
@@ -1548,6 +1580,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Vibrant root-vegetable bowl pairing tender steamed carrot and diced cooked beetroot with warm buckwheat groats, baby arugula, orange zest, fresh thyme, and walnut oil.",
+      "image": "carrot/carrot-lunch-sweet-carrot-beetroot-arugula-buckwheat-salad.webp",
+      "image_alt": "Warm carrot rounds and beetroot cubes sit over buckwheat groats with fresh arugula.",
       "ingredients": [
         "carrot",
         "beetroot",
@@ -1640,6 +1674,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Lush plant-based bowl pairing pan-steamed carrots, broccoli florets, and sweet bell pepper over warm brown rice with a silky whisked cashew, ginger, sesame, and cilantro sauce.",
+      "image": "carrot/carrot-lunch-creamy-cashew-ginger-carrot-broccoli-rice-bowl.webp",
+      "image_alt": "Carrots, broccoli, and sliced peppers sit over brown rice with a creamy cashew and cilantro drizzle.",
       "ingredients": [
         "carrot",
         "broccoli",
@@ -1740,6 +1776,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Sunny coastal lunch folding tender olive-oil braised carrot coins with jarred artichoke hearts, chickpeas, warm brown rice, fresh basil, tangy sumac, celery, and black pepper.",
+      "image": "carrot/carrot-lunch-mediterranean-artichoke-basil-chickpea-grain-salad.webp",
+      "image_alt": "Carrot rounds, artichoke hearts, and chickpeas are mixed with warm brown rice and torn basil.",
       "ingredients": [
         "carrot",
         "artichoke",
@@ -1842,6 +1880,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Velvety golden-orange harvest soup simmering sweet carrots and pre-cubed butternut squash with olive oil, fresh sage, thyme, black pepper, and emerald pumpkin seed oil.",
+      "image": "carrot/carrot-lunch-autumn-butternut-sage-pumpkin-seed-oil-soup.webp",
+      "image_alt": "A thin green pumpkin seed oil swirl tops a smooth bowl of orange carrot and butternut bisque.",
       "ingredients": [
         "carrot",
         "butternut squash",
@@ -1934,6 +1974,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Effortless weeknight sheet-pan supper roasting sweet carrot sticks, tender broccoli florets, and flaky salmon fillets with olive oil, cumin, rosemary, thyme, and orange.",
+      "image": "carrot/carrot-dinner-sheet-pan-cumin-carrots-broccoli-herb-salmon.webp",
+      "image_alt": "Rosemary salmon fillets sit beside oven-roasted carrots and browned broccoli florets on a pale plate.",
       "ingredients": [
         "carrot",
         "salmon",
@@ -2033,6 +2075,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Cozy one-pot supper gently braising tender chicken thigh pieces, abundant sweet carrot coins, celery stalk, fresh rosemary, thyme, bay leaf, olive oil, and pearl barley.",
+      "image": "carrot/carrot-dinner-braised-rosemary-chicken-carrot-pearl-barley.webp",
+      "image_alt": "Braised chicken, carrot rounds, and celery sit in a shallow bowl of soft pearl barley.",
       "ingredients": [
         "carrot",
         "chicken",
@@ -2140,6 +2184,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "All the nostalgia of Sunday pot roast in 25 minutes, simmering extra-lean ground beef, sweet carrot coins, browned mushrooms, celery, caraway, thyme, bay leaf, and beef broth.",
+      "image": "carrot/carrot-dinner-cozy-beef-carrot-mushroom-caraway-pot-roast-bowl.webp",
+      "image_alt": "Crumbled beef, button mushrooms, and tender carrot coins in a glossy sauce sit on mashed potatoes.",
       "ingredients": [
         "carrot",
         "beef",
@@ -2246,6 +2292,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Aromatic golden curry simmering sweet carrot coins and tender chickpeas in light coconut milk with turmeric, cumin, coriander seed, ginger, and curry leaves over brown rice.",
+      "image": "carrot/carrot-dinner-south-indian-carrot-chickpea-curry-leaf-coconut.webp",
+      "image_alt": "Golden chickpea and carrot coconut curry sits over brown rice with wilted curry leaves.",
       "ingredients": [
         "carrot",
         "chickpeas",
@@ -2366,6 +2414,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Caramelized autumn vegetable platter roasting thin carrot slices, pre-shaved Brussels sprouts, and sweet apple with olive oil, sage, and thyme, finished with almonds and walnut oil.",
+      "image": "carrot/carrot-dinner-sheet-pan-carrots-brussels-apple-sage-walnut-oil.webp",
+      "image_alt": "Roasted carrots, shaved Brussels sprouts, and soft apple wedges are topped with toasted sliced almonds.",
       "ingredients": [
         "carrot",
         "brussels sprouts",
@@ -2466,6 +2516,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Fragrant Mediterranean seafood bowl steaming tender littleneck clams in golden saffron broth with finely diced sweet carrot, celery, crushed fennel seed, thyme, and brown rice.",
+      "image": "carrot/carrot-dinner-steamed-clams-saffron-carrot-fennel-rice-broth.webp",
+      "image_alt": "Open clams and tender diced carrots sit in saffron broth over cooked brown rice.",
       "ingredients": [
         "carrot",
         "clams",
@@ -2575,6 +2627,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fast colorful skillet tossing tender steamed carrot ribbons, sweet bell pepper, and broccoli florets with fresh ginger, rice bran oil, toasted sesame oil, buckwheat, and cilantro.",
+      "image": "carrot/carrot-dinner-ginger-sesame-glazed-carrots-broccoli-buckwheat.webp",
+      "image_alt": "Broccoli florets, red pepper strips, and shredded carrot are tossed through buckwheat groats with fresh cilantro.",
       "ingredients": [
         "carrot",
         "broccoli",
@@ -2675,6 +2729,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Single-dish oven supper baking tender chicken pieces alongside sweet carrot coins and artichoke hearts in olive oil, summer savory, rosemary, black pepper, and lemon.",
+      "image": "carrot/carrot-dinner-mediterranean-baked-chicken-carrots-artichokes-savory.webp",
+      "image_alt": "Baked chicken pieces, artichoke quarters, and tender carrot rounds sit in shallow golden pan juices.",
       "ingredients": [
         "carrot",
         "chicken",
@@ -2767,6 +2823,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Sweet-savory North African skillet braising carrots, tender chickpeas, and plump dried apricots with cumin, coriander seed, ginger, cinnamon, olive oil, and cilantro over barley.",
+      "image": "carrot/carrot-dinner-moroccan-carrot-apricot-chickpea-tagine-barley.webp",
+      "image_alt": "Carrot rounds, soft apricots, and chickpeas sit on pearl barley under a scattering of fresh cilantro.",
       "ingredients": [
         "carrot",
         "chickpeas",
@@ -2882,6 +2940,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Spring-fresh supper tossing fork-tender carrots and asparagus pieces with warm quinoa, a quick creamy cashew-thyme sauce, torn sweet basil, olive oil, and roasted walnut oil.",
+      "image": "carrot/carrot-dinner-velvety-carrot-asparagus-basil-cashew-quinoa.webp",
+      "image_alt": "Carrot coins and asparagus tips are folded through creamy cooked quinoa topped with ribbons of fresh basil.",
       "ingredients": [
         "carrot",
         "asparagus",
@@ -2982,6 +3042,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety bakery-spiced smoothie blending tender steamed carrot, frozen banana, pitted Medjool dates, almond milk, cinnamon, ginger, clove, almond butter, and walnut oil.",
+      "image": "carrot/carrot-smoothies-creamy-carrot-cake-banana-walnut-oil.webp",
+      "image_alt": "A thick spiced orange carrot and banana smoothie fills a clear glass with a faint swirl.",
       "ingredients": [
         "carrot",
         "almond milk",
@@ -3080,6 +3142,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Radiant citrus-golden blend combining tender carrot, peeled sweet orange, banana, smooth cashew butter, chilled oat milk, turmeric, fresh ginger, and black pepper.",
+      "image": "carrot/carrot-smoothies-golden-orange-turmeric-cashew-sunshine.webp",
+      "image_alt": "A short clear glass holds a bright orange carrot, cashew, and turmeric smoothie.",
       "ingredients": [
         "carrot",
         "orange",
@@ -3171,6 +3235,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lush apricot-gold smoothie blending cooked chilled carrot, ripe or soaked apricots, banana, chilled oat milk, chia seeds, warm ginger, cinnamon, and flaxseed oil.",
+      "image": "carrot/carrot-smoothies-silky-apricot-chia-ginger-oat-velvet.webp",
+      "image_alt": "A tall glass holds a smooth golden-orange carrot, apricot, and chia smoothie with fine speckles.",
       "ingredients": [
         "carrot",
         "apricot",
@@ -3262,6 +3328,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Unexpectedly delicious purple-amber smoothie uniting sweet carrot, wild blueberries, orange juice, ripe banana, oat milk, cinnamon, ginger, chia seeds, and flaxseed oil.",
+      "image": "carrot/carrot-smoothies-vibrant-blueberry-orange-cinnamon-blend.webp",
+      "image_alt": "A clear tumbler holds a creamy purple carrot, blueberry, and orange smoothie.",
       "ingredients": [
         "carrot",
         "blueberry",
@@ -3359,6 +3427,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating warm-weather coral smoothie blending tender carrot, chilled cantaloupe cubes, coconut water, fresh spearmint leaves, grated ginger, frozen banana, and chia seeds.",
+      "image": "carrot/carrot-smoothies-cool-cantaloupe-spearmint-coconut-cooler.webp",
+      "image_alt": "A tall glass holds a frothy orange carrot, cantaloupe, and spearmint smoothie.",
       "ingredients": [
         "carrot",
         "cantaloupe",
@@ -3442,6 +3512,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cozy harvest smoothie blending tender carrot, peeled sweet apple, soft Medjool dates, chilled oat milk, cinnamon, ginger, clove, smooth almond butter, and roasted walnut oil.",
+      "image": "carrot/carrot-smoothies-spiced-apple-date-walnut-oil-orchard.webp",
+      "image_alt": "An opaque orange carrot, apple, and date smoothie fills a short clear glass.",
       "ingredients": [
         "carrot",
         "apple",
@@ -3541,6 +3613,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright berry-root smoothie combining tender carrot, juicy raspberries, blackberries, sweet banana, chilled oat milk, fresh lemon balm leaves, chia seeds, and flaxseed oil.",
+      "image": "carrot/carrot-smoothies-coral-raspberry-blackberry-lemon-balm.webp",
+      "image_alt": "A short glass holds a smooth deep pink carrot, raspberry, and blackberry smoothie.",
       "ingredients": [
         "carrot",
         "raspberry",
@@ -3632,6 +3706,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky autumn drinking custard blending cooked carrot and soft roasted butternut squash with oat milk, smooth cashew butter, Medjool dates, cinnamon, ginger, and clove.",
+      "image": "carrot/carrot-smoothies-autumn-butternut-cashew-chai-velvet.webp",
+      "image_alt": "A clear tumbler holds thick golden carrot and roasted butternut squash chai smoothie.",
       "ingredients": [
         "carrot",
         "butternut squash",
@@ -3723,6 +3799,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Rich chocolate-citrus treat blending sweet tender carrot, fresh orange zest and segments, frozen banana, shaved dark chocolate, almond butter, almond milk, cinnamon, and flaxseed oil.",
+      "image": "carrot/carrot-smoothies-dark-chocolate-orange-banana-almond.webp",
+      "image_alt": "A short clear glass holds a smooth brown dark chocolate, orange, and carrot smoothie.",
       "ingredients": [
         "carrot",
         "orange",
@@ -3815,6 +3893,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant sunset-ruby smoothie combining tender carrot, frozen pitted cherries, ripe banana, chilled oat milk, freshly grated ginger, cinnamon, chia seeds, and flaxseed oil.",
+      "image": "carrot/carrot-smoothies-tart-cherry-ginger-flax-recovery.webp",
+      "image_alt": "A tall clear glass holds a smooth coral-red tart cherry, carrot, and ginger smoothie.",
       "ingredients": [
         "carrot",
         "cherry",
@@ -3905,6 +3985,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic golden wellness juice pressing crisp sweet carrots, peeled navel orange, fresh ginger root, vibrant turmeric, a pinch of cracked black pepper, and fresh lemon.",
+      "image": "carrot/carrot-juices-bright-turmeric-ginger-orange-vitality-press.webp",
+      "image_alt": "A short clear glass holds a vivid golden carrot, turmeric, ginger, and orange press.",
       "ingredients": [
         "carrot",
         "orange",
@@ -3984,6 +4066,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing everyday press combining sweet carrots, crisp apple, hydrating celery stalks, fresh spearmint leaves, fresh ginger, and a squeeze of bright lemon.",
+      "image": "carrot/carrot-juices-sweet-apple-celery-spearmint-garden-press.webp",
+      "image_alt": "Clear ice cubes float in an orange carrot, apple, and celery juice in a short tumbler.",
       "ingredients": [
         "carrot",
         "apple",
@@ -4063,6 +4147,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Striking garnet-orange juice uniting sweet fresh carrot juice, tender cooked beetroot, bright navel orange juice, freshly grated ginger, turmeric, and black pepper.",
+      "image": "carrot/carrot-juices-ruby-gold-beetroot-orange-ginger-press.webp",
+      "image_alt": "A clear tumbler holds a smooth deep ruby carrot, beetroot, and orange juice.",
       "ingredients": [
         "carrot",
         "beetroot",
@@ -4141,6 +4227,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Spa-crisp summer press combining chilled carrot juice, juicy cantaloupe, peeled cucumber, fragrant green shiso leaves, fresh ginger, and lime, strained crystal-smooth.",
+      "image": "carrot/carrot-juices-cooling-cantaloupe-cucumber-shiso-tonic.webp",
+      "image_alt": "A short clear glass holds bright orange carrot, cantaloupe, and cucumber tonic.",
       "ingredients": [
         "carrot",
         "cantaloupe",
@@ -4218,6 +4306,8 @@
       "cook_minutes": 6,
       "servings": 3,
       "summary": "Warm-spiced autumn press infusing cinnamon stick, whole cloves, and fresh ginger in water, chilled and blended smoothly with sweet carrot, apple, and orange juices.",
+      "image": "carrot/carrot-juices-cozy-spiced-apple-cinnamon-clove-orchard-press.webp",
+      "image_alt": "Ice cubes sit on orange spiced carrot and apple cooler in a clear glass.",
       "ingredients": [
         "carrot",
         "apple",
@@ -4302,6 +4392,8 @@
       "cook_minutes": 5,
       "servings": 3,
       "summary": "Jewel-amber refresher uniting crisp carrot juice, unsweetened cranberry juice, sweet red grape juice, orange, and a chilled infusion of crushed anise seed, cinnamon, and ginger.",
+      "image": "carrot/carrot-juices-tangy-cranberry-grape-anise-autumn-tonic.webp",
+      "image_alt": "A tall glass holds bright red carrot, cranberry, and grape tonic over ice.",
       "ingredients": [
         "carrot",
         "cranberry",
@@ -4393,6 +4485,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Soothing golden afternoon sipper steeping calming chamomile and lemon balm, chilled and stirred with fresh-pressed carrot juice, pure apricot nectar, orange, and ginger.",
+      "image": "carrot/carrot-juices-radiant-apricot-chamomile-lemon-balm-cooler.webp",
+      "image_alt": "A clear glass holds orange carrot, apricot, and chamomile cooler with floating ice.",
       "ingredients": [
         "carrot",
         "apricot",
@@ -4477,6 +4571,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright botanical garden juice pressing sweet carrots, crisp celery stalk, peeled cucumber, sweet apple, fragrant fresh basil leaves, ginger, and a splash of lemon.",
+      "image": "carrot/carrot-juices-zesty-basil-cucumber-celery-garden-press.webp",
+      "image_alt": "A short clear glass holds smooth orange carrot, basil, cucumber, and celery juice.",
       "ingredients": [
         "carrot",
         "celery stalk",
@@ -4563,6 +4659,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-berry carrot refresher blending fresh-pressed carrot juice, sweet blueberries, fresh raspberries, orange juice, pressed apple, and ginger, strained crisp and seed-free.",
+      "image": "carrot/carrot-juices-antioxidant-blueberry-raspberry-orange-elixir.webp",
+      "image_alt": "A short clear glass holds deep red carrot, blueberry, and raspberry juice with a still surface.",
       "ingredients": [
         "carrot",
         "blueberry",
@@ -4640,6 +4738,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp golden wellness tonic whisking fresh-pressed carrot, orange, and apple juices with lively grated ginger, turmeric, cracked black pepper, and a faint whisper of cayenne.",
+      "image": "carrot/carrot-juices-warming-ginger-turmeric-cayenne-morning-shot.webp",
+      "image_alt": "A small glass holds bright orange carrot, ginger, and turmeric tonic with fine foam.",
       "ingredients": [
         "carrot",
         "orange",

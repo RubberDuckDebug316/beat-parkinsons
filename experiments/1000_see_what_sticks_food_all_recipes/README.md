@@ -18,6 +18,8 @@ This directory is the common recipe store for `1000_see_what_sticks_food` and Pa
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Short description of the dish.",
+      "image": "celery-stalk/unique-recipe-slug.webp",
+      "image_alt": "Finished bowl of the plated dish described visually.",
       "ingredients": ["celery stalk", "black pepper", "onion"],
       "ingredient_details": [
         {
@@ -41,7 +43,8 @@ This directory is the common recipe store for `1000_see_what_sticks_food` and Pa
 
 - `core_ingredient` is normalized (`NormalizeRecipeIngredient`) and directly queryable via `TRecipe.HasCoreIngredient` and `TRecipeCatalog.QueryByCoreIngredient`.
 - `ingredients` stores normalized ingredient names used by the WFC constraint solver and multi-ingredient filtering.
-- `cook_minutes`, `ingredient_details`, `equipment`, and `tips` are optional in JSON for backward compatibility and power the full recipe view (serving scaler, printable sheet, ingredient checklist, cook mode, and kitchen tips).
+- `cook_minutes`, `image`, `image_alt`, `ingredient_details`, `equipment`, and `tips` are optional in JSON for backward compatibility and power the full recipe view (serving scaler, printable sheet, ingredient checklist, cook mode, finished-dish photo frame, and kitchen tips).
+- `image` uses the canonical relative path `<core-slug>/<recipe-id>.webp` (or `.jpg`) stored under [`images/`](images/README.md) and served at `recipes/images/<image>`. If omitted in JSON, `recipes.embed` automatically discovers and validates matching files under `images/<core-slug>/<recipe-id>.webp`. See [`images/README.md`](images/README.md) for dimensions, size caps, and visual style standards.
 - Inside `ingredient_details`, numeric `amount` values scale cleanly into kitchen fractions (`1/4`, `1/2`, `1 1/2`, etc.); unmeasured seasonings can omit `amount` and supply `amount_text` (for example `"to taste"` or `"1 pinch"`).
 
 ## Current Coverage

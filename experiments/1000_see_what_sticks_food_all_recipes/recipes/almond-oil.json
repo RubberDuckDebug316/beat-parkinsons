@@ -11,6 +11,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Fragrant morning rolled oats simmered with saffron threads, diced apricots, Medjool dates, chia seeds, and cinnamon, finished off-heat with silky cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-breakfast-golden-saffron-apricot-oats.webp",
+      "image_alt": "Golden saffron oatmeal holds pieces of stewed apricot and a light drizzle of sweet almond oil.",
       "ingredients": [
         "almond oil",
         "oats",
@@ -106,6 +108,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Plush toasted buckwheat groats cooked with mashed banana, warm ginger, and cinnamon, topped with cool blueberries and a glossy ribbon of cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-breakfast-blueberry-banana-buckwheat-porridge.webp",
+      "image_alt": "Fresh blueberries top a creamy buckwheat and banana porridge in a shallow stoneware bowl.",
       "ingredients": [
         "almond oil",
         "buckwheat groats",
@@ -193,6 +197,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Lightly toasted whole-grain bread layered with creamy almond yogurt, sweet orange zest, chopped Medjool dates, halved blackberries, chia seeds, and fragrant cold-pressed almond oil.",
+      "image": "almond-oil/almond-oil-breakfast-orange-yogurt-date-almond-oil-toast.webp",
+      "image_alt": "Whole grain toast is layered with yogurt, orange pieces, blackberries, chopped dates, and chia seeds.",
       "ingredients": [
         "almond oil",
         "whole grain bread",
@@ -288,6 +294,8 @@
       "cook_minutes": 28,
       "servings": 3,
       "summary": "Velvety simmered pearl barley steeped with cinnamon and a whisper of clove, folded with warm pitted dark cherries, shaved 70% dark chocolate, and sweet almond oil.",
+      "image": "almond-oil/almond-oil-breakfast-cherry-cacao-almond-oil-barley.webp",
+      "image_alt": "Warm barley porridge holds dark cherries and fine shavings of chocolate beneath a glossy almond oil drizzle.",
       "ingredients": [
         "almond oil",
         "barley",
@@ -375,6 +383,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Soft skillet-stewed peeled apples perfumed with grated ginger and cinnamon, spooned warm over cool coconut yogurt with fresh raspberries, chia seeds, and sweet almond oil.",
+      "image": "almond-oil/almond-oil-breakfast-ginger-apple-almond-oil-compote-bowl.webp",
+      "image_alt": "Warm apple compote and raspberries sit over coconut yogurt scattered with small dark chia seeds.",
       "ingredients": [
         "almond oil",
         "apple",
@@ -468,6 +478,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Low-heat custardy scrambled eggs gently cooked in sweet culinary almond oil with finely diced sweet red bell pepper, golden turmeric, fresh thyme, cracked black pepper, and basil.",
+      "image": "almond-oil/almond-oil-breakfast-delicate-almond-oil-thyme-pepper-eggs.webp",
+      "image_alt": "Soft scrambled eggs are studded with diced red bell pepper and torn fresh basil leaves.",
       "ingredients": [
         "almond oil",
         "egg",
@@ -556,6 +568,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Cloud-soft steamed butternut squash mashed with warm brewed chamomile tea, minced Medjool dates, crushed anise seed, cinnamon, finely chopped cashews, and cold-pressed almond oil.",
+      "image": "almond-oil/almond-oil-breakfast-chamomile-butternut-almond-oil-bowl.webp",
+      "image_alt": "A swirl of butternut squash mash is topped with chopped cashews and a little sweet almond oil.",
       "ingredients": [
         "almond oil",
         "butternut squash",
@@ -642,6 +656,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Soft carrot-cake morning griddle cakes made with oat flour, finely grated sweet carrot, minced dates, orange zest, ginger, cinnamon, and culinary almond oil.",
+      "image": "almond-oil/almond-oil-breakfast-carrot-date-almond-oil-oat-cakes.webp",
+      "image_alt": "Golden carrot and oat skillet cakes are arranged in a small stack on a pale plate.",
       "ingredients": [
         "almond oil",
         "oats",
@@ -739,6 +755,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Effortless make-ahead mocha oats soaking rolled oats and chia seeds in cooled brewed coffee and oat milk with mashed banana, cinnamon, dark chocolate, and sweet almond oil.",
+      "image": "almond-oil/almond-oil-breakfast-coffee-banana-almond-oil-overnight-oats.webp",
+      "image_alt": "A clear jar of coffee and banana overnight oats is topped with shaved dark chocolate.",
       "ingredients": [
         "almond oil",
         "oats",
@@ -831,6 +849,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Provençal-inspired breakfast parfait layering creamy almond yogurt, ripe diced cantaloupe, halved blackberries, soft dates, fresh spearmint, lavender, and sweet almond oil.",
+      "image": "almond-oil/almond-oil-breakfast-cantaloupe-lavender-almond-oil-parfait.webp",
+      "image_alt": "A clear glass shows layers of cantaloupe, blackberries, and lavender yogurt topped with spearmint.",
       "ingredients": [
         "almond oil",
         "cantaloupe",
@@ -920,6 +940,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic Maghrebi shredded carrot salad refreshed with juicy orange segments, plump chickpeas, finely diced dates, warm cumin, cinnamon, fresh cilantro, and sweet almond oil vinaigrette.",
+      "image": "almond-oil/almond-oil-lunch-moroccan-carrot-orange-almond-oil-salad.webp",
+      "image_alt": "Grated carrots, orange segments, chickpeas, and chopped green herbs are tossed in a shallow bowl.",
       "ingredients": [
         "almond oil",
         "carrot",
@@ -1016,6 +1038,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "French bistro-inspired midday bowl uniting cooked ruby beetroot, peeled diced sweet apple, tender pearl barley, baby arugula, fresh tarragon, and lemon-almond oil vinaigrette.",
+      "image": "almond-oil/almond-oil-lunch-beetroot-apple-tarragon-almond-oil-salad.webp",
+      "image_alt": "Dark beetroot cubes, crisp apple, and barley are tossed with bright arugula in a shallow bowl.",
       "ingredients": [
         "almond oil",
         "beetroot",
@@ -1110,6 +1134,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Velvety one-pot soup simmering sweet butternut squash, sliced celery stalk, fresh ginger, golden turmeric, and sage leaves, crowned at the table with fragrant sweet almond oil.",
+      "image": "almond-oil/almond-oil-lunch-butternut-ginger-sage-almond-oil-bisque.webp",
+      "image_alt": "A bowl of smooth golden butternut squash and ginger bisque has a thin almond oil swirl.",
       "ingredients": [
         "almond oil",
         "butternut squash",
@@ -1204,6 +1230,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Mediterranean grain bowl tossing tender cooked pearl barley with quartered artichoke hearts, peeled cucumber, fresh rosemary, sweet basil, lemon, and cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-lunch-artichoke-cucumber-rosemary-almond-oil-barley.webp",
+      "image_alt": "Pearl barley is tossed with tender artichoke quarters, diced cucumber, and fresh rosemary.",
       "ingredients": [
         "almond oil",
         "barley",
@@ -1299,6 +1327,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light, refreshing bistro chicken salad tossing tender diced chicken, halved seedless grapes, peeled celery stalk, fresh thyme, and baby arugula in lemon-almond oil vinaigrette.",
+      "image": "almond-oil/almond-oil-lunch-poached-chicken-grape-celery-almond-oil-salad.webp",
+      "image_alt": "Poached chicken pieces, halved red grapes, and diced celery sit over peppery arugula.",
       "ingredients": [
         "almond oil",
         "chicken",
@@ -1393,6 +1423,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky chilled summer soup emulsifying juicy cantaloupe, peeled cucumber, fresh spearmint, grated ginger, lime juice, and cold-pressed sweet almond oil into pastel coral velvet.",
+      "image": "almond-oil/almond-oil-lunch-chilled-cantaloupe-cucumber-almond-oil-soup.webp",
+      "image_alt": "Chilled peach-colored cantaloupe and cucumber soup is flecked with mint and finished with an almond oil swirl.",
       "ingredients": [
         "almond oil",
         "cantaloupe",
@@ -1478,6 +1510,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Comforting Levantine mezze lunch featuring warm cumin-mashed chickpeas pooled generously with sweet almond oil, crimson sumac, fresh cilantro, cool cucumber, bell pepper, and warm pita.",
+      "image": "almond-oil/almond-oil-lunch-levantine-chickpea-sumac-almond-oil-plate.webp",
+      "image_alt": "Mashed chickpeas are topped with red pepper, sumac, and cilantro beside cucumber rounds and warm pita.",
       "ingredients": [
         "almond oil",
         "chickpeas",
@@ -1573,6 +1607,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Nourishing Nordic-inspired midday bowl uniting tender cooked buckwheat groats, steamed thin asparagus, flaky cooked salmon, crushed dill seed, lemon, and cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-lunch-flaked-salmon-asparagus-almond-oil-buckwheat.webp",
+      "image_alt": "Flakes of salmon and tender asparagus spears sit on buckwheat groats in a stoneware bowl.",
       "ingredients": [
         "almond oil",
         "salmon",
@@ -1659,6 +1695,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Middle Eastern red lentil potage simmered with sweet carrots, diced apricots, coriander seed, and cumin, blended smooth and finished with cilantro and sweet almond oil.",
+      "image": "almond-oil/almond-oil-lunch-red-lentil-apricot-coriander-almond-oil-soup.webp",
+      "image_alt": "Smooth golden red lentil and apricot soup fills a bowl and is topped with chopped cilantro.",
       "ingredients": [
         "almond oil",
         "red lentils",
@@ -1755,6 +1793,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Bright, gentle vegetable grain bowl pairing quick-steamed broccoli florets and diced sweet bell pepper over warm brown rice, dressed off-heat with crushed fennel seed, basil, lemon, and sweet almond oil.",
+      "image": "almond-oil/almond-oil-lunch-broccoli-bell-pepper-fennel-almond-oil-rice.webp",
+      "image_alt": "Tender broccoli and diced bell peppers sit over brown rice finished with torn basil and pepper.",
       "ingredients": [
         "almond oil",
         "broccoli",
@@ -1849,6 +1889,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Silky wild salmon fillets poached gently in aromatic saffron and fennel-seed broth alongside small broccoli florets, plated over warm pearl barley and finished with cold-pressed almond oil.",
+      "image": "almond-oil/almond-oil-dinner-saffron-poached-salmon-almond-oil-barley.webp",
+      "image_alt": "A saffron-poached salmon fillet rests on warm pearl barley beside broccoli in a shallow golden broth.",
       "ingredients": [
         "almond oil",
         "salmon",
@@ -1943,6 +1985,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Fragrant skillet braise cooking tender chicken thighs with sweet apricots, fresh ginger, cinnamon, and cumin in olive oil, finished off the stove with cold-pressed sweet almond oil and cilantro.",
+      "image": "almond-oil/almond-oil-dinner-moroccan-chicken-apricot-almond-oil-tagine.webp",
+      "image_alt": "Chicken pieces and soft golden apricots fill a bowl of tagine topped with fresh chopped cilantro.",
       "ingredients": [
         "almond oil",
         "chicken",
@@ -2047,6 +2091,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Autumn sheet-pan dinner roasting shaved Brussels sprouts and cubed butternut squash with olive oil and sage, tossed over warm buckwheat and finished generously with sweet almond oil.",
+      "image": "almond-oil/almond-oil-dinner-brussels-squash-sage-almond-oil-buckwheat.webp",
+      "image_alt": "Roasted Brussels sprouts and butternut squash cubes are tossed with cooked buckwheat and sage.",
       "ingredients": [
         "almond oil",
         "brussels sprouts",
@@ -2135,6 +2181,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Savory French-bistro skillet simmering bite-size chicken, sliced button mushrooms, finely diced celery stalk, and fresh thyme in broth, glossed off-heat with sweet almond oil.",
+      "image": "almond-oil/almond-oil-dinner-mushroom-thyme-chicken-almond-oil-skillet.webp",
+      "image_alt": "Chicken pieces, sliced button mushrooms, and diced celery sit in a glossy thyme-scented pan sauce.",
       "ingredients": [
         "almond oil",
         "chicken",
@@ -2231,6 +2279,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Inspired by celebratory Persian havij polo: finely crumbled spiced beef, tender sweet shredded carrot, golden saffron, turmeric, and dates over brown rice finished with sweet almond oil.",
+      "image": "almond-oil/almond-oil-dinner-persian-beef-carrot-saffron-almond-oil-rice.webp",
+      "image_alt": "Saffron-seasoned beef, shredded carrots, and soft dates are spooned over a mound of brown rice.",
       "ingredients": [
         "almond oil",
         "beef",
@@ -2327,6 +2377,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Cozy plant-based skillet ragout stewing plump chickpeas, tender artichoke hearts, sweet red bell pepper, and fresh rosemary in vegetable broth, enriched off-heat with sweet almond oil.",
+      "image": "almond-oil/almond-oil-dinner-chickpea-artichoke-rosemary-almond-oil-ragout.webp",
+      "image_alt": "Chickpeas, tender artichoke quarters, and diced red bell pepper sit in a golden Tuscan ragout.",
       "ingredients": [
         "almond oil",
         "chickpeas",
@@ -2424,6 +2476,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Flaky oven-baked salmon and tender thin asparagus plated over warm brown rice, bathed right out of the oven in a bright orange-zest, fresh tarragon, and sweet almond oil drizzle.",
+      "image": "almond-oil/almond-oil-dinner-baked-salmon-asparagus-tarragon-almond-oil.webp",
+      "image_alt": "A baked salmon fillet and roasted asparagus are served on brown rice with orange zest and tarragon.",
       "ingredients": [
         "almond oil",
         "salmon",
@@ -2520,6 +2574,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Fragrant South Indian-inspired golden chickpea and sweet carrot stew perfumed with curry leaves, coriander seed, turmeric, and ginger, finished off-heat with silky sweet almond oil over brown rice.",
+      "image": "almond-oil/almond-oil-dinner-chickpea-carrot-curry-leaf-almond-oil-bowl.webp",
+      "image_alt": "Golden chickpeas, tender carrot rounds, and curry leaves are spooned over a bed of brown rice.",
       "ingredients": [
         "almond oil",
         "chickpeas",
@@ -2630,6 +2686,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Light maritime dinner steaming sweet clams over softly braised peeled celery stalk, crushed fennel seed, and fresh thyme, ladled over warm barley and finished with cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-dinner-coastal-clams-celery-fennel-almond-oil-barley.webp",
+      "image_alt": "Steamed clams in open shells sit on pearl barley in a light celery and fennel broth.",
       "ingredients": [
         "almond oil",
         "clams",
@@ -2725,6 +2783,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Comforting Central European-inspired skillet of tender lean ground beef, golden button mushrooms, fragrant caraway seed, and rosemary served over fluffy olive-oil mashed potatoes drizzled with sweet almond oil.",
+      "image": "almond-oil/almond-oil-dinner-beef-mushroom-caraway-almond-oil-mash.webp",
+      "image_alt": "Ground beef and sliced mushrooms in a savory glaze are served over soft mashed potatoes.",
       "ingredients": [
         "almond oil",
         "beef",
@@ -2829,6 +2889,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Satin-smooth purple morning smoothie blending wild blueberries, frozen banana, Ceylon cinnamon, fresh ginger, chia seeds, oat milk, and cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-smoothies-blueberry-banana-almond-oil-velvet.webp",
+      "image_alt": "A deep violet blueberry and banana smoothie fills a clear glass with a softly swirled top.",
       "ingredients": [
         "almond oil",
         "blueberry",
@@ -2913,6 +2975,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunshine-bright fat-soluble nutrient smoothie blending tender steamed carrot, sweet orange segments, Medjool dates, turmeric, ginger, black pepper, and cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-smoothies-carrot-orange-turmeric-almond-oil-glow.webp",
+      "image_alt": "A smooth bright orange carrot, turmeric, and almond oil smoothie fills a straight-sided glass.",
       "ingredients": [
         "almond oil",
         "carrot",
@@ -3007,6 +3071,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Decadent cherry-almond truffle shake uniting frozen dark cherries, finely chopped 70% dark chocolate, frozen banana, Ceylon cinnamon, oat milk, and cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-smoothies-dark-cherry-cacao-almond-oil-shake.webp",
+      "image_alt": "A glossy burgundy cherry and dark chocolate shake fills a clear tumbler on pale stone.",
       "ingredients": [
         "almond oil",
         "cherry",
@@ -3084,6 +3150,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Gentle caffeine-free evening smoothie combining chilled chamomile tea, sweet apricots, plump Medjool dates, frozen banana, cinnamon, and velvety cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-smoothies-apricot-chamomile-date-almond-oil-silk.webp",
+      "image_alt": "A creamy light apricot chamomile smoothie fills a clear glass with fine bubbles at the surface.",
       "ingredients": [
         "almond oil",
         "apricot",
@@ -3169,6 +3237,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep jewel-purple blend of frozen blackberries, raspberries, frozen banana, chia seeds, a whisper of culinary lavender, oat milk, and cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-smoothies-blackberry-raspberry-lavender-almond-oil.webp",
+      "image_alt": "A deep berry-red blackberry and raspberry smoothie fills a clear glass on pale wood.",
       "ingredients": [
         "almond oil",
         "blackberry",
@@ -3252,6 +3322,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hydrating pastel-peach smoothie uniting peeled cucumber, ripe cantaloupe, frozen banana, cool spearmint leaves, grated ginger, and cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-smoothies-cucumber-cantaloupe-spearmint-almond-oil.webp",
+      "image_alt": "A pastel cantaloupe and cucumber smoothie has a lightly foamed surface in a clear tumbler.",
       "ingredients": [
         "almond oil",
         "cucumber",
@@ -3337,6 +3409,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant crimson smoothie pairing cooked sweet beetroot, peeled crisp apple, plump Medjool dates, fresh ginger, cinnamon, and cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-smoothies-beetroot-apple-ginger-almond-oil-ruby.webp",
+      "image_alt": "A vivid crimson beetroot, apple, and ginger smoothie sits in a short clear glass.",
       "ingredients": [
         "almond oil",
         "beetroot",
@@ -3424,6 +3498,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cafe-worthy frosted mocha blending chilled brewed coffee, soft Medjool dates, frozen banana, 70% dark chocolate, cinnamon, oat milk, and cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-smoothies-espresso-date-cinnamon-almond-oil-frappe.webp",
+      "image_alt": "A tall clear glass holds a frothy tan coffee and date frappe with fine darker flecks.",
       "ingredients": [
         "almond oil",
         "coffee",
@@ -3509,6 +3585,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright pale-emerald smoothie combining frozen seedless green grapes, peeled celery stalk, cored apple, aromatic shiso leaves, fresh ginger, and cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-smoothies-green-grape-shiso-celery-almond-oil.webp",
+      "image_alt": "A vivid green grape, celery, and shiso smoothie fills a plain clear tumbler.",
       "ingredients": [
         "almond oil",
         "grape",
@@ -3595,6 +3673,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Autumnal pie-in-a-glass smoothie pairing chilled steamed butternut squash, frozen banana, plump dates, warm cinnamon, a pinch of clove, oat milk, and cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-smoothies-butternut-cinnamon-clove-almond-oil-pie.webp",
+      "image_alt": "A thick golden butternut and cinnamon smoothie fills a clear glass with a smooth spiral on top.",
       "ingredients": [
         "almond oil",
         "butternut squash",
@@ -3679,6 +3759,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic golden carotenoid tonic straining crisp sweet carrot, fresh orange juice, ginger, golden turmeric, and a whisper of black pepper, freshly whisked with sweet almond oil.",
+      "image": "almond-oil/almond-oil-juices-citrus-carrot-ginger-almond-oil-emulsion.webp",
+      "image_alt": "A vivid orange carrot and ginger press with a glossy surface fills a small clear glass.",
       "ingredients": [
         "almond oil",
         "carrot",
@@ -3764,6 +3846,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous crimson press straining crisp sweet apple, beetroot, fresh ginger, cinnamon, and lemon juice, briskly whisked with cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-juices-ruby-beet-apple-cinnamon-almond-oil-tonic.webp",
+      "image_alt": "A bright ruby beetroot and apple tonic fills a clear tumbler with a fine pink foam.",
       "ingredients": [
         "almond oil",
         "beetroot",
@@ -3851,6 +3935,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cooling strained garden press pairing juicy cantaloupe, peeled cucumber, fresh sweet basil leaves, and bright lime juice, gently emulsified with cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-juices-cantaloupe-basil-cucumber-almond-oil-cooler.webp",
+      "image_alt": "A pale golden cantaloupe and cucumber cooler sits in a straight clear glass with fine froth.",
       "ingredients": [
         "almond oil",
         "cantaloupe",
@@ -3929,6 +4015,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Polyphenol-rich violet cooler straining seedless red grapes, fresh blueberries, calming lemon balm, and a pitted date, lightly whisked with cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-juices-grape-blueberry-lemon-balm-almond-oil-press.webp",
+      "image_alt": "A deep violet grape and blueberry press fills a rounded glass with a light foam rim.",
       "ingredients": [
         "almond oil",
         "grape",
@@ -4007,6 +4095,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Fragrant amber iced tea combining chilled clove-scented mild black tea, strained sweet apricot-orange nectar, cinnamon, and a silky whisper of cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-juices-black-tea-apricot-clove-almond-oil-cooler.webp",
+      "image_alt": "An orange-amber black tea and apricot cooler is poured over ice in a short glass.",
       "ingredients": [
         "almond oil",
         "black tea",
@@ -4087,6 +4177,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing pale-emerald garden press straining peeled cucumber, celery stalk, sweet apple, cool spearmint, and lime juice, finished with silky cold-pressed sweet almond oil.",
+      "image": "almond-oil/almond-oil-juices-spa-cucumber-celery-spearmint-almond-oil.webp",
+      "image_alt": "A vivid green cucumber and celery drink fills a tumbler with a thin pale foam ring.",
       "ingredients": [
         "almond oil",
         "cucumber",
@@ -4174,6 +4266,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sun-drenched Maghrebi citrus elixir steeping saffron threads and crushed fennel seed into fresh orange juice with Medjool dates and cinnamon, whisked glossy with sweet almond oil.",
+      "image": "almond-oil/almond-oil-juices-moroccan-orange-saffron-fennel-almond-oil.webp",
+      "image_alt": "Golden orange and saffron press fills a clear glass to just below a fine foamy rim.",
       "ingredients": [
         "almond oil",
         "orange",
@@ -4261,6 +4355,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tranquil amber orchard cooler blending chilled chamomile tea, cored sweet apple, fresh ginger, a whisper of rosemary, and a pitted date, strained clean and whisked with sweet almond oil.",
+      "image": "almond-oil/almond-oil-juices-chamomile-apple-rosemary-almond-oil-nectar.webp",
+      "image_alt": "A smooth clear amber chamomile and apple nectar fills a short round glass on pale stone.",
       "ingredients": [
         "almond oil",
         "chamomile",
@@ -4342,6 +4438,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant ruby cooler blending fresh cranberries, pitted dark cherries, fresh orange juice, plump dates, and Ceylon cinnamon, strained smooth and whisked with sweet almond oil.",
+      "image": "almond-oil/almond-oil-juices-cranberry-cherry-cinnamon-almond-oil-press.webp",
+      "image_alt": "A crimson cranberry and cherry cooler is served over clear ice in a low tumbler.",
       "ingredients": [
         "almond oil",
         "cranberry",
@@ -4427,6 +4525,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright botanical pink cooler blending fresh raspberries, peeled cucumber, fragrant shiso leaves, plump Medjool dates, and lime juice, fine-strained and whisked with sweet almond oil.",
+      "image": "almond-oil/almond-oil-juices-raspberry-shiso-date-almond-oil-refresher.webp",
+      "image_alt": "A rosy raspberry, shiso, and date press fills a plain glass with a lightly frothy surface.",
       "ingredients": [
         "almond oil",
         "raspberry",

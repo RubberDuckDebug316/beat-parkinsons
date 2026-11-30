@@ -71,6 +71,21 @@ $RecipesExe = Join-Path $GlyphBuild 'bin/recipes.embed.exe'
 if (!(Test-Path -LiteralPath $RecipesExe)) { $RecipesExe = Join-Path $GlyphBuild 'bin/recipes.embed' }
 & $RecipesExe $Repo (Join-Path $Output 'recipes.json')
 if ($LASTEXITCODE) { exit $LASTEXITCODE }
+$RecipeImagesSource = Join-Path $Repo 'experiments/1000_see_what_sticks_food_all_recipes/images'
+if (Test-Path -LiteralPath $RecipeImagesSource -PathType Container) {
+    $RecipeImagesOutput = Join-Path $Output 'recipes/images'
+    $RecipeImageFiles = Get-ChildItem -LiteralPath $RecipeImagesSource -File -Recurse |
+        Where-Object { $_.Extension -in @('.webp', '.jpg') }
+    foreach ($ImgFile in $RecipeImageFiles) {
+        $RelPath = $ImgFile.FullName.Substring($RecipeImagesSource.Length).TrimStart('\', '/')
+        $DestPath = Join-Path $RecipeImagesOutput $RelPath
+        $DestDir = Split-Path -Parent $DestPath
+        if (!(Test-Path -LiteralPath $DestDir -PathType Container)) {
+            New-Item -ItemType Directory -Path $DestDir -Force | Out-Null
+        }
+        Copy-Item -LiteralPath $ImgFile.FullName -Destination $DestPath -Force
+    }
+}
 
 $NewsArgs = @('-Mdelphi', '-Sa', '-Cr', '-Co', '-Ci', '-gl', "-Fu$SharedUnits",
     "-Fu$Repo/experiments/tools/vendor/wfc/src",

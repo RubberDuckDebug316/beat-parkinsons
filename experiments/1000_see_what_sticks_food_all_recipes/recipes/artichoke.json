@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Pillow-soft eggs folded gently with tender quartered artichoke hearts, diced red bell pepper, fresh basil, a pinch of golden turmeric, and extra-virgin olive oil.",
+      "image": "artichoke/artichoke-breakfast-mediterranean-bell-pepper-scramble.webp",
+      "image_alt": "Soft golden scrambled eggs are folded with sliced artichoke hearts, diced red bell pepper, and torn basil.",
       "ingredients": [
         "artichoke",
         "egg",
@@ -99,6 +101,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Warm whole-grain sourdough spread with silky lemon-dill cashew cream, tender smashed artichoke hearts, peppery baby arugula, and fruity olive oil.",
+      "image": "artichoke/artichoke-breakfast-whipped-cashew-arugula-tartine.webp",
+      "image_alt": "A slice of warm toast supports whipped cashew cream, tender artichoke pieces, and fresh baby arugula.",
       "ingredients": [
         "artichoke",
         "cashew",
@@ -193,6 +197,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Cozy one-pan morning braise of tender artichoke hearts, creamy chickpeas, sweet bell pepper, and fragrant rosemary cradling softly steamed eggs.",
+      "image": "artichoke/artichoke-breakfast-tuscan-chickpea-rosemary-eggs.webp",
+      "image_alt": "Four softly cooked eggs sit among artichoke quarters and chickpeas in a dark cast iron skillet.",
       "ingredients": [
         "artichoke",
         "chickpeas",
@@ -286,6 +292,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Comforting bowl of simmered pearl barley enriched with finely chopped artichokes, diced carrot, celery stalk, fragrant thyme, and a ribbon of olive oil.",
+      "image": "artichoke/artichoke-breakfast-savory-barley-thyme-porridge.webp",
+      "image_alt": "Pearl barley porridge is folded with tender artichoke pieces, diced celery, and small flecks of thyme.",
       "ingredients": [
         "artichoke",
         "barley",
@@ -378,6 +386,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Golden, tender Spanish-style skillet omelet infused with warm saffron threads, thinly sliced baby potatoes, jarred artichoke hearts, and sweet rosemary.",
+      "image": "artichoke/artichoke-breakfast-spanish-saffron-potato-tortilla.webp",
+      "image_alt": "A golden saffron potato tortilla shows artichoke pieces and diced red peppers in its set top.",
       "ingredients": [
         "artichoke",
         "potato",
@@ -473,6 +483,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Nutty cooked buckwheat groats pan-warmed with tender artichoke hearts, ruby sumac, bright celery leaf, wilted arugula, and softly poached eggs.",
+      "image": "artichoke/artichoke-breakfast-buckwheat-sumac-egg-hash.webp",
+      "image_alt": "A poached egg dusted with sumac tops toasted buckwheat, tender artichokes, and wilted greens.",
       "ingredients": [
         "artichoke",
         "buckwheat groats",
@@ -566,6 +578,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Velvety smashed cannellini beans and tender artichokes infused with aromatic fennel seed, cumin, thyme, and olive oil heaped on warm whole-grain toast.",
+      "image": "artichoke/artichoke-breakfast-white-bean-fennel-mash-toast.webp",
+      "image_alt": "A thick slice of whole grain toast is spread with coarse white bean and artichoke mash.",
       "ingredients": [
         "artichoke",
         "white beans",
@@ -660,6 +674,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing no-cook Mediterranean breakfast combining quartered marinated artichokes, tender chickpeas, crisp peeled cucumber, spearmint, and lemony sumac olive oil.",
+      "image": "artichoke/artichoke-breakfast-greek-cucumber-spearmint-bowl.webp",
+      "image_alt": "Artichokes, chickpeas, and diced cucumber are tossed in a bowl with snipped fresh spearmint.",
       "ingredients": [
         "artichoke",
         "chickpeas",
@@ -755,6 +771,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Fluffy oven-baked breakfast frittata studded with pre-sliced button mushrooms, tender artichoke hearts, aromatic tarragon, thyme, and creamy oat milk.",
+      "image": "artichoke/artichoke-breakfast-mushroom-tarragon-baked-frittata.webp",
+      "image_alt": "A golden baked artichoke and mushroom frittata fills a fluted ceramic dish speckled with tarragon.",
       "ingredients": [
         "artichoke",
         "button mushroom",
@@ -847,6 +865,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soothing golden brown-rice porridge simmered in savory broth with finely minced artichokes, grated fresh ginger, turmeric, celery leaf, and fragrant sesame oil.",
+      "image": "artichoke/artichoke-breakfast-turmeric-ginger-brown-rice-congee.webp",
+      "image_alt": "Creamy golden rice and artichoke congee is finished with chopped celery leaves in a stoneware bowl.",
       "ingredients": [
         "artichoke",
         "brown rice",
@@ -939,6 +959,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Sweet pre-cubed butternut squash caramelized in olive oil with tender artichoke hearts, fragrant sage leaves, toasted sliced almonds, and soft skillet eggs.",
+      "image": "artichoke/artichoke-breakfast-butternut-sage-skillet.webp",
+      "image_alt": "Two softly set eggs sit among roasted squash and artichokes, topped with toasted sliced almonds.",
       "ingredients": [
         "artichoke",
         "butternut squash",
@@ -1032,6 +1054,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Crisp whole-grain tortilla folded around creamy almond-basil spread, finely chopped artichoke hearts, wilted baby spinach, and warm cumin.",
+      "image": "artichoke/artichoke-breakfast-spinach-almond-quesadilla.webp",
+      "image_alt": "Golden quesadilla wedges reveal a filling of tender artichoke, spinach, and almond basil spread.",
       "ingredients": [
         "artichoke",
         "almond",
@@ -1125,6 +1149,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Individual baked ramekins layering tender steamed asparagus tips, finely diced artichokes, fragrant tarragon, dill seed, oat milk, and custardy eggs.",
+      "image": "artichoke/artichoke-breakfast-asparagus-dill-cocottes.webp",
+      "image_alt": "Two ceramic ramekins hold softly baked eggs with asparagus and tender artichokes in a creamy base.",
       "ingredients": [
         "artichoke",
         "asparagus",
@@ -1218,6 +1244,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Golden Mediterranean chickpea-flour flatbread baked crisp at the edges and tender inside, studded with sweet artichoke hearts, rosemary, fennel seed, and dressed arugula.",
+      "image": "artichoke/artichoke-breakfast-chickpea-fennel-socca.webp",
+      "image_alt": "A round golden chickpea flatbread is sliced into wedges and topped with artichokes and baby arugula.",
       "ingredients": [
         "artichoke",
         "chickpeas",
@@ -1304,6 +1332,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Creamy lime-kissed avocado spread on whole-grain toast topped with finely diced artichoke hearts, sweet bell pepper, fresh cilantro, and aromatic toasted nigella seeds.",
+      "image": "artichoke/artichoke-breakfast-avocado-nigella-toast.webp",
+      "image_alt": "Mashed avocado and tender artichoke pieces are spread on toast with cilantro and black nigella seeds.",
       "ingredients": [
         "artichoke",
         "avocado",
@@ -1398,6 +1428,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Light, restorative morning soup simmering shredded poached chicken, halved artichoke hearts, tender celery stalk, ginger, turmeric, and celery leaf in fragrant broth.",
+      "image": "artichoke/artichoke-breakfast-poached-chicken-celery-broth-bowl.webp",
+      "image_alt": "Shredded poached chicken and artichoke quarters sit in a golden celery broth topped with celery leaves.",
       "ingredients": [
         "artichoke",
         "chicken",
@@ -1497,6 +1529,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Silky dairy-free bistro soup pureeing tender artichoke hearts, sweet celery stalk, soaked cashews, bay leaf, and aromatic French tarragon into a cloud-smooth bowl.",
+      "image": "artichoke/artichoke-lunch-velvety-tarragon-cashew-soup.webp",
+      "image_alt": "A pale creamy artichoke and cashew soup is garnished with fresh tarragon in a stoneware bowl.",
       "ingredients": [
         "artichoke",
         "cashew",
@@ -1598,6 +1632,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Lightly pan-warmed artichoke hearts and chickpeas tossed with bright lemon juice, olive oil, garden spearmint, and tender baby arugula.",
+      "image": "artichoke/artichoke-lunch-roman-chickpea-spearmint-salad.webp",
+      "image_alt": "Warm artichoke quarters and chickpeas are layered over greens with scattered fresh spearmint leaves.",
       "ingredients": [
         "artichoke",
         "chickpeas",
@@ -1684,6 +1720,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant Moroccan-accented lunch salad uniting quartered artichokes, silky carrot ribbons, juicy orange segments, toasted almonds, cilantro, and warm cumin-coriander dressing.",
+      "image": "artichoke/artichoke-lunch-shaved-carrot-orange-almond-slaw.webp",
+      "image_alt": "Carrot ribbons, orange segments, artichoke quarters, and toasted sliced almonds sit in a citrus-dressed salad.",
       "ingredients": [
         "artichoke",
         "carrot",
@@ -1776,6 +1814,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Earthy-sweet grain bowl combining cooked pearl barley, tender artichokes, pre-steamed ruby beetroot cubes, baby arugula, thyme, and fragrant walnut oil.",
+      "image": "artichoke/artichoke-lunch-barley-beetroot-walnut-oil-bowl.webp",
+      "image_alt": "Tender artichoke quarters and beetroot cubes top warm barley and arugula in a shallow bowl.",
       "ingredients": [
         "artichoke",
         "barley",
@@ -1868,6 +1908,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright, omega-3-rich lunch pairing tender flaked poached salmon with marinated artichokes, peeled cucumber, fresh basil, celery leaf, and tangy sumac vinaigrette.",
+      "image": "artichoke/artichoke-lunch-salmon-cucumber-sumac-salad.webp",
+      "image_alt": "Flaked salmon is served with cucumber rounds and artichoke quarters dusted with ground sumac.",
       "ingredients": [
         "artichoke",
         "salmon",
@@ -1963,6 +2005,8 @@
       "cook_minutes": 16,
       "servings": 4,
       "summary": "Emerald-green lunch soup simmering tender broccoli florets, artichoke hearts, celery stalk, and aromatic dill seed, pureed luxuriously with soaked cashews.",
+      "image": "artichoke/artichoke-lunch-broccoli-dill-green-bisque.webp",
+      "image_alt": "A ceramic bowl holds smooth green broccoli and artichoke soup with fine dill seed flecks.",
       "ingredients": [
         "artichoke",
         "broccoli",
@@ -2056,6 +2100,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Whole-grain flatbread layered with garlicky smashed white beans, golden baked artichoke hearts, sweet bell pepper strips, rosemary, and fresh arugula.",
+      "image": "artichoke/artichoke-lunch-white-bean-rosemary-flatbread.webp",
+      "image_alt": "Four flatbread squares are topped with artichoke pieces, red pepper strips, and fresh arugula.",
       "ingredients": [
         "artichoke",
         "white beans",
@@ -2151,6 +2197,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Fragrant southern-French stew gently braising tender artichokes and chickpeas in bright orange juice, thyme, bay leaf, fennel seed, and extra-virgin olive oil.",
+      "image": "artichoke/artichoke-lunch-provencal-fennel-orange-chickpea-pot.webp",
+      "image_alt": "Artichoke quarters and chickpeas sit in a warm golden broth with fennel and orange.",
       "ingredients": [
         "artichoke",
         "chickpeas",
@@ -2250,6 +2298,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Savory-sweet harvest bowl tossing tender caramelized artichokes and nutty buckwheat groats with diced crisp apple, dried cranberries, sage, and toasted walnut oil.",
+      "image": "artichoke/artichoke-lunch-buckwheat-cranberry-apple-bowl.webp",
+      "image_alt": "Cooked buckwheat is tossed with artichoke quarters, tender apple pieces, and dried cranberries.",
       "ingredients": [
         "artichoke",
         "buckwheat groats",
@@ -2342,6 +2392,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Bright Italian spring grain salad uniting chewy-tender cooked farro with steamed asparagus pieces, quartered artichokes, fresh basil, toasted almonds, and lemon olive oil.",
+      "image": "artichoke/artichoke-lunch-asparagus-basil-farro-salad.webp",
+      "image_alt": "Warm farro is tossed with artichokes, asparagus pieces, basil, and toasted sliced almonds.",
       "ingredients": [
         "artichoke",
         "asparagus",
@@ -2435,6 +2487,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light, savory lunch cups pairing shredded poached chicken and finely chopped artichokes with crisp celery stalk, sliced almonds, tarragon, and silky cashew-olive oil dressing.",
+      "image": "artichoke/artichoke-lunch-poached-chicken-tarragon-lettuce-wraps.webp",
+      "image_alt": "Three tender lettuce cups hold poached chicken, chopped artichokes, and fresh tarragon.",
       "ingredients": [
         "artichoke",
         "chicken",
@@ -2533,6 +2587,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Velvety split red lentils simmered until creamy with tender artichoke hearts, ginger, turmeric, toasted cumin, ground coriander, and fresh cilantro.",
+      "image": "artichoke/artichoke-lunch-turmeric-red-lentil-dal.webp",
+      "image_alt": "A bowl of golden red lentil dal shows tender artichoke quarters and chopped fresh cilantro.",
       "ingredients": [
         "artichoke",
         "red lentils",
@@ -2632,6 +2688,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Coarsely smashed chickpeas and tender artichokes folded with crisp red bell pepper, celery stalk, dill seed, and lemony olive oil on soft whole-grain bread.",
+      "image": "artichoke/artichoke-lunch-chickpea-bell-pepper-sandwich-spread.webp",
+      "image_alt": "Two sandwich halves show creamy artichoke and chickpea salad with diced sweet bell pepper.",
       "ingredients": [
         "artichoke",
         "chickpeas",
@@ -2725,6 +2783,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Savory Asian-inspired lunch bowl pairing pan-seared artichoke hearts and tender grated carrot with warm brown rice, crisp cucumber, fresh cilantro, and toasted sesame-ginger glaze.",
+      "image": "artichoke/artichoke-lunch-sesame-ginger-carrot-brown-rice-bowl.webp",
+      "image_alt": "Seared artichokes and carrot matchsticks top brown rice beside diced cucumber and fresh cilantro.",
       "ingredients": [
         "artichoke",
         "brown rice",
@@ -2823,6 +2883,8 @@
       "cook_minutes": 10,
       "servings": 3,
       "summary": "Tender whole-grain fusilli tossed with quartered artichokes, soft oil-packed sun-dried tomatoes, baby arugula, fresh basil, aromatic summer savory, and olive oil.",
+      "image": "artichoke/artichoke-lunch-summer-savory-pasta-salad.webp",
+      "image_alt": "Spiral pasta is tossed with artichoke quarters, sun-dried tomato strips, arugula, and basil.",
       "ingredients": [
         "artichoke",
         "whole wheat pasta",
@@ -2917,6 +2979,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Aromatic golden broth infused with saffron threads, bay leaf, and fresh thyme, swimming with fork-tender artichoke hearts, sweet carrot coins, and celery stalk.",
+      "image": "artichoke/artichoke-lunch-saffron-celery-golden-broth.webp",
+      "image_alt": "Carrot rounds, sliced celery, and tender artichoke quarters sit in a clear golden saffron broth.",
       "ingredients": [
         "artichoke",
         "celery stalk",
@@ -3015,6 +3079,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Juicy boneless chicken thighs gently braised in fragrant lemon-herb broth with plump artichoke hearts, rosemary, thyme, bay leaf, and fruity olive oil.",
+      "image": "artichoke/artichoke-dinner-lemon-rosemary-braised-chicken.webp",
+      "image_alt": "Braised chicken pieces and tender artichoke hearts fill a shallow bowl of silky rosemary lemon sauce.",
       "ingredients": [
         "artichoke",
         "chicken",
@@ -3114,6 +3180,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Moist, flaky salmon fillets nestled atop a fragrant golden ragout of tender artichokes, sweet celery stalk, fennel seed, saffron broth, and fresh tarragon.",
+      "image": "artichoke/artichoke-dinner-salmon-saffron-fennel-ragout.webp",
+      "image_alt": "Two salmon portions are served over artichoke and fennel ragout in golden saffron broth.",
       "ingredients": [
         "artichoke",
         "salmon",
@@ -3212,6 +3280,8 @@
       "cook_minutes": 16,
       "servings": 4,
       "summary": "Comforting pasta night coating tender whole-grain penne, golden pre-sliced button mushrooms, and artichoke hearts in a velvety sage-and-thyme cashew cream sauce.",
+      "image": "artichoke/artichoke-dinner-cashew-mushroom-penne.webp",
+      "image_alt": "Whole wheat penne is coated in creamy cashew sauce with sliced mushrooms and tender artichokes.",
       "ingredients": [
         "artichoke",
         "button mushroom",
@@ -3305,6 +3375,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Aromatic slow-simmered North African stew bringing together tender artichokes, chickpeas, jammy dried apricots, cinnamon, cumin, coriander, and bright fresh cilantro.",
+      "image": "artichoke/artichoke-dinner-moroccan-chickpea-apricot-tagine.webp",
+      "image_alt": "An artichoke, chickpea, and apricot tagine is served over fluffy couscous topped with chopped cilantro.",
       "ingredients": [
         "artichoke",
         "chickpeas",
@@ -3406,6 +3478,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Caramelized oven-roasted artichoke hearts, broccoli florets, and sweet bell peppers finished warm from the oven with fresh basil, toasted almonds, lemon zest, and walnut oil.",
+      "image": "artichoke/artichoke-dinner-sheet-pan-broccoli-walnut-gremolata.webp",
+      "image_alt": "Roasted artichokes, broccoli florets, and sweet pepper strips are scattered with toasted sliced almonds.",
       "ingredients": [
         "artichoke",
         "broccoli",
@@ -3498,6 +3572,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Hearty countryside stew simmering creamy white beans, artichoke hearts, sweet diced carrot, celery stalk, sage, rosemary, and bay leaf in savory olive-oil broth.",
+      "image": "artichoke/artichoke-dinner-tuscan-white-bean-sage-stew.webp",
+      "image_alt": "Tender artichoke quarters, cannellini beans, and diced carrots fill a shallow bowl of golden stew.",
       "ingredients": [
         "artichoke",
         "white beans",
@@ -3605,6 +3681,8 @@
       "cook_minutes": 30,
       "servings": 4,
       "summary": "Effortless baking-dish supper roasting tender chicken thighs alongside sweet pre-cubed butternut squash, plump artichokes, fresh thyme, sage, and olive oil.",
+      "image": "artichoke/artichoke-dinner-baked-chicken-butternut-thyme.webp",
+      "image_alt": "Baked chicken thighs are plated with tender artichoke quarters and roasted butternut squash cubes.",
       "ingredients": [
         "artichoke",
         "chicken",
@@ -3696,6 +3774,8 @@
       "cook_minutes": 28,
       "servings": 3,
       "summary": "Creamy, low-stir pearl barley orzotto simmered with tender artichokes, bright green asparagus pieces, silky cashew cream, olive oil, and fragrant French tarragon.",
+      "image": "artichoke/artichoke-dinner-barley-risotto-asparagus-tarragon.webp",
+      "image_alt": "Creamy pearl barley risotto holds artichoke quarters, asparagus pieces, and fresh tarragon.",
       "ingredients": [
         "artichoke",
         "barley",
@@ -3789,6 +3869,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Festive coastal one-skillet supper warming saffron-infused brown rice with sweet red bell pepper, plump artichokes, bay leaf, olive oil, and tender baby clams.",
+      "image": "artichoke/artichoke-dinner-spanish-brown-rice-clam-paella.webp",
+      "image_alt": "Brown rice with saffron, baby clams, artichokes, and diced peppers is served with lemon wedges.",
       "ingredients": [
         "artichoke",
         "brown rice",
@@ -3888,6 +3970,8 @@
       "cook_minutes": 45,
       "servings": 4,
       "summary": "Deeply comforting braised beef tips simmered until fork-tender with sweet carrots, celery stalk, halved artichokes, rosemary, thyme, and bay leaf.",
+      "image": "artichoke/artichoke-dinner-braised-beef-carrot-thyme.webp",
+      "image_alt": "Tender chunks of beef, carrot rounds, and artichoke hearts sit in a glossy brown braising broth.",
       "ingredients": [
         "artichoke",
         "beef",
@@ -3994,6 +4078,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Warm Middle Eastern sheet-pan dinner roasting halved artichokes, tender Brussels sprouts, and chickpeas in olive oil, cumin, and sumac, crowned with fresh cilantro.",
+      "image": "artichoke/artichoke-dinner-brussels-chickpea-sumac-sheet-pan.webp",
+      "image_alt": "Roasted Brussels sprouts, halved artichokes, and chickpeas are tossed with dark sumac and chopped cilantro.",
       "ingredients": [
         "artichoke",
         "brussels sprouts",
@@ -4087,6 +4173,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Plush stone-ground cornmeal polenta spooned into warm bowls and crowned with a juicy olive-oil ragout of artichokes, sweet bell pepper, thyme, and torn basil.",
+      "image": "artichoke/artichoke-dinner-silky-polenta-basil-ragout.webp",
+      "image_alt": "Soft golden polenta is topped with an artichoke and red pepper ragout and fresh torn basil.",
       "ingredients": [
         "artichoke",
         "polenta",
@@ -4181,6 +4269,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Foil-or-parchment steamed salmon fillets baked gently alongside tender artichokes, sweet orange segments, crushed fennel and dill seeds, and extra-virgin olive oil.",
+      "image": "artichoke/artichoke-dinner-baked-salmon-parcels-orange-dill.webp",
+      "image_alt": "A baked salmon fillet with orange slices sits among artichokes on an opened parchment parcel.",
       "ingredients": [
         "artichoke",
         "salmon",
@@ -4266,6 +4356,8 @@
       "cook_minutes": 28,
       "servings": 3,
       "summary": "Sweet roasted bell pepper halves overflowing with tender brown rice, chopped artichokes, velvety cashew-basil cream, thyme, and olive oil.",
+      "image": "artichoke/artichoke-dinner-cashew-stuffed-bell-peppers.webp",
+      "image_alt": "Two roasted red pepper halves hold a creamy filling of artichoke pieces, brown rice, and herbs.",
       "ingredients": [
         "artichoke",
         "bell pepper",
@@ -4360,6 +4452,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Classic Greek *anginares a la polita* reimagined for effortless home cooking: artichokes, baby potatoes, and sweet carrots braised in golden turmeric-lemon olive-oil broth.",
+      "image": "artichoke/artichoke-dinner-greek-lemon-dill-potato-pot.webp",
+      "image_alt": "Artichoke quarters, soft potatoes, and carrot rounds are served in golden lemon broth with celery leaves.",
       "ingredients": [
         "artichoke",
         "potato",
@@ -4466,6 +4560,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Hearty Eastern-European-inspired bake uniting cooked buckwheat groats, ruby pre-cooked beetroot, tender artichokes, fragrant sage, toasted almonds, and walnut oil.",
+      "image": "artichoke/artichoke-dinner-buckwheat-beetroot-sage-bake.webp",
+      "image_alt": "A ceramic baking dish holds buckwheat, ruby beetroot, and roasted artichoke hearts with toasted sliced almonds.",
       "ingredients": [
         "artichoke",
         "buckwheat groats",
@@ -4558,6 +4654,8 @@
       "cook_minutes": 12,
       "servings": 3,
       "summary": "Savory weeknight skillet tossing bite-sized chicken, pre-sliced button mushrooms, tender broccoli florets, and artichokes in a glossy ginger-sesame glaze over brown rice.",
+      "image": "artichoke/artichoke-dinner-ginger-sesame-mushroom-chicken-stir-fry.webp",
+      "image_alt": "Glossy chicken pieces, mushrooms, broccoli, and artichokes are served over a bed of brown rice.",
       "ingredients": [
         "artichoke",
         "button mushroom",
@@ -4658,6 +4756,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Light, briny-sweet French coastal bowl simmering artichokes, fragrant fennel seed, golden saffron, bay leaf, thyme, and tender baby clams in olive-oil broth.",
+      "image": "artichoke/artichoke-dinner-provencal-clams-fennel-broth-supper.webp",
+      "image_alt": "Tender artichoke quarters and baby clams fill a golden broth bowl beside slices of crusty bread.",
       "ingredients": [
         "artichoke",
         "clams",

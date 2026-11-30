@@ -11,6 +11,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Sunlit Latin breakfast scramble gently cooking soft eggs in warm annatto-infused olive oil with sweet red bell pepper, cumin, cracked black pepper, fresh cilantro, and crisp baby arugula.",
+      "image": "annatto/annatto-breakfast-yucatan-bell-pepper-egg-scramble.webp",
+      "image_alt": "Golden annatto scrambled eggs with red bell pepper and chopped cilantro are served beside baby arugula.",
       "ingredients": [
         "annatto",
         "olive oil",
@@ -106,6 +108,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Warm Caribbean-inspired savory-sweet grain bowl tossing cooked brown rice, chickpeas, and caramelized ripe banana coins in golden annatto olive oil with thyme, cinnamon, cilantro, and lime.",
+      "image": "annatto/annatto-breakfast-caribbean-golden-banana-chickpea-bowl.webp",
+      "image_alt": "Caramelized banana slices sit beside golden chickpeas and brown rice topped with chopped cilantro.",
       "ingredients": [
         "annatto",
         "olive oil",
@@ -208,6 +212,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Inspired by ancient Mesoamerican cacao-achiote drinks, simmering rolled oats in almond milk with ground annatto, dark chocolate, Ceylon cinnamon, a tiny whisper of cayenne, ripe banana, and toasted almonds.",
+      "image": "annatto/annatto-breakfast-mayan-cacao-annatto-cinnamon-oats.webp",
+      "image_alt": "Banana slices and toasted almonds top a bowl of dark chocolate and annatto oats.",
       "ingredients": [
         "annatto",
         "dark chocolate",
@@ -303,6 +309,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Warm savory whole-grain breakfast hash pairing cubed butternut squash and toasted buckwheat groats with annatto-tinted olive oil, ground cumin, coriander seed, black pepper, and fresh cilantro.",
+      "image": "annatto/annatto-breakfast-golden-butternut-buckwheat-skillet.webp",
+      "image_alt": "Golden butternut squash cubes and buckwheat are tossed with annatto spices and chopped cilantro.",
       "ingredients": [
         "annatto",
         "butternut squash",
@@ -394,6 +402,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Glowing amber morning bowl warming cooked pearl barley in oat milk tinted softly with ground annatto, diced sweet apple, fresh orange zest, cinnamon, clove, and toasted almonds.",
+      "image": "annatto/annatto-breakfast-orange-clove-golden-barley-bowl.webp",
+      "image_alt": "A bowl of warm golden barley holds diced apple, orange zest, and toasted sliced almonds.",
       "ingredients": [
         "annatto",
         "barley",
@@ -493,6 +503,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Savory crisp whole-grain sourdough layered with golden annatto-olive oil sautéed button mushrooms, fresh thyme, cracked black pepper, baby arugula, and gently cooked eggs.",
+      "image": "annatto/annatto-breakfast-mushroom-thyme-achiote-toast.webp",
+      "image_alt": "Two sourdough toasts hold baby arugula, golden sautéed mushroom slices, and softly scrambled eggs.",
       "ingredients": [
         "annatto",
         "button mushroom",
@@ -587,6 +599,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Velvety golden breakfast polenta whisked into almond milk tinted with annatto, grated sweet carrot, fresh ginger, cinnamon, chopped Medjool date, and toasted sliced almonds.",
+      "image": "annatto/annatto-breakfast-carrot-ginger-almond-polenta.webp",
+      "image_alt": "Creamy golden carrot polenta is topped with toasted sliced almonds in a shallow ceramic bowl.",
       "ingredients": [
         "annatto",
         "carrot",
@@ -686,6 +700,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Vibrant plant-based skillet hash tossing rinsed chickpeas, diced sweet bell pepper, crisp celery stalk, cumin, turmeric, cilantro, and golden annatto-infused sunflower oil.",
+      "image": "annatto/annatto-breakfast-achiote-chickpea-celery-hash.webp",
+      "image_alt": "An annatto chickpea hash with diced celery and red bell pepper is scattered with fresh cilantro.",
       "ingredients": [
         "annatto",
         "chickpeas",
@@ -787,6 +803,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead sunlit chia pudding whisked with cashew milk, a subtle pinch of ground annatto, orange juice, fresh ginger, and cinnamon, crowned with snipped apricots, almonds, and flaxseed oil.",
+      "image": "annatto/annatto-breakfast-apricot-orange-annatto-chia-bowl.webp",
+      "image_alt": "A jar of golden chia pudding is topped with chopped apricots, orange zest, and sliced almonds.",
       "ingredients": [
         "annatto",
         "chia seed",
@@ -887,6 +905,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Comforting leftover brown rice gently simmered in creamy oat milk with a golden touch of ground annatto, sweet Medjool dates, cinnamon, orange zest, and chopped roasted cashews.",
+      "image": "annatto/annatto-breakfast-golden-brown-rice-date-cashew-porridge.webp",
+      "image_alt": "Chopped roasted cashews and orange zest top a bowl of creamy brown rice porridge with dates.",
       "ingredients": [
         "annatto",
         "brown rice",
@@ -979,6 +999,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Bright sunlit broth inspired by Yucatán sopa de lima, simmering tender chicken strips, celery stalk, sweet bell pepper, cumin, clove, orange, lime, cilantro, and golden annatto oil.",
+      "image": "annatto/annatto-lunch-yucatan-citrus-chicken-sopa-broth.webp",
+      "image_alt": "Shredded chicken pieces, diced peppers, and celery sit in a red-gold annatto citrus broth.",
       "ingredients": [
         "annatto",
         "chicken",
@@ -1094,6 +1116,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Vibrant golden Latin yellow rice tossing warm cooked brown rice and chickpeas in annatto-infused olive oil with sweet bell pepper, carrot, cumin, coriander seed, bay leaf, and cilantro.",
+      "image": "annatto/annatto-lunch-arroz-amarillo-chickpea-pepper-bowl.webp",
+      "image_alt": "Golden annatto rice is tossed with chickpeas, diced sweet peppers, and fresh cilantro.",
       "ingredients": [
         "annatto",
         "brown rice",
@@ -1201,6 +1225,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Warm cooked brown rice topped with tender flaked salmon, cool cucumber ribbons, sweet orange segments, and fresh cilantro drizzled with a luminous warm annatto-citrus olive oil dressing.",
+      "image": "annatto/annatto-lunch-achiote-salmon-cucumber-orange-bowl.webp",
+      "image_alt": "Orange-colored salmon flakes sit on brown rice with cucumber ribbons, orange segments, and cilantro.",
       "ingredients": [
         "annatto",
         "olive oil",
@@ -1303,6 +1329,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Glowing sunset bisque blending tender butternut squash, sweet carrots, raw cashews, warm ground annatto, cumin, ginger, cracked black pepper, and fresh orange juice.",
+      "image": "annatto/annatto-lunch-velvety-butternut-carrot-achiote-soup.webp",
+      "image_alt": "A stoneware bowl holds velvety golden butternut and carrot soup with a faint pepper-speckled swirl.",
       "ingredients": [
         "annatto",
         "butternut squash",
@@ -1409,6 +1437,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Jewel-bright grain salad tossing warm cooked pearl barley, tender ruby beetroot wedges, sweet orange, peppery arugula, toasted almonds, and sumac in warm annatto-infused olive oil.",
+      "image": "annatto/annatto-lunch-roasted-beetroot-orange-arugula-barley.webp",
+      "image_alt": "Beetroot wedges, sweet orange, and toasted sliced almonds are scattered over arugula and golden barley.",
       "ingredients": [
         "annatto",
         "olive oil",
@@ -1504,6 +1534,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Comforting Caribbean habichuelas guisadas simmering tender cannellini beans and cubed butternut squash in savory annatto-infused olive oil with bell pepper, celery stalk, bay leaf, cumin, and cilantro.",
+      "image": "annatto/annatto-lunch-caribbean-habichuelas-white-bean-stew.webp",
+      "image_alt": "White beans and diced vegetables fill a bowl of red-gold annatto stew topped with cilantro.",
       "ingredients": [
         "annatto",
         "olive oil",
@@ -1612,6 +1644,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Tender-crisp steamed broccoli florets tossed with crisp sweet bell pepper, diced apple, celery stalk, and toasted almonds in a zesty annatto-sunflower oil, coriander, and lime dressing.",
+      "image": "annatto/annatto-lunch-broccoli-bell-pepper-almond-citrus-salad.webp",
+      "image_alt": "Broccoli florets and diced peppers are tossed in golden dressing and scattered with toasted sliced almonds.",
       "ingredients": [
         "annatto",
         "sunflower oil",
@@ -1714,6 +1748,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Juicy shredded chicken quickly warmed in orange-achiote glaze with cumin and black pepper, rolled inside soft whole-grain wraps with cool cucumber, crisp bell pepper, and fresh cilantro.",
+      "image": "annatto/annatto-lunch-achiote-chicken-cucumber-cilantro-wraps.webp",
+      "image_alt": "Two sliced whole grain wraps reveal orange achiote chicken, crisp cucumber sticks, and red peppers.",
       "ingredients": [
         "annatto",
         "chicken",
@@ -1820,6 +1856,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Savory midday skillet sautéing sliced button mushrooms and tender artichoke hearts in golden annatto olive oil with thyme, cracked black pepper, cooked buckwheat groats, and fresh sweet basil.",
+      "image": "annatto/annatto-lunch-mushroom-artichoke-buckwheat-skillet.webp",
+      "image_alt": "Golden buckwheat is tossed with browned mushroom slices, quartered artichoke hearts, and torn basil.",
       "ingredients": [
         "annatto",
         "olive oil",
@@ -1914,6 +1952,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Make-ahead Latin lunch salad combining tender chickpeas, cooked brown rice, grated sweet carrot, diced cucumber, ground coriander, cilantro, and a zesty warm-bloomed annatto-lime olive oil.",
+      "image": "annatto/annatto-lunch-latin-chickpea-carrot-coriander-salad.webp",
+      "image_alt": "Chickpeas, grated carrot, diced cucumber, and golden grains are tossed with fresh chopped coriander.",
       "ingredients": [
         "annatto",
         "olive oil",
@@ -2015,6 +2055,8 @@
       "cook_minutes": 26,
       "servings": 3,
       "summary": "Vibrant Yucatán-style boneless chicken thighs, sweet bell peppers, and carrots marinated quickly in golden annatto, fresh orange juice, cumin, coriander, clove, and olive oil on one parchment-lined tray.",
+      "image": "annatto/annatto-dinner-yucatan-sheet-pan-achiote-chicken-peppers.webp",
+      "image_alt": "Roast achiote chicken pieces are plated with carrots and sweet peppers beneath orange zest and cilantro.",
       "ingredients": [
         "annatto",
         "chicken",
@@ -2122,6 +2164,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky oven-baked salmon fillets and bright asparagus spears brushed with warm golden annatto olive oil, sweet orange juice, cumin, cracked black pepper, and fresh cilantro.",
+      "image": "annatto/annatto-dinner-golden-citrus-baked-salmon-asparagus.webp",
+      "image_alt": "Two golden baked salmon portions are served with asparagus, chopped cilantro, and fine orange zest.",
       "ingredients": [
         "annatto",
         "salmon",
@@ -2216,6 +2260,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender sliced lean sirloin quickly seared in golden annatto-infused rice bran oil with thyme, cumin, cracked black pepper, and lime, served over warm brown rice with crisp-tender broccoli.",
+      "image": "annatto/annatto-dinner-caribbean-annatto-sirloin-broccoli-rice.webp",
+      "image_alt": "Seared beef strips and broccoli florets are tossed in annatto pan juices over cooked brown rice.",
       "ingredients": [
         "annatto",
         "beef",
@@ -2322,6 +2368,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Cozy golden plant-based stew simmering cubed butternut squash, chickpeas, celery stalk, bay leaf, cinnamon, clove, sweet orange juice, and warm ground annatto in savory vegetable broth.",
+      "image": "annatto/annatto-dinner-yucatan-butternut-chickpea-clove-stew.webp",
+      "image_alt": "Soft butternut squash cubes and chickpeas sit in a glossy golden annatto and clove stew.",
       "ingredients": [
         "annatto",
         "butternut squash",
@@ -2429,6 +2477,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Beloved Puerto Rican comfort stew reimagined with nutty pearl barley, tender chicken strips, sweet bell pepper, carrot, celery stalk, bay leaf, cilantro, and golden annatto olive oil.",
+      "image": "annatto/annatto-dinner-caribbean-asopao-chicken-barley-stew.webp",
+      "image_alt": "Chicken pieces, pearl barley, and chopped peppers fill a golden annatto stew finished with cilantro.",
       "ingredients": [
         "annatto",
         "chicken",
@@ -2536,6 +2586,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Briny littleneck clams steamed open in golden annatto-tinted olive oil broth with sweet bell pepper, celery stalk, ground cumin, cracked black pepper, bright lime, and fresh cilantro.",
+      "image": "annatto/annatto-dinner-coastal-latin-annatto-clams-cilantro.webp",
+      "image_alt": "Open steamed clams sit in golden annatto broth with diced peppers and chopped fresh cilantro.",
       "ingredients": [
         "annatto",
         "clams",
@@ -2636,6 +2688,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Caramelized halved Brussels sprouts, cubed butternut squash, and crisp chickpeas roasted in golden annatto-infused olive oil with rosemary, cracked pepper, orange zest, and toasted almonds.",
+      "image": "annatto/annatto-dinner-sheet-pan-brussels-squash-almond-traybake.webp",
+      "image_alt": "Roasted Brussels sprouts and golden squash cubes are tossed with chickpeas and toasted sliced almonds.",
       "ingredients": [
         "annatto",
         "olive oil",
@@ -2736,6 +2790,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Savory one-pan toasted buckwheat groats steamed in vegetable broth with golden annatto-seared button mushrooms, sweet bell pepper, cumin, cracked black pepper, and torn fresh basil.",
+      "image": "annatto/annatto-dinner-peruvian-mushroom-basil-buckwheat-skillet.webp",
+      "image_alt": "Cooked buckwheat and golden mushroom slices are mixed with torn basil in a shallow ceramic bowl.",
       "ingredients": [
         "annatto",
         "buckwheat groats",
@@ -2836,6 +2892,8 @@
       "cook_minutes": 28,
       "servings": 3,
       "summary": "Fork-tender sliced lean beef sirloin gently simmered in rich golden annatto-tomato broth with sweet carrot coins, celery stalk, rosemary, bay leaf, and sweet orange over nutty pearl barley.",
+      "image": "annatto/annatto-dinner-achiote-rosemary-braised-beef-barley.webp",
+      "image_alt": "Braised beef, tender carrot rounds, and sliced celery are spooned over cooked pearl barley.",
       "ingredients": [
         "annatto",
         "beef",
@@ -2943,6 +3001,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Vibrant island-inspired dinner pairing sheet-pan roasted chickpeas and sweet bell peppers in golden annatto-thyme oil with warm brown rice, toasted cashews, sweet orange segments, and cilantro.",
+      "image": "annatto/annatto-dinner-golden-caribbean-chickpea-thyme-rice.webp",
+      "image_alt": "Roasted chickpeas, orange segments, sweet peppers, and cashews top a bowl of golden annatto rice.",
       "ingredients": [
         "annatto",
         "chickpeas",
@@ -3044,6 +3104,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Glowing tropical-citrus smoothie blending frozen sweet mango, fresh orange, steamed carrot, creamy soaked cashews, ginger, cinnamon, chia seed, and a subtle earthy pinch of ground annatto.",
+      "image": "annatto/annatto-smoothie-sunset-mango-orange-carrot.webp",
+      "image_alt": "A thick golden mango, orange, and carrot smoothie fills a transparent glass on pale wood.",
       "ingredients": [
         "annatto",
         "mango",
@@ -3144,6 +3206,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Honoring traditional Mesoamerican cacao-achiote elixirs, blending almond milk, dark chocolate, frozen banana, Medjool date, smooth almond butter, ground annatto, cinnamon, and a whisper of cayenne.",
+      "image": "annatto/annatto-smoothie-mayan-cacao-cinnamon-cayenne.webp",
+      "image_alt": "A creamy dark brown chocolate, banana, and annatto smoothie fills a short clear glass.",
       "ingredients": [
         "annatto",
         "dark chocolate",
@@ -3237,6 +3301,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Satin-smooth marigold smoothie combining plump apricots, sweet orange juice, soaked cashews, fresh ginger, turmeric, cracked black pepper, and warm ground annatto.",
+      "image": "annatto/annatto-smoothie-golden-apricot-ginger-cashew.webp",
+      "image_alt": "A tall clear glass holds a golden apricot, ginger, and cashew smoothie with a gentle swirl.",
       "ingredients": [
         "annatto",
         "apricot",
@@ -3337,6 +3403,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing coral-amber smoothie blending frozen cantaloupe cubes, ripe banana, sweet culinary almond oil, grated ginger, turmeric, chia seeds, and ground annatto.",
+      "image": "annatto/annatto-smoothie-cantaloupe-banana-turmeric-glow.webp",
+      "image_alt": "A golden orange cantaloupe, banana, and annatto smoothie fills a tumbler with a lightly foamy top.",
       "ingredients": [
         "annatto",
         "cantaloupe",
@@ -3428,6 +3496,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vivid ruby-coral antioxidant smoothie uniting frozen raspberries, tender steamed beetroot, sweet orange, smooth almond butter, cold-pressed flaxseed oil, ginger, and ground annatto.",
+      "image": "annatto/annatto-smoothie-sunrise-raspberry-beetroot-orange.webp",
+      "image_alt": "A tall clear glass holds a vivid crimson raspberry and beetroot smoothie with a smooth surface.",
       "ingredients": [
         "annatto",
         "raspberry",
@@ -3520,6 +3590,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Warmly spiced autumn-gold smoothie blending crisp sweet apple, Medjool date, cooled cooked buckwheat groats, Ceylon cinnamon, clove, smooth almond butter, oat milk, and ground annatto.",
+      "image": "annatto/annatto-smoothie-spiced-apple-date-buckwheat-oat.webp",
+      "image_alt": "A tan apple, date, and buckwheat oat smoothie fills a clear tumbler with a soft swirl.",
       "ingredients": [
         "annatto",
         "apple",
@@ -3620,6 +3692,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich amethyst smoothie pairing wild blueberries and steamed carrot with creamy almond milk, banana, almond butter, chia seeds, warm cinnamon, and ground annatto.",
+      "image": "annatto/annatto-smoothie-blueberry-carrot-almond-velvet.webp",
+      "image_alt": "A dark pink-purple blueberry, carrot, and almond smoothie fills a short glass on pale stone.",
       "ingredients": [
         "annatto",
         "blueberry",
@@ -3711,6 +3785,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety golden orchard smoothie blending frozen peach slices, ripe banana, sweet orange, cashew milk, chia seed, culinary almond oil, cinnamon, clove, and ground annatto.",
+      "image": "annatto/annatto-smoothie-peach-banana-clove-chia.webp",
+      "image_alt": "A golden peach, banana, and chia smoothie fills a clear glass with fine dark flecks.",
       "ingredients": [
         "annatto",
         "peach",
@@ -3809,6 +3885,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp Latin-garden smoothie blending frozen green grapes, English cucumber, crisp apple, fresh cilantro, ginger, bright lime, 1 soaked Brazil nut, and a golden swirl of ground annatto.",
+      "image": "annatto/annatto-smoothie-green-grape-cucumber-brazil-nut.webp",
+      "image_alt": "A yellow-green grape, cucumber, and cilantro smoothie fills a plain glass on pale oak.",
       "ingredients": [
         "annatto",
         "grape",
@@ -3909,6 +3987,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety berry-chocolate smoothie blending frozen blackberries, ripe banana, dark chocolate, almond butter, ground annatto, Ceylon cinnamon, chia seed, and oat milk.",
+      "image": "annatto/annatto-smoothie-blackberry-cacao-almond-velvet.webp",
+      "image_alt": "A glossy deep purple blackberry and cacao smoothie sits in a clear tumbler on pale wood.",
       "ingredients": [
         "annatto",
         "blackberry",
@@ -4002,6 +4082,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant tropical-citrus press swirling pure pineapple juice, sweet orange juice, cold-pressed carrot juice, fresh ginger juice, cracked black pepper, lime, and a luminous touch of ground annatto.",
+      "image": "annatto/annatto-juice-golden-pineapple-orange-ginger-press.webp",
+      "image_alt": "A bright orange pineapple, ginger, and annatto press is served over ice in a tall glass.",
       "ingredients": [
         "annatto",
         "pineapple",
@@ -4094,6 +4176,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous amber press uniting sweet orange juice, cold-pressed carrot juice, crisp apple juice, turmeric, fresh ginger, cracked black pepper, and earthy ground annatto over ice.",
+      "image": "annatto/annatto-juice-yucatan-orange-carrot-turmeric-cooler.webp",
+      "image_alt": "A rich orange carrot and turmeric cooler with clear ice fills a tall plain glass.",
       "ingredients": [
         "annatto",
         "orange",
@@ -4185,6 +4269,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Festive sunset spritzer steeping whole annatto seeds with a single clove and cinnamon stick, then layering over ice with unsweetened cranberry juice, sweet orange juice, apple juice, and sparkling water.",
+      "image": "annatto/annatto-juice-cranberry-orange-clove-spritzer.webp",
+      "image_alt": "A tall glass of red cranberry and orange spritzer shows ice and a golden layer at the top.",
       "ingredients": [
         "annatto",
         "clove",
@@ -4279,6 +4365,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky coral agua fresca blending ripe cantaloupe chunks, chilled water, fresh orange juice, sweet basil leaves, fresh ginger, bright lime, and a luminous pinch of ground annatto.",
+      "image": "annatto/annatto-juice-cantaloupe-lime-basil-fresca.webp",
+      "image_alt": "A golden peach cantaloupe and lime agua fresca sits in a short glass with ice.",
       "ingredients": [
         "annatto",
         "cantaloupe",
@@ -4370,6 +4458,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp autumn-amber cooler shaking pure Honeycrisp apple juice, cold-pressed carrot juice, orange juice, fresh ginger, Ceylon cinnamon, and warm ground annatto strained bright over ice.",
+      "image": "annatto/annatto-juice-apple-carrot-ginger-cinnamon-orchard.webp",
+      "image_alt": "A deep orange apple and carrot orchard press fills a clear tumbler with ice visible.",
       "ingredients": [
         "annatto",
         "apple",
@@ -4454,6 +4544,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep garnet press balancing earthy cold-pressed beetroot juice with sweet orange juice, apple juice, fresh ginger, toasted cumin, bright lime, and warm ground annatto.",
+      "image": "annatto/annatto-juice-beetroot-orange-cumin-ruby-press.webp",
+      "image_alt": "A clear tall glass holds ruby red beetroot and orange press with ice near the top.",
       "ingredients": [
         "annatto",
         "beetroot",
@@ -4545,6 +4637,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luxurious amber refresher pairing a gentle steep of whole annatto seeds and saffron threads with pure apricot nectar, sweet orange juice, ginger juice, and clapped lemon balm.",
+      "image": "annatto/annatto-juice-apricot-orange-saffron-nectar.webp",
+      "image_alt": "An amber apricot and saffron nectar is served in a tall glass with lemon balm leaves and ice.",
       "ingredients": [
         "annatto",
         "saffron",
@@ -4632,6 +4726,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hydrating savory-bright press blending and straining English cucumber, celery stalk, crisp sweet apple, fresh cilantro, ginger, lime, and warm ground annatto over ice.",
+      "image": "annatto/annatto-juice-cucumber-celery-cilantro-garden-press.webp",
+      "image_alt": "A tall clear glass holds a warm green cucumber and celery press with annatto and ice.",
       "ingredients": [
         "annatto",
         "cucumber",
@@ -4725,6 +4821,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant ruby-amber cooler combining pure tart cherry juice, sweet orange juice, apple juice, fresh ginger, warm ground annatto, and the softest warming hint of cayenne pepper.",
+      "image": "annatto/annatto-juice-tart-cherry-orange-cayenne-tonic.webp",
+      "image_alt": "A tall clear glass holds deep red tart cherry and orange tonic with several clear ice cubes.",
       "ingredients": [
         "annatto",
         "cherry",
@@ -4810,6 +4908,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp sunlit cooler steeping whole annatto seeds with crushed coriander seed and pouring chilled over ice with pure white grape juice, crisp apple juice, lime, and clapped spearmint.",
+      "image": "annatto/annatto-juice-sweet-grape-apple-spearmint-cooler.webp",
+      "image_alt": "A golden grape and apple cooler in a tall glass contains plain ice and fresh spearmint leaves.",
       "ingredients": [
         "annatto",
         "coriander seed",

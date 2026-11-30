@@ -11,6 +11,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Velvety slow-folded olive-oil scrambled eggs perfumed with tender snipped celery leaves, torn sweet basil, fresh tarragon, creamy ricotta dollops, and cracked black pepper.",
+      "image": "celery-leaf/celery-leaf-breakfast-soft-herbed-olive-oil-eggs.webp",
+      "image_alt": "Soft olive oil scrambled eggs are dotted with ricotta and scattered with fresh celery leaves and basil.",
       "ingredients": [
         "celery leaf",
         "egg",
@@ -98,6 +100,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Creamy mashed avocado brightened with feathery snipped celery leaves, fresh lemon, ruby sumac, toasted almonds, nigella seeds, and cold-pressed flaxseed oil on warm whole-grain toast.",
+      "image": "celery-leaf/celery-leaf-breakfast-avocado-sumac-celery-leaf-toast.webp",
+      "image_alt": "Smashed avocado covers whole-grain toast with sliced almonds, celery leaves, nigella seeds, and sumac.",
       "ingredients": [
         "celery leaf",
         "avocado",
@@ -190,6 +194,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Nordic-inspired breakfast toast layering cool ricotta, flaked salmon, peeled cucumber coins, lightly crushed dill seed, cracked black pepper, olive oil, and generous feathery celery leaves.",
+      "image": "celery-leaf/celery-leaf-breakfast-smoked-salmon-celery-leaf-bagel.webp",
+      "image_alt": "Flaked salmon and thin cucumber slices sit on ricotta toast topped with fresh celery leaves.",
       "ingredients": [
         "celery leaf",
         "salmon",
@@ -284,6 +290,8 @@
       "cook_minutes": 10,
       "servings": 1,
       "summary": "Soothing broth-simmered rolled oats scented with grated fresh ginger, golden turmeric, and toasted sesame oil, topped with a runny soft egg and bright snipped celery leaves.",
+      "image": "celery-leaf/celery-leaf-breakfast-savory-ginger-oats-celery-leaf.webp",
+      "image_alt": "A soft egg and feathery celery leaves top a bowl of golden savory ginger and turmeric oats.",
       "ingredients": [
         "celery leaf",
         "oats",
@@ -376,6 +384,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Tender olive-oil folded omelet filled with browned pre-sliced button mushrooms, fragrant thyme, garlic, grated parmesan, and a bright fresh pocket of snipped celery leaves.",
+      "image": "celery-leaf/celery-leaf-breakfast-mushroom-thyme-celery-leaf-omelet.webp",
+      "image_alt": "Sautéed mushrooms and celery leaves fill a folded omelet with finely grated Parmesan.",
       "ingredients": [
         "celery leaf",
         "egg",
@@ -468,6 +478,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Warming Mediterranean morning skillet combining tender chickpeas and diced sweet red bell pepper with cumin, coriander seed, turmeric, olive oil, and generous handfuls of fresh celery leaves.",
+      "image": "celery-leaf/celery-leaf-breakfast-chickpea-bell-pepper-herb-skillet.webp",
+      "image_alt": "Chickpeas and diced red pepper are tossed with freshly snipped celery leaves in a warm bowl.",
       "ingredients": [
         "celery leaf",
         "chickpeas",
@@ -561,6 +573,8 @@
       "cook_minutes": 13,
       "servings": 1,
       "summary": "Nutty broth-simmered buckwheat groats infused with fresh sage, folded with tender baby arugula and fragrant snipped celery leaves, finished with walnut oil and a soft-cooked egg.",
+      "image": "celery-leaf/celery-leaf-breakfast-buckwheat-walnut-oil-herb-bowl.webp",
+      "image_alt": "A soft egg sits on buckwheat groats with wilted arugula and fresh celery leaves.",
       "ingredients": [
         "celery leaf",
         "buckwheat groats",
@@ -654,6 +668,8 @@
       "cook_minutes": 9,
       "servings": 1,
       "summary": "Warm pre-cooked pearl barley simmered briefly with peeled diced sweet apple and snipped rosemary, finished with nutty walnut oil, olive oil, cracked black pepper, and fresh celery leaves.",
+      "image": "celery-leaf/celery-leaf-breakfast-barley-apple-celery-leaf-porridge.webp",
+      "image_alt": "Soft apple cubes and fresh celery leaves sit on a warm bowl of creamy pearl barley.",
       "ingredients": [
         "celery leaf",
         "barley",
@@ -746,6 +762,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing savory-sweet morning bowl pairing plain Greek yogurt and juicy cantaloupe with snipped celery leaves, fresh spearmint, toasted almonds, honey, black pepper, and culinary almond oil.",
+      "image": "celery-leaf/celery-leaf-breakfast-cantaloupe-yogurt-celery-leaf-bowl.webp",
+      "image_alt": "Diced cantaloupe, sliced almonds, and fresh herbs sit on thick yogurt with a light honey drizzle.",
       "ingredients": [
         "celery leaf",
         "greek yogurt",
@@ -839,6 +857,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Tender hand-crumbled tofu warmed in olive oil with finely shredded carrot, golden turmeric, mild cumin, fresh cilantro, and bright snipped celery leaves.",
+      "image": "celery-leaf/celery-leaf-breakfast-tofu-turmeric-celery-leaf-scramble.webp",
+      "image_alt": "Golden crumbled tofu and shredded carrots fill a shallow bowl topped with cilantro and celery leaves.",
       "ingredients": [
         "celery leaf",
         "tofu",
@@ -932,6 +952,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Zesty emerald chimichurri pulsed from fresh celery leaves, cilantro, olive oil, garlic, and cumin spooned generously over warm brown rice, tender chickpeas, and diced sweet red bell pepper.",
+      "image": "celery-leaf/celery-leaf-lunch-bright-chimichurri-chickpea-bowl.webp",
+      "image_alt": "Warm chickpeas and diced red pepper sit on brown rice topped with green celery-leaf chimichurri.",
       "ingredients": [
         "celery leaf",
         "cilantro",
@@ -1032,6 +1054,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Warm toasted whole-grain bread spread with creamy mashed cannellini beans and crowned with a bright Italian salsa verde of fresh celery leaf, sweet basil, lemon, garlic, olive oil, and walnut oil.",
+      "image": "celery-leaf/celery-leaf-lunch-italian-salsa-verde-white-bean-tartine.webp",
+      "image_alt": "Whole-grain toast is spread with mashed white beans and topped with bright green celery-leaf salsa verde.",
       "ingredients": [
         "celery leaf",
         "basil",
@@ -1131,6 +1155,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Restorative golden chicken broth infused with grated fresh ginger and turmeric, cradling tender shredded chicken, soft rice noodles, sweet carrot coins, sesame oil, and billowing fresh celery leaves.",
+      "image": "celery-leaf/celery-leaf-lunch-brothy-chicken-ginger-celery-leaf-noodles.webp",
+      "image_alt": "Shredded chicken, thin noodles, carrot rounds, and fresh celery leaves fill a bowl of golden ginger broth.",
       "ingredients": [
         "celery leaf",
         "chicken",
@@ -1230,6 +1256,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Spiraled whole-grain fusilli cloaked in a silky emerald pesto blended from fresh celery leaves, sweet basil, blanched almonds, garlic, lemon, olive oil, and nutty walnut oil.",
+      "image": "celery-leaf/celery-leaf-lunch-almond-celery-leaf-pesto-fusilli.webp",
+      "image_alt": "Whole-grain fusilli is coated with smooth green celery-leaf, basil, and almond pesto in a shallow bowl.",
       "ingredients": [
         "celery leaf",
         "pasta",
@@ -1327,6 +1355,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Bright bistro salad uniting flaky poached salmon, sweet navel orange segments, peeled cucumber, tender baby arugula, fresh tarragon, dill seed, and generous feathery celery leaves.",
+      "image": "celery-leaf/celery-leaf-lunch-poached-salmon-cucumber-celery-leaf-salad.webp",
+      "image_alt": "Flaked salmon, orange segments, cucumber slices, and fresh celery leaves sit on a bed of arugula.",
       "ingredients": [
         "celery leaf",
         "salmon",
@@ -1429,6 +1459,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Silky autumn soup simmering pre-cubed sweet butternut squash with grated fresh ginger, turmeric, and sage, drizzled at the table with vibrant cold-blended celery-leaf olive oil.",
+      "image": "celery-leaf/celery-leaf-lunch-velvet-butternut-celery-leaf-soup.webp",
+      "image_alt": "A curved ribbon of celery-leaf oil sits on smooth orange butternut soup in a shallow bowl.",
       "ingredients": [
         "celery leaf",
         "butternut squash",
@@ -1521,6 +1553,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fragrant Levantine grain salad folding cooked pearl barley with snipped soft apricots, diced peeled cucumber, fresh spearmint, generous celery leaves, toasted almonds, ruby sumac, and olive oil.",
+      "image": "celery-leaf/celery-leaf-lunch-mediterranean-barley-apricot-celery-leaf-bowl.webp",
+      "image_alt": "Soft apricot pieces, chopped celery leaves, and toasted almonds are tossed through warm pearl barley.",
       "ingredients": [
         "celery leaf",
         "barley",
@@ -1622,6 +1656,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soft whole-wheat wraps spread with herb-flecked celery-leaf and fennel ricotta, layered with fork-tender artichoke hearts, peeled roasted sweet red bell pepper, sweet basil, and olive oil.",
+      "image": "celery-leaf/celery-leaf-lunch-artichoke-celery-leaf-ricotta-wrap.webp",
+      "image_alt": "A sliced whole-grain wrap shows ricotta, artichoke hearts, red pepper strips, and fresh celery leaves.",
       "ingredients": [
         "celery leaf",
         "artichoke",
@@ -1723,6 +1759,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Velvety golden red-lentil soup simmered with sweet carrots, ground coriander seed, cumin, turmeric, and olive oil, finished with a fresh emerald flurry of snipped celery leaves.",
+      "image": "celery-leaf/celery-leaf-lunch-lentil-carrot-celery-leaf-potage.webp",
+      "image_alt": "A handful of fresh celery leaves sits on a thick golden red lentil and carrot soup.",
       "ingredients": [
         "celery leaf",
         "lentil",
@@ -1822,6 +1860,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cooling Japanese-inspired bowl pairing soft silken tofu and warm brown rice with crisp peeled cucumber, grated ginger, toasted sesame oil, fragrant shiso, and generous snipped celery leaves.",
+      "image": "celery-leaf/celery-leaf-lunch-asian-shiso-celery-leaf-tofu-rice-bowl.webp",
+      "image_alt": "Silken tofu and cucumber slices sit over brown rice with fresh celery leaves and shiso.",
       "ingredients": [
         "celery leaf",
         "tofu",
@@ -1923,6 +1963,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist sheet-pan salmon and tender asparagus roasted with olive oil, thyme, and crushed fennel seed, finished with a sparkling salsa verde of fresh celery leaf, diced sweet orange, and toasted almonds.",
+      "image": "celery-leaf/celery-leaf-dinner-mediterranean-salmon-celery-leaf-salsa.webp",
+      "image_alt": "Baked salmon fillets are topped with diced orange, celery leaves, and almonds beside roasted asparagus.",
       "ingredients": [
         "celery leaf",
         "salmon",
@@ -2024,6 +2066,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "French-style comforting skillet braise of boneless chicken thighs, tender quartered artichoke hearts, fresh tarragon, thyme, garlic, and bright lemon finished with fresh feathery celery leaves.",
+      "image": "celery-leaf/celery-leaf-dinner-braised-chicken-artichoke-celery-leaf-pot.webp",
+      "image_alt": "Braised chicken and artichoke quarters sit in pan sauce with fresh celery leaves and tarragon.",
       "ingredients": [
         "celery leaf",
         "chicken",
@@ -2132,6 +2176,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Inspired by classic Chinese leafy-celery beef stir-fries: tender thinly sliced beef strips and steamed broccoli florets glazed in fresh ginger, garlic, rice bran oil, toasted sesame oil, cilantro, and abundant wilted celery leaves over warm brown rice.",
+      "image": "celery-leaf/celery-leaf-dinner-asian-ginger-beef-celery-leaf-rice-bowl.webp",
+      "image_alt": "Seared beef and broccoli florets sit over brown rice with wilted celery leaves scattered through.",
       "ingredients": [
         "celery leaf",
         "beef",
@@ -2238,6 +2284,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Silky coastal pasta tossed with pantry whole baby clams, olive oil, crushed fennel seed, garlic, fresh lemon, sweet basil, and a bright coastal finish of snipped celery leaves.",
+      "image": "celery-leaf/celery-leaf-dinner-coastal-clams-celery-leaf-fennel-pasta.webp",
+      "image_alt": "Linguine, baby clams, basil, and torn celery leaves are tossed together in a shallow bowl.",
       "ingredients": [
         "celery leaf",
         "clams",
@@ -2337,6 +2385,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Fragrant Moroccan-inspired skillet stew simmering chickpeas, sweet carrot coins, and snipped apricots in saffron, cumin, coriander seed, and olive oil, showered with fresh celery leaves.",
+      "image": "celery-leaf/celery-leaf-dinner-saffron-chickpea-carrot-celery-leaf-tagine.webp",
+      "image_alt": "Carrot rounds, chickpeas, and stewed apricots sit on cooked grains topped with fresh celery leaves.",
       "ingredients": [
         "celery leaf",
         "chickpeas",
@@ -2445,6 +2495,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Earthy toasted buckwheat groats and warm pre-cooked beetroot wedges dressed in a vivid celery-leaf, sweet basil, garlic, lemon, and walnut-oil chimichurri topped with soft goat cheese.",
+      "image": "celery-leaf/celery-leaf-dinner-roasted-beet-buckwheat-celery-leaf-chimichurri.webp",
+      "image_alt": "Warm beetroot and buckwheat groats are topped with green chimichurri and pieces of soft goat cheese.",
       "ingredients": [
         "celery leaf",
         "beetroot",
@@ -2551,6 +2603,8 @@
       "cook_minutes": 26,
       "servings": 3,
       "summary": "Velvety no-stir pearl barley risotto simmered with golden pre-sliced button mushrooms, fresh sage, and rosemary, crowned off the heat with parmesan, walnut oil, and feathery celery leaves.",
+      "image": "celery-leaf/celery-leaf-dinner-mushroom-barley-rosemary-celery-leaf-risotto.webp",
+      "image_alt": "Sliced mushrooms fill creamy pearl barley risotto with celery leaves and grated Parmesan scattered on top.",
       "ingredients": [
         "celery leaf",
         "button mushroom",
@@ -2658,6 +2712,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Soothing golden coconut curry simmering tender broccoli florets and diced sweet orange bell pepper with grated ginger, turmeric, cumin, and coriander seed, brightened at the finish with fresh celery leaves.",
+      "image": "celery-leaf/celery-leaf-dinner-golden-coconut-broccoli-celery-leaf-curry.webp",
+      "image_alt": "Broccoli florets and sweet pepper pieces fill a golden coconut curry with fresh torn celery leaves.",
       "ingredients": [
         "celery leaf",
         "broccoli",
@@ -2764,6 +2820,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Roast-tender chicken thighs and pre-shaved Brussels sprouts glazed in olive oil and fresh rosemary, brightened straight from the oven with a lemony almond and celery-leaf gremolata.",
+      "image": "celery-leaf/celery-leaf-dinner-sheet-pan-chicken-brussels-celery-leaf-gremolata.webp",
+      "image_alt": "Roasted chicken and shaved Brussels sprouts are topped with chopped almonds, lemon zest, and celery leaves.",
       "ingredients": [
         "celery leaf",
         "chicken",
@@ -2864,6 +2922,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Gentle citrus-spiced braised tofu, sweet carrot ribbons, and soft short rice noodles perfumed with toasted Sichuan pepper, fresh ginger, sesame oil, cilantro, and generous tender celery leaves.",
+      "image": "celery-leaf/celery-leaf-dinner-sichuan-tofu-celery-leaf-noodle-braise.webp",
+      "image_alt": "Soft tofu cubes and shredded carrots are tossed through rice noodles with fresh celery leaves.",
       "ingredients": [
         "celery leaf",
         "tofu",
@@ -2965,6 +3025,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety orchard-green smoothie pairing buttery ripe pear and sweet crisp apple with aromatic tender celery leaves, fresh ginger, chia seed, and cold-pressed flaxseed oil.",
+      "image": "celery-leaf/celery-leaf-smoothie-pear-apple-ginger-green.webp",
+      "image_alt": "A clear tumbler holds a bright green pear, apple, ginger, and celery-leaf smoothie.",
       "ingredients": [
         "celery leaf",
         "pear",
@@ -3050,6 +3112,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush purple berry smoothie blending wild blueberries, sweet banana, smooth almond butter, Ceylon cinnamon, chia seed, and fragrant celery leaves in unsweetened almond milk.",
+      "image": "celery-leaf/celery-leaf-smoothie-banana-blueberry-almond-celery-leaf.webp",
+      "image_alt": "Fine violet foam tops a clear glass of blueberry, banana, and celery-leaf smoothie.",
       "ingredients": [
         "celery leaf",
         "blueberry",
@@ -3133,6 +3197,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ultra-refreshing tropical-herb green smoothie blending chilled pineapple chunks, peeled cucumber, cooling fresh spearmint, tender celery leaves, ginger, chia seed, and coconut water.",
+      "image": "celery-leaf/celery-leaf-smoothie-pineapple-cucumber-spearmint-celery-leaf.webp",
+      "image_alt": "A tall glass holds a lightly frothy green pineapple, cucumber, and celery-leaf smoothie.",
       "ingredients": [
         "celery leaf",
         "pineapple",
@@ -3217,6 +3283,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright melon-citrus smoothie uniting sweet chilled cantaloupe and juicy Valencia orange with fresh tender celery leaves, warm turmeric, fresh ginger, a whisper of black pepper, and flaxseed oil.",
+      "image": "celery-leaf/celery-leaf-smoothie-cantaloupe-orange-turmeric-celery-leaf.webp",
+      "image_alt": "A tall clear glass holds a foamy golden melon, orange, and celery-leaf smoothie.",
       "ingredients": [
         "celery leaf",
         "cantaloupe",
@@ -3308,6 +3376,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp emerald smoothie blending frozen seedless green grapes, peeled sweet apple, peeled cucumber, garden lemon balm, tender celery leaves, chia seed, and chilled coconut water.",
+      "image": "celery-leaf/celery-leaf-smoothie-grape-apple-lemon-balm-celery-leaf.webp",
+      "image_alt": "A bright green grape, apple, and celery-leaf smoothie fills a glass with fine flecks.",
       "ingredients": [
         "celery leaf",
         "grape",
@@ -3393,6 +3463,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Nectar-like golden smoothie blending ripe pitted apricots, cooled steamed baby carrots, fresh orange juice, smooth cashew butter, fresh ginger, tender celery leaves, and culinary almond oil.",
+      "image": "celery-leaf/celery-leaf-smoothie-apricot-cashew-carrot-celery-leaf.webp",
+      "image_alt": "A short clear glass holds a smooth deep orange apricot, carrot, and celery-leaf smoothie.",
       "ingredients": [
         "celery leaf",
         "apricot",
@@ -3483,6 +3555,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-red berry smoothie uniting frozen pitted dark cherries, raspberries, soft Medjool date, ripe banana, tender celery leaves, and cold-pressed flaxseed oil in unsweetened almond milk.",
+      "image": "celery-leaf/celery-leaf-smoothie-cherry-raspberry-date-celery-leaf.webp",
+      "image_alt": "A clear tumbler holds a glossy deep red cherry and raspberry smoothie blended with celery leaves.",
       "ingredients": [
         "celery leaf",
         "cherry",
@@ -3567,6 +3641,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Double-leaf green smoothie balancing tender celery leaves and baby arugula with velvety frozen mango, ripe banana, fresh ginger, cold-pressed flaxseed oil, and chilled coconut water.",
+      "image": "celery-leaf/celery-leaf-smoothie-mango-banana-arugula-celery-leaf.webp",
+      "image_alt": "A green mango, banana, and celery-leaf smoothie fills a clear glass with a slight surface swirl.",
       "ingredients": [
         "celery leaf",
         "arugula",
@@ -3650,6 +3726,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sustaining violet morning smoothie blending frozen blackberries, quick-cooking oats, one soaked Brazil nut, ripe banana, Ceylon cinnamon, and tender celery leaves in plain oat milk.",
+      "image": "celery-leaf/celery-leaf-smoothie-blackberry-oat-brazil-nut-celery-leaf.webp",
+      "image_alt": "A tall glass holds a creamy purple blackberry, oat, and celery-leaf smoothie.",
       "ingredients": [
         "celery leaf",
         "blackberry",
@@ -3734,6 +3812,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lively rosy smoothie pairing tart cranberries with sweet Valencia orange, buttery ripe pear, soft Medjool date, fresh ginger, chia seed, and aromatic celery leaves.",
+      "image": "celery-leaf/celery-leaf-smoothie-cranberry-orange-pear-celery-leaf.webp",
+      "image_alt": "Fine pink foam sits on a glass of cranberry, pear, and celery-leaf smoothie.",
       "ingredients": [
         "celery leaf",
         "cranberry",
@@ -3826,6 +3906,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crystal-crisp garden press uniting aromatic fresh celery leaves, cool peeled cucumber, juicy Valencia orange, fresh spearmint, zesty ginger, and bright lemon.",
+      "image": "celery-leaf/celery-leaf-juice-cucumber-citrus-mint-ultra-fresh.webp",
+      "image_alt": "A short clear glass holds a frothy bright green cucumber, orange, and celery-leaf press.",
       "ingredients": [
         "celery leaf",
         "cucumber",
@@ -3904,6 +3986,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Dewy golden-green press combining sweet honeycrisp apple and juicy ripe pear with tender celery leaves, fragrant lemon balm, fresh ginger, and a bright squeeze of lime.",
+      "image": "celery-leaf/celery-leaf-juice-apple-pear-celery-leaf-lemon-balm.webp",
+      "image_alt": "Ice cubes float in a yellow-green apple, pear, and celery-leaf press in a clear glass.",
       "ingredients": [
         "celery leaf",
         "apple",
@@ -3982,6 +4066,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Whole-plant green refresher uniting aromatic celery leaves with crisp celery stalk, sweet seedless green grapes, peeled cucumber, fresh spearmint, and lemon.",
+      "image": "celery-leaf/celery-leaf-juice-double-celery-green-grape-press.webp",
+      "image_alt": "A short clear glass holds smooth green grape, cucumber, and double-celery juice.",
       "ingredients": [
         "celery leaf",
         "celery stalk",
@@ -4060,6 +4146,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant amber morning press pairing sweet carrots and juicy Valencia orange with aromatic celery leaves, fresh ginger, golden turmeric, and a tiny whisper of black pepper.",
+      "image": "celery-leaf/celery-leaf-juice-carrot-orange-turmeric-celery-leaf.webp",
+      "image_alt": "A clear tumbler holds vivid orange carrot, orange, and celery-leaf juice.",
       "ingredients": [
         "celery leaf",
         "carrot",
@@ -4139,6 +4227,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright tropical-herb refresher blending chilled golden pineapple chunks, peeled cucumber, fresh celery leaves, cilantro, grated ginger, and fresh lime.",
+      "image": "celery-leaf/celery-leaf-juice-pineapple-cucumber-cilantro-celery-leaf.webp",
+      "image_alt": "A short glass holds a smooth green-gold pineapple, cucumber, and celery-leaf press.",
       "ingredients": [
         "celery leaf",
         "pineapple",
@@ -4217,6 +4307,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cooling summer garden press blending chilled sweet cantaloupe, peeled cucumber, fresh sweet basil, garden lemon balm, tender celery leaves, and fresh lime.",
+      "image": "celery-leaf/celery-leaf-juice-cantaloupe-basil-celery-leaf-cooler.webp",
+      "image_alt": "A clear tumbler holds a smooth yellow-green cantaloupe, cucumber, and celery-leaf juice.",
       "ingredients": [
         "celery leaf",
         "cantaloupe",
@@ -4295,6 +4387,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep ruby tonic pressing tender beetroot, honeycrisp apple, and sweet orange with aromatic celery leaves, zesty fresh ginger, and delicately sweet crushed fennel seed.",
+      "image": "celery-leaf/celery-leaf-juice-beetroot-apple-fennel-celery-leaf.webp",
+      "image_alt": "A frothy ruby-red beetroot, apple, and celery-leaf press fills a short clear glass.",
       "ingredients": [
         "celery leaf",
         "beetroot",
@@ -4373,6 +4467,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky savory vegetable press uniting low-sodium tomato juice, sweet red bell pepper, crisp celery stalk, generous aromatic celery leaves, sweet basil, cracked black pepper, and olive oil.",
+      "image": "celery-leaf/celery-leaf-juice-savory-tomato-bell-pepper-celery-leaf.webp",
+      "image_alt": "A clear glass holds brick-red bell pepper, tomato, and celery-leaf juice.",
       "ingredients": [
         "celery leaf",
         "bell pepper",
@@ -4459,6 +4555,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-red pressed refresher blending 100% pure cherry juice and ripe raspberries with tender fresh celery leaves, grated ginger, citrusy ground sumac, and cold water.",
+      "image": "celery-leaf/celery-leaf-juice-cherry-raspberry-sumac-celery-leaf.webp",
+      "image_alt": "A short clear glass holds deep red cherry, raspberry, and celery-leaf press.",
       "ingredients": [
         "celery leaf",
         "cherry",
@@ -4536,6 +4634,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp iced botanical press pairing lightly steeped smooth black tea, sweet blueberries, crisp apple, aromatic shiso, orange juice, and tender fresh celery leaves.",
+      "image": "celery-leaf/celery-leaf-juice-blueberry-black-tea-shiso-celery-leaf.webp",
+      "image_alt": "A smooth deep burgundy blueberry, black tea, and celery-leaf press fills a short tumbler.",
       "ingredients": [
         "celery leaf",
         "black tea",

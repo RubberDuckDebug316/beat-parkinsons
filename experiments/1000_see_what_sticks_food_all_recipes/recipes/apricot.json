@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Creamy rolled oats swirled with golden saffron threads, tender simmered culinary apricot flesh, cinnamon, toasted sliced almonds, and silky sweet almond oil.",
+      "image": "apricot/apricot-breakfast-saffron-poached-almond-oats.webp",
+      "image_alt": "Golden apricot and saffron oats are topped with soft apricot pieces and toasted sliced almonds.",
       "ingredients": [
         "apricot",
         "oats",
@@ -97,6 +99,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Pliable nutty buckwheat crepes folded around a glossy orange-ginger compote of tender culinary apricot flesh and a dollop of smooth cashew cream.",
+      "image": "apricot/apricot-breakfast-buckwheat-crepes-ginger-cashew.webp",
+      "image_alt": "Two folded buckwheat crepes show golden apricot compote and white cashew cream at their open edges.",
       "ingredients": [
         "apricot",
         "buckwheat groats",
@@ -192,6 +196,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool layered morning glasses pairing mashed ripe apricot flesh with creamy coconut yogurt, plump chia pudding, fresh blueberries, cinnamon, almonds, and flaxseed oil.",
+      "image": "apricot/apricot-breakfast-sun-gold-chia-blueberry-parfait.webp",
+      "image_alt": "Two clear glasses display layers of chia yogurt, apricot, and blueberries topped with slivered almonds.",
       "ingredients": [
         "apricot",
         "blueberry",
@@ -278,6 +284,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Juicy apricot halves and banana coins gently caramelized in walnut oil with a whisper of rosemary and cinnamon, spooned warm over cool almond yogurt.",
+      "image": "apricot/apricot-breakfast-skillet-rosemary-banana-yogurt.webp",
+      "image_alt": "Caramelized apricots and banana slices are spooned over creamy yogurt and scattered with toasted almonds.",
       "ingredients": [
         "apricot",
         "banana",
@@ -364,6 +372,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Comforting warm pearl barley steeped in fresh orange juice, diced soft dried apricots, sweet date pieces, cinnamon, clove, and crunchy toasted almonds.",
+      "image": "apricot/apricot-breakfast-moroccan-barley-orange-bowl.webp",
+      "image_alt": "Soft apricot pieces and toasted almonds top a bowl of warm pearl barley with shredded orange zest.",
       "ingredients": [
         "apricot",
         "barley",
@@ -457,6 +467,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Velvety morning brown rice pudding gently perfumed with chamomile and culinary lavender, crowned with tender stewed culinary apricots and cashew butter.",
+      "image": "apricot/apricot-breakfast-lavender-chamomile-rice-pudding.webp",
+      "image_alt": "Pieces of stewed apricot sit in a bowl of creamy brown rice pudding with soft swirls.",
       "ingredients": [
         "apricot",
         "brown rice",
@@ -543,6 +555,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "A restorative savory breakfast sautéing tender cubed butternut squash, shredded chicken, sweet-tart fresh apricot wedges, thyme, olive oil, and wilted baby arugula.",
+      "image": "apricot/apricot-breakfast-savory-chicken-squash-arugula-plate.webp",
+      "image_alt": "Shredded chicken, warm apricot halves, and roasted squash are mixed with softly wilted arugula.",
       "ingredients": [
         "apricot",
         "chicken",
@@ -628,6 +642,8 @@
       "cook_minutes": 0,
       "servings": 4,
       "summary": "Soft, chewy grab-and-go morning energy bites pulsed from tender culinary dried apricots, rolled oats, almonds, Brazil nuts, chia seeds, cinnamon, and dark chocolate flecks.",
+      "image": "apricot/apricot-breakfast-dark-chocolate-brazil-nut-bites.webp",
+      "image_alt": "Small no-bake apricot and dark chocolate bites are rolled into balls with visible flakes of Brazil nut.",
       "ingredients": [
         "apricot",
         "almond",
@@ -713,6 +729,8 @@
       "cook_minutes": 22,
       "servings": 6,
       "summary": "Soft, moist bakery-style muffin-tin oat cups studded with finely snipped dried apricots, sweet grated carrot, warming anise seed, cinnamon, and almond meal.",
+      "image": "apricot/apricot-breakfast-carrot-anise-baked-oat-cups.webp",
+      "image_alt": "Six golden baked oat cups show small pieces of carrot and apricot in their tops.",
       "ingredients": [
         "apricot",
         "carrot",
@@ -813,6 +831,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Crisp-edged warm toast spread thick with silky lemon-whipped cashew cream, layered with juicy fresh apricot slices, torn sweet basil, olive oil, sumac, and black pepper.",
+      "image": "apricot/apricot-breakfast-whipped-cashew-basil-tartine.webp",
+      "image_alt": "A slice of toast is spread with cashew cream and topped with sliced apricots, basil, and sumac.",
       "ingredients": [
         "apricot",
         "cashew",
@@ -901,6 +921,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "A deeply comforting Anatolian-style smooth soup simmering quick-cooking red lentils with sweet dried apricots, carrots, ginger, cumin, coriander seed, and turmeric.",
+      "image": "apricot/apricot-lunch-red-lentil-cumin-turmeric-soup.webp",
+      "image_alt": "Smooth golden red lentil, apricot, and carrot soup fills a pale bowl with a gentle swirl.",
       "ingredients": [
         "apricot",
         "carrot",
@@ -1001,6 +1023,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A bright make-ahead lunch tossing tender cooked pearl barley and shredded chicken with finely snipped apricots, crisp celery stalk, almonds, cilantro, and orange-olive oil.",
+      "image": "apricot/apricot-lunch-herb-chicken-celery-barley-salad.webp",
+      "image_alt": "Chicken, celery, dried apricot pieces, and barley are tossed in a bowl topped with slivered almonds.",
       "ingredients": [
         "apricot",
         "chicken",
@@ -1094,6 +1118,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Juicy fresh apricot quarters, creamy chickpeas, crisp cucumber, tender arugula, fresh spearmint, tangy sumac, olive oil, and black pepper in a breezy no-cook lunch bowl.",
+      "image": "apricot/apricot-lunch-mediterranean-chickpea-cucumber-sumac.webp",
+      "image_alt": "Fresh apricot wedges, chickpeas, cucumber pieces, and mint are tossed with arugula and fragrant sumac.",
       "ingredients": [
         "apricot",
         "chickpeas",
@@ -1188,6 +1214,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Caramelized autumn butternut squash roasted alongside soft apricots and fragrant sage, folded warm with baby arugula, almonds, walnut oil, and a finishing drizzle of pumpkin seed oil.",
+      "image": "apricot/apricot-lunch-roasted-squash-apricot-sage-bowl.webp",
+      "image_alt": "Roasted butternut squash, apricot pieces, crispy sage, and toasted almonds sit over peppery baby arugula.",
       "ingredients": [
         "apricot",
         "butternut squash",
@@ -1281,6 +1309,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Juicy pan-seared salmon paired over warm brown rice with sweet fresh apricot slices, fresh basil, wilted arugula, orange juice, olive oil, and black pepper.",
+      "image": "apricot/apricot-lunch-seared-salmon-basil-arugula-rice.webp",
+      "image_alt": "Salmon flakes and fresh apricot slices top cooked brown rice, arugula, and torn sweet basil.",
       "ingredients": [
         "apricot",
         "salmon",
@@ -1374,6 +1404,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "A nostalgic coronation-inspired mild curried chicken filling studded with finely snipped apricots, sweet red bell pepper, fresh ginger, turmeric, almonds, and cilantro.",
+      "image": "apricot/apricot-lunch-curry-chicken-bell-pepper-wraps.webp",
+      "image_alt": "Three sliced whole grain wrap halves reveal tender curry chicken, apricot, and finely diced sweet peppers.",
       "ingredients": [
         "apricot",
         "chicken",
@@ -1481,6 +1513,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Jewel-toned lunch salad combining warm tender buckwheat groats with ready-cooked ruby beetroot, juicy fresh apricots, fragrant tarragon, orange juice, and walnut oil.",
+      "image": "apricot/apricot-lunch-ruby-beetroot-tarragon-buckwheat.webp",
+      "image_alt": "Diced beetroot and bright apricot cubes are folded through cooked buckwheat with green tarragon flecks.",
       "ingredients": [
         "apricot",
         "beetroot",
@@ -1568,6 +1602,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Earthy sliced button mushrooms and tender artichoke hearts sautéed in olive oil with rosemary, thyme, creamy white beans, and sweet softened apricots.",
+      "image": "apricot/apricot-lunch-mushroom-artichoke-rosemary-skillet.webp",
+      "image_alt": "Tender artichoke quarters, sliced mushrooms, and white beans sit in a glossy pan sauce with apricots.",
       "ingredients": [
         "apricot",
         "button mushroom",
@@ -1661,6 +1697,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Aromatic spiced brown rice pilaf toasted lightly in olive oil with savory nigella seeds, cumin, grated sweet carrots, tender apricots, cashews, and bright cilantro.",
+      "image": "apricot/apricot-lunch-nigella-seed-carrot-cashew-pilaf.webp",
+      "image_alt": "Golden brown rice pilaf is tossed with apricot pieces, carrots, toasted cashews, and chopped cilantro.",
       "ingredients": [
         "apricot",
         "brown rice",
@@ -1753,6 +1791,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A refreshing warm-weather plate combining juicy fresh apricot halves, sweet cantaloupe cubes, cool cucumber, tender shredded chicken, spearmint, lime, and olive oil.",
+      "image": "apricot/apricot-lunch-chilled-cantaloupe-chicken-spearmint.webp",
+      "image_alt": "Chicken pieces, cantaloupe cubes, fresh apricot slices, and cucumber are tossed with chopped spearmint.",
       "ingredients": [
         "apricot",
         "cantaloupe",
@@ -1845,6 +1885,8 @@
       "cook_minutes": 30,
       "servings": 4,
       "summary": "Fork-tender chicken thighs slowly simmered with plump culinary dried apricots, creamy chickpeas, cinnamon, cumin, fresh ginger, and golden saffron broth.",
+      "image": "apricot/apricot-dinner-moroccan-chicken-chickpea-tagine.webp",
+      "image_alt": "Tender chicken, chickpeas, and soft apricots fill a bowl of rich golden saffron tagine.",
       "ingredients": [
         "apricot",
         "chicken",
@@ -1939,6 +1981,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Succulent salmon fillets brushed with a quick fresh-apricot, orange, and ginger glaze, roasted on one sheet pan with tender asparagus and sweet carrot coins.",
+      "image": "apricot/apricot-dinner-sheet-pan-apricot-ginger-salmon.webp",
+      "image_alt": "Apricot-glazed salmon portions are served with tender asparagus and roasted carrot rounds on a pale plate.",
       "ingredients": [
         "apricot",
         "salmon",
@@ -2031,6 +2075,8 @@
       "cook_minutes": 75,
       "servings": 4,
       "summary": "Persian-inspired tender beef cubes slowly simmered with carrots, whole dried culinary apricots, cinnamon, bay leaf, black pepper, and saffron-infused beef broth.",
+      "image": "apricot/apricot-dinner-slow-braised-beef-apricot-saffron-stew.webp",
+      "image_alt": "Large pieces of braised beef, carrot slices, and soft apricots sit in a rich saffron broth.",
       "ingredients": [
         "apricot",
         "beef",
@@ -2129,6 +2175,8 @@
       "cook_minutes": 28,
       "servings": 4,
       "summary": "Golden roasted chicken thighs nestled on one pan with halved Brussels sprouts, sweet fresh apricot halves, rosemary, thyme, olive oil, and warm chicken broth pan juices.",
+      "image": "apricot/apricot-dinner-roasted-chicken-rosemary-brussels.webp",
+      "image_alt": "Roasted chicken thighs are plated with halved Brussels sprouts and caramelized fresh apricots.",
       "ingredients": [
         "apricot",
         "chicken",
@@ -2221,6 +2269,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "A celebratory one-pot fragrant rice pilaf folding warm cooked brown rice with saffron-steeped orange zest, golden dried apricots, ruby cranberries, cinnamon, and toasted almonds.",
+      "image": "apricot/apricot-dinner-persian-jeweled-apricot-brown-rice.webp",
+      "image_alt": "Saffron brown rice with cranberries and apricots is topped with golden toasted slivered almonds.",
       "ingredients": [
         "apricot",
         "brown rice",
@@ -2314,6 +2364,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "A velvety South Indian-inspired mild curry simmering pre-cut broccoli florets, sweet diced culinary apricots, cashews, curry leaves, turmeric, ginger, and coconut milk.",
+      "image": "apricot/apricot-dinner-broccoli-cashew-curry-leaf-pot.webp",
+      "image_alt": "Broccoli florets and apricot pieces sit in a creamy golden cashew curry over cooked brown rice.",
       "ingredients": [
         "apricot",
         "broccoli",
@@ -2413,6 +2465,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Juicy oven-or-skillet lean beef meatballs gently simmered with sweet red bell pepper strips, halved fresh or dried apricots, fragrant sage, rosemary, and savory beef broth.",
+      "image": "apricot/apricot-dinner-herb-beef-meatballs-apricot-sage.webp",
+      "image_alt": "Browned beef meatballs, red pepper strips, and soft apricots sit in a glossy sage sauce.",
       "ingredients": [
         "apricot",
         "beef",
@@ -2507,6 +2561,8 @@
       "cook_minutes": 40,
       "servings": 2,
       "summary": "Sweet roasted halved butternut squash boats piled high with nutty pearl barley, tender dried apricots, thyme, sage, toasted almonds, and olive oil.",
+      "image": "apricot/apricot-dinner-stuffed-squash-apricot-barley-thyme.webp",
+      "image_alt": "Two roasted butternut squash halves are filled with barley, apricot pieces, thyme, and toasted almonds.",
       "ingredients": [
         "apricot",
         "butternut squash",
@@ -2601,6 +2657,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "A sunlit Mediterranean one-pot braise simmering jarred artichoke hearts, creamy chickpeas, celery stalk, plump dried apricots, toasted fennel seed, and saffron broth.",
+      "image": "apricot/apricot-dinner-saffron-fennel-chickpea-artichoke-braise.webp",
+      "image_alt": "Chickpeas, artichoke quarters, and tender apricots sit in a shallow golden saffron braise.",
       "ingredients": [
         "apricot",
         "chickpeas",
@@ -2697,6 +2755,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Vibrant Middle Eastern-inspired sheet-pan dinner roasting juicy chicken pieces, cubed butternut squash, sweet bell pepper, fresh apricot wedges, sumac, cumin, and cilantro.",
+      "image": "apricot/apricot-dinner-sumac-chicken-bell-pepper-harvest-bake.webp",
+      "image_alt": "Roasted sumac chicken, golden apricot halves, and red pepper pieces share a plate topped with cilantro.",
       "ingredients": [
         "apricot",
         "chicken",
@@ -2791,6 +2851,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A glowing golden smoothie uniting juicy ripe apricot flesh, frozen banana, steeped saffron threads, smooth almond butter, warm cinnamon, and chilled almond milk.",
+      "image": "apricot/apricot-smoothies-sun-gold-banana-saffron-almond.webp",
+      "image_alt": "A golden yellow apricot, banana, and almond smoothie fills a low glass with a gently frothy top.",
       "ingredients": [
         "apricot",
         "banana",
@@ -2870,6 +2932,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A light, breezy melon-and-stone-fruit smoothie combining ripe apricot flesh, chilled cantaloupe cubes, zesty ginger, lemon balm leaves, flaxseed oil, and coconut water.",
+      "image": "apricot/apricot-smoothies-cantaloupe-ginger-lemon-balm.webp",
+      "image_alt": "A pale orange apricot, cantaloupe, and ginger smoothie fills a clear tumbler with fine bubbles.",
       "ingredients": [
         "apricot",
         "cantaloupe",
@@ -2947,6 +3011,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A sunshine-bright breakfast blend combining culinary apricot flesh, sweet orange segments, tender shredded carrot, turmeric, ginger, black pepper, and sweet almond oil.",
+      "image": "apricot/apricot-smoothies-carrot-orange-turmeric-glow.webp",
+      "image_alt": "A vivid golden apricot, carrot, and turmeric smoothie fills a clear glass with a smooth surface.",
       "ingredients": [
         "apricot",
         "orange",
@@ -3038,6 +3104,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A dreamy coral-pink smoothie blending chilled brewed chamomile tea with fresh apricot flesh, tart-sweet raspberries, ripe banana, chia seeds, and almond milk.",
+      "image": "apricot/apricot-smoothies-raspberry-chia-chamomile-silk.webp",
+      "image_alt": "A soft coral apricot, raspberry, and chia smoothie fills a plain glass on pale stone.",
       "ingredients": [
         "apricot",
         "raspberry",
@@ -3116,6 +3184,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A cozy orchard smoothie blending culinary apricot flesh with sweet crisp apple, soft Medjool date, warm cinnamon, creamy oat milk, and cold-pressed walnut oil.",
+      "image": "apricot/apricot-smoothies-orchard-apple-cinnamon-walnut.webp",
+      "image_alt": "A pale orange apricot, apple, and date smoothie sits in a tall plain glass on warm wood.",
       "ingredients": [
         "apricot",
         "apple",
@@ -3194,6 +3264,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A rich, café-worthy smoothie pairing plumped culinary dried apricots with frozen banana, smooth cashew butter, finely chopped dark chocolate, cinnamon, and almond milk.",
+      "image": "apricot/apricot-smoothies-dark-chocolate-cashew-velvet.webp",
+      "image_alt": "A chocolate-brown apricot and cashew shake fills a clear tumbler with fine dark chocolate flecks.",
       "ingredients": [
         "apricot",
         "dark chocolate",
@@ -3272,6 +3344,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A serene violet-gold smoothie pairing ripe culinary apricot flesh with frozen wild blueberries, steeped culinary lavender, chia seeds, flaxseed oil, and oat milk.",
+      "image": "apricot/apricot-smoothies-blueberry-lavender-flax.webp",
+      "image_alt": "A violet apricot, blueberry, and lavender smoothie fills a clear glass on pale stone.",
       "ingredients": [
         "apricot",
         "blueberry",
@@ -3351,6 +3425,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A satisfying, slow-burning morning smoothie blending chilled cooked pearl barley with ripe apricot flesh, soft Medjool date, almond butter, cinnamon, and a warm pinch of clove.",
+      "image": "apricot/apricot-smoothies-cooked-barley-date-clove-breakfast.webp",
+      "image_alt": "A light tan apricot, barley, and date breakfast shake fills a short glass with a smooth surface.",
       "ingredients": [
         "apricot",
         "barley",
@@ -3435,6 +3511,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A crisp, spa-like green-gold smoothie blending juicy fresh apricots, peeled cucumber, celery stalk, fresh ginger, spearmint leaves, chia seeds, and chilled coconut water.",
+      "image": "apricot/apricot-smoothies-cooling-cucumber-spearmint-celery.webp",
+      "image_alt": "A yellow-green apricot, cucumber, and celery smoothie sits in a clear glass with fine bubbles.",
       "ingredients": [
         "apricot",
         "cucumber",
@@ -3520,6 +3598,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A vibrant stone-fruit morning boost blending smooth cold-brew coffee with juicy fresh apricots, frozen dark cherries, creamy Brazil nuts, cinnamon, and oat milk.",
+      "image": "apricot/apricot-smoothies-cherry-brazil-nut-coffee-morning.webp",
+      "image_alt": "A dusky pink cherry, apricot, and coffee smoothie fills a glass with fine dark specks.",
       "ingredients": [
         "apricot",
         "cherry",
@@ -3597,6 +3677,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A luminous morning press combining velvety pure culinary apricot nectar with fresh orange juice, crisp carrots, lively ginger, golden turmeric, and a pinch of black pepper.",
+      "image": "apricot/apricot-juices-sunshine-orange-carrot-ginger.webp",
+      "image_alt": "A bright orange apricot, carrot, and ginger press fills a plain glass on pale stone.",
       "ingredients": [
         "apricot",
         "orange",
@@ -3676,6 +3758,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A silky peach-colored cooler blending and fine-straining juicy ripe apricots, sweet cantaloupe, crisp cucumber, fresh spearmint, and a squeeze of lime.",
+      "image": "apricot/apricot-juices-cantaloupe-cucumber-spearmint-cooler.webp",
+      "image_alt": "A short clear tumbler holds an orange apricot and cantaloupe cooler with plain ice cubes.",
       "ingredients": [
         "apricot",
         "cantaloupe",
@@ -3755,6 +3839,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "A serene, naturally sweet botanical press swirling chilled chamomile and fresh lemon balm tea with crisp apple juice, ripe apricot flesh, and mild ginger.",
+      "image": "apricot/apricot-juices-chamomile-lemon-balm-apple-nectar.webp",
+      "image_alt": "A smooth golden apricot, chamomile, and apple nectar fills a short glass with a clean surface.",
       "ingredients": [
         "apricot",
         "apple",
@@ -3827,6 +3913,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "An aromatic iced tea refresher uniting fresh brewed black tea steeped with cinnamon and rosemary alongside velvety apricot nectar and bright orange juice.",
+      "image": "apricot/apricot-juices-iced-black-tea-cinnamon-rosemary.webp",
+      "image_alt": "A tall glass holds amber apricot and black tea refresher over several large ice cubes.",
       "ingredients": [
         "apricot",
         "black tea",
@@ -3899,6 +3987,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "An earthy-sweet jewel press pairing fresh apricots and sweet apple with ruby beetroot, crisp celery stalk, fresh ginger, and a light splash of chilled fennel-seed infusion.",
+      "image": "apricot/apricot-juices-ruby-gold-beetroot-celery-fennel.webp",
+      "image_alt": "A glossy ruby apricot and beetroot press fills a clear tumbler on a pale wooden table.",
       "ingredients": [
         "apricot",
         "beetroot",
@@ -3979,6 +4069,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A sparkling sunlit spritz blending and straining fresh apricots, sweet seedless grapes, fragrant garden basil, bright orange juice, tangy sumac, and chilled sparkling water.",
+      "image": "apricot/apricot-juices-grape-basil-sumac-spritz.webp",
+      "image_alt": "A glass of golden apricot and grape spritz shows sparkling bubbles and clear ice at the top.",
       "ingredients": [
         "apricot",
         "grape",
@@ -4058,6 +4150,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "A soothing warm golden sipper gently infusing culinary apricot nectar and fresh orange juice with saffron threads, whole clove, and fragrant anise seeds.",
+      "image": "apricot/apricot-juices-warm-saffron-clove-anise-nectar.webp",
+      "image_alt": "A clear handled mug holds warm amber apricot and saffron nectar with a smooth surface.",
       "ingredients": [
         "apricot",
         "orange",
@@ -4135,6 +4229,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A radiant yellow-orange vitamin press uniting sweet apricots, juicy yellow bell pepper, carrots, crisp apple, fresh ginger, and aromatic inner celery leaves.",
+      "image": "apricot/apricot-juices-yellow-bell-pepper-carrot-celery-leaf.webp",
+      "image_alt": "A vivid golden apricot, yellow pepper, and carrot press fills a straight-sided clear glass.",
       "ingredients": [
         "apricot",
         "bell pepper",
@@ -4215,6 +4311,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A vivid coral-rose refresher balancing tart cranberries with sweet fresh apricots, crisp apple, cool cucumber, and aromatic Japanese shiso leaves.",
+      "image": "apricot/apricot-juices-cranberry-shiso-cucumber-press.webp",
+      "image_alt": "A bright red-orange apricot and cranberry botanical press fills a clear glass on pale stone.",
       "ingredients": [
         "apricot",
         "cranberry",
@@ -4295,6 +4393,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A sparkling-bright ruby-amber tonic blending ripe culinary apricots, juicy raspberries, sweet orange juice, fresh ginger, and a delicate whisper of warming cayenne pepper.",
+      "image": "apricot/apricot-juices-raspberry-orange-cayenne-tonic.webp",
+      "image_alt": "A crimson-orange apricot, raspberry, and orange tonic fills a short clear glass beside neutral linen.",
       "ingredients": [
         "apricot",
         "raspberry",

@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Fluffy olive-oil scrambled eggs folded with finely chopped gently steamed broccoli florets, fragrant fresh thyme, mild grated cheddar, cracked black pepper, and peppery baby arugula.",
+      "image": "broccoli/broccoli-breakfast-cheddar-thyme-skillet-scramble.webp",
+      "image_alt": "Soft scrambled eggs, finely chopped broccoli, and wilted arugula sit in a shallow bowl with melted cheddar.",
       "ingredients": [
         "broccoli",
         "egg",
@@ -102,6 +104,8 @@
       "cook_minutes": 10,
       "servings": 1,
       "summary": "Creamy broth-simmered rolled oats infused with golden turmeric, mild cumin, and finely chopped tender broccoli, topped with olive oil, fresh cilantro, and a silky soft-cooked egg.",
+      "image": "broccoli/broccoli-breakfast-savory-turmeric-oats-bowl.webp",
+      "image_alt": "A soft egg with a runny yolk sits on golden savory oats with broccoli and chopped cilantro.",
       "ingredients": [
         "broccoli",
         "oats",
@@ -201,6 +205,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Custardy covered skillet frittata studded with tender steamed broccoli florets, flaky smoked salmon, crushed dill seed, fresh tarragon, olive oil, and bright lemon zest.",
+      "image": "broccoli/broccoli-breakfast-smoked-salmon-dill-frittata.webp",
+      "image_alt": "Pink smoked salmon flakes and green broccoli are baked into a round golden frittata.",
       "ingredients": [
         "broccoli",
         "salmon",
@@ -294,6 +300,8 @@
       "cook_minutes": 6,
       "servings": 1,
       "summary": "Toasted whole-grain bread spread with cool creamy ricotta and topped with warm garlic-steamed broccoli florets tossed in olive oil, smooth Dijon mustard, almonds, and baby arugula.",
+      "image": "broccoli/broccoli-breakfast-ricotta-mustard-broccoli-toast.webp",
+      "image_alt": "Garlicky broccoli, wilted arugula, and sliced almonds sit on toast spread with whipped ricotta.",
       "ingredients": [
         "broccoli",
         "whole grain bread",
@@ -393,6 +401,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Savory baked silicone-cup frittatas filled with tender finely chopped broccoli, pre-sliced button mushrooms, fresh rosemary, thyme, olive oil, and grated parmesan.",
+      "image": "broccoli/broccoli-breakfast-mushroom-rosemary-egg-bake.webp",
+      "image_alt": "Small golden baked egg cups flecked with broccoli and button mushrooms sit on a ceramic plate.",
       "ingredients": [
         "broccoli",
         "button mushroom",
@@ -485,6 +495,8 @@
       "cook_minutes": 13,
       "servings": 1,
       "summary": "Toasted buckwheat groats simmered in broth with finely shredded carrot, tender broccoli florets, grated fresh ginger, toasted sesame oil, cracked black pepper, and a runny soft egg.",
+      "image": "broccoli/broccoli-breakfast-buckwheat-sesame-ginger-bowl.webp",
+      "image_alt": "A soft egg tops cooked buckwheat groats mixed with broccoli florets and shredded carrots.",
       "ingredients": [
         "broccoli",
         "buckwheat groats",
@@ -576,6 +588,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Hearty plant-based skillet hash combining warm chickpeas, tender finely chopped broccoli, sweet red bell pepper, golden turmeric, cumin, olive oil, and fresh cilantro.",
+      "image": "broccoli/broccoli-breakfast-chickpea-cumin-bell-pepper-hash.webp",
+      "image_alt": "Golden chickpeas, finely chopped broccoli, and diced red pepper sit in a warm bowl topped with cilantro.",
       "ingredients": [
         "broccoli",
         "chickpeas",
@@ -668,6 +682,8 @@
       "cook_minutes": 9,
       "servings": 1,
       "summary": "Cozy precooked pearl barley warmed in savory broth with finely chopped steamed broccoli, fragrant fresh sage, grated parmesan, cracked black pepper, and nutty walnut oil.",
+      "image": "broccoli/broccoli-breakfast-barley-sage-walnut-oil-porridge.webp",
+      "image_alt": "Soft pearl barley and tender broccoli fill a shallow bowl with sage and grated Parmesan.",
       "ingredients": [
         "broccoli",
         "barley",
@@ -758,6 +774,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Tender hand-crumbled tofu sautéed gently with grated ginger, golden turmeric, fine broccoli florets, rice bran oil, toasted sesame oil, and fragrant snipped shiso leaves.",
+      "image": "broccoli/broccoli-breakfast-shiso-tofu-broccoli-scramble.webp",
+      "image_alt": "Crumbled tofu and chopped broccoli fill a shallow bowl with flecks of fresh green shiso.",
       "ingredients": [
         "broccoli",
         "tofu",
@@ -849,6 +867,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Warm whole-grain toast layered with ripe avocado mashed together with lightly steamed riced broccoli, ruby sumac, nigella seeds, baby arugula, lemon, and cold-pressed flaxseed oil.",
+      "image": "broccoli/broccoli-breakfast-avocado-sumac-broccoli-smash.webp",
+      "image_alt": "Creamy mashed avocado and riced broccoli cover whole-grain toast sprinkled with dark nigella seeds and sumac.",
       "ingredients": [
         "broccoli",
         "avocado",
@@ -942,6 +962,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Luminous emerald cream-of-broccoli soup enriched with silky soaked cashews, tender celery stalk, fragrant fresh thyme, garlic, olive oil, lemon, and freshly cracked black pepper.",
+      "image": "broccoli/broccoli-lunch-velvet-cashew-thyme-broccoli-soup.webp",
+      "image_alt": "A shallow ceramic bowl holds smooth bright green broccoli and cashew soup with a faint ladle swirl.",
       "ingredients": [
         "broccoli",
         "cashew",
@@ -1041,6 +1063,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Spiraled whole-grain fusilli coated in an emerald pesto blitzed from lightly steamed broccoli florets, fresh sweet basil, blanched almonds, lemon, olive oil, and cold-pressed walnut oil.",
+      "image": "broccoli/broccoli-lunch-almond-basil-broccoli-pesto-pasta.webp",
+      "image_alt": "Whole-grain fusilli and tender broccoli florets are coated in smooth green almond and basil pesto.",
       "ingredients": [
         "broccoli",
         "pasta",
@@ -1138,6 +1162,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Bright Asian-inspired grain bowl pairing warm brown rice and gently steamed broccoli florets with juicy orange segments, toasted sliced almonds, ginger, coriander seed, sesame oil, and raw baby arugula.",
+      "image": "broccoli/broccoli-lunch-orange-almond-sesame-broccoli-bowl.webp",
+      "image_alt": "Steamed broccoli and orange segments sit on brown rice with arugula and toasted almond slices.",
       "ingredients": [
         "broccoli",
         "brown rice",
@@ -1236,6 +1262,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Hearty Levantine lunch salad folding tender shredded chicken, lightly steamed finely chopped broccoli, warm pearl barley, snipped apricots, spearmint, ruby sumac, and walnut-olive oil.",
+      "image": "broccoli/broccoli-lunch-chicken-apricot-broccoli-grain-salad.webp",
+      "image_alt": "Shredded chicken, chopped broccoli, apricots, and pearl barley are tossed in a shallow bowl.",
       "ingredients": [
         "broccoli",
         "chicken",
@@ -1335,6 +1363,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Nourishing Tuscan-style soup blending tender broccoli florets and velvety cannellini beans infused with snipped rosemary, fresh sage, garlic, olive oil, and black pepper.",
+      "image": "broccoli/broccoli-lunch-white-bean-broccoli-rosemary-bisque.webp",
+      "image_alt": "A light olive oil swirl tops a smooth pale green broccoli and white bean bisque.",
       "ingredients": [
         "broccoli",
         "white bean",
@@ -1427,6 +1457,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Clean Japanese-inspired lunch bowl layering warm brown rice, moist poached salmon, tender steamed broccoli florets, crisp peeled cucumber, grated ginger, toasted sesame oil, and snipped shiso.",
+      "image": "broccoli/broccoli-lunch-salmon-cucumber-shiso-broccoli-bowl.webp",
+      "image_alt": "Flaked salmon, broccoli, and cucumber slices sit over brown rice with snipped shiso.",
       "ingredients": [
         "broccoli",
         "salmon",
@@ -1520,6 +1552,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Soft whole-wheat wraps filled with warmly spiced smashed turmeric chickpeas, lightly steamed finely chopped broccoli, cool cucumber, olive oil, and peppery baby arugula.",
+      "image": "broccoli/broccoli-lunch-chickpea-turmeric-broccoli-wrap.webp",
+      "image_alt": "A sliced flatbread wrap shows golden chickpeas, chopped broccoli, and leafy arugula in the middle.",
       "ingredients": [
         "broccoli",
         "chickpeas",
@@ -1618,6 +1652,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Comforting golden miso broth brimming with bite-size steamed broccoli florets, thin sweet carrot coins, silky tofu cubes, fresh ginger, toasted sesame oil, and snipped cilantro.",
+      "image": "broccoli/broccoli-lunch-carrot-ginger-broccoli-miso-soup.webp",
+      "image_alt": "Soft tofu cubes, broccoli florets, and carrot rounds sit in golden broth topped with chopped cilantro.",
       "ingredients": [
         "broccoli",
         "carrot",
@@ -1717,6 +1753,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Gentle modern twist on broccoli salad: briefly blanched fine florets tossed with peeled sweet apple, soft dried cranberries, roasted cashews, fresh tarragon, Dijon mustard, and walnut-olive oil.",
+      "image": "broccoli/broccoli-lunch-cranberry-cashew-chopped-broccoli-slaw.webp",
+      "image_alt": "Chopped broccoli, apple cubes, dried cranberries, and cashews are tossed in a creamy tarragon dressing.",
       "ingredients": [
         "broccoli",
         "apple",
@@ -1817,6 +1855,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Rustic Italian open-face toast spread with creamy ricotta and piled with warm olive-oil braised chopped broccoli, tender artichoke hearts, toasted fennel seed, lemon, and sweet basil.",
+      "image": "broccoli/broccoli-lunch-artichoke-fennel-broccoli-tartine.webp",
+      "image_alt": "Chopped broccoli, artichoke hearts, and basil sit on whole-grain toast spread with creamy ricotta.",
       "ingredients": [
         "broccoli",
         "artichoke",
@@ -1917,6 +1957,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist oven-baked salmon and tender pre-cut broccoli florets brushed with rice bran oil, fresh ginger, sweet orange juice, coriander seed, garlic, tamari, and finishing toasted sesame oil.",
+      "image": "broccoli/broccoli-dinner-sesame-ginger-salmon-broccoli-sheet-pan.webp",
+      "image_alt": "Roasted broccoli florets sit beside glazed salmon fillets on a pale ceramic plate.",
       "ingredients": [
         "broccoli",
         "salmon",
@@ -2014,6 +2056,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Juicy bite-size chicken thighs simmered briefly with creamy chickpeas, bright tender broccoli florets, olive oil, fresh thyme, rosemary, garlic, and zesty lemon.",
+      "image": "broccoli/broccoli-dinner-garlic-lemon-chicken-broccoli-skillet.webp",
+      "image_alt": "Tender pieces of lemon-thyme chicken, broccoli florets, and chickpeas fill a shallow bowl.",
       "ingredients": [
         "broccoli",
         "chicken",
@@ -2112,6 +2156,8 @@
       "cook_minutes": 26,
       "servings": 3,
       "summary": "No-stir golden pearl barley risotto infused with saffron threads and snipped sage, folded with steamed finely chopped broccoli, parmesan, cracked black pepper, and nutty walnut oil.",
+      "image": "broccoli/broccoli-dinner-velvet-broccoli-barley-saffron-risotto.webp",
+      "image_alt": "Golden pearl barley risotto with tender broccoli is topped with grated Parmesan and fine sage flecks.",
       "ingredients": [
         "broccoli",
         "barley",
@@ -2210,6 +2256,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Classic comfort upgraded for ease: thinly sliced tender beef sirloin, sweet carrot coins, and bright steamed broccoli glazed in fresh ginger, garlic, rice bran oil, toasted sesame oil, and tamari over warm brown rice.",
+      "image": "broccoli/broccoli-dinner-tender-beef-broccoli-ginger-rice-bowl.webp",
+      "image_alt": "Shaved beef, broccoli florets, and carrot slices sit on brown rice in a shallow bowl.",
       "ingredients": [
         "broccoli",
         "beef",
@@ -2307,6 +2355,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Autumnal whole-grain rigatoni tossed with caramelized pre-cubed butternut squash, tender broccoli florets, crispy sage, olive oil, nutty walnut oil, and raw baby arugula.",
+      "image": "broccoli/broccoli-dinner-roasted-broccoli-butternut-walnut-pasta.webp",
+      "image_alt": "Rigatoni, roasted butternut squash, broccoli florets, and fresh arugula fill a shallow ceramic bowl.",
       "ingredients": [
         "broccoli",
         "butternut squash",
@@ -2406,6 +2456,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Velvety mild split-red-lentil dal simmering tender broccoli florets with fresh ginger, golden turmeric, ground cumin, coriander seed, olive oil, and snipped fresh cilantro.",
+      "image": "broccoli/broccoli-dinner-golden-lentil-broccoli-curry-pot.webp",
+      "image_alt": "Broccoli florets and lentils fill golden turmeric stew topped with chopped fresh cilantro.",
       "ingredients": [
         "broccoli",
         "lentil",
@@ -2511,6 +2563,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Little-ear orecchiette pasta cradling briny whole baby clams and soft broccoli florets in a garlicky olive-oil and toasted fennel seed broth finished with fresh lemon and sweet basil.",
+      "image": "broccoli/broccoli-dinner-clams-broccoli-fennel-lemon-pasta.webp",
+      "image_alt": "Orecchiette with baby clams and broccoli florets fills a shallow bowl with torn basil.",
       "ingredients": [
         "broccoli",
         "clams",
@@ -2609,6 +2663,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Earthy toasted buckwheat groats topped with savory browned button mushrooms and tender broccoli florets folded into a silky dairy-free thyme-garlic cashew cream sauce.",
+      "image": "broccoli/broccoli-dinner-mushroom-broccoli-buckwheat-stroganoff.webp",
+      "image_alt": "Sliced mushrooms and broccoli in creamy cashew sauce sit over a bowl of cooked buckwheat groats.",
       "ingredients": [
         "broccoli",
         "button mushroom",
@@ -2708,6 +2764,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Fragrant citrus-scented one-skillet braise of tender broccoli florets, sweet red bell pepper, and soft tofu cubes infused with gentle ground Sichuan pepper, fresh ginger, sesame oil, and cilantro over brown rice.",
+      "image": "broccoli/broccoli-dinner-bell-pepper-broccoli-tofu-sichuan-braise.webp",
+      "image_alt": "Soft tofu cubes, broccoli florets, and red bell pepper sit over brown rice topped with cilantro.",
       "ingredients": [
         "broccoli",
         "bell pepper",
@@ -2807,6 +2865,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Warm Levantine sheet-pan dinner roasting boneless chicken thighs, sweet baby carrots, and pre-cut broccoli florets glazed in olive oil, ruby sumac, cumin, and garlic over fresh baby arugula.",
+      "image": "broccoli/broccoli-dinner-roasted-carrot-broccoli-sumac-chicken-pan.webp",
+      "image_alt": "Roasted chicken thighs, carrot batons, and broccoli florets sit on fresh arugula in a shallow bowl.",
       "ingredients": [
         "broccoli",
         "chicken",
@@ -2906,6 +2966,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Surprisingly sweet, silky green smoothie blending tender young broccoli florets with peeled honeycrisp apple, creamy frozen banana, fresh ginger, chia seed, and cold-pressed flaxseed oil.",
+      "image": "broccoli/broccoli-smoothie-apple-banana-ginger-green.webp",
+      "image_alt": "A clear tumbler holds a smooth light green apple, banana, and broccoli smoothie.",
       "ingredients": [
         "broccoli",
         "apple",
@@ -2990,6 +3052,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep purple berry smoothie where sweet wild blueberries, ripe banana, smooth almond butter, Ceylon cinnamon, and chia seed completely harmonize with tender broccoli florets in almond milk.",
+      "image": "broccoli/broccoli-smoothie-blueberry-almond-cinnamon-purple.webp",
+      "image_alt": "A velvety deep purple blueberry and broccoli smoothie fills a short clear glass.",
       "ingredients": [
         "broccoli",
         "blueberry",
@@ -3072,6 +3136,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Tropical golden-green smoothie uniting sweet frozen mango and Valencia orange with tender broccoli florets, warm turmeric, fresh ginger, a tiny pinch of black pepper, and flaxseed oil.",
+      "image": "broccoli/broccoli-smoothie-orange-mango-turmeric-broccoli-glow.webp",
+      "image_alt": "A clear tumbler holds a smooth bright yellow-green orange, mango, and broccoli smoothie.",
       "ingredients": [
         "broccoli",
         "mango",
@@ -3163,6 +3229,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich chocolate-cherry breakfast shake concealing tender broccoli florets beneath sweet frozen dark cherries, finely grated dark chocolate, ripe banana, smooth cashew butter, and cinnamon.",
+      "image": "broccoli/broccoli-smoothie-cherry-dark-chocolate-cashew-shake.webp",
+      "image_alt": "A thick brown cherry, dark chocolate, and broccoli shake fills a clear glass.",
       "ingredients": [
         "broccoli",
         "cherry",
@@ -3245,6 +3313,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Spa-fresh green smoothie blending sweet pineapple chunks, peeled Persian cucumber, tender broccoli florets, cooling spearmint leaves, grated ginger, chia seed, and coconut water.",
+      "image": "broccoli/broccoli-smoothie-pineapple-cucumber-spearmint-cool.webp",
+      "image_alt": "A lightly frothy green pineapple, cucumber, and broccoli smoothie sits in a clear tumbler.",
       "ingredients": [
         "broccoli",
         "pineapple",
@@ -3328,6 +3398,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Gentle orchard-sweet smoothie combining chilled cantaloupe, ripe pitted apricots, freshly squeezed orange juice, garden lemon balm, tender broccoli florets, and culinary almond oil.",
+      "image": "broccoli/broccoli-smoothie-apricot-cantaloupe-lemon-balm-silky.webp",
+      "image_alt": "A clear glass holds a smooth golden apricot, cantaloupe, and broccoli smoothie.",
       "ingredients": [
         "broccoli",
         "cantaloupe",
@@ -3410,6 +3482,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy berry-oat smoothie uniting frozen raspberries, sweet banana, one soaked Brazil nut, soft Medjool date, tender broccoli florets, and cold-pressed flaxseed oil in oat milk.",
+      "image": "broccoli/broccoli-smoothie-raspberry-date-brazil-nut-berry.webp",
+      "image_alt": "A pink raspberry, date, and broccoli smoothie fills a short glass with fine bubbles at the surface.",
       "ingredients": [
         "broccoli",
         "raspberry",
@@ -3494,6 +3568,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Double-brassica bright green smoothie uniting frozen seedless green grapes, sweet apple, steamed-and-chilled broccoli florets, raw baby arugula, grated ginger, chia seed, and coconut water.",
+      "image": "broccoli/broccoli-smoothie-grape-apple-arugula-broccoli-green.webp",
+      "image_alt": "Fine green speckles mark the surface of a grape, apple, and broccoli smoothie in a tall glass.",
       "ingredients": [
         "broccoli",
         "arugula",
@@ -3577,6 +3653,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sustaining purple morning smoothie blending frozen blackberries, quick-cooking oats, ripe banana, smooth almond butter, Ceylon cinnamon, tender broccoli florets, and flaxseed oil in almond milk.",
+      "image": "broccoli/broccoli-smoothie-blackberry-oat-almond-cinnamon.webp",
+      "image_alt": "A clear glass holds a smooth mauve blackberry, oat, and broccoli breakfast smoothie.",
       "ingredients": [
         "broccoli",
         "blackberry",
@@ -3666,6 +3744,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Zesty ruby-gold smoothie pairing cranberries, sweet navel orange, tender steamed baby carrots, soft Medjool date, fresh ginger, chia seed, and young broccoli florets.",
+      "image": "broccoli/broccoli-smoothie-cranberry-orange-carrot-ginger-zing.webp",
+      "image_alt": "A tall glass holds a smooth orange-red cranberry, carrot, and broccoli smoothie.",
       "ingredients": [
         "broccoli",
         "cranberry",
@@ -3756,6 +3836,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean, garden-fresh emerald press juicing tender raw broccoli florets with peeled cucumber, sweet honeycrisp apple, zesty fresh ginger, cooling spearmint, and bright lemon.",
+      "image": "broccoli/broccoli-juice-cucumber-apple-lemon-green-press.webp",
+      "image_alt": "A clear tumbler holds bright green cucumber, apple, and broccoli juice with a thin ring of foam.",
       "ingredients": [
         "broccoli",
         "cucumber",
@@ -3833,6 +3915,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Dewy translucent green tonic pairing crisp celery stalk, peeled cucumber, and sweet seedless green grapes with raw broccoli florets, baby arugula, and fresh lemon.",
+      "image": "broccoli/broccoli-juice-celery-grape-arugula-broccoli-press.webp",
+      "image_alt": "Ice cubes float in a short glass of celery, green grape, and broccoli juice.",
       "ingredients": [
         "broccoli",
         "celery stalk",
@@ -3910,6 +3994,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant amber-green sunrise press uniting sweet carrots and juicy Valencia orange with raw broccoli florets, fresh ginger, golden turmeric, and a tiny whisper of black pepper.",
+      "image": "broccoli/broccoli-juice-orange-carrot-turmeric-broccoli-tonic.webp",
+      "image_alt": "A tall clear glass holds deep golden carrot, orange, and broccoli juice with a fine foam ring.",
       "ingredients": [
         "broccoli",
         "carrot",
@@ -3988,6 +4074,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Tropical green garden press blending chilled golden pineapple chunks, peeled cucumber, tender broccoli florets, fresh cilantro, zesty ginger, and fresh lime.",
+      "image": "broccoli/broccoli-juice-pineapple-cucumber-cilantro-broccoli.webp",
+      "image_alt": "A short clear glass holds bright green pineapple, cucumber, and broccoli press with a smooth surface.",
       "ingredients": [
         "broccoli",
         "pineapple",
@@ -4064,6 +4152,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich crimson pressed tonic pairing sweet beetroot, crisp apple, and navel orange with tender raw broccoli florets, fresh ginger, and delicately sweet crushed fennel seed.",
+      "image": "broccoli/broccoli-juice-beetroot-apple-fennel-broccoli-elixir.webp",
+      "image_alt": "A short glass holds beet-red broccoli, beetroot, and apple juice with a few fine bubbles.",
       "ingredients": [
         "broccoli",
         "beetroot",
@@ -4141,6 +4231,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cooling melon-herb press blending chilled cantaloupe and peeled cucumber with tender broccoli florets, garden lemon balm, fresh spearmint, and a bright squeeze of lime.",
+      "image": "broccoli/broccoli-juice-cantaloupe-cucumber-lemon-balm-press.webp",
+      "image_alt": "A tall clear tumbler holds smooth green cantaloupe, cucumber, and broccoli juice.",
       "ingredients": [
         "broccoli",
         "cantaloupe",
@@ -4218,6 +4310,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Smooth savory vegetable press combining low-sodium tomato juice, sweet red bell pepper, crisp celery stalk, tender broccoli florets, sweet basil, black pepper, and olive oil.",
+      "image": "broccoli/broccoli-juice-bell-pepper-tomato-olive-savory-press.webp",
+      "image_alt": "A clear tumbler holds red-orange bell pepper, tomato, and broccoli juice with a smooth surface.",
       "ingredients": [
         "broccoli",
         "bell pepper",
@@ -4303,6 +4397,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant crimson tonic uniting 100% pure cherry juice, ripe raspberries, raw broccoli florets, fresh ginger, citrusy ground sumac, and chilled water, strained crystal smooth.",
+      "image": "broccoli/broccoli-juice-cherry-raspberry-sumac-broccoli-ruby.webp",
+      "image_alt": "A short glass holds dark ruby cherry, raspberry, and broccoli tonic with a level surface.",
       "ingredients": [
         "broccoli",
         "cherry",
@@ -4379,6 +4475,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp iced tea-and-produce press combining lightly steeped black tea, wild blueberries, sweet apple, fresh shiso leaves, navel orange juice, and tender broccoli florets.",
+      "image": "broccoli/broccoli-juice-blueberry-black-tea-shiso-broccoli.webp",
+      "image_alt": "A clear glass holds deep plum-colored blueberry, black tea, and broccoli press.",
       "ingredients": [
         "broccoli",
         "black tea",
@@ -4456,6 +4554,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Autumn-bright rosy press blending honeycrisp apple, sweet orange, tart cranberries, raw broccoli florets, fresh ginger, and a warming pinch of Ceylon cinnamon.",
+      "image": "broccoli/broccoli-juice-cranberry-apple-cinnamon-broccoli-press.webp",
+      "image_alt": "A short clear glass holds bright red cranberry, apple, and broccoli juice.",
       "ingredients": [
         "broccoli",
         "apple",

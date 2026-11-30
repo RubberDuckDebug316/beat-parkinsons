@@ -1218,6 +1218,14 @@ begin
         LRecipeUrl := LBase + '?recipe=' + EncodeURIComponentNews(LRec.Id);
         LCard := MakeEl('article', 'news-recipe-card');
 
+        if LRec.Image <> '' then
+        begin
+          LPill := MakeEl('div', 'news-recipe-media');
+          PopulateRecipePhotoSlot(LPill, LRec.Image, LRec.EffectiveImageAlt,
+            RecipeCategoryKey(LRec.Category), False);
+          LCard.appendChild(LPill);
+        end;
+
         LMeta := MakeEl('div', 'news-recipe-meta');
         LMeta.appendChild(MakeEl('span', 'news-recipe-cat', RecipeCategoryLabel(LRec.Category)));
         LMeta.appendChild(MakeEl('span', 'news-recipe-time',

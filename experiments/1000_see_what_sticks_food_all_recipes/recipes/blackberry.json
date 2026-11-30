@@ -11,6 +11,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender mashed-banana buckwheat pancakes draped in a glossy, fine-strained warm blackberry and orange syrup scented with cinnamon and almond oil.",
+      "image": "blackberry/blackberry-breakfast-velvet-banana-buckwheat-cakes.webp",
+      "image_alt": "Small golden buckwheat griddle cakes sit on a ceramic plate with glossy seedless blackberry sauce poured over them.",
       "ingredients": [
         "blackberry",
         "banana",
@@ -105,6 +107,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy almond yogurt swirled with crushed ruby blackberries, plump chia seeds, cinnamon, finely shaved dark chocolate, toasted almonds, and cold-pressed flaxseed oil.",
+      "image": "blackberry/blackberry-breakfast-overnight-chia-dark-chocolate-swirl.webp",
+      "image_alt": "Blackberry swirls through a glass jar of chia yogurt topped with shaved dark chocolate and sliced almonds.",
       "ingredients": [
         "blackberry",
         "chia seed",
@@ -197,6 +201,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Cozy morning pearl barley simmered creamy with sweet dates and almond milk, crowned with a fragrant blackberry and fresh sage compote, almonds, and walnut oil.",
+      "image": "blackberry/blackberry-breakfast-warm-sage-compote-barley-porridge.webp",
+      "image_alt": "Blackberry compote and sliced almonds sit in the center of a bowl of creamy pearl barley.",
       "ingredients": [
         "blackberry",
         "barley",
@@ -282,6 +288,8 @@
       "cook_minutes": 28,
       "servings": 4,
       "summary": "A soft, spoonable baked oat square steeped with gentle chamomile tea, studded with juicy blackberries and blueberries, cinnamon, sliced almonds, and sunflower oil.",
+      "image": "blackberry/blackberry-breakfast-chamomile-blueberry-oat-bake.webp",
+      "image_alt": "A square of baked oatmeal with blackberries and blueberries has a golden sliced almond topping.",
       "ingredients": [
         "blackberry",
         "blueberry",
@@ -379,6 +387,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "A quick stovetop breakfast crumble simmering diced sweet apple and juicy blackberries with fresh ginger, cinnamon, and clove under toasted cinnamon-almond oat crumbs.",
+      "image": "blackberry/blackberry-breakfast-roasted-apple-ginger-crumble-bowl.webp",
+      "image_alt": "Toasted oat and almond crumble sits on a bowl of soft apple pieces and warm blackberries.",
       "ingredients": [
         "blackberry",
         "apple",
@@ -470,6 +480,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Warm toasted sourdough spread with velvety cashew cream and crowned with a quick seed-strained blackberry, orange zest, culinary lavender, and chia compote.",
+      "image": "blackberry/blackberry-breakfast-lavender-cashew-cream-toast.webp",
+      "image_alt": "Four quarters of sourdough toast hold pale whipped cashew cream and glossy dark blackberry jam.",
       "ingredients": [
         "blackberry",
         "cashew",
@@ -556,6 +568,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "A comforting warm morning rice bowl folding cooked brown rice with juicy blackberries, sweet dark cherries, snipped dates, cinnamon, oat milk, and shaved Brazil nuts.",
+      "image": "blackberry/blackberry-breakfast-cherry-brazil-nut-brown-rice.webp",
+      "image_alt": "Blackberries and dark cherries are folded into warm brown rice tinted purple and topped with grated Brazil nuts.",
       "ingredients": [
         "blackberry",
         "cherry",
@@ -642,6 +656,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "A bright protein-rich morning plate pairing tender flaky salmon over peppery arugula with sliced cucumber, fresh blackberries, thyme, olive oil, and black pepper.",
+      "image": "blackberry/blackberry-breakfast-seared-salmon-arugula-savory-plate.webp",
+      "image_alt": "Flaked salmon, cucumber slices, and halved blackberries sit on fresh greens in a shallow bowl.",
       "ingredients": [
         "blackberry",
         "salmon",
@@ -727,6 +743,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "A warm, pillowy single-serve oat-and-almond mug cake bursting with juicy blackberries, melted dark chocolate chips, cinnamon, sunflower oil, and almond milk.",
+      "image": "blackberry/blackberry-breakfast-dark-chocolate-almond-mug-cake.webp",
+      "image_alt": "A golden almond mug cake dotted with softened blackberries and dark chocolate sits in a ceramic mug.",
       "ingredients": [
         "blackberry",
         "dark chocolate",
@@ -818,6 +836,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Velvety rolled oats simmered with snipped sweet culinary apricots and cinnamon, swirled with warm juicy blackberries, slivered almonds, and flaxseed oil.",
+      "image": "blackberry/blackberry-breakfast-apricot-flaxseed-oatmeal.webp",
+      "image_alt": "Warm oatmeal with soft apricots and blackberries is topped with sliced almonds and a sheen of flaxseed oil.",
       "ingredients": [
         "blackberry",
         "apricot",
@@ -903,6 +923,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A crisp bistro lunch bowl pairing tender shredded chicken, halved juicy blackberries, crisp celery stalk, baby arugula, toasted almonds, and a bright walnut oil-sumac dressing.",
+      "image": "blackberry/blackberry-lunch-arugula-chicken-almond-harvest-bowl.webp",
+      "image_alt": "Shredded chicken, halved blackberries, and toasted sliced almonds sit over arugula with a light dressing.",
       "ingredients": [
         "blackberry",
         "chicken",
@@ -995,6 +1017,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "A striking jewel-magenta soup gently simmering sweet apple, cooked beetroot, juicy blackberries, fresh ginger, and thyme, then blended and fine-strained into pure silk.",
+      "image": "blackberry/blackberry-lunch-velvet-beetroot-ginger-chilled-soup.webp",
+      "image_alt": "Smooth ruby beetroot and blackberry soup fills a shallow ceramic bowl with a faint ladle swirl.",
       "ingredients": [
         "blackberry",
         "beetroot",
@@ -1088,6 +1112,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A bright grain-and-fish lunch combining chilled pearl barley, tender cooked salmon, diced cucumber, halved blackberries, fresh tarragon, orange juice, and olive oil.",
+      "image": "blackberry/blackberry-lunch-flaked-salmon-cucumber-tarragon-barley.webp",
+      "image_alt": "Flaked salmon, cucumber, and barley fill a shallow bowl topped with halved blackberries and fresh tarragon.",
       "ingredients": [
         "blackberry",
         "salmon",
@@ -1181,6 +1207,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender roasted butternut squash and chickpeas tossed with thyme and olive oil over warm brown rice and baby arugula, finished with burst warm blackberries and walnut oil.",
+      "image": "blackberry/blackberry-lunch-thyme-chickpea-squash-grain-bowl.webp",
+      "image_alt": "Roasted butternut squash, chickpeas, and warm blackberries sit over brown rice and baby arugula.",
       "ingredients": [
         "blackberry",
         "chickpeas",
@@ -1274,6 +1302,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Deeply savory toasted buckwheat groats cooked with golden sliced button mushrooms, rosemary, fresh sage, cracked black pepper, and jammy blackberries folded in warm.",
+      "image": "blackberry/blackberry-lunch-mushroom-sage-buckwheat-skillet.webp",
+      "image_alt": "Sautéed button mushrooms, halved blackberries, and crisp sage are folded into a bowl of cooked buckwheat groats.",
       "ingredients": [
         "blackberry",
         "button mushroom",
@@ -1367,6 +1397,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "A bright sweet-savory lunch bowl pairing tender oven-roasted broccoli, shredded carrot, crisp grated apple, halved blackberries, walnut oil, and creamy cashew drizzle.",
+      "image": "blackberry/blackberry-lunch-apple-broccoli-cashew-crunch-slaw.webp",
+      "image_alt": "Halved blackberries rest on broccoli, shredded carrot, and apple slaw drizzled with creamy cashew dressing.",
       "ingredients": [
         "blackberry",
         "broccoli",
@@ -1461,6 +1493,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soft whole-wheat wraps layered with tender shredded chicken, quartered artichoke hearts, baby arugula, and a silky seed-free blackberry, basil, and olive oil vinaigrette.",
+      "image": "blackberry/blackberry-lunch-chicken-basil-artichoke-wraps.webp",
+      "image_alt": "Two wrap halves reveal shredded chicken, artichoke, and arugula streaked with purple blackberry dressing.",
       "ingredients": [
         "blackberry",
         "chicken",
@@ -1553,6 +1587,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A jewel-toned cooling lunch combining ripe blackberries, juicy cantaloupe cubes, crisp cucumber, tangy sumac, fresh spearmint, olive oil, lime, and finely shaved Brazil nuts.",
+      "image": "blackberry/blackberry-lunch-cantaloupe-spearmint-brazil-nut-plate.webp",
+      "image_alt": "Cantaloupe cubes, cucumber slices, and blackberry halves are scattered with spearmint and finely shaved Brazil nuts.",
       "ingredients": [
         "blackberry",
         "cantaloupe",
@@ -1646,6 +1682,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Silky golden-spiced red lentils and tender carrots simmered with cumin, coriander seed, and ginger, finished with a bright spoonful of seed-strained blackberry swirl.",
+      "image": "blackberry/blackberry-lunch-spiced-carrot-red-lentil-pot.webp",
+      "image_alt": "A seedless ruby blackberry drizzle swirls across a bowl of soft red lentils and carrots.",
       "ingredients": [
         "blackberry",
         "carrot",
@@ -1738,6 +1776,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A graceful chilled brown rice bowl pairing flaky cooked salmon, crisp cucumber, aromatic shiso leaves, fresh ginger, toasted sesame oil, and juicy halved blackberries.",
+      "image": "blackberry/blackberry-lunch-salmon-shiso-sesame-rice-bowl.webp",
+      "image_alt": "Salmon flakes, sliced cucumber, and blackberry halves sit over rice with thin ribbons of fresh shiso.",
       "ingredients": [
         "blackberry",
         "salmon",
@@ -1832,6 +1872,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Juicy boneless chicken thighs seared golden and glazed in a smooth, strained ruby sauce simmered from blackberries, celery stalk, rosemary, thyme, black pepper, and broth.",
+      "image": "blackberry/blackberry-dinner-skillet-chicken-rosemary-thyme-sauce.webp",
+      "image_alt": "Browned chicken thighs sit in a glossy pool of strained blackberry and rosemary sauce.",
       "ingredients": [
         "blackberry",
         "chicken",
@@ -1924,6 +1966,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Flaky baked salmon glazed with a bright seedless blackberry, orange, and fresh ginger reduction alongside tender oven-roasted broccoli florets and sweet carrot coins.",
+      "image": "blackberry/blackberry-dinner-sheet-pan-ginger-salmon-broccoli.webp",
+      "image_alt": "Roasted salmon fillets with a ruby blackberry glaze sit beside broccoli florets and carrot rounds.",
       "ingredients": [
         "blackberry",
         "salmon",
@@ -2015,6 +2059,8 @@
       "cook_minutes": 75,
       "servings": 4,
       "summary": "Fork-tender stew beef slowly braised with sweet carrots, fragrant crushed fennel seed, bay leaves, black pepper, and strained blackberry juice for rich wine-like depth without alcohol.",
+      "image": "blackberry/blackberry-dinner-slow-braised-beef-fennel-bay-stew.webp",
+      "image_alt": "Braised beef and tender carrot rounds sit in a dark blackberry broth in a shallow bowl.",
       "ingredients": [
         "blackberry",
         "beef",
@@ -2108,6 +2154,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Caramelized halved Brussels sprouts and golden chickpeas roasted with rosemary, sage, and olive oil, finished in the final minutes with burst blackberries and walnut oil.",
+      "image": "blackberry/blackberry-dinner-roasted-brussels-chickpea-sage-tray.webp",
+      "image_alt": "Roasted Brussels sprouts, chickpeas, and softened blackberries fill a shallow bowl with fresh sage leaves.",
       "ingredients": [
         "blackberry",
         "brussels sprouts",
@@ -2201,6 +2249,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Bite-sized thyme-seasoned lean beef meatballs and sweet red bell pepper strips gently simmered in a silky strained blackberry, citrusy sumac, and beef broth glaze.",
+      "image": "blackberry/blackberry-dinner-beef-meatballs-blackberry-sumac-reduction.webp",
+      "image_alt": "Browned beef meatballs and soft red pepper strips sit in a glossy blackberry and sumac sauce.",
       "ingredients": [
         "blackberry",
         "beef",
@@ -2293,6 +2343,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Fragrant Persian-accented chicken pieces braised gently in saffron and cinnamon chicken broth, spooned over warm pearl barley with toasted almonds and ruby blackberries.",
+      "image": "blackberry/blackberry-dinner-saffron-cinnamon-chicken-barley.webp",
+      "image_alt": "Golden chicken and softened blackberries sit on pearl barley with toasted sliced almonds.",
       "ingredients": [
         "blackberry",
         "chicken",
@@ -2380,6 +2432,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Silky oven-baked salmon set atop creamy steamed butternut squash mash, drizzled with a jewel-bright strained blackberry, sweet orange, and fresh tarragon coulis.",
+      "image": "blackberry/blackberry-dinner-baked-salmon-squash-mash-tarragon-coulis.webp",
+      "image_alt": "A salmon fillet sits over orange butternut mash with glossy blackberry and tarragon sauce spooned across it.",
       "ingredients": [
         "blackberry",
         "salmon",
@@ -2466,6 +2520,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Hearty sliced button mushrooms, celery stalk, rosemary, thyme, and creamy white beans gently simmered in broth with a rich strained blackberry splash for wine-like depth.",
+      "image": "blackberry/blackberry-dinner-mushroom-white-bean-rosemary-braise.webp",
+      "image_alt": "Button mushroom slices, white beans, and diced celery sit in a glossy blackberry braising broth.",
       "ingredients": [
         "blackberry",
         "button mushroom",
@@ -2566,6 +2622,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender thin chicken cutlets seared with crisp-tender asparagus spears and glazed in a bright, strained blackberry, fresh sage, chicken broth, and cracked black pepper jus.",
+      "image": "blackberry/blackberry-dinner-chicken-asparagus-black-pepper-jus.webp",
+      "image_alt": "Golden chicken cutlets and tender asparagus sit on a plate with smooth ruby blackberry jus.",
       "ingredients": [
         "blackberry",
         "chicken",
@@ -2651,6 +2709,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "A luscious, gently spiced mild curry simmering tender bell pepper strips and cashews in turmeric-cumin coconut sauce brightened with strained sweet-tart blackberry coulis.",
+      "image": "blackberry/blackberry-dinner-bell-pepper-cashew-coconut-curry.webp",
+      "image_alt": "Soft red and yellow peppers and cashews in a pink coconut curry sit over warm brown rice.",
       "ingredients": [
         "blackberry",
         "bell pepper",
@@ -2750,6 +2810,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "An ultra-smooth, strain-finished purple shake blending sweet blackberries, creamy frozen banana, smooth almond butter, warm cinnamon, almond milk, and flaxseed oil.",
+      "image": "blackberry/blackberry-smoothies-seed-free-banana-cinnamon-almond.webp",
+      "image_alt": "A smooth plum-colored blackberry and banana smoothie fills a clear glass with a level surface.",
       "ingredients": [
         "blackberry",
         "banana",
@@ -2827,6 +2889,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A rich anthocyanin-packed berry smoothie combining frozen blackberries, wild blueberries, sweet banana, chia seeds, velvety oat milk, and cold-pressed walnut oil.",
+      "image": "blackberry/blackberry-smoothies-blueberry-chia-walnut-oil.webp",
+      "image_alt": "A deep purple blackberry, blueberry, and chia smoothie fills a short tumbler near its rim.",
       "ingredients": [
         "blackberry",
         "blueberry",
@@ -2904,6 +2968,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A luscious café-worthy shake uniting juicy blackberries, dark chocolate, smooth cashew butter, soft Medjool date, warm cinnamon, and chilled almond milk.",
+      "image": "blackberry/blackberry-smoothies-dark-chocolate-cashew-truffle.webp",
+      "image_alt": "A thick brown-purple blackberry, dark chocolate, and cashew smoothie sits in a clear glass.",
       "ingredients": [
         "blackberry",
         "dark chocolate",
@@ -2981,6 +3047,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A brisk, refreshing hydrating blend combining juicy blackberries, crisp apple, peeled cucumber, celery stalk, fresh spearmint, chia seeds, and chilled coconut water.",
+      "image": "blackberry/blackberry-smoothies-cooling-cucumber-spearmint-celery.webp",
+      "image_alt": "A tall clear glass holds a deep ruby blackberry, cucumber, celery, and spearmint smoothie.",
       "ingredients": [
         "blackberry",
         "apple",
@@ -3067,6 +3135,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A peaceful caffeine-free evening smoothie blending chilled chamomile tea with blackberries, creamy banana, a hint of steeped culinary lavender, oat milk, and sweet almond oil.",
+      "image": "blackberry/blackberry-smoothies-twilight-chamomile-lavender-oat.webp",
+      "image_alt": "Fine bubbles top a pale purple blackberry and oat smoothie in a clear tumbler.",
       "ingredients": [
         "blackberry",
         "chamomile",
@@ -3145,6 +3215,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A dazzling crimson-purple blend pairing ripe blackberries with tender cooked beetroot, sweet peeled orange, lively fresh ginger, chilled water, and cold-pressed flaxseed oil.",
+      "image": "blackberry/blackberry-smoothies-ruby-beetroot-ginger-orange.webp",
+      "image_alt": "A clear tumbler holds a glossy deep ruby blackberry, beetroot, and orange smoothie.",
       "ingredients": [
         "blackberry",
         "beetroot",
@@ -3223,6 +3295,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A sunset-toned smoothie combining sweet ripe culinary apricot flesh with blackberries, soft Medjool date, creamy Brazil nuts, cinnamon, and chilled almond milk.",
+      "image": "blackberry/blackberry-smoothies-apricot-date-brazil-nut.webp",
+      "image_alt": "A lightly speckled rosy blackberry, apricot, and date smoothie fills a short clear glass.",
       "ingredients": [
         "blackberry",
         "apricot",
@@ -3301,6 +3375,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A bold café-inspired morning smoothie pairing smooth cold-brew coffee with blackberries, dark cherries, banana, finely chopped dark chocolate, and creamy oat milk.",
+      "image": "blackberry/blackberry-smoothies-cold-brew-cherry-dark-chocolate.webp",
+      "image_alt": "An opaque dark blackberry, cherry, and coffee shake flecked with chocolate fills a tall tumbler.",
       "ingredients": [
         "blackberry",
         "coffee",
@@ -3377,6 +3453,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A sustained-energy morning shake blending chilled cooked pearl barley with juicy blackberries, raspberries, smooth almond butter, cinnamon, and chilled almond milk.",
+      "image": "blackberry/blackberry-smoothies-barley-raspberry-almond-breakfast.webp",
+      "image_alt": "A short clear glass holds a creamy purple-red blackberry, barley, and raspberry smoothie.",
       "ingredients": [
         "blackberry",
         "raspberry",
@@ -3454,6 +3532,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A breezy, hydrating warm-weather smoothie blending juicy blackberries with chilled sweet cantaloupe, fresh lemon balm leaves, mild ginger, flaxseed oil, and coconut water.",
+      "image": "blackberry/blackberry-smoothies-cantaloupe-lemon-balm-flax.webp",
+      "image_alt": "A tall clear glass holds a coral blackberry and cantaloupe smoothie with fine foam on top.",
       "ingredients": [
         "blackberry",
         "cantaloupe",
@@ -3531,6 +3611,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A crystal-smooth deep-violet cooler blending and fine-straining juicy blackberries with crisp sweet apple, cool cucumber, lively ginger, and garden spearmint.",
+      "image": "blackberry/blackberry-juices-silky-strained-apple-ginger-spearmint.webp",
+      "image_alt": "Ice cubes sit on a dark blackberry, apple, and ginger press in a clear tumbler.",
       "ingredients": [
         "blackberry",
         "apple",
@@ -3610,6 +3692,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A bright morning juice pressing sweet carrots and juicy orange with strained blackberry juice, fresh ginger, golden turmeric, and a tiny whisper of black pepper.",
+      "image": "blackberry/blackberry-juices-orange-carrot-turmeric-tonic.webp",
+      "image_alt": "A short clear glass holds vivid red-orange blackberry, orange, and carrot juice with a smooth surface.",
       "ingredients": [
         "blackberry",
         "orange",
@@ -3688,6 +3772,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "A refreshing porch iced tea layering steeped black tea and fresh sage leaves with fine-strained ruby blackberry juice, cinnamon, and sweet orange.",
+      "image": "blackberry/blackberry-juices-iced-black-tea-sage-orange-cooler.webp",
+      "image_alt": "A tall glass holds a ruby blackberry and orange black tea cooler with ice at the surface.",
       "ingredients": [
         "blackberry",
         "black tea",
@@ -3760,6 +3846,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "An invigorating jewel-toned press uniting blackberries, sweet apple, earthy beetroot, crisp celery stalk, and fragrant lemon balm leaves.",
+      "image": "blackberry/blackberry-juices-beetroot-celery-lemon-balm-press.webp",
+      "image_alt": "A clear tumbler holds a deep ruby blackberry and beetroot press with a smooth surface.",
       "ingredients": [
         "blackberry",
         "beetroot",
@@ -3831,6 +3919,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A glossy garden press combining ripe blackberries, seedless sweet grapes, cool English cucumber, aromatic shiso leaves, and a hint of fresh ginger.",
+      "image": "blackberry/blackberry-juices-grape-shiso-cucumber-refresher.webp",
+      "image_alt": "A short glass holds ruby blackberry, grape, and cucumber juice with a level surface.",
       "ingredients": [
         "blackberry",
         "grape",
@@ -3910,6 +4000,8 @@
       "cook_minutes": 12,
       "servings": 3,
       "summary": "A comforting warm ruby fruit press gently simmering unfiltered apple juice and blackberries with fresh orange rounds, cinnamon stick, cloves, and anise seed.",
+      "image": "blackberry/blackberry-juices-warm-spiced-apple-clove-anise-mulled.webp",
+      "image_alt": "A clear handled mug holds dark ruby mulled blackberry and apple juice with a still surface.",
       "ingredients": [
         "blackberry",
         "apple",
@@ -3988,6 +4080,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "A tranquil violet evening press swirling chilled chamomile and delicate culinary lavender tea with fine-strained blackberry juice, sweet apple juice, and mild ginger.",
+      "image": "blackberry/blackberry-juices-calm-chamomile-lavender-apple-sipper.webp",
+      "image_alt": "A short clear glass holds violet-red blackberry and apple juice blended with chilled floral tea.",
       "ingredients": [
         "blackberry",
         "chamomile",
@@ -4061,6 +4155,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A celebratory ruby-violet spritz blending and fine-straining blackberries, tart cranberries, sweet orange juice, garden basil, and sumac, topped with crisp sparkling water.",
+      "image": "blackberry/blackberry-juices-cranberry-basil-sumac-spritz.webp",
+      "image_alt": "A rounded tumbler holds a crimson sparkling blackberry and cranberry spritz with ice and bubbles.",
       "ingredients": [
         "blackberry",
         "cranberry",
@@ -4138,6 +4234,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A vitamin-dense ruby press combining sweet red bell pepper, crisp carrots, juicy apple, blackberries, fresh ginger, and fragrant inner celery leaves.",
+      "image": "blackberry/blackberry-juices-red-bell-pepper-carrot-celery-leaf.webp",
+      "image_alt": "A clear tumbler holds bright ruby blackberry, red bell pepper, and carrot juice with a smooth surface.",
       "ingredients": [
         "blackberry",
         "bell pepper",
@@ -4217,6 +4315,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A surprising sweet-herbal cooler blending ripe blackberries and honeyed cantaloupe with a brief rosemary-ginger note and a tiny warming whisper of cayenne pepper.",
+      "image": "blackberry/blackberry-juices-cantaloupe-rosemary-cayenne-refresher.webp",
+      "image_alt": "A short clear glass holds a smooth red blackberry and cantaloupe refresher.",
       "ingredients": [
         "blackberry",
         "cantaloupe",

@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Creamy oat-milk rolled oats infused gently with culinary bay leaf, soft poached diced apple, warm cinnamon, fresh ginger, toasted sliced almonds, and roasted walnut oil.",
+      "image": "bay-leaf/bay-leaf-breakfast-poached-apple-cinnamon-oats.webp",
+      "image_alt": "Soft poached apple pieces and sliced toasted almonds top a ceramic bowl of thick cinnamon oats.",
       "ingredients": [
         "bay leaf",
         "apple",
@@ -103,6 +105,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Golden breakfast pearl barley gently simmered with culinary bay leaf, saffron threads, plumped dried apricots, cinnamon, creamy soaked cashews, and cold-pressed almond oil.",
+      "image": "bay-leaf/bay-leaf-breakfast-warm-apricot-saffron-barley.webp",
+      "image_alt": "Chopped cashews and saffron threads sit over golden pearl barley studded with pieces of stewed apricot.",
       "ingredients": [
         "bay leaf",
         "barley",
@@ -194,6 +198,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Silky morning brown rice porridge infused with whole culinary bay leaf, fresh grated ginger, finely grated carrot, fragrant celery leaves, cracked black pepper, and toasted sesame oil.",
+      "image": "bay-leaf/bay-leaf-breakfast-savory-ginger-carrot-congee.webp",
+      "image_alt": "Fresh celery leaves and cracked pepper top soft brown rice congee with small pieces of carrot.",
       "ingredients": [
         "bay leaf",
         "brown rice",
@@ -286,6 +292,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Mediterranean breakfast skillet gently poaching eggs in bay-leaf infused crushed tomatoes with diced red bell pepper, crushed fennel seed, olive oil, and torn sweet basil.",
+      "image": "bay-leaf/bay-leaf-breakfast-poached-eggs-tomato-fennel.webp",
+      "image_alt": "Two softly set eggs sit in a skillet of crushed tomato and red pepper scattered with torn basil.",
       "ingredients": [
         "bay leaf",
         "bell pepper",
@@ -376,6 +384,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Cozy autumn buckwheat groat breakfast steeped with whole culinary bay leaf, velvety mashed butternut squash, warm cinnamon, a whisper of clove, and roasted walnut oil.",
+      "image": "bay-leaf/bay-leaf-breakfast-butternut-clove-buckwheat-porridge.webp",
+      "image_alt": "Soft golden butternut squash and buckwheat fill a bowl with fine clove speckles and a sheen of walnut oil.",
       "ingredients": [
         "bay leaf",
         "butternut squash",
@@ -467,6 +477,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Silky diced pears gently poached in water with culinary bay leaf, chopped Medjool dates, fresh ginger, and cinnamon, spooned warm over chia-enriched oat porridge with sliced almonds.",
+      "image": "bay-leaf/bay-leaf-breakfast-spiced-pear-date-compote-yogurt.webp",
+      "image_alt": "Poached pear pieces, dates, and sliced almonds are piled on creamy oats flecked with chia seeds.",
       "ingredients": [
         "bay leaf",
         "date",
@@ -559,6 +571,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Cloud-soft morning polenta simmered in bay-leaf infused vegetable broth and crowned with olive-oil sautéed button mushrooms, finely minced celery stalk, fresh thyme, and black pepper.",
+      "image": "bay-leaf/bay-leaf-breakfast-savory-mushroom-thyme-polenta.webp",
+      "image_alt": "Sautéed mushrooms and thyme crown a shallow bowl of golden polenta with a smooth surface.",
       "ingredients": [
         "bay leaf",
         "button mushroom",
@@ -652,6 +666,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Warm Iberian-style morning brown rice pudding steeped with whole culinary bay leaf, a strip of fresh orange peel, cinnamon, oat milk, almond oil, and juicy sweet blackberries.",
+      "image": "bay-leaf/bay-leaf-breakfast-orange-blackberry-rice-pudding.webp",
+      "image_alt": "Blackberries and orange segments rest on a bowl of creamy brown rice pudding.",
       "ingredients": [
         "bay leaf",
         "brown rice",
@@ -746,6 +762,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Warm savory breakfast skillet simmering drained chickpeas, minced celery stalk, golden turmeric, bay leaf, and olive oil into a creamy herb-scented morning bowl finished with cilantro.",
+      "image": "bay-leaf/bay-leaf-breakfast-chickpea-turmeric-breakfast-stew.webp",
+      "image_alt": "Chopped cilantro tops a golden chickpea skillet with chunks of tender celery and partly mashed chickpeas.",
       "ingredients": [
         "bay leaf",
         "chickpeas",
@@ -840,6 +858,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Violet-swirled morning rolled oats steeped with a single culinary bay leaf, juicy wild blueberries, mashed ripe banana, chia seeds, warm cinnamon, and cold-pressed flaxseed oil.",
+      "image": "bay-leaf/bay-leaf-breakfast-blueberry-cardamom-stewed-oats.webp",
+      "image_alt": "Dark blueberries and chia speckles dot a bowl of purple oats with a light drizzle of flaxseed oil.",
       "ingredients": [
         "bay leaf",
         "blueberry",
@@ -932,6 +952,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Hearty Italian farmhouse soup anchored by two aromatic culinary bay leaves simmered with sweet carrots, celery stalk, fresh rosemary, tender canned chickpeas, tomato, and olive oil.",
+      "image": "bay-leaf/bay-leaf-lunch-tuscan-chickpea-rosemary-soup.webp",
+      "image_alt": "Chickpeas, diced carrots, and tomatoes fill a bowl of minestrone with herbs across the surface.",
       "ingredients": [
         "bay leaf",
         "chickpeas",
@@ -1033,6 +1055,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Plump pearl barley simmered directly with whole culinary bay leaf, golden sautéed button mushrooms, fresh thyme, olive oil, cracked black pepper, and chopped celery leaves.",
+      "image": "bay-leaf/bay-leaf-lunch-golden-barley-mushroom-pilaf.webp",
+      "image_alt": "Pearl barley, sliced button mushrooms, and tiny celery leaves fill a shallow ceramic bowl.",
       "ingredients": [
         "bay leaf",
         "barley",
@@ -1125,6 +1149,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Restorative clear broth gently poaching tender chicken strips alongside two culinary bay leaves, sliced ginger, sweet carrots, diced celery stalk, olive oil, and cracked black pepper.",
+      "image": "bay-leaf/bay-leaf-lunch-poached-chicken-ginger-broth.webp",
+      "image_alt": "Poached chicken shreds, carrot rounds, and chopped celery sit in a clear golden broth.",
       "ingredients": [
         "bay leaf",
         "chicken",
@@ -1219,6 +1245,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Vibrant Eastern European vegetarian borscht simmering pre-cooked beetroot, grated carrot, toasted caraway, dill seed, and two fragrant culinary bay leaves in olive-oil vegetable broth.",
+      "image": "bay-leaf/bay-leaf-lunch-beetroot-caraway-dill-borscht.webp",
+      "image_alt": "Grated beetroot and carrot float in ruby soup dotted with caraway and dill seeds.",
       "ingredients": [
         "bay leaf",
         "beetroot",
@@ -1318,6 +1346,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Moist salmon fillets gently poached in classic French bay-leaf and fennel-seed court-bouillon, flaked warm over tender baby arugula, peeled cucumber, and lemony olive oil.",
+      "image": "bay-leaf/bay-leaf-lunch-mediterranean-poached-salmon-salad.webp",
+      "image_alt": "Flakes of poached salmon sit on peppery arugula and thin cucumber slices in a shallow bowl.",
       "ingredients": [
         "bay leaf",
         "salmon",
@@ -1412,6 +1442,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Velvety golden red-lentil and butternut squash soup perfumed with two culinary bay leaves, ground cumin, coriander seed, turmeric, olive oil, and bright fresh cilantro.",
+      "image": "bay-leaf/bay-leaf-lunch-spiced-lentil-butternut-bowl.webp",
+      "image_alt": "Fresh cilantro sits on a smooth golden bowl of butternut squash and red lentil soup.",
       "ingredients": [
         "bay leaf",
         "butternut squash",
@@ -1519,6 +1551,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Sunny Valencian-style lunch rice skillet simmering warm brown rice with whole culinary bay leaf, saffron threads, tender artichoke hearts, diced red bell pepper, and fruity olive oil.",
+      "image": "bay-leaf/bay-leaf-lunch-saffron-brown-rice-artichoke-pilaf.webp",
+      "image_alt": "Artichoke quarters and red pepper cubes dot the surface of a saffron brown rice bowl.",
       "ingredients": [
         "bay leaf",
         "brown rice",
@@ -1618,6 +1652,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Dairy-free seaside chowder pot anchored by two culinary bay leaves, fresh thyme, celery stalk, sweet carrots, velvety blended cashew cream, olive oil, and tender baby clams.",
+      "image": "bay-leaf/bay-leaf-lunch-creamy-cashew-clam-chowder-pot.webp",
+      "image_alt": "A creamy clam soup holds chopped carrots, celery, and clams in a pale broth flecked with thyme.",
       "ingredients": [
         "bay leaf",
         "clams",
@@ -1721,6 +1757,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized roasted carrot coins and drained chickpeas tossed over peppery baby arugula with gently bay-leaf-steeped warm olive oil, ruby sumac, lemon juice, and roasted walnut oil.",
+      "image": "bay-leaf/bay-leaf-lunch-roasted-carrot-bay-vinaigrette-salad.webp",
+      "image_alt": "Roasted carrot rounds and chickpeas lie over arugula with a dusting of dark red sumac.",
       "ingredients": [
         "bay leaf",
         "carrot",
@@ -1822,6 +1860,8 @@
       "cook_minutes": 16,
       "servings": 4,
       "summary": "Soothing Mediterranean lunch pot simmering creamy cannellini beans, soft broccoli florets, finely diced celery stalk, fresh sage, thyme, and two culinary bay leaves in fruity olive oil broth.",
+      "image": "bay-leaf/bay-leaf-lunch-broccoli-white-bean-sage-stew.webp",
+      "image_alt": "Tender broccoli florets and whole white beans sit in a thick, pale broth with black pepper.",
       "ingredients": [
         "bay leaf",
         "broccoli",
@@ -1922,6 +1962,8 @@
       "cook_minutes": 35,
       "servings": 4,
       "summary": "Fork-tender boneless chicken thighs braised slowly in savory broth with three fragrant culinary bay leaves, sweet carrots, celery stalk, fresh rosemary, thyme, and extra-virgin olive oil.",
+      "image": "bay-leaf/bay-leaf-dinner-rosemary-olive-oil-braised-chicken.webp",
+      "image_alt": "Braised chicken pieces nestle among carrot rounds and celery chunks in a shallow bowl of pan broth.",
       "ingredients": [
         "bay leaf",
         "chicken",
@@ -2022,6 +2064,8 @@
       "cook_minutes": 90,
       "servings": 4,
       "summary": "Classic Provençal evening braise infusing small cubes of lean beef chuck, sweet carrots, and button mushrooms with three culinary bay leaves, fresh thyme, orange peel, and olive oil.",
+      "image": "bay-leaf/bay-leaf-dinner-slow-simmered-beef-root-daube.webp",
+      "image_alt": "Chunks of beef, mushrooms, and carrot rounds sit in a deep brown stew.",
       "ingredients": [
         "bay leaf",
         "beef",
@@ -2123,6 +2167,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Golden Spanish evening stew simmering canned chickpeas, sweet diced bell peppers, and carrots with two culinary bay leaves, precious saffron threads, olive oil, and fresh cilantro.",
+      "image": "bay-leaf/bay-leaf-dinner-spanish-chickpea-bell-pepper-stew.webp",
+      "image_alt": "Chickpeas, colorful peppers, and chopped cilantro fill a bowl of golden saffron broth.",
       "ingredients": [
         "bay leaf",
         "chickpeas",
@@ -2222,6 +2268,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Mediterranean coastal supper simmering crushed tomato, crushed fennel seed, and two culinary bay leaves with plump pearl barley, torn sweet basil, olive oil, and tender baby clams.",
+      "image": "bay-leaf/bay-leaf-dinner-italian-fennel-tomato-clam-pot.webp",
+      "image_alt": "Chopped clams, pearl barley, and basil fill a shallow bowl of red tomato broth.",
       "ingredients": [
         "bay leaf",
         "clams",
@@ -2321,6 +2369,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Aromatic Moroccan vegetable dinner stewing sweet butternut squash, carrot coins, and plumped dried apricots with two culinary bay leaves, cinnamon, cumin, coriander seed, olive oil, and sliced almonds.",
+      "image": "bay-leaf/bay-leaf-dinner-moroccan-cinnamon-apricot-vegetable-tagine.webp",
+      "image_alt": "Sliced almonds top soft orange squash and stewed apricots in a shallow bowl of tagine.",
       "ingredients": [
         "bay leaf",
         "butternut squash",
@@ -2433,6 +2483,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Zero-scrub French en-papillote supper steaming tender salmon fillets inside parchment packets with culinary bay leaves, asparagus spears, carrot ribbons, fresh tarragon, lemon, and olive oil.",
+      "image": "bay-leaf/bay-leaf-dinner-baked-salmon-tarragon-bay-parcels.webp",
+      "image_alt": "Two baked lemon slices top a salmon fillet nestled with asparagus and carrot ribbons in opened parchment.",
       "ingredients": [
         "bay leaf",
         "salmon",
@@ -2526,6 +2578,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Earthy Central European skillet stew simmering golden button mushrooms, sweet red bell pepper, caraway seeds, thyme, sweet paprika, and two culinary bay leaves over toasted buckwheat groats.",
+      "image": "bay-leaf/bay-leaf-dinner-hungarian-caraway-mushroom-goulash.webp",
+      "image_alt": "Mushrooms and red pepper pieces in paprika-colored sauce sit on a bed of cooked buckwheat groats.",
       "ingredients": [
         "bay leaf",
         "button mushroom",
@@ -2631,6 +2685,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Fragrant weeknight biryani-style skillet simmering diced tender chicken, golden turmeric, grated ginger, whole culinary bay leaves, clove, and warm brown rice topped with almonds and cilantro.",
+      "image": "bay-leaf/bay-leaf-dinner-indian-clove-turmeric-chicken-biryani.webp",
+      "image_alt": "Sliced almonds and chopped cilantro top a mound of golden brown rice with tender chicken pieces.",
       "ingredients": [
         "bay leaf",
         "chicken",
@@ -2744,6 +2800,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Mediterranean baked casserole combining creamy butter beans, quartered artichoke hearts, shaved Brussels sprouts, fruity olive oil, fresh thyme, celery leaf, and two aromatic bay leaves.",
+      "image": "bay-leaf/bay-leaf-dinner-greek-baked-brussels-artichoke-beans.webp",
+      "image_alt": "Giant white beans, artichoke quarters, and Brussels sprouts sit in a shallow dish of baked tomato sauce.",
       "ingredients": [
         "bay leaf",
         "artichoke",
@@ -2851,6 +2909,8 @@
       "cook_minutes": 26,
       "servings": 4,
       "summary": "Velvety dairy-free autumn risotto simmering pearl barley and sweet diced butternut squash in bay-leaf infused broth finished with fresh sage, silky cashew cream, olive oil, and black pepper.",
+      "image": "bay-leaf/bay-leaf-dinner-sage-butternut-barley-risotto.webp",
+      "image_alt": "Soft pearl barley and orange squash pieces fill a bowl of creamy risotto flecked with sage.",
       "ingredients": [
         "bay leaf",
         "barley",
@@ -2946,6 +3006,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Orchard-fresh dairy-free smoothie blending chilled bay-leaf steeped oat milk (strained cleanly!) with sweet apple, frozen banana, smooth almond butter, chia seeds, and warm cinnamon.",
+      "image": "bay-leaf/bay-leaf-smoothies-spiced-apple-cinnamon-almond.webp",
+      "image_alt": "A clear tumbler holds a creamy beige apple and almond smoothie with small cinnamon and chia speckles.",
       "ingredients": [
         "bay leaf",
         "apple",
@@ -3031,6 +3093,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Sunshine-golden smoothie blending chilled strained bay-leaf infusion with ripe or soaked dried apricots, fresh orange segments, creamy cashews, grated ginger, turmeric, and flaxseed oil.",
+      "image": "bay-leaf/bay-leaf-smoothies-apricot-orange-ginger-cashew.webp",
+      "image_alt": "A short clear glass holds a smooth golden apricot and orange smoothie with a level surface.",
       "ingredients": [
         "bay leaf",
         "apricot",
@@ -3123,6 +3187,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Deep violet berry smoothie pairing chilled strained bay-leaf almond milk with sweet blackberries, frozen banana, cool fresh spearmint leaves, chia seeds, and cold-pressed almond oil.",
+      "image": "bay-leaf/bay-leaf-smoothies-blackberry-banana-spearmint.webp",
+      "image_alt": "A purple blackberry and banana smoothie with fine seed speckles fills a clear tumbler.",
       "ingredients": [
         "bay leaf",
         "blackberry",
@@ -3208,6 +3274,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Indulgent antioxidant smoothie blending chilled strained bay-leaf oat milk with wild blueberries, soft Medjool dates, unsweetened dark cocoa, soaked cashews, and a pinch of cinnamon.",
+      "image": "bay-leaf/bay-leaf-smoothies-blueberry-dark-chocolate-date.webp",
+      "image_alt": "A muted purple blueberry and dark chocolate smoothie fills a tumbler with a faint swirl on top.",
       "ingredients": [
         "bay leaf",
         "blueberry",
@@ -3293,6 +3361,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Cozy harvest-spice smoothie blending chilled strained bay-leaf oat milk with cooked butternut squash puree, frozen banana, cinnamon, a pinch of clove, almond butter, and roasted walnut oil.",
+      "image": "bay-leaf/bay-leaf-smoothies-butternut-clove-walnut-spice.webp",
+      "image_alt": "A thick orange butternut and banana smoothie fills a clear glass on a pale tabletop.",
       "ingredients": [
         "bay leaf",
         "butternut squash",
@@ -3385,6 +3455,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Ruby-velvet smoothie combining chilled strained bay-leaf almond milk with frozen sweet or tart cherries, soft Medjool date, smooth almond butter, chia seeds, and cinnamon.",
+      "image": "bay-leaf/bay-leaf-smoothies-cherry-almond-cinnamon-shake.webp",
+      "image_alt": "A deep red cherry and date smoothie with a smooth, opaque surface sits in a short tumbler.",
       "ingredients": [
         "bay leaf",
         "cherry",
@@ -3470,6 +3542,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Luminous orange-gold smoothie blending chilled strained bay-leaf tea with tender steamed carrot, juicy navel orange, soaked cashews, grated ginger, golden turmeric, and a tiny crack of black pepper.",
+      "image": "bay-leaf/bay-leaf-smoothies-carrot-orange-turmeric-glow.webp",
+      "image_alt": "A bright orange carrot and ginger smoothie fills a clear glass with a satin surface.",
       "ingredients": [
         "bay leaf",
         "carrot",
@@ -3562,6 +3636,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Crisp ruby berry smoothie blending chilled strained bay-leaf infusion with tart cranberries, sweet peeled apple, juicy raspberries, frozen banana, and cold-pressed flaxseed oil.",
+      "image": "bay-leaf/bay-leaf-smoothies-cranberry-apple-raspberry-blend.webp",
+      "image_alt": "A bright red cranberry, apple, and raspberry smoothie sits in a tumbler with a lightly frothy surface.",
       "ingredients": [
         "bay leaf",
         "cranberry",
@@ -3647,6 +3723,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Hydrating summer botanical smoothie blending chilled strained bay-leaf tea with honey-sweet cantaloupe, peeled cucumber, fresh sweet basil leaves, creamy cashews, and chia seeds.",
+      "image": "bay-leaf/bay-leaf-smoothies-cucumber-cantaloupe-basil-silk.webp",
+      "image_alt": "Tiny basil flecks and bubbles mark the pale green surface of a cantaloupe and cucumber smoothie.",
       "ingredients": [
         "bay leaf",
         "cantaloupe",
@@ -3732,6 +3810,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Deep garnet smoothie blending chilled strained bay-leaf almond milk with tender pre-cooked beetroot, blackberries, Medjool date, fresh ginger, almond butter, and flaxseed oil.",
+      "image": "bay-leaf/bay-leaf-smoothies-beetroot-blackberry-ginger-velvet.webp",
+      "image_alt": "A short glass holds a deep ruby beetroot and blackberry smoothie with a smooth surface.",
       "ingredients": [
         "bay leaf",
         "beetroot",
@@ -3824,6 +3904,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Orchard-bright chilled botanical cooler infusing 100% pure apple cider with culinary bay leaf, fresh ginger, cinnamon stick, and whole clove, strained clean and finished with fresh orange juice over ice.",
+      "image": "bay-leaf/bay-leaf-juices-spiced-apple-ginger-cooler.webp",
+      "image_alt": "Ice cubes float at the top of a tall glass filled with golden apple and ginger cooler.",
       "ingredients": [
         "bay leaf",
         "apple",
@@ -3909,6 +3991,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Jewel-bright chilled botanical tonic combining strained bay-leaf and fresh ginger infusion with freshly squeezed orange juice, unsweetened cranberry juice, lemony sumac, and fresh spearmint.",
+      "image": "bay-leaf/bay-leaf-juices-orange-cranberry-sumac-spritz.webp",
+      "image_alt": "Green spearmint leaves and ice float in a clear tumbler of bright red cranberry and orange tonic.",
       "ingredients": [
         "bay leaf",
         "orange",
@@ -3994,6 +4078,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Crisp emerald garden press blending chilled strained bay-leaf infusion with cool cucumber, crisp celery stalk, sweet apple, garden basil, and fresh spearmint, strained silky-smooth over ice.",
+      "image": "bay-leaf/bay-leaf-juices-cucumber-celery-basil-refresher.webp",
+      "image_alt": "Bright green cucumber, celery, and basil juice fills a cold glass with visible ice cubes.",
       "ingredients": [
         "bay leaf",
         "cucumber",
@@ -4081,6 +4167,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Crisp iced botanical tea steeping mild black tea alongside culinary bay leaf and cinnamon, strained cleanly over crushed ripe blackberries, fresh orange juice, and cool spearmint.",
+      "image": "bay-leaf/bay-leaf-juices-blackberry-black-tea-infusion.webp",
+      "image_alt": "Fresh spearmint crowns an amber and red blackberry black tea served over ice in a short tumbler.",
       "ingredients": [
         "bay leaf",
         "black tea",
@@ -4167,6 +4255,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Deep ruby root-vegetable tonic uniting chilled strained bay-leaf tea with pure carrot juice, sweet beetroot, grated ginger, golden turmeric, cracked black pepper, and a few drops of olive oil.",
+      "image": "bay-leaf/bay-leaf-juices-carrot-beetroot-turmeric-tonic.webp",
+      "image_alt": "A clear tumbler holds a smooth dark red carrot and beetroot juice with a thin ring of bubbles.",
       "ingredients": [
         "bay leaf",
         "carrot",
@@ -4260,6 +4350,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Calming golden floral-fruit cooler steeping culinary bay leaf and soothing chamomile flowers with cinnamon and fresh ginger, strained clear and poured over chilled apricot nectar and sweet orange juice.",
+      "image": "bay-leaf/bay-leaf-juices-apricot-chamomile-citrus-cooler.webp",
+      "image_alt": "A clear tumbler holds bright apricot and orange cooler with ice visible at the top.",
       "ingredients": [
         "bay leaf",
         "chamomile",
@@ -4345,6 +4437,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Deep garnet botanical press steeping whole culinary bay leaf, lightly crushed anise seed, and fresh ginger, strained chilled into pure cherry juice, crushed raspberries, and lemony ground sumac.",
+      "image": "bay-leaf/bay-leaf-juices-cherry-raspberry-anise-press.webp",
+      "image_alt": "A short clear glass brims with dark red cherry and raspberry juice served over ice.",
       "ingredients": [
         "bay leaf",
         "cherry",
@@ -4431,6 +4525,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Mediterranean orchard cooler infusing hot water with culinary bay leaf, fresh rosemary, and ginger, strained chilled into 100% purple grape juice, crisp apple juice, and fresh orange juice.",
+      "image": "bay-leaf/bay-leaf-juices-grape-rosemary-citrus-spritzer.webp",
+      "image_alt": "Ice cubes sit in a rosy purple grape and orange spritzer in a clear tumbler.",
       "ingredients": [
         "bay leaf",
         "grape",
@@ -4517,6 +4613,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Light sunlit refresher blending chilled strained bay-leaf and lemon-balm herbal infusion with sweet ripe cantaloupe, peeled cucumber, fresh ginger, and sweet orange juice, strained silky clear.",
+      "image": "bay-leaf/bay-leaf-juices-cantaloupe-cucumber-lemon-balm.webp",
+      "image_alt": "Ice cubes rise to the top of a chilled glass of yellow-orange cantaloupe and cucumber cooler.",
       "ingredients": [
         "bay leaf",
         "cantaloupe",
@@ -4603,6 +4701,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Invigorating savory vegetable press uniting chilled strained bay-leaf infusion with low-sodium tomato juice, crisp celery stalk, sweet red bell pepper, fresh basil, golden turmeric, black pepper, and olive oil.",
+      "image": "bay-leaf/bay-leaf-juices-savory-tomato-celery-pepper-tonic.webp",
+      "image_alt": "A bright red tomato, celery, and bell pepper juice fills a short clear glass.",
       "ingredients": [
         "bay leaf",
         "celery stalk",

@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Cloud-soft morning eggs folded gently with golden olive-oil-seared white button mushrooms, fresh thyme, a touch of turmeric, and cracked black pepper.",
+      "image": "button-mushroom/button-mushroom-breakfast-thyme-soft-scramble.webp",
+      "image_alt": "Tender golden scrambled eggs, sliced button mushrooms, and fine thyme flecks fill a shallow ceramic bowl.",
       "ingredients": [
         "button mushroom",
         "egg",
@@ -88,6 +90,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Velvety morning brown-rice porridge simmered in savory broth with tender cremini button mushrooms, grated fresh ginger, celery leaf, and toasted sesame oil.",
+      "image": "button-mushroom/button-mushroom-breakfast-ginger-sesame-congee.webp",
+      "image_alt": "Sliced mushrooms and fresh celery leaves sit in a bowl of thick ginger rice congee.",
       "ingredients": [
         "button mushroom",
         "brown rice",
@@ -180,6 +184,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Toasted whole-grain sourdough spread thickly with lemon-thyme cashew cream and crowned with juicy balsamic-seared cremini button mushrooms and baby arugula.",
+      "image": "button-mushroom/button-mushroom-breakfast-balsamic-cashew-toast.webp",
+      "image_alt": "Glazed button mushrooms and arugula sit on warm sourdough spread with whipped cashew cream.",
       "ingredients": [
         "button mushroom",
         "cashew",
@@ -273,6 +279,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Comforting bowl of broth-simmered rolled oats topped with golden olive-oil-seared white button mushrooms, crispy fresh sage, black pepper, and toasted walnut oil.",
+      "image": "button-mushroom/button-mushroom-breakfast-savory-oats-sage.webp",
+      "image_alt": "Browned button mushroom slices and finely chopped sage sit in a bowl of creamy savory oats.",
       "ingredients": [
         "button mushroom",
         "rolled oats",
@@ -356,6 +364,8 @@
       "cook_minutes": 17,
       "servings": 4,
       "summary": "Fluffy dairy-free frittata loaded with pre-sliced cremini button mushrooms, sweet bell pepper, peppery baby arugula, rosemary, oat milk, and olive oil.",
+      "image": "button-mushroom/button-mushroom-breakfast-arugula-rosemary-frittata.webp",
+      "image_alt": "Button mushroom slices, red pepper, and arugula are baked into a golden skillet frittata.",
       "ingredients": [
         "button mushroom",
         "egg",
@@ -447,6 +457,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Earthy Eastern-European-inspired breakfast pairing nutty cooked buckwheat groats with deeply browned cremini mushrooms, toasted caraway, celery leaf, and poached eggs.",
+      "image": "button-mushroom/button-mushroom-breakfast-buckwheat-caramelized-hash.webp",
+      "image_alt": "A poached egg with a runny yolk sits on buckwheat groats, button mushrooms, and celery leaves.",
       "ingredients": [
         "button mushroom",
         "buckwheat groats",
@@ -538,6 +550,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Tender bistro folded omelet filled with sauteed white button mushrooms, lightly steamed asparagus tips, fragrant tarragon, olive oil, and cracked black pepper.",
+      "image": "button-mushroom/button-mushroom-breakfast-asparagus-tarragon-omelet.webp",
+      "image_alt": "Sliced mushrooms and tender asparagus fill a folded golden omelet topped with chopped tarragon.",
       "ingredients": [
         "button mushroom",
         "asparagus",
@@ -616,6 +630,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Nourishing warm breakfast bowl glazing pre-sliced white button mushrooms in fresh ginger, tamari, and toasted sesame oil over steaming brown rice and soft-boiled eggs.",
+      "image": "button-mushroom/button-mushroom-breakfast-japanese-ginger-rice-bowl.webp",
+      "image_alt": "Halved soft-boiled eggs and shiso ribbons sit beside ginger mushrooms on a bowl of brown rice.",
       "ingredients": [
         "button mushroom",
         "brown rice",
@@ -708,6 +724,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Soothing morning grain porridge simmering cooked pearl barley, finely chopped cremini button mushrooms, grated sweet carrot, fresh thyme, and extra-virgin olive oil.",
+      "image": "button-mushroom/button-mushroom-breakfast-barley-carrot-thyme-porridge.webp",
+      "image_alt": "A shallow bowl holds a thick pearl barley porridge with tender mushrooms and carrot pieces.",
       "ingredients": [
         "button mushroom",
         "barley",
@@ -792,6 +810,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Hearty plant-based morning scramble sautéing pre-sliced cremini button mushrooms, warm chickpeas, baby spinach, turmeric, cumin, coriander seed, and fresh cilantro.",
+      "image": "button-mushroom/button-mushroom-breakfast-turmeric-cumin-chickpea-skillet.webp",
+      "image_alt": "Golden chickpeas and sautéed mushrooms are tossed with wilted spinach and chopped fresh cilantro.",
       "ingredients": [
         "button mushroom",
         "chickpeas",
@@ -890,6 +910,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Creamy mashed avocado on whole-grain toast topped with deeply browned olive-oil white button mushrooms, sweet diced bell pepper, basil, and aromatic nigella seeds.",
+      "image": "button-mushroom/button-mushroom-breakfast-avocado-nigella-toast.webp",
+      "image_alt": "Browned mushrooms, diced red pepper, and basil sit on toast spread with bright green avocado.",
       "ingredients": [
         "button mushroom",
         "avocado",
@@ -982,6 +1004,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Light, deeply savory breakfast soup simmering pre-sliced white button mushrooms, shredded poached chicken, celery stalk, fresh ginger, and turmeric in chicken broth.",
+      "image": "button-mushroom/button-mushroom-breakfast-poached-chicken-celery-broth.webp",
+      "image_alt": "Sliced mushrooms, shredded chicken, and fresh celery leaves sit in a bowl of golden broth.",
       "ingredients": [
         "button mushroom",
         "chicken",
@@ -1080,6 +1104,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Plush stone-ground cornmeal polenta cooked in oat milk and broth, topped with juicy olive-oil cremini button mushrooms, sage, rosemary, and toasted almonds.",
+      "image": "button-mushroom/button-mushroom-breakfast-creamy-oat-polenta-sage.webp",
+      "image_alt": "Browned mushroom slices, sage, and toasted sliced almonds sit on creamy golden oat milk polenta.",
       "ingredients": [
         "button mushroom",
         "polenta",
@@ -1178,6 +1204,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Individual baked ramekins layering tender diced white button mushrooms, aromatic summer savory, thyme, creamy oat milk, olive oil, and custardy baked eggs.",
+      "image": "button-mushroom/button-mushroom-breakfast-egg-cocottes-summer-savory.webp",
+      "image_alt": "Two ceramic ramekins hold softly baked eggs over finely chopped mushrooms flecked with summer savory.",
       "ingredients": [
         "button mushroom",
         "egg",
@@ -1263,6 +1291,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Crisp whole-grain tortilla folded around creamy cashew-basil spread, golden cremini button mushrooms, diced sweet bell pepper, cumin, and olive oil.",
+      "image": "button-mushroom/button-mushroom-breakfast-bell-pepper-basil-quesadilla.webp",
+      "image_alt": "Four golden quesadilla wedges show the edge of a mushroom and red bell pepper filling.",
       "ingredients": [
         "button mushroom",
         "bell pepper",
@@ -1354,6 +1384,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Golden tender chickpea-flour pancake folded around olive-oil-seared white button mushrooms, wilted baby spinach, rosemary, fennel seed, and black pepper.",
+      "image": "button-mushroom/button-mushroom-breakfast-chickpea-pancake-spinach.webp",
+      "image_alt": "Tender sautéed button mushrooms and wilted greens fill a folded golden chickpea flour pancake.",
       "ingredients": [
         "button mushroom",
         "chickpeas",
@@ -1438,6 +1470,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Lush classic cream-of-mushroom soup made totally dairy-free by simmering pre-sliced cremini button mushrooms, celery stalk, bay leaf, thyme, and soaked cashews.",
+      "image": "button-mushroom/button-mushroom-lunch-velvety-cashew-thyme-soup.webp",
+      "image_alt": "A shallow ceramic bowl holds smooth tan cashew and button mushroom soup with a faint swirl.",
       "ingredients": [
         "button mushroom",
         "cashew",
@@ -1538,6 +1572,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Savory midday grain bowl tossing seared white button mushrooms and crisp-tender broccoli florets in warm ginger, tamari, cilantro, and toasted sesame oil over brown rice.",
+      "image": "button-mushroom/button-mushroom-lunch-ginger-sesame-broccoli-rice-bowl.webp",
+      "image_alt": "Browned button mushrooms and broccoli florets sit over brown rice topped with fresh cilantro.",
       "ingredients": [
         "button mushroom",
         "broccoli",
@@ -1628,6 +1664,8 @@
       "cook_minutes": 28,
       "servings": 4,
       "summary": "Hearty, soul-warming soup pot simmering cremini button mushrooms, nutty pearl barley, sweet carrots, celery stalk, bay leaf, thyme, and extra-virgin olive oil.",
+      "image": "button-mushroom/button-mushroom-lunch-classic-barley-carrot-soup.webp",
+      "image_alt": "A shallow bowl holds button mushrooms, pearl barley, and carrot rounds in golden broth.",
       "ingredients": [
         "button mushroom",
         "barley",
@@ -1726,6 +1764,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Cafe-style open-faced lunch layering garlicky olive-oil smashed chickpeas on toasted whole-grain bread under rosemary-seared cremini button mushrooms and arugula.",
+      "image": "button-mushroom/button-mushroom-lunch-chickpea-rosemary-tartine.webp",
+      "image_alt": "Browned rosemary mushrooms and arugula are piled on toast spread with a chunky chickpea mash.",
       "ingredients": [
         "button mushroom",
         "chickpeas",
@@ -1820,6 +1860,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Bistro lunch salad tossing oven-caramelized thyme cremini button mushrooms warm over peppery baby arugula with toasted sliced almonds, lemon, and walnut oil.",
+      "image": "button-mushroom/button-mushroom-lunch-roasted-arugula-almond-walnut-salad.webp",
+      "image_alt": "Warm roasted mushrooms and sliced almonds sit on fresh arugula with a light dressing.",
       "ingredients": [
         "button mushroom",
         "arugula",
@@ -1913,6 +1955,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Steaming umami bowl simmering pre-sliced white button mushrooms, thinly sliced celery stalk, fresh ginger, tender soba or rice noodles, celery leaf, and sesame oil.",
+      "image": "button-mushroom/button-mushroom-lunch-japanese-celery-ginger-broth-bowl.webp",
+      "image_alt": "Thin noodles, sliced button mushrooms, and celery sit in warm broth topped with fresh celery leaves.",
       "ingredients": [
         "button mushroom",
         "rice noodles",
@@ -2005,6 +2049,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Velvety French-style one-pot lunch braising cremini button mushrooms and creamy cannellini beans in broth thickened with cashew butter, tarragon, and olive oil.",
+      "image": "button-mushroom/button-mushroom-lunch-cashew-tarragon-white-bean-stew.webp",
+      "image_alt": "Sliced button mushrooms and white beans fill a creamy stew flecked with chopped tarragon.",
       "ingredients": [
         "button mushroom",
         "white beans",
@@ -2096,6 +2142,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Grounding harvest lunch bowl pairing cooked buckwheat groats, browned cremini button mushrooms, sweet pre-cooked beetroot cubes, caraway, and walnut oil.",
+      "image": "button-mushroom/button-mushroom-lunch-buckwheat-beetroot-caraway-bowl.webp",
+      "image_alt": "Seared mushroom slices and dark beetroot cubes sit on buckwheat with fresh celery leaves.",
       "ingredients": [
         "button mushroom",
         "buckwheat groats",
@@ -2187,6 +2235,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Warm toasted whole-grain bread layered with shredded poached chicken, olive-oil-browned white button mushrooms, fresh sage, and golden broiled cashew cream.",
+      "image": "button-mushroom/button-mushroom-lunch-chicken-sage-whole-grain-melt.webp",
+      "image_alt": "A slice of toasted sourdough is topped with chicken, mushrooms, and golden baked cashew cream.",
       "ingredients": [
         "button mushroom",
         "chicken",
@@ -2279,6 +2329,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Velvety golden red lentils simmered with deeply browned cremini button mushrooms, ginger, turmeric, cumin, coriander seed, baby spinach, and cilantro.",
+      "image": "button-mushroom/button-mushroom-lunch-coriander-cumin-red-lentil-dal.webp",
+      "image_alt": "Button mushrooms and wilted spinach sit in thick golden lentil dal topped with cilantro.",
       "ingredients": [
         "button mushroom",
         "red lentils",
@@ -2384,6 +2436,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Warm Italian grain salad pairing caramelized cremini button mushrooms and quartered artichoke hearts with nutty cooked farro, fresh basil, almonds, and olive oil.",
+      "image": "button-mushroom/button-mushroom-lunch-balsamic-artichoke-basil-farro-salad.webp",
+      "image_alt": "Farro, artichoke quarters, and brown mushroom slices are tossed with basil and toasted almonds.",
       "ingredients": [
         "button mushroom",
         "artichoke",
@@ -2475,6 +2529,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Balanced Nordic-style bowl pairing moist flaked salmon and golden white button mushrooms over fluffy quinoa with cucumber, dill seed, and olive oil.",
+      "image": "button-mushroom/button-mushroom-lunch-salmon-dill-quinoa-bowl.webp",
+      "image_alt": "Flaked salmon, browned mushrooms, and diced cucumber sit in separate piles on cooked quinoa.",
       "ingredients": [
         "button mushroom",
         "salmon",
@@ -2566,6 +2622,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Warm soft corn or whole-grain tortillas filled with smoky cumin-seared cremini button mushrooms, tender bell pepper strips, mashed avocado, and fresh cilantro.",
+      "image": "button-mushroom/button-mushroom-lunch-bell-pepper-cilantro-soft-tacos.webp",
+      "image_alt": "Soft corn tortillas hold sautéed mushrooms, sweet pepper strips, mashed avocado, and fresh cilantro.",
       "ingredients": [
         "button mushroom",
         "bell pepper",
@@ -2664,6 +2722,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Velvety autumn soup simmering pre-cubed butternut squash, seared cremini button mushrooms, sage, bay leaf, and olive oil into a naturally sweet-savory puree.",
+      "image": "button-mushroom/button-mushroom-lunch-butternut-bay-leaf-bisque.webp",
+      "image_alt": "Seared mushroom slices sit in the center of a smooth orange butternut squash and button mushroom bisque.",
       "ingredients": [
         "button mushroom",
         "butternut squash",
@@ -2754,6 +2814,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Refreshing noodle lunch pairing warm-seared white button mushrooms with cool brown-rice noodles, peeled cucumber, fresh shiso, ginger, and toasted sesame oil.",
+      "image": "button-mushroom/button-mushroom-lunch-sesame-cucumber-shiso-noodles.webp",
+      "image_alt": "Chilled noodles, button mushroom slices, cucumber, and shiso are tossed together in a ceramic bowl.",
       "ingredients": [
         "button mushroom",
         "rice noodles",
@@ -2847,6 +2909,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Cozy autumn warm salad combining browned cremini button mushrooms, tender braised shaved Brussels sprouts, peeled diced apple, sage, and toasted walnut oil.",
+      "image": "button-mushroom/button-mushroom-lunch-brussels-apple-cider-warm-salad.webp",
+      "image_alt": "Sliced brown mushrooms, shaved Brussels sprouts, and soft apple cubes fill a shallow bowl.",
       "ingredients": [
         "button mushroom",
         "brussels sprouts",
@@ -2938,6 +3002,8 @@
       "cook_minutes": 16,
       "servings": 4,
       "summary": "Velvety comfort-food stroganoff folding deeply browned cremini and white button mushrooms into a rich thyme-and-dill cashew cream sauce over tender wide pasta.",
+      "image": "button-mushroom/button-mushroom-dinner-dairy-free-cashew-stroganoff.webp",
+      "image_alt": "Wide ribbons of pasta and sautéed mushrooms are coated in creamy cashew sauce flecked with thyme.",
       "ingredients": [
         "button mushroom",
         "cashew",
@@ -3037,6 +3103,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Juicy boneless chicken thighs gently braised with golden pre-sliced cremini button mushrooms, rosemary, thyme, bay leaf, and silky olive-oil pan broth.",
+      "image": "button-mushroom/button-mushroom-dinner-herb-braised-chicken-rosemary.webp",
+      "image_alt": "Braised chicken and browned button mushrooms sit in glossy rosemary broth in a shallow bowl.",
       "ingredients": [
         "button mushroom",
         "chicken",
@@ -3128,6 +3196,8 @@
       "cook_minutes": 48,
       "servings": 4,
       "summary": "Deeply comforting slow-simmered beef tips stewed until fork-tender with pre-sliced cremini button mushrooms, sweet carrot coins, celery stalk, thyme, and bay leaf.",
+      "image": "button-mushroom/button-mushroom-dinner-beef-burgundy-thyme-stew.webp",
+      "image_alt": "Tender braised beef, sliced cremini mushrooms, carrot rounds, and celery fill a deep brown stew.",
       "ingredients": [
         "button mushroom",
         "beef",
@@ -3233,6 +3303,8 @@
       "cook_minutes": 28,
       "servings": 3,
       "summary": "Plush, low-stir pearl barley risotto infused with browned cremini button mushrooms, fragrant sage, creamy cashew butter, black pepper, and toasted walnut oil.",
+      "image": "button-mushroom/button-mushroom-dinner-barley-risotto-sage-walnut.webp",
+      "image_alt": "Sliced button mushrooms and soft pearl barley fill a bowl of creamy sage risotto.",
       "ingredients": [
         "button mushroom",
         "barley",
@@ -3324,6 +3396,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Moist, flaky salmon fillets gently steamed right atop a savory white button mushroom, celery stalk, thyme, and fresh tarragon olive-oil broth.",
+      "image": "button-mushroom/button-mushroom-dinner-pan-seared-salmon-tarragon-ragout.webp",
+      "image_alt": "Two salmon fillets sit above button mushrooms and celery in a warm tarragon broth.",
       "ingredients": [
         "button mushroom",
         "salmon",
@@ -3414,6 +3488,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Savory Middle Eastern sheet-pan supper roasting pre-sliced cremini button mushrooms, broccoli florets, and chickpeas in olive oil, cumin, sumac, and fresh cilantro.",
+      "image": "button-mushroom/button-mushroom-dinner-sheet-pan-broccoli-chickpeas-sumac.webp",
+      "image_alt": "Caramelized button mushrooms, roasted broccoli, and chickpeas sit with chopped cilantro and a dusting of sumac.",
       "ingredients": [
         "button mushroom",
         "broccoli",
@@ -3505,6 +3581,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Hearty plant-based Italian pasta sauce simmering finely chopped cremini button mushrooms, sweet grated carrot, celery stalk, red lentils, rosemary, basil, and tomato.",
+      "image": "button-mushroom/button-mushroom-dinner-lentil-carrot-bolognese.webp",
+      "image_alt": "Short pasta is topped with a thick red lentil, carrot, and mushroom sauce with flecks of basil.",
       "ingredients": [
         "button mushroom",
         "red lentils",
@@ -3612,6 +3690,8 @@
       "cook_minutes": 12,
       "servings": 3,
       "summary": "Fast weeknight skillet tossing juicy bite-sized chicken thighs, golden white button mushrooms, sweet bell pepper, fresh ginger, and sesame oil over brown rice.",
+      "image": "button-mushroom/button-mushroom-dinner-ginger-sesame-chicken-stir-fry.webp",
+      "image_alt": "Glazed chicken, button mushroom slices, and red pepper strips sit on a bed of brown rice.",
       "ingredients": [
         "button mushroom",
         "chicken",
@@ -3704,6 +3784,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Bubbling pasta casserole baking tender rigatoni, golden cremini button mushrooms, baby spinach, rosemary, sage, and rich dairy-free cashew cream topped with almonds.",
+      "image": "button-mushroom/button-mushroom-dinner-baked-cashew-spinach-rigatoni.webp",
+      "image_alt": "A ceramic baking dish holds creamy rigatoni, mushrooms, and spinach topped with toasted sliced almonds.",
       "ingredients": [
         "button mushroom",
         "cashew",
@@ -3810,6 +3892,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Plush stone-ground cornmeal polenta spooned into deep bowls under a rich olive-oil ragout of cremini button mushrooms, cannellini beans, thyme, and bay leaf.",
+      "image": "button-mushroom/button-mushroom-dinner-polenta-white-bean-thyme-bowls.webp",
+      "image_alt": "Braised sliced mushrooms and white beans sit on a bowl of smooth yellow polenta.",
       "ingredients": [
         "button mushroom",
         "white beans",
@@ -3904,6 +3988,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Fragrant North African pot simmering golden cremini button mushrooms, pre-cubed butternut squash, chickpeas, jammy apricots, cumin, cinnamon, and cilantro.",
+      "image": "button-mushroom/button-mushroom-dinner-moroccan-squash-apricot-stew.webp",
+      "image_alt": "Soft squash cubes, button mushrooms, chickpeas, and apricots in a spiced stew sit over couscous.",
       "ingredients": [
         "button mushroom",
         "butternut squash",
@@ -4011,6 +4097,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Savory weeknight stroganoff pairing thinly sliced tender sirloin and browned cremini button mushrooms in silky dairy-free cashew-dill cream over warm eggless noodles or barley.",
+      "image": "button-mushroom/button-mushroom-dinner-beef-skillet-cashew-stroganoff.webp",
+      "image_alt": "Thin sirloin strips and sliced cremini mushrooms sit in creamy cashew and dill sauce.",
       "ingredients": [
         "button mushroom",
         "beef",
@@ -4104,6 +4192,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Aromatic coastal bistro bowl pairing deeply browned white button mushrooms and sweet baby clams in golden saffron, fennel seed, thyme, and olive-oil broth.",
+      "image": "button-mushroom/button-mushroom-dinner-french-clams-saffron-broth.webp",
+      "image_alt": "Baby clams and button mushrooms sit in golden saffron broth with slices of toasted whole-grain bread.",
       "ingredients": [
         "button mushroom",
         "clams",
@@ -4202,6 +4292,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Cozy baked kasha casserole layering cooked buckwheat groats, golden cremini button mushrooms, sweet grated carrot, toasted caraway, thyme, and walnut oil.",
+      "image": "button-mushroom/button-mushroom-dinner-buckwheat-caraway-casserole.webp",
+      "image_alt": "A square ceramic dish holds baked buckwheat groats with sliced mushrooms and grated carrots.",
       "ingredients": [
         "button mushroom",
         "buckwheat groats",
@@ -4299,6 +4391,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Minimal-cleanup Italian supper simmering short pasta directly with pre-sliced cremini button mushrooms, quartered artichoke hearts, thyme, olive oil, and fresh basil.",
+      "image": "button-mushroom/button-mushroom-dinner-artichoke-basil-one-pot-pasta.webp",
+      "image_alt": "Short pasta with artichoke quarters, browned mushrooms, and wilted basil fills a shallow bowl.",
       "ingredients": [
         "button mushroom",
         "artichoke",
@@ -4397,6 +4491,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fragrant skillet supper glazing golden white button mushrooms and delicate seared tofu cubes in fresh ginger, toasted sesame oil, floral Sichuan pepper, and cilantro.",
+      "image": "button-mushroom/button-mushroom-dinner-sichuan-sesame-tofu-rice.webp",
+      "image_alt": "Soft tofu cubes and browned button mushrooms sit over brown rice with cilantro scattered on top.",
       "ingredients": [
         "button mushroom",
         "tofu",
@@ -4489,6 +4585,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Tender pan-braised chicken bathed in a luscious dairy-free cremini button mushroom gravy flavored with celery stalk, thyme, sage, bay leaf, and cashew cream.",
+      "image": "button-mushroom/button-mushroom-dinner-herb-chicken-mushroom-gravy.webp",
+      "image_alt": "Sliced button mushrooms and golden chicken breasts sit in a shallow bowl of creamy pan gravy.",
       "ingredients": [
         "button mushroom",
         "chicken",
@@ -4593,6 +4691,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Fragrant South-Indian-inspired plant curry simmering golden cremini button mushrooms and tender diced sweet potato with curry leaves, turmeric, cumin, ginger, and cashew cream.",
+      "image": "button-mushroom/button-mushroom-dinner-sweet-potato-curry-leaf-curry.webp",
+      "image_alt": "Button mushrooms, sweet potato cubes, and wilted curry leaves in golden cashew sauce sit over brown rice.",
       "ingredients": [
         "button mushroom",
         "sweet potato",

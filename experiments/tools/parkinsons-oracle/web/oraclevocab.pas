@@ -94,6 +94,9 @@ function ReadOracleURLParam(const AKey: String): String;
 function OracleBasePath: String;
 function ReadOracleMeta(const AName: String): String;
 function CreateSiteNavMenu(const AActiveSection: String): TJSHTMLElement;
+function RecipeImageURL(const AImagePath: String): String;
+procedure PopulateRecipePhotoSlot(ASlot: TJSHTMLElement; const AImagePath, AAltText,
+  ACategoryKey: String; AEager: Boolean = False);
 
 implementation
 
@@ -1085,6 +1088,74 @@ begin
   document.addEventListener('keydown', GSiteNavDocKey);
 
   Result := LWrap;
+end;
+
+function RecipeImageURL(const AImagePath: String): String;
+var
+  LClean: String;
+begin
+  LClean := Trim(AImagePath);
+  if LClean = '' then
+    Exit('');
+  Result := OracleBasePath + 'recipes/images/' + LClean;
+end;
+
+procedure RenderRecipePhotoPlaceholder(ASlot: TJSHTMLElement);
+var
+  LMark: TJSHTMLElement;
+  LCaption: TJSHTMLElement;
+begin
+  if ASlot = nil then
+    Exit;
+  ASlot.setAttribute('data-photo-state', 'placeholder');
+  ASlot.innerHTML := '';
+  LMark := TJSHTMLElement(document.createElement('span'));
+  LMark.className := 'recipe-photo-watermark';
+  LMark.setAttribute('aria-hidden', 'true');
+  ASlot.appendChild(LMark);
+  LCaption := TJSHTMLElement(document.createElement('span'));
+  LCaption.className := 'recipe-photo-caption';
+  LCaption.textContent := 'Dish photo coming soon';
+  ASlot.appendChild(LCaption);
+end;
+
+procedure PopulateRecipePhotoSlot(ASlot: TJSHTMLElement; const AImagePath, AAltText,
+  ACategoryKey: String; AEager: Boolean);
+var
+  LUrl: String;
+  LImg: TJSHTMLElement;
+begin
+  if ASlot = nil then
+    Exit;
+  ASlot.setAttribute('data-recipe-photo-slot', 'true');
+  if ACategoryKey <> '' then
+    ASlot.setAttribute('data-category', ACategoryKey);
+  LUrl := RecipeImageURL(AImagePath);
+  if LUrl = '' then
+  begin
+    RenderRecipePhotoPlaceholder(ASlot);
+    Exit;
+  end;
+  ASlot.setAttribute('data-photo-state', 'image');
+  ASlot.innerHTML := '';
+  LImg := TJSHTMLElement(document.createElement('img'));
+  LImg.className := 'recipe-dish-photo';
+  LImg.setAttribute('src', LUrl);
+  LImg.setAttribute('alt', AAltText);
+  LImg.setAttribute('width', '640');
+  LImg.setAttribute('height', '480');
+  LImg.setAttribute('decoding', 'async');
+  if AEager then
+    LImg.setAttribute('loading', 'eager')
+  else
+    LImg.setAttribute('loading', 'lazy');
+  BindSiteNavEvent(LImg, 'error',
+    function(AEvent: TEventListenerEvent): Boolean
+    begin
+      RenderRecipePhotoPlaceholder(ASlot);
+      Result := True;
+    end);
+  ASlot.appendChild(LImg);
 end;
 
 end.

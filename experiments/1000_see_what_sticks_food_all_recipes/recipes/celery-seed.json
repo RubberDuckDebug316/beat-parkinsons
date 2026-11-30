@@ -11,6 +11,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Bright, low-sodium morning toast layering smashed ripe avocado and juicy sliced tomato brushed with extra-virgin olive oil, ground celery seed, fresh basil, sumac, and black pepper.",
+      "image": "celery-seed/celery-seed-breakfast-savory-tomato-avocado-rye-toast.webp",
+      "image_alt": "Heirloom tomato slices and torn basil sit on a slice of toast spread with mashed avocado.",
       "ingredients": [
         "celery seed",
         "olive oil",
@@ -112,6 +114,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Tender, sliceable morning frittata baked effortlessly in a parchment-lined dish with pre-sliced button mushrooms, sweet bell pepper, baby arugula, thyme, olive oil, and ground celery seed.",
+      "image": "celery-seed/celery-seed-breakfast-herb-mushroom-bell-pepper-egg-bake.webp",
+      "image_alt": "A square slice of golden egg bake holds sliced mushrooms, diced red pepper, and tender greens.",
       "ingredients": [
         "celery seed",
         "button mushroom",
@@ -210,6 +214,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Savory golden skillet hash sizzling pre-shredded carrots, crisp celery stalk, and nutty buckwheat groats in olive oil with ground celery seed, rosemary, and soft-folded eggs.",
+      "image": "celery-seed/celery-seed-breakfast-warm-carrot-buckwheat-savory-hash.webp",
+      "image_alt": "Two softly cooked eggs sit on buckwheat groats tossed with shredded carrot and celery.",
       "ingredients": [
         "celery seed",
         "carrot",
@@ -301,6 +307,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Plant-forward egg-free scramble lightly mashing tender chickpeas in olive oil with ground celery seed, turmeric, black pepper, sweet bell pepper, fresh cilantro, and warm brown rice.",
+      "image": "celery-seed/celery-seed-breakfast-golden-chickpea-turmeric-scramble.webp",
+      "image_alt": "Golden crumbled chickpeas with chopped cilantro sit alongside cooked brown rice in a shallow bowl.",
       "ingredients": [
         "celery seed",
         "chickpeas",
@@ -394,6 +402,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Zesty morning egg skillet inspired by brunch Bloody Marys—simmering crushed tomatoes with ground celery seed, cracked black pepper, tiny cayenne pinch, garlic, olive oil, and basil.",
+      "image": "celery-seed/celery-seed-breakfast-bloody-mary-poached-egg-skillet.webp",
+      "image_alt": "Two soft eggs are poached in a skillet of crushed tomatoes with fresh basil and celery leaves.",
       "ingredients": [
         "celery seed",
         "olive oil",
@@ -494,6 +504,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Comforting savory grain bowl simmering cooked pearl barley in broth with olive oil, browned button mushrooms, baby broccoli florets, sage, ground celery seed, and black pepper.",
+      "image": "celery-seed/celery-seed-breakfast-savory-barley-mushroom-breakfast-bowl.webp",
+      "image_alt": "Creamy pearl barley porridge holds sautéed mushrooms and small broccoli florets in a shallow bowl.",
       "ingredients": [
         "celery seed",
         "barley",
@@ -585,6 +597,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "No-cook savory breakfast arranging flaky smoked salmon, crisp cucumber slices, creamy cashew spread seasoned with ground celery seed and tarragon, and walnut oil.",
+      "image": "celery-seed/celery-seed-breakfast-smoked-salmon-celery-seed-cucumber-cups.webp",
+      "image_alt": "Smoked salmon, overlapping cucumber rounds, and a spoonful of celery-seed cashew cream share a chilled plate.",
       "ingredients": [
         "celery seed",
         "salmon",
@@ -679,6 +693,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Soft folded two-egg omelet filled with warm quartered artichoke hearts, tender asparagus tips, snipped fresh tarragon, olive oil, ground celery seed, and cracked black pepper.",
+      "image": "celery-seed/celery-seed-breakfast-artichoke-asparagus-celery-seed-omelet.webp",
+      "image_alt": "Artichoke pieces and asparagus fill a golden folded omelet speckled with herbs and cracked black pepper.",
       "ingredients": [
         "celery seed",
         "artichoke",
@@ -767,6 +783,8 @@
       "cook_minutes": 20,
       "servings": 6,
       "summary": "Moist, tender savory breakfast muffins mixing rolled oats, grated sweet apple, finely diced carrot, olive oil, rosemary, and fragrant ground celery seed for grab-and-go mornings.",
+      "image": "celery-seed/celery-seed-breakfast-apple-celery-seed-oat-savory-muffins.webp",
+      "image_alt": "Six golden oat and apple muffins sit together on a plain ceramic plate.",
       "ingredients": [
         "celery seed",
         "apple",
@@ -872,6 +890,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Sweet-savory morning hash caramelizing pre-cubed butternut squash and diced apple with olive oil, ground celery seed, crispy garden sage, black pepper, and toasted almonds.",
+      "image": "celery-seed/celery-seed-breakfast-butternut-celery-seed-sage-skillet.webp",
+      "image_alt": "Two soft eggs sit among roasted butternut squash, diced apple, and toasted sliced almonds.",
       "ingredients": [
         "celery seed",
         "butternut squash",
@@ -965,6 +985,8 @@
       "cook_minutes": 0,
       "servings": 3,
       "summary": "Bright, mayo-free coleslaw tossing pre-shredded cabbage, grated carrot, crisp apple, and toasted almonds in a tangy apple-cider, walnut oil, and fragrant ground celery seed dressing.",
+      "image": "celery-seed/celery-seed-lunch-deli-free-apple-cabbage-walnut-slaw.webp",
+      "image_alt": "Shredded cabbage, carrot, and apple slaw is topped with a light scattering of toasted sliced almonds.",
       "ingredients": [
         "celery seed",
         "apple",
@@ -1064,6 +1086,8 @@
       "cook_minutes": 14,
       "servings": 4,
       "summary": "Picnic-style warm or chilled baby potato and chickpea salad coated in velvety lemon-cashew dressing brightened with ground celery seed, diced celery, fresh dill seed, and tarragon.",
+      "image": "celery-seed/celery-seed-lunch-creamy-potato-chickpea-celery-seed-salad.webp",
+      "image_alt": "Tender potatoes, chickpeas, and diced celery are coated in creamy dressing flecked with tarragon.",
       "ingredients": [
         "celery seed",
         "chickpeas",
@@ -1172,6 +1196,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Clear, restorative pot-au-feu inspired soup simmering sweet carrots, button mushrooms, celery stalks, pearl barley, bay leaf, thyme, and aromatic celery seed in golden broth.",
+      "image": "celery-seed/celery-seed-lunch-french-garden-carrot-mushroom-broth.webp",
+      "image_alt": "Pearl barley, mushrooms, carrots, and celery sit in a clear golden broth in a ceramic bowl.",
       "ingredients": [
         "celery seed",
         "carrot",
@@ -1278,6 +1304,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fresh deli-style chicken salad without mayonnaise—tossing tender shredded chicken, cooked pearl barley, halved sweet grapes, toasted almonds, celery leaf, olive oil, turmeric, and celery seed.",
+      "image": "celery-seed/celery-seed-lunch-golden-chicken-barley-celery-seed-salad.webp",
+      "image_alt": "Shredded chicken, pearl barley, and halved red grapes sit under a topping of sliced toasted almonds.",
       "ingredients": [
         "celery seed",
         "chicken",
@@ -1386,6 +1414,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Silky coral-red soup blending sweet jarred roasted red bell peppers, creamy cannellini beans, olive oil, thyme, sweet basil, black pepper, and aromatic ground celery seed.",
+      "image": "celery-seed/celery-seed-lunch-velvet-white-bean-bell-pepper-soup.webp",
+      "image_alt": "Chopped basil and a small olive oil swirl top a bowl of smooth roasted bell pepper bisque.",
       "ingredients": [
         "celery seed",
         "bell pepper",
@@ -1480,6 +1510,8 @@
       "cook_minutes": 0,
       "servings": 3,
       "summary": "Vibrant no-cook salad tossing bagged broccoli slaw, sweet dried cranberries, toasted cashews, and baby arugula with a tangy orange, olive oil, and ground celery seed vinaigrette.",
+      "image": "celery-seed/celery-seed-lunch-crunchy-broccoli-carrot-celery-seed-slaw.webp",
+      "image_alt": "Carrot, chopped broccoli, and dried cranberry slaw is tossed with tender arugula and roasted cashews.",
       "ingredients": [
         "celery seed",
         "broccoli",
@@ -1581,6 +1613,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Earthy-bright bistro lunch tossing pre-cooked green lentils and sweet beetroot cubes with baby arugula, crisp cucumber, fresh tarragon, walnut oil, and savory ground celery seed.",
+      "image": "celery-seed/celery-seed-lunch-warm-beetroot-lentil-celery-seed-bowl.webp",
+      "image_alt": "Beetroot cubes, green lentils, and diced cucumber are tossed with arugula in a shallow bowl.",
       "ingredients": [
         "celery seed",
         "beetroot",
@@ -1681,6 +1715,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Savory no-mayo sandwich or bowl filling mashing chickpeas and ripe avocado with finely diced celery, ground celery seed, dill seed, lemon, olive oil, and baby arugula.",
+      "image": "celery-seed/celery-seed-lunch-deli-chickpea-celery-seed-avocado-mash.webp",
+      "image_alt": "Mashed chickpeas, avocado, and finely diced celery are scooped onto fresh arugula in a shallow bowl.",
       "ingredients": [
         "celery seed",
         "chickpeas",
@@ -1779,6 +1815,8 @@
       "cook_minutes": 0,
       "servings": 3,
       "summary": "Silky Spanish chilled vegetable soup blending ripe tomatoes, peeled cucumber, red bell pepper, olive oil, fresh basil, garlic, and aromatic ground celery seed.",
+      "image": "celery-seed/celery-seed-lunch-chilled-garden-gazpacho-celery-seed.webp",
+      "image_alt": "A small olive oil drizzle sits on smooth red tomato and cucumber gazpacho.",
       "ingredients": [
         "celery seed",
         "cucumber",
@@ -1870,6 +1908,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Flaky pan-seared salmon seasoned with ground celery seed, sweet paprika, bay leaf aroma, and black pepper over warm brown rice, crisp-tender asparagus, and cucumber ribbons.",
+      "image": "celery-seed/celery-seed-lunch-warm-brown-rice-salmon-celery-seed-bowl.webp",
+      "image_alt": "Roasted salmon, asparagus, and overlapping cucumber slices sit on cooked brown rice in a shallow bowl.",
       "ingredients": [
         "celery seed",
         "salmon",
@@ -1969,6 +2009,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Juicy oven-baked salmon rubbed with ground celery seed, bay-scented olive oil, sweet paprika, and cracked black pepper alongside roasted broccoli florets and tender asparagus.",
+      "image": "celery-seed/celery-seed-dinner-coastal-celery-seed-salmon-asparagus-pan.webp",
+      "image_alt": "Paprika-seasoned salmon fillets sit on a ceramic plate with roasted broccoli florets and asparagus spears.",
       "ingredients": [
         "celery seed",
         "salmon",
@@ -2067,6 +2109,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Comforting coastal chowder simmering tender chopped clams, Yukon potatoes, celery, carrots, bay leaf, thyme, and savory ground celery seed in silky unsweetened oat milk.",
+      "image": "celery-seed/celery-seed-dinner-new-england-clam-celery-seed-oat-chowder.webp",
+      "image_alt": "Tender potatoes, chopped clams, and small carrot pieces sit in a pale creamy chowder.",
       "ingredients": [
         "celery seed",
         "clams",
@@ -2173,6 +2217,8 @@
       "cook_minutes": 30,
       "servings": 4,
       "summary": "Golden sheet-pan chicken thighs rubbed in olive oil, ground celery seed, rosemary, sage, and black pepper roasted beside sweet carrots and halved Brussels sprouts.",
+      "image": "celery-seed/celery-seed-dinner-herb-celery-seed-sheet-pan-chicken-roots.webp",
+      "image_alt": "Two herb-roasted chicken thighs sit beside roasted Brussels sprouts and sliced carrots on a plate.",
       "ingredients": [
         "celery seed",
         "chicken",
@@ -2264,6 +2310,8 @@
       "cook_minutes": 42,
       "servings": 4,
       "summary": "Hearty one-pot beef stew simmering small lean beef cubes, carrots, button mushrooms, celery stalks, pearl barley, bay leaf, thyme, and aromatic ground celery seed.",
+      "image": "celery-seed/celery-seed-dinner-braised-beef-barley-celery-seed-pot.webp",
+      "image_alt": "Braised beef and pearl barley with sliced mushrooms and carrot rounds sit in brown broth.",
       "ingredients": [
         "celery seed",
         "beef",
@@ -2377,6 +2425,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Bright Mediterranean skillet braising tender chicken cutlets with jarred artichoke hearts, olive oil, ground celery seed, tarragon, thyme, and lemon, served over warm brown rice.",
+      "image": "celery-seed/celery-seed-dinner-lemon-celery-seed-artichoke-chicken-rice.webp",
+      "image_alt": "Lemon-herb chicken and artichoke quarters sit over brown rice with a little pan sauce and tarragon.",
       "ingredients": [
         "celery seed",
         "chicken",
@@ -2484,6 +2534,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Earthy plant-based skillet combining golden button mushrooms, tender broccoli florets, toasted buckwheat groats, summer savory, ground celery seed, walnut oil, and roasted almonds.",
+      "image": "celery-seed/celery-seed-dinner-mushroom-buckwheat-celery-seed-skillet.webp",
+      "image_alt": "Sliced mushrooms and broccoli florets are tossed through buckwheat groats topped with sliced almonds.",
       "ingredients": [
         "celery seed",
         "button mushroom",
@@ -2581,6 +2633,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Warmly spiced dairy-free braise simmering cubed butternut squash, chickpeas, sweet bell pepper, ginger, turmeric, ground celery seed, and olive oil into a velvety stew.",
+      "image": "celery-seed/celery-seed-dinner-turmeric-celery-seed-squash-chickpea-braise.webp",
+      "image_alt": "Butternut squash cubes, chickpeas, and sweet pepper sit in a golden broth topped with cilantro.",
       "ingredients": [
         "celery seed",
         "butternut squash",
@@ -2688,6 +2742,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Caramelized sheet-pan harvest tray roasting halved Brussels sprouts, sweet carrots, and chickpeas with olive oil, ground celery seed, and thyme, finished over arugula with sumac and cashews.",
+      "image": "celery-seed/celery-seed-dinner-sheet-pan-brussels-chickpeas-celery-seed.webp",
+      "image_alt": "Roasted Brussels sprouts, chickpeas, and carrots sit on fresh arugula with sumac and roasted cashews.",
       "ingredients": [
         "celery seed",
         "brussels sprouts",
@@ -2787,6 +2843,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender flaky salmon fillets dusted with ground celery seed, black pepper, and rosemary, nestled atop jammy sautéed sweet bell peppers, baby arugula, and olive oil.",
+      "image": "celery-seed/celery-seed-dinner-herb-crusted-salmon-bell-pepper-skillet.webp",
+      "image_alt": "Pan-roasted salmon fillets sit on softened bell peppers and arugula topped with chopped fresh basil.",
       "ingredients": [
         "celery seed",
         "salmon",
@@ -2887,6 +2945,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Halved sweet bell peppers baked silky-soft around a cozy filling of cooked brown rice, shredded chicken, diced carrot, crushed tomato, thyme, basil, olive oil, and ground celery seed.",
+      "image": "celery-seed/celery-seed-dinner-savory-celery-seed-stuffed-bell-peppers.webp",
+      "image_alt": "Baked red and yellow bell peppers hold a chicken and brown rice filling with fresh basil.",
       "ingredients": [
         "celery seed",
         "bell pepper",
@@ -2994,6 +3054,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Spa-fresh emerald smoothie blending peeled cucumber, sweet apple, creamy avocado, fresh spearmint, lime, flaxseed oil, and a delicate whisper of finely ground celery seed.",
+      "image": "celery-seed/celery-seed-smoothie-crisp-cucumber-apple-avocado-green.webp",
+      "image_alt": "A short glass holds a bright green cucumber, apple, and avocado smoothie with celery seed.",
       "ingredients": [
         "celery seed",
         "cucumber",
@@ -3085,6 +3147,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Silky sunlit blend combining chilled steeped celery-seed tea with steamed tender carrots, sweet orange, fresh ginger, turmeric, smooth cashew butter, and a touch of black pepper.",
+      "image": "celery-seed/celery-seed-smoothie-carrot-orange-ginger-cashew-velvet.webp",
+      "image_alt": "A short clear glass holds creamy orange carrot and ginger smoothie with steeped celery seed.",
       "ingredients": [
         "celery seed",
         "carrot",
@@ -3172,6 +3236,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Ultra-hydrating melon smoothie uniting chilled steeped celery-seed tea, sweet ripe cantaloupe, peeled cucumber, fresh spearmint, ground chia, and light almond oil.",
+      "image": "celery-seed/celery-seed-smoothie-cantaloupe-cucumber-mint-spa-blend.webp",
+      "image_alt": "Pale orange cantaloupe, cucumber, and spearmint smoothie fills a glass with a thin layer of foam.",
       "ingredients": [
         "celery seed",
         "cantaloupe",
@@ -3257,6 +3323,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Surprising gentle green shake pairing softly steamed cooled broccoli florets with sweet apple, ripe banana, avocado, oat milk, flaxseed oil, and a pinch of ground celery seed.",
+      "image": "celery-seed/celery-seed-smoothie-avocado-broccoli-apple-banana-green.webp",
+      "image_alt": "A clear tumbler holds a smooth pale green broccoli, apple, and banana smoothie.",
       "ingredients": [
         "celery seed",
         "broccoli",
@@ -3347,6 +3415,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Drinkable savory garden meal blending ripe tomatoes, sweet red bell pepper, peeled cucumber, fresh basil, creamy avocado, extra-virgin olive oil, black pepper, and ground celery seed.",
+      "image": "celery-seed/celery-seed-smoothie-savory-tomato-bell-pepper-gazpacho-blend.webp",
+      "image_alt": "Smooth orange-red tomato, red pepper, and celery seed smoothie fills a wide clear glass.",
       "ingredients": [
         "celery seed",
         "bell pepper",
@@ -3444,6 +3514,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Unexpectedly crisp purple smoothie marrying chilled steeped celery-seed infusion with wild blueberries, peeled cucumber, banana, ground chia, almond butter, and almond milk.",
+      "image": "celery-seed/celery-seed-smoothie-blueberry-cucumber-chia-celery-seed.webp",
+      "image_alt": "A tall clear glass holds purple blueberry and chia smoothie with a lightly frothy top.",
       "ingredients": [
         "celery seed",
         "blueberry",
@@ -3529,6 +3601,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lively pale-green shake combining ripe juicy pear, mild baby arugula, peeled apple, smooth almond butter, oat milk, walnut oil, and a delicate pinch of ground celery seed.",
+      "image": "celery-seed/celery-seed-smoothie-pear-arugula-almond-celery-seed-blend.webp",
+      "image_alt": "A short clear glass holds pale green pear, arugula, and almond smoothie with fine speckles.",
       "ingredients": [
         "celery seed",
         "arugula",
@@ -3619,6 +3693,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Vibrant magenta smoothie uniting tender cooked beetroot, sweet apple, frozen raspberries, fresh ginger, chilled steeped celery-seed tea, coconut yogurt, and walnut oil.",
+      "image": "celery-seed/celery-seed-smoothie-beetroot-apple-ginger-walnut-ruby.webp",
+      "image_alt": "A clear tumbler holds a smooth ruby beetroot, apple, and celery seed smoothie.",
       "ingredients": [
         "celery seed",
         "beetroot",
@@ -3705,6 +3781,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Fragrant orchard-garden smoothie pairing sweet apricots, peeled cucumber, fresh basil, banana, almond milk, cold-pressed flaxseed oil, and chilled steeped celery-seed tea.",
+      "image": "celery-seed/celery-seed-smoothie-apricot-cucumber-basil-celery-seed.webp",
+      "image_alt": "A tall glass holds thick golden apricot, cucumber, and basil smoothie with celery seed.",
       "ingredients": [
         "celery seed",
         "apricot",
@@ -3790,6 +3868,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Cozy, lightly savory sipping smoothie blending puréed butternut squash, steamed carrots, chilled steeped celery-seed tea, creamy cashew butter, turmeric, ginger, and black pepper.",
+      "image": "celery-seed/celery-seed-smoothie-savory-squash-carrot-cashew-blend.webp",
+      "image_alt": "A short glass holds a thick golden squash and carrot smoothie with ice.",
       "ingredients": [
         "celery seed",
         "butternut squash",
@@ -3882,6 +3962,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp, briny-free savory brunch tonic stirring pure chilled tomato juice with finely ground celery seed, cracked black pepper, tiny cayenne pinch, sweet basil, celery stalk, and lemon.",
+      "image": "celery-seed/celery-seed-juice-classic-virgin-bloody-mary-tonic.webp",
+      "image_alt": "A drop of olive oil sits on iced red tomato and celery seed juice in a clear glass.",
       "ingredients": [
         "celery seed",
         "celery stalk",
@@ -3977,6 +4059,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Sparkling-clean emerald refresher pairing strained steeped celery-seed and spearmint tea with cold-pressed English cucumber, sweet green apple, and bright fresh lime.",
+      "image": "celery-seed/celery-seed-juice-cucumber-lime-spearmint-celery-seed-press.webp",
+      "image_alt": "Ice cubes float in a short glass of bright green cucumber, lime, and celery seed press.",
       "ingredients": [
         "celery seed",
         "cucumber",
@@ -4066,6 +4150,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Radiant golden tonic uniting fresh carrot and sweet orange juice with chilled steeped celery-seed, fresh ginger, and turmeric infusion plus a whisper of black pepper.",
+      "image": "celery-seed/celery-seed-juice-carrot-ginger-orange-celery-seed-press.webp",
+      "image_alt": "A clear glass holds bright orange carrot, ginger, and celery seed juice with a smooth surface.",
       "ingredients": [
         "celery seed",
         "carrot",
@@ -4154,6 +4240,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Deep crimson press marrying earthy beetroot and crisp apple juice with chilled steeped celery-seed tea, fresh ginger, and bright lemon juice.",
+      "image": "celery-seed/celery-seed-juice-ruby-beetroot-apple-celery-seed-tonic.webp",
+      "image_alt": "Clear ice cubes float in a short glass of deep ruby beetroot and apple tonic.",
       "ingredients": [
         "celery seed",
         "beetroot",
@@ -4241,6 +4329,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Lively garden press blending crisp green apple, English cucumber, tender baby arugula, and sweet basil juice with chilled strained celery-seed infusion.",
+      "image": "celery-seed/celery-seed-juice-green-apple-arugula-basil-celery-seed.webp",
+      "image_alt": "A tall clear glass holds a deep green apple, arugula, and celery seed cooler with fine bubbles.",
       "ingredients": [
         "celery seed",
         "apple",
@@ -4329,6 +4419,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Crisp translucent-red savory vegetable press pairing strained steeped celery-seed tea with juicy tomato, sweet red bell pepper, English cucumber, fresh thyme, and lime.",
+      "image": "celery-seed/celery-seed-juice-garden-gazpacho-bell-pepper-celery-seed.webp",
+      "image_alt": "A short glass holds red tomato, sweet pepper, and celery seed juice over ice.",
       "ingredients": [
         "celery seed",
         "bell pepper",
@@ -4424,6 +4516,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Gentle afternoon botanical brew steeping whole celery seed, fennel seed, and soothing chamomile blossoms, chilled and brightened with sweet pressed apple juice and orange.",
+      "image": "celery-seed/celery-seed-juice-soothing-celery-seed-chamomile-apple.webp",
+      "image_alt": "A clear tumbler holds golden apple, chamomile, fennel, and celery seed cooler with floating ice cubes.",
       "ingredients": [
         "celery seed",
         "chamomile",
@@ -4501,6 +4595,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Silky coral-gold summer cooler combining strained steeped celery-seed and ginger tea with fresh-pressed sweet cantaloupe, crisp celery stalk juice, and zesty lime.",
+      "image": "celery-seed/celery-seed-juice-cantaloupe-lime-ginger-celery-seed-press.webp",
+      "image_alt": "Ice floats on pale orange cantaloupe, ginger, and celery seed press in a clear glass.",
       "ingredients": [
         "celery seed",
         "cantaloupe",
@@ -4587,6 +4683,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Bright ruby savory-tart aperitif uniting chilled steeped celery-seed tea with pure tomato juice, unsweetened cranberry juice, orange juice, and a sparkling splash.",
+      "image": "celery-seed/celery-seed-juice-cranberry-tomato-celery-seed-spritzer.webp",
+      "image_alt": "A tall glass holds a bright red sparkling cranberry and tomato spritzer with fine bubbles.",
       "ingredients": [
         "celery seed",
         "cranberry",
@@ -4672,6 +4770,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Crisp autumn-orchard cooler steeping whole celery seeds with a tender sprig of garden rosemary and ginger, chilled and swirled into fresh pressed apple and lemon juice.",
+      "image": "celery-seed/celery-seed-juice-rosemary-celery-seed-apple-orchard-tonic.webp",
+      "image_alt": "A clear glass holds pale golden apple, rosemary, and celery seed infusion with visible ice.",
       "ingredients": [
         "celery seed",
         "rosemary",

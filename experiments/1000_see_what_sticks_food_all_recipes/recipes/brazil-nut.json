@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Creamy morning barley porridge simmered with mashed sweet banana, bursting blueberries, cinnamon, ginger, and delicate microplaned Brazil nut snow.",
+      "image": "brazil-nut/brazil-nut-breakfast-blueberry-cinnamon-porridge.webp",
+      "image_alt": "Banana slices, blueberries, and finely shaved Brazil nuts top a bowl of creamy pearl barley porridge.",
       "ingredients": [
         "brazil nut",
         "barley",
@@ -104,6 +106,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Tender low-heat eggs folded over baby arugula, diced sweet bell pepper, fresh thyme, and a nutty homemade Brazil nut parmesan dust.",
+      "image": "brazil-nut/brazil-nut-breakfast-savory-parmesan-soft-eggs.webp",
+      "image_alt": "Soft scrambled eggs with red pepper and wilted greens are dusted with Brazil nut Parmesan.",
       "ingredients": [
         "brazil nut",
         "egg",
@@ -199,6 +203,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Nutty tender buckwheat groats simmered with diced apricots, bright orange zest, sweet dates, cinnamon, and finely minced toasted Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-breakfast-apricot-buckwheat-bowl.webp",
+      "image_alt": "Minced Brazil nuts and orange zest top a bowl of cooked buckwheat with soft apricot pieces.",
       "ingredients": [
         "brazil nut",
         "buckwheat groats",
@@ -295,6 +301,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead hydrated chia pudding layered with blended Brazil nut mocha cream, dark chocolate shavings, banana coins, and fresh raspberries.",
+      "image": "brazil-nut/brazil-nut-breakfast-dark-chocolate-chia-pudding.webp",
+      "image_alt": "A glass of chocolate chia pudding is layered with banana and raspberries, topped with shaved dark chocolate.",
       "ingredients": [
         "brazil nut",
         "chia seed",
@@ -389,6 +397,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Spoon-soft oven-baked rolled oats studded with sweet apple, blackberries, warming ginger, clove, walnut oil, and a delicate toasted Brazil nut crust.",
+      "image": "brazil-nut/brazil-nut-breakfast-apple-ginger-baked-oats.webp",
+      "image_alt": "Soft baked oats with apple pieces and blackberries are topped with finely chopped Brazil nuts.",
       "ingredients": [
         "brazil nut",
         "oats",
@@ -489,6 +499,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Velvety golden polenta crowned with olive-oil sautéed button mushrooms, celery, rosemary, thyme, and finely grated Brazil nut parmesan.",
+      "image": "brazil-nut/brazil-nut-breakfast-mushroom-rosemary-polenta.webp",
+      "image_alt": "Sautéed mushrooms and finely grated Brazil nuts crown a shallow bowl of creamy rosemary polenta.",
       "ingredients": [
         "brazil nut",
         "cornmeal",
@@ -592,6 +604,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing no-cook breakfast parfait pairing juicy cantaloupe, ripe raspberries, fresh spearmint, orange zest, date drizzle, and finely crushed Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-breakfast-cantaloupe-spearmint-yogurt.webp",
+      "image_alt": "Cantaloupe cubes, raspberries, and spearmint sit on coconut yogurt with crushed Brazil nuts.",
       "ingredients": [
         "brazil nut",
         "coconut yogurt",
@@ -687,6 +701,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Warm savory smashed chickpea scramble infused with turmeric, cumin, black pepper, sweet bell pepper, fresh cilantro, and creamy grated Brazil nut.",
+      "image": "brazil-nut/brazil-nut-breakfast-turmeric-chickpea-scramble.webp",
+      "image_alt": "Golden scrambled chickpeas with yellow bell pepper and cilantro are dusted with finely grated Brazil nuts.",
       "ingredients": [
         "brazil nut",
         "chickpeas",
@@ -782,6 +798,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Plush whole-grain toast spread with fluffy soaked almond-Brazil nut ricotta and crowned with warm cinnamon-orange cherries and sweet basil.",
+      "image": "brazil-nut/brazil-nut-breakfast-cherry-almond-ricotta-toast.webp",
+      "image_alt": "Warm spiced cherries and ribbons of basil top thick toast spread with whipped Brazil nut ricotta.",
       "ingredients": [
         "brazil nut",
         "almond",
@@ -880,6 +898,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Silky spiced morning pudding simmering cooked brown rice and velvety butternut squash purée with ginger, cinnamon, clove, dates, and shaved Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-breakfast-pumpkin-spice-rice-pudding.webp",
+      "image_alt": "Shaved Brazil nut curls top a bowl of creamy orange butternut and brown rice pudding.",
       "ingredients": [
         "brazil nut",
         "brown rice",
@@ -973,6 +993,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender chilled pearl barley tossed in fragrant olive-oil basil pesto blended with 4 Brazil nuts, baby arugula, crisp cucumber, and sweet tomatoes.",
+      "image": "brazil-nut/brazil-nut-lunch-basil-pesto-barley-salad.webp",
+      "image_alt": "Pearl barley tossed with green Brazil nut pesto holds cherry tomatoes, diced cucumber, and arugula.",
       "ingredients": [
         "brazil nut",
         "basil",
@@ -1067,6 +1089,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-toned tender beetroot slices and juicy orange segments over peppery arugula with toasted cumin-walnut oil vinaigrette, sumac, and snowed Brazil nut.",
+      "image": "brazil-nut/brazil-nut-lunch-roasted-beet-citrus-salad.webp",
+      "image_alt": "Roasted beetroot wedges and orange segments sit on arugula scattered with finely grated Brazil nuts.",
       "ingredients": [
         "brazil nut",
         "beetroot",
@@ -1162,6 +1186,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Dairy-free golden-green potage blending tender simmered broccoli, carrot, celery, thyme, turmeric, and soaked Brazil nuts into a luscious velvety soup.",
+      "image": "brazil-nut/brazil-nut-lunch-creamy-broccoli-turmeric-soup.webp",
+      "image_alt": "Smooth yellow-green broccoli and Brazil nut soup fills a shallow bowl with a faint ladle swirl.",
       "ingredients": [
         "brazil nut",
         "broccoli",
@@ -1264,6 +1290,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender whole-grain wraps stuffed with smashed cumin chickpeas, soft artichoke hearts, crisp cucumber, bell pepper, fresh cilantro, and zesty Brazil nut crema.",
+      "image": "brazil-nut/brazil-nut-lunch-mediterranean-chickpea-wrap.webp",
+      "image_alt": "Two soft wrap halves show chickpeas, artichokes, and vegetables dressed in creamy Brazil nut crema.",
       "ingredients": [
         "brazil nut",
         "chickpeas",
@@ -1368,6 +1396,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Silky poached salmon and tender-crisp steamed asparagus plated over baby arugula with celery and a delicate tarragon-olive oil Brazil nut aioli.",
+      "image": "brazil-nut/brazil-nut-lunch-salmon-tarragon-salad-plate.webp",
+      "image_alt": "Flaked salmon tops asparagus and arugula in a shallow bowl with creamy tarragon and Brazil nut dressing.",
       "ingredients": [
         "brazil nut",
         "salmon",
@@ -1463,6 +1493,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Bright velvety soup simmering sweet carrots, apple, fresh ginger, coriander seed, and turmeric finished with blended homemade Brazil nut milk and cilantro.",
+      "image": "brazil-nut/brazil-nut-lunch-curried-carrot-ginger-bisque.webp",
+      "image_alt": "Chopped cilantro sits on a smooth bowl of golden orange carrot and apple bisque.",
       "ingredients": [
         "brazil nut",
         "carrot",
@@ -1565,6 +1597,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Warm open-faced whole-grain tartines layered with velvet mashed butternut squash, apple ribbons, fragrant rosemary-sage olive oil, and grated Brazil nut parmesan.",
+      "image": "brazil-nut/brazil-nut-lunch-roasted-squash-sage-tartine.webp",
+      "image_alt": "Two slices of toast hold soft butternut squash, thin apple slices, crisp sage, and grated Brazil nuts.",
       "ingredients": [
         "brazil nut",
         "butternut squash",
@@ -1662,6 +1696,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Juicy shredded chicken tossed with halved red grapes, finely diced celery, fresh tarragon, olive oil, baby arugula, and finely minced toasted Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-lunch-chicken-grape-celery-salad.webp",
+      "image_alt": "Shredded chicken, halved red grapes, and diced celery sit on arugula topped with minced Brazil nuts.",
       "ingredients": [
         "brazil nut",
         "chicken",
@@ -1757,6 +1793,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Savory skillet pilaf uniting fluffy buckwheat groats, golden sautéed mushrooms, grated carrot, celery leaf, thyme, olive oil, and grated Brazil nut.",
+      "image": "brazil-nut/brazil-nut-lunch-mushroom-buckwheat-pilaf.webp",
+      "image_alt": "Cooked buckwheat, sliced button mushrooms, and chopped celery leaves fill a bowl dusted with grated Brazil nuts.",
       "ingredients": [
         "brazil nut",
         "buckwheat groats",
@@ -1860,6 +1898,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Middle Eastern-inspired lunch bowl combining tender brown rice, cucumber, sweet bell pepper, cilantro, spearmint, tangy sumac, olive oil, and crushed Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-lunch-sumac-cucumber-fennel-tabbouleh.webp",
+      "image_alt": "Brown rice and diced cucumber are tossed with cilantro, sumac, and crushed toasted Brazil nuts.",
       "ingredients": [
         "brazil nut",
         "brown rice",
@@ -1956,6 +1996,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Ultra-creamy dairy-free Alfredo sauce blending soaked cashews and Brazil nuts with olive oil, thyme, basil, and black pepper over tender pasta and broccoli.",
+      "image": "brazil-nut/brazil-nut-dinner-creamy-alfredo-broccoli-pasta.webp",
+      "image_alt": "Penne and broccoli florets are coated in creamy Brazil nut Alfredo with basil and cracked pepper.",
       "ingredients": [
         "brazil nut",
         "cashew",
@@ -2050,6 +2092,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky oven-baked salmon topped with a delicate olive oil, rosemary, thyme, and finely grated Brazil nut crust roasted alongside tender asparagus and carrots.",
+      "image": "brazil-nut/brazil-nut-dinner-herb-crusted-baked-salmon.webp",
+      "image_alt": "Two nut-crusted baked salmon fillets sit beside roasted asparagus spears and carrot rounds.",
       "ingredients": [
         "brazil nut",
         "salmon",
@@ -2145,6 +2189,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Fragrant Brazilian-inspired stew simmering tender chicken bites, sweet bell pepper, ginger, cumin, and annatto in light coconut broth over brown rice with grated Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-dinner-brazilian-moqueca-chicken-stew.webp",
+      "image_alt": "Chicken pieces and pepper strips in golden coconut sauce sit over brown rice topped with Brazil nuts and cilantro.",
       "ingredients": [
         "brazil nut",
         "chicken",
@@ -2254,6 +2300,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Caramelized sweet butternut squash filled with savory pearl barley, olive-oil sautéed button mushrooms, sage, jewel-like cranberries, and toasted Brazil nut dust.",
+      "image": "brazil-nut/brazil-nut-dinner-stuffed-acorn-squash-barley.webp",
+      "image_alt": "Roasted butternut halves hold a barley and mushroom filling topped with chopped toasted Brazil nuts.",
       "ingredients": [
         "brazil nut",
         "butternut squash",
@@ -2349,6 +2397,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Briny steamed clams bathed in golden saffron, crushed fennel seed, and celery-olive oil broth finished with bright orange-basil Brazil nut gremolata.",
+      "image": "brazil-nut/brazil-nut-dinner-saffron-clam-fennel-broth.webp",
+      "image_alt": "Open clam shells sit in golden saffron broth topped with finely chopped Brazil nut gremolata.",
       "ingredients": [
         "brazil nut",
         "clams",
@@ -2453,6 +2503,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Savory quick-seared lean beef strips, crisp-tender broccoli, carrot ribbons, and bell pepper glazed in ginger-sesame sauce over brown rice with grated Brazil nut.",
+      "image": "brazil-nut/brazil-nut-dinner-sesame-ginger-beef-broccoli.webp",
+      "image_alt": "Shaved beef, broccoli, and red pepper sit over brown rice under a dusting of grated Brazil nuts.",
       "ingredients": [
         "brazil nut",
         "beef",
@@ -2555,6 +2607,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Sheet-pan supper roasting shaved Brussels sprouts, tender chickpeas, sweet apple wedges, rosemary, and thyme finished with olive oil and shaved Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-dinner-roasted-brussels-maple-chickpeas.webp",
+      "image_alt": "Roasted Brussels sprouts, chickpeas, and apple wedges sit under shaved Brazil nuts and balsamic glaze.",
       "ingredients": [
         "brazil nut",
         "brussels sprouts",
@@ -2651,6 +2705,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Aromatic creamy korma blending 4 Brazil nuts into a golden turmeric, coriander, ginger, and curry leaf sauce simmered with chickpeas and sweet carrots.",
+      "image": "brazil-nut/brazil-nut-dinner-turmeric-curry-leaf-cauliflower-rice.webp",
+      "image_alt": "Chickpeas, soft carrot cubes, and curry leaves sit in a bowl of thick golden Brazil nut korma.",
       "ingredients": [
         "brazil nut",
         "chickpeas",
@@ -2752,6 +2808,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Shortcut creamy risotto simmering cooked brown rice with tender artichoke hearts, minced celery, olive oil, basil, lemon balm, and grated Brazil nut parmesan.",
+      "image": "brazil-nut/brazil-nut-dinner-artichoke-basil-risotto-brown-rice.webp",
+      "image_alt": "Artichoke quarters fill a bowl of creamy brown rice risotto topped with herbs and grated Brazil nuts.",
       "ingredients": [
         "brazil nut",
         "brown rice",
@@ -2855,6 +2913,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Slurpable buckwheat soba noodles tossed with tender sautéed mushrooms, broccoli, shaved carrots, toasted sesame-ginger glaze, aromatic shiso, and crushed Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-dinner-shiso-mushroom-miso-noodles.webp",
+      "image_alt": "Soba noodles, sliced mushrooms, broccoli, and shredded carrots sit under crushed Brazil nuts and shiso ribbons.",
       "ingredients": [
         "brazil nut",
         "soba noodles",
@@ -2950,6 +3010,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush purple smoothie blending 2 raw Brazil nuts with wild blueberries, sweet banana, cinnamon, hydrated chia seeds, flaxseed oil, and oat milk.",
+      "image": "brazil-nut/brazil-nut-smoothie-blueberry-banana-silk.webp",
+      "image_alt": "A tall clear glass holds a velvety purple blueberry and banana smoothie made with Brazil nut milk.",
       "ingredients": [
         "brazil nut",
         "blueberry",
@@ -3035,6 +3097,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Indulgent dairy-free smoothie pairing dark sweet cherries, finely grated dark chocolate, ripe banana, cinnamon, almond milk, and 2 buttery Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-smoothie-dark-chocolate-cherry.webp",
+      "image_alt": "A dark burgundy chocolate and cherry Brazil nut shake fills a short glass with a smooth top.",
       "ingredients": [
         "brazil nut",
         "cherry",
@@ -3120,6 +3184,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright tropical-golden smoothie uniting juicy apricot, orange segments, banana, warming turmeric, black pepper, ginger, coconut water, and 2 Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-smoothie-golden-turmeric-apricot.webp",
+      "image_alt": "A short clear glass holds smooth golden apricot and turmeric lassi made with Brazil nuts.",
       "ingredients": [
         "brazil nut",
         "apricot",
@@ -3212,6 +3278,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Energizing morning café shake combining smooth cold-brew coffee, sweet Medjool date, dark chocolate, banana, cinnamon, oat milk, and 2 Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-smoothie-cold-brew-date-mocha.webp",
+      "image_alt": "Tiny bubbles top a tall glass of creamy light brown coffee and Brazil nut mocha smoothie.",
       "ingredients": [
         "brazil nut",
         "coffee",
@@ -3296,6 +3364,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Gentle floral afternoon smoothie blending chilled chamomile tea with sweet raspberries, banana, Medjool date, almond oil, and 2 silky Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-smoothie-raspberry-chamomile-blush.webp",
+      "image_alt": "A creamy rose-pink raspberry and Brazil nut smoothie fills a short glass near the rim.",
       "ingredients": [
         "brazil nut",
         "chamomile",
@@ -3381,6 +3451,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny spiced smoothie blending sweet steamed carrot, juicy orange, banana, ginger, cinnamon, clove, and 2 Brazil nuts into a velvety carrot-cake glass.",
+      "image": "brazil-nut/brazil-nut-smoothie-carrot-orange-ginger-creamsicle.webp",
+      "image_alt": "A clear tumbler holds an opaque bright orange carrot and ginger smoothie blended with Brazil nuts.",
       "ingredients": [
         "brazil nut",
         "carrot",
@@ -3471,6 +3543,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Aromatic deep-violet smoothie uniting juicy blackberries, wild blueberries, fresh sweet basil leaves, banana, flaxseed oil, almond milk, and 2 Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-smoothie-blackberry-basil-antioxidant.webp",
+      "image_alt": "A dark purple blackberry and Brazil nut smoothie with a level surface sits in a tall glass.",
       "ingredients": [
         "brazil nut",
         "blackberry",
@@ -3554,6 +3628,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cooling peach-colored smoothie spinning chilled sweet cantaloupe, ripe banana, fresh spearmint, zesty ginger, coconut water, and 2 buttery Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-smoothie-cantaloupe-spearmint-cooler.webp",
+      "image_alt": "Pale foam tops a peach-orange cantaloupe and Brazil nut shake in a clear tumbler.",
       "ingredients": [
         "brazil nut",
         "cantaloupe",
@@ -3637,6 +3713,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-ruby blend balancing earthy cooked beetroot and tart cranberries with sweet apple, fresh orange, warming ginger, cinnamon, and 2 creamy Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-smoothie-beetroot-cranberry-ruby.webp",
+      "image_alt": "A short clear glass holds a glossy magenta beetroot and cranberry smoothie blended with Brazil nuts.",
       "ingredients": [
         "brazil nut",
         "beetroot",
@@ -3728,6 +3806,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cozy autumn-in-a-glass smoothie combining chilled brewed black tea, cooked butternut squash, banana, Medjool date, chai spices, and 2 creamy Brazil nuts.",
+      "image": "brazil-nut/brazil-nut-smoothie-butternut-chai-velvet.webp",
+      "image_alt": "A clear tumbler holds a thick golden-orange butternut and chai smoothie with a subtle surface swirl.",
       "ingredients": [
         "brazil nut",
         "butternut squash",
@@ -3819,6 +3899,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing dairy-free horchata crafted from 4 soaked Brazil nuts blended and strained with cinnamon, anise seed, clove, orange zest, and sweet Medjool dates.",
+      "image": "brazil-nut/brazil-nut-juice-cinnamon-date-horchata.webp",
+      "image_alt": "Cinnamon speckles and ice cubes top a creamy beige glass of Brazil nut horchata.",
       "ingredients": [
         "brazil nut",
         "water",
@@ -3905,6 +3987,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous citrus-carrot juice swirled with light strained homemade Brazil nut milk, warming turmeric, fresh ginger, and a whisper of black pepper.",
+      "image": "brazil-nut/brazil-nut-juice-orange-turmeric-creamsicle.webp",
+      "image_alt": "Ice floats in a golden orange and turmeric cooler streaked with Brazil nut milk.",
       "ingredients": [
         "brazil nut",
         "orange",
@@ -3990,6 +4074,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Crisp chilled black tea infused with ginger, cinnamon, and clove, mellowed with velvety strained Brazil nut milk and subtle Medjool date sweetness.",
+      "image": "brazil-nut/brazil-nut-juice-iced-chai-brazil-nut-milk.webp",
+      "image_alt": "Pale Brazil nut cream floats over amber iced black tea and ice in a clear glass.",
       "ingredients": [
         "brazil nut",
         "black tea",
@@ -4077,6 +4163,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Soothing botanical evening cooler pairing chilled chamomile and culinary lavender infusion with crisp apple juice, cinnamon, date, and light strained Brazil nut milk.",
+      "image": "brazil-nut/brazil-nut-juice-chamomile-lavender-moon-milk.webp",
+      "image_alt": "A short clear glass holds a smooth pale beige chamomile, apple, and Brazil nut cooler.",
       "ingredients": [
         "brazil nut",
         "chamomile",
@@ -4164,6 +4252,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mexican-inspired iced coffee-cacao cooler blending cold-brew coffee, melted dark chocolate, cinnamon, a whisper of cayenne, and strained Brazil nut milk.",
+      "image": "brazil-nut/brazil-nut-juice-spiced-cacao-espresso-tonic.webp",
+      "image_alt": "Spiced chocolate Brazil nut milk swirls through a glass of cold brew coffee and ice.",
       "ingredients": [
         "brazil nut",
         "coffee",
@@ -4251,6 +4341,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp purple agua fresca combining juicy red grapes, apple juice, fresh spearmint, ginger, lemon, and delicate strained Brazil nut milk.",
+      "image": "brazil-nut/brazil-nut-juice-grape-spearmint-refresher.webp",
+      "image_alt": "A clear glass holds a rosy red grape and Brazil nut agua fresca topped with ice.",
       "ingredients": [
         "brazil nut",
         "grape",
@@ -4336,6 +4428,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cooling melon agua fresca spinning ripe cantaloupe, crisp cucumber, garden lemon balm, ginger, date, and light Brazil nut cream.",
+      "image": "brazil-nut/brazil-nut-juice-cantaloupe-lemon-balm-horchata.webp",
+      "image_alt": "Pale orange cantaloupe and Brazil nut agua fresca fills a short tumbler with visible ice.",
       "ingredients": [
         "brazil nut",
         "cantaloupe",
@@ -4422,6 +4516,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Revitalizing green-gold juice uniting crisp apple, hydrating celery stalk, fragrant fennel seed, ginger, spearmint, and a ribbon of strained Brazil nut milk.",
+      "image": "brazil-nut/brazil-nut-juice-apple-fennel-celery-elixir.webp",
+      "image_alt": "A short clear glass holds a muted green apple, celery, and Brazil nut cooler.",
       "ingredients": [
         "brazil nut",
         "apple",
@@ -4510,6 +4606,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Festive mocktail spritz layering rosemary-scented cranberry-orange-apple juice with silky strained cinnamon Brazil nut milk and sparkling water.",
+      "image": "brazil-nut/brazil-nut-juice-cranberry-rosemary-spritz.webp",
+      "image_alt": "Pale Brazil nut milk swirls through a fizzy red cranberry and orange spritz over ice.",
       "ingredients": [
         "brazil nut",
         "cranberry",
@@ -4596,6 +4694,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety crimson juice pairing earthy beetroot, tart cherry, fresh orange, ginger, tangy sumac, and strained homemade Brazil nut milk.",
+      "image": "brazil-nut/brazil-nut-juice-beet-cherry-sumac-cooler.webp",
+      "image_alt": "Ice cubes float on a bright ruby beetroot and cherry Brazil nut refresher in a clear tumbler.",
       "ingredients": [
         "brazil nut",
         "beetroot",

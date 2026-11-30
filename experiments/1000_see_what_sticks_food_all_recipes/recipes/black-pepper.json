@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Silky savory rolled oats infused with freshly toasted cracked black pepper, olive oil, grated Parmesan, and a soft-cooked egg.",
+      "image": "black-pepper/black-pepper-breakfast-cacio-e-pepe-oats.webp",
+      "image_alt": "A soft-cooked egg with a runny yolk tops creamy Parmesan oats flecked with cracked black pepper.",
       "ingredients": ["black pepper", "oats", "parmesan", "olive oil", "egg", "vegetable broth"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.5, "unit": "tsp", "item": "coarsely cracked black pepper" },
@@ -42,6 +44,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Classic Italian sweet-savory pairing of warm whole-grain toast, creamy ricotta, juicy strawberries, honey, and aromatic cracked black pepper.",
+      "image": "black-pepper/black-pepper-breakfast-strawberry-ricotta-toast.webp",
+      "image_alt": "Two slices of ricotta toast are topped with sliced strawberries and a scattering of cracked pepper.",
       "ingredients": ["black pepper", "whole grain bread", "ricotta", "strawberry", "honey", "balsamic vinegar"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.25, "unit": "tsp", "item": "freshly cracked black pepper" },
@@ -73,6 +77,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Soft golden scrambled eggs seasoned with warming turmeric, olive oil, baby spinach, and freshly cracked black pepper for enhanced bioavailability.",
+      "image": "black-pepper/black-pepper-breakfast-turmeric-pepper-scramble.webp",
+      "image_alt": "Soft golden turmeric eggs are folded with wilted spinach and speckled with freshly cracked black pepper.",
       "ingredients": ["black pepper", "egg", "turmeric", "spinach", "olive oil"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.25, "unit": "tsp", "item": "freshly cracked black pepper" },
@@ -103,6 +109,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Warm whole-grain toast topped with creamy mashed avocado, bright lemon zest, extra-virgin olive oil, radish or tomato, and bold cracked black pepper.",
+      "image": "black-pepper/black-pepper-breakfast-avocado-lemon-pepper-toast.webp",
+      "image_alt": "Mashed avocado and halved cherry tomatoes top a slice of toast dusted with cracked black pepper.",
       "ingredients": ["black pepper", "avocado", "whole grain bread", "lemon", "olive oil", "tomato"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.5, "unit": "tsp", "item": "freshly cracked black pepper" },
@@ -134,6 +142,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Cozy masala-chai inspired rolled oats gently warmed with cinnamon, ginger, finely cracked black pepper, milk, and diced ripe pear.",
+      "image": "black-pepper/black-pepper-breakfast-chai-pear-oatmeal.webp",
+      "image_alt": "Soft pear cubes are folded into creamy spiced rolled oats in a stoneware bowl.",
       "ingredients": ["black pepper", "oats", "milk", "pear", "cinnamon", "ginger", "honey"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.25, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -166,6 +176,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Velvety 15-minute Italian pantry lunch bathing tender cannellini beans and baby spinach in toasted cracked black pepper, olive oil, and Parmesan.",
+      "image": "black-pepper/black-pepper-lunch-cacio-e-pepe-white-beans.webp",
+      "image_alt": "White beans and wilted spinach sit in creamy Parmesan sauce topped with cracked black pepper.",
       "ingredients": ["black pepper", "cannellini beans", "parmesan", "olive oil", "vegetable broth", "spinach", "lemon"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 1, "unit": "tsp", "item": "coarsely cracked black pepper" },
@@ -198,6 +210,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Light, restorative South Indian-inspired spiced tomato-lentil broth warmed with cracked black pepper, cumin, garlic, turmeric, and lemon.",
+      "image": "black-pepper/black-pepper-lunch-south-indian-rasam-tomato-soup.webp",
+      "image_alt": "A bowl of red tomato rasam holds pieces of cooked tomato and fine cumin and pepper flecks.",
       "ingredients": ["black pepper", "tomato", "red lentils", "garlic", "cumin", "turmeric", "vegetable broth"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.75, "unit": "tsp", "item": "freshly cracked black pepper" },
@@ -230,6 +244,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp no-cook lunch tossing tender chickpeas, cucumber, celery, fresh parsley, olive oil, lemon zest, and generous cracked black pepper.",
+      "image": "black-pepper/black-pepper-lunch-lemon-pepper-chickpea-salad.webp",
+      "image_alt": "Chickpeas, diced cucumber, and chopped green herbs are tossed in a lemon and cracked pepper dressing.",
       "ingredients": ["black pepper", "chickpea", "cucumber", "celery stalk", "lemon", "olive oil", "parsley"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.75, "unit": "tsp", "item": "coarsely cracked black pepper" },
@@ -262,6 +278,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Comforting brothy skillet orzo simmered with sweet peas, tender shredded poached chicken, olive oil, lemon, and abundant cracked black pepper.",
+      "image": "black-pepper/black-pepper-lunch-cracked-pepper-chicken-noodle.webp",
+      "image_alt": "Shredded chicken and green peas sit among cooked orzo in a bowl with cracked black pepper.",
       "ingredients": ["black pepper", "chicken", "orzo", "chicken broth", "peas", "lemon", "olive oil"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.75, "unit": "tsp", "item": "coarsely cracked black pepper" },
@@ -294,6 +312,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Cloud-smooth dairy-free white soup blending cauliflower, Yukon Gold potato, sweet garlic, olive oil, and fragrant freshly cracked black pepper.",
+      "image": "black-pepper/black-pepper-lunch-creamy-cauliflower-pepper-soup.webp",
+      "image_alt": "Smooth pale cauliflower soup is topped with freshly cracked black pepper and a glossy surface swirl.",
       "ingredients": ["black pepper", "cauliflower", "potato", "garlic", "vegetable broth", "olive oil"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.75, "unit": "tsp", "item": "freshly cracked black pepper", "note": "divided" },
@@ -325,6 +345,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky baked salmon fillets and tender broccoli florets coated in extra-virgin olive oil, fresh lemon zest, garlic, and aromatic cracked black pepper.",
+      "image": "black-pepper/black-pepper-dinner-lemon-pepper-baked-salmon.webp",
+      "image_alt": "A lemon pepper salmon fillet sits beside roasted broccoli florets on a simple ceramic plate.",
       "ingredients": ["black pepper", "salmon", "broccoli", "lemon", "olive oil", "garlic"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 1, "unit": "tsp", "item": "coarsely cracked black pepper" },
@@ -356,6 +378,8 @@
       "cook_minutes": 12,
       "servings": 3,
       "summary": "Tender chicken pieces, sweet red bell pepper, and onion glossed in a light soy, ginger, garlic, and freshly cracked black pepper stir-fry sauce.",
+      "image": "black-pepper/black-pepper-dinner-cantonese-black-pepper-chicken.webp",
+      "image_alt": "Glossy cracked pepper chicken, red pepper strips, and onion slices are spooned over white rice.",
       "ingredients": ["black pepper", "chicken", "bell pepper", "onion", "garlic", "soy sauce", "rice bran oil"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 1, "unit": "tsp", "item": "coarsely cracked black pepper" },
@@ -388,6 +412,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Classic Roman black-pepper pasta balanced with bright green broccoli florets boiled right in the same pot, olive oil, and finely grated Parmesan.",
+      "image": "black-pepper/black-pepper-dinner-cacio-e-pepe-broccoli-pasta.webp",
+      "image_alt": "Whole wheat rigatoni and broccoli are coated in a creamy Parmesan and cracked black pepper sauce.",
       "ingredients": ["black pepper", "pasta", "broccoli", "parmesan", "olive oil"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 1.25, "unit": "tsp", "item": "coarsely cracked black pepper" },
@@ -418,6 +444,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Savory plant-based skillet browning mushrooms and cubed tofu with garlic, light soy-broth glaze, baby bok choy, and abundant cracked black pepper.",
+      "image": "black-pepper/black-pepper-dinner-cracked-pepper-mushroom-tofu.webp",
+      "image_alt": "Golden tofu, sliced shiitakes, and halved baby bok choy are served on rice with cracked pepper.",
       "ingredients": ["black pepper", "tofu", "mushroom", "bok choy", "garlic", "soy sauce", "sesame oil"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 1, "unit": "tsp", "item": "coarsely cracked black pepper" },
@@ -450,6 +478,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Bistro-inspired au poivre pork tenderloin medallions lightly crusted in cracked black pepper, finished with savory broth pan sauce over soft mashed potatoes.",
+      "image": "black-pepper/black-pepper-dinner-au-poivre-pork-mash.webp",
+      "image_alt": "Two pepper-crusted pork medallions sit on mashed potatoes with a spoonful of light pan sauce.",
       "ingredients": ["black pepper", "pork tenderloin", "chicken broth", "olive oil", "garlic", "thyme", "potato"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 1.25, "unit": "tsp", "item": "coarsely cracked black pepper" },
@@ -482,6 +512,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny anti-inflammatory-style smoothie pairing sweet frozen mango, turmeric, coconut milk, banana, ginger, and finely cracked black pepper.",
+      "image": "black-pepper/black-pepper-smoothie-golden-turmeric-mango.webp",
+      "image_alt": "A smooth sunny yellow mango and turmeric smoothie fills a clear glass with a soft surface swirl.",
       "ingredients": ["black pepper", "mango", "turmeric", "coconut milk", "banana", "ginger"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -513,6 +545,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety berry smoothie blending frozen strawberries, Greek yogurt, milk, vanilla, honey, and a delicate lift of freshly cracked black pepper.",
+      "image": "black-pepper/black-pepper-smoothie-strawberry-pepper-yogurt.webp",
+      "image_alt": "A rose pink strawberry, yogurt, and pepper smoothie fills a short plain glass with fine bubbles.",
       "ingredients": ["black pepper", "strawberry", "greek yogurt", "milk", "vanilla", "honey"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -544,6 +578,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy caffeine-free spiced chai breakfast smoothie blending frozen banana, rolled oats, oat milk, cinnamon, ginger, and finely cracked black pepper.",
+      "image": "black-pepper/black-pepper-smoothie-chai-banana-oat.webp",
+      "image_alt": "A creamy tan chai banana and oat shake shows a thin layer of fine froth.",
       "ingredients": ["black pepper", "banana", "oats", "oat milk", "cinnamon", "ginger"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -575,6 +611,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright emerald smoothie uniting sweet frozen pineapple, baby spinach, coconut water, lime, golden turmeric, and finely cracked black pepper.",
+      "image": "black-pepper/black-pepper-smoothie-pineapple-turmeric-green.webp",
+      "image_alt": "A bright green pineapple, spinach, and turmeric smoothie fills a glass with a lightly bubbly rim.",
       "ingredients": ["black pepper", "pineapple", "spinach", "turmeric", "coconut water", "lime"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -606,6 +644,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cultured probiotic smoothie pairing frozen sweet peaches, plain kefir, honey, fresh ginger, and a lively pinch of finely cracked black pepper.",
+      "image": "black-pepper/black-pepper-smoothie-peach-ginger-kefir.webp",
+      "image_alt": "A golden orange peach and ginger kefir smoothie fills a clear tumbler on pale stone.",
       "ingredients": ["black pepper", "peach", "kefir", "ginger", "honey"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -636,6 +676,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant morning citrus tonic shaking freshly squeezed orange juice, carrot juice, turmeric, and finely cracked black pepper over ice.",
+      "image": "black-pepper/black-pepper-juice-golden-orange-turmeric-tonic.webp",
+      "image_alt": "A vivid orange turmeric and cracked pepper press is served in a clear glass over ice.",
       "ingredients": ["black pepper", "orange", "carrot", "turmeric", "lemon"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -666,6 +708,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Classic savory low-sodium vegetable press combining chilled tomato juice, fresh celery juice, bright lemon, and aromatic cracked black pepper.",
+      "image": "black-pepper/black-pepper-juice-savory-tomato-celery-pepper.webp",
+      "image_alt": "A red tomato and celery tonic with cracked pepper flecks fills a tumbler over ice.",
       "ingredients": ["black pepper", "tomato", "celery stalk", "lemon", "ice"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.25, "unit": "tsp", "item": "coarsely cracked black pepper" },
@@ -696,6 +740,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating summer melon press blending seedless watermelon and fresh lime, strained crystal smooth and finished with a delicate crack of black pepper.",
+      "image": "black-pepper/black-pepper-juice-watermelon-lime-pepper.webp",
+      "image_alt": "A bright red watermelon and lime cooler is served over ice in a tall plain glass.",
       "ingredients": ["black pepper", "watermelon", "lime", "water", "ice"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -726,6 +772,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Zesty tropical press pairing pure pineapple juice, fresh ginger juice, lime, sparkling water, and a tiny lively pinch of finely cracked black pepper.",
+      "image": "black-pepper/black-pepper-juice-pineapple-ginger-pepper.webp",
+      "image_alt": "A pale yellow pineapple and ginger refresher is served over ice in a short clear tumbler.",
       "ingredients": ["black pepper", "pineapple", "ginger", "lime", "sparkling water", "ice"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -757,6 +805,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Classic Ayurvedic-inspired refreshing tonic whisking freshly squeezed lemon juice, ginger, honey, and a gentle crack of black pepper into chilled or warm water.",
+      "image": "black-pepper/black-pepper-juice-lemon-honey-ginger-pepper.webp",
+      "image_alt": "A translucent pale yellow lemon and ginger drink fills a glass with clear ice at the top.",
       "ingredients": ["black pepper", "lemon", "ginger", "honey", "water"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -787,6 +837,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Savory golden quick-barley breakfast simmered with ground turmeric, freshly cracked black pepper, softened celery stalk, fresh thyme, and extra-virgin olive oil, crowned with a soft egg.",
+      "image": "black-pepper/black-pepper-syn-breakfast-turmeric-barley-olive.webp",
+      "image_alt": "A soft egg with a runny yolk tops a bowl of golden turmeric barley speckled with pepper.",
       "ingredients": ["black pepper", "turmeric", "barley", "olive oil", "thyme", "celery stalk", "egg", "vegetable broth"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.5, "unit": "tsp", "item": "freshly cracked black pepper" },
@@ -820,6 +872,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool creamy ricotta topped with sweet ripe cantaloupe, fresh basil ribbons, orange zest, cold-pressed walnut oil, and freshly cracked black pepper.",
+      "image": "black-pepper/black-pepper-syn-breakfast-cantaloupe-basil-walnut.webp",
+      "image_alt": "Ripe cantaloupe pieces and thin basil ribbons sit over creamy ricotta with cracked black pepper.",
       "ingredients": ["black pepper", "cantaloupe", "basil", "walnut oil", "orange", "ricotta"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.35, "unit": "tsp", "item": "freshly cracked black pepper" },
@@ -851,6 +905,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Warm rolled oats softly spiced with cinnamon, grated ginger, and a subtle pinch of finely cracked black pepper, topped with banana, blueberries, and cold-pressed flaxseed oil.",
+      "image": "black-pepper/black-pepper-syn-breakfast-blueberry-cinnamon-flax.webp",
+      "image_alt": "Banana slices and blueberries top creamy rolled oats with a light scattering of cracked pepper.",
       "ingredients": ["black pepper", "blueberry", "banana", "cinnamon", "ginger", "flaxseed oil", "oats", "milk"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -884,6 +940,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Cloud-soft eggs gently folded in extra-virgin olive oil with golden turmeric, flaky cooked salmon, fresh tarragon leaves, and aromatic cracked black pepper.",
+      "image": "black-pepper/black-pepper-syn-breakfast-salmon-tarragon-olive-eggs.webp",
+      "image_alt": "Flaked salmon and small green herb ribbons are folded into soft eggs dusted with cracked pepper.",
       "ingredients": ["black pepper", "salmon", "tarragon", "olive oil", "turmeric", "egg"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.35, "unit": "tsp", "item": "freshly cracked black pepper" },
@@ -915,6 +973,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Rich morning rolled oats cooked with brewed coffee, cinnamon, and a gentle pinch of cracked black pepper, swirled with dark chocolate, sweet cherries, and mashed banana.",
+      "image": "black-pepper/black-pepper-syn-breakfast-dark-choc-cherry-coffee.webp",
+      "image_alt": "Halved sweet cherries sit on warm dark chocolate and coffee oats in a stoneware bowl.",
       "ingredients": ["black pepper", "dark chocolate", "cherry", "coffee", "cinnamon", "banana", "oats", "milk"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -948,6 +1008,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Golden healing broth combining shredded chicken, plush quick barley, sliced celery stalk, fresh ginger, ground turmeric, extra-virgin olive oil, and freshly cracked black pepper.",
+      "image": "black-pepper/black-pepper-syn-lunch-turmeric-chicken-barley-soup.webp",
+      "image_alt": "Shredded chicken, diced celery, and pearl barley are served in golden turmeric broth with cracked pepper.",
       "ingredients": ["black pepper", "turmeric", "chicken", "barley", "celery stalk", "olive oil", "ginger", "chicken broth"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.5, "unit": "tsp", "item": "freshly cracked black pepper" },
@@ -981,6 +1043,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light French-inspired lunch plate tossing flaky cooked salmon, crisp celery stalk, sweet orange segments, and fresh tarragon in walnut oil and coarse cracked black pepper.",
+      "image": "black-pepper/black-pepper-syn-lunch-salmon-celery-walnut-salad.webp",
+      "image_alt": "Flaked salmon, orange segments, and sliced celery are tossed over leafy greens with cracked pepper.",
       "ingredients": ["black pepper", "salmon", "celery stalk", "walnut oil", "tarragon", "orange", "mixed greens"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.5, "unit": "tsp", "item": "coarsely cracked black pepper" },
@@ -1013,6 +1077,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Mediterranean warm pearl barley bowl tossed with diced cooked chicken, juicy halved grapes, fresh basil and thyme, extra-virgin olive oil, and fragrant cracked black pepper.",
+      "image": "black-pepper/black-pepper-syn-lunch-barley-basil-grape-chicken.webp",
+      "image_alt": "Pearl barley is tossed with diced chicken, halved grapes, torn basil, and cracked black pepper.",
       "ingredients": ["black pepper", "chicken", "grape", "basil", "thyme", "olive oil", "barley"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.5, "unit": "tsp", "item": "freshly cracked black pepper" },
@@ -1045,6 +1111,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Smooth butternut squash and celery soup spiced with turmeric, cumin, fresh ginger, and cracked black pepper, finished with emerald Styrian pumpkin seed oil.",
+      "image": "black-pepper/black-pepper-syn-lunch-turmeric-cumin-pumpkin-soup.webp",
+      "image_alt": "Smooth golden squash soup is finished with a dark pumpkin seed oil swirl and cracked pepper.",
       "ingredients": ["black pepper", "turmeric", "cumin", "ginger", "celery stalk", "pumpkin seed oil", "butternut squash", "vegetable broth"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.5, "unit": "tsp", "item": "freshly cracked black pepper" },
@@ -1078,6 +1146,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Warm tender lentils seasoned with toasted olive oil, turmeric, cumin, and cracked black pepper, brightened with tangy sumac, fresh cilantro, and cold-pressed flaxseed oil.",
+      "image": "black-pepper/black-pepper-syn-lunch-sumac-cilantro-flax-lentil.webp",
+      "image_alt": "A bowl of creamy spiced lentils is topped with dark red sumac and fresh chopped cilantro.",
       "ingredients": ["black pepper", "turmeric", "cumin", "sumac", "cilantro", "olive oil", "flaxseed oil", "lentils"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.5, "unit": "tsp", "item": "freshly cracked black pepper" },
@@ -1111,6 +1181,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Comforting Tuscan one-pan dinner braising juicy chicken pieces with quick barley, sliced celery stalk, fragrant rosemary, fresh sage, olive oil, and generous cracked black pepper.",
+      "image": "black-pepper/black-pepper-syn-dinner-rosemary-sage-chicken-barley.webp",
+      "image_alt": "Tender chicken and chopped celery are stirred through barley with rosemary and cracked black pepper.",
       "ingredients": ["black pepper", "chicken", "rosemary", "sage", "olive oil", "barley", "celery stalk", "chicken broth"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.75, "unit": "tsp", "item": "coarsely cracked black pepper" },
@@ -1144,6 +1216,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Golden sheet-pan salmon brushed with extra-virgin olive oil, ground turmeric, grated ginger, fresh thyme, orange zest, and freshly cracked black pepper.",
+      "image": "black-pepper/black-pepper-syn-dinner-turmeric-orange-salmon-olive.webp",
+      "image_alt": "Two golden baked salmon portions are flecked with cracked pepper, orange zest, and small thyme leaves.",
       "ingredients": ["black pepper", "salmon", "turmeric", "orange", "olive oil", "thyme", "ginger"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.5, "unit": "tsp", "item": "freshly cracked black pepper" },
@@ -1176,6 +1250,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Velvety stir-braised chicken and tender celery stalk sautéed gently in rice bran oil with grated ginger and cracked black pepper, finished with toasted sesame oil and fresh cilantro.",
+      "image": "black-pepper/black-pepper-syn-dinner-ginger-sesame-ricebran-chicken.webp",
+      "image_alt": "Shredded chicken and tender celery sit over white rice topped with chopped cilantro and cracked pepper.",
       "ingredients": ["black pepper", "chicken", "ginger", "cilantro", "sesame oil", "rice bran oil", "celery stalk", "rice"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.5, "unit": "tsp", "item": "coarsely cracked black pepper" },
@@ -1209,6 +1285,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Warm Italian plant-based bowl simmering quick barley, creamy white beans, and celery stalk with crushed fennel seed, rosemary, extra-virgin olive oil, fresh basil, and cracked black pepper.",
+      "image": "black-pepper/black-pepper-syn-dinner-fennel-basil-barley-beans.webp",
+      "image_alt": "White beans, barley, and torn basil fill a bowl with a scattering of cracked black pepper.",
       "ingredients": ["black pepper", "fennel seed", "basil", "rosemary", "barley", "olive oil", "celery stalk", "white beans", "vegetable broth"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.75, "unit": "tsp", "item": "coarsely cracked black pepper" },
@@ -1243,6 +1321,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Golden Mediterranean skillet simmering pearl barley in saffron-orange broth with fresh thyme and olive oil, topped with tender poached salmon and freshly cracked black pepper.",
+      "image": "black-pepper/black-pepper-syn-dinner-saffron-thyme-salmon-barley.webp",
+      "image_alt": "Two pieces of poached salmon sit on soft saffron barley in a shallow ceramic bowl.",
       "ingredients": ["black pepper", "salmon", "saffron", "thyme", "olive oil", "barley", "orange", "vegetable broth"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.5, "unit": "tsp", "item": "freshly cracked black pepper" },
@@ -1276,6 +1356,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Synergy powerhouse smoothie blending blueberries, ripe banana, ground turmeric, grated ginger, a subtle pinch of cracked black pepper, oat milk, and cold-pressed flaxseed oil.",
+      "image": "black-pepper/black-pepper-syn-smoothie-turmeric-banana-blueberry.webp",
+      "image_alt": "A tall plain glass holds a purple blueberry and turmeric smoothie with a smooth surface.",
       "ingredients": ["black pepper", "turmeric", "banana", "blueberry", "ginger", "flaxseed oil", "oat milk"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -1308,6 +1390,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky orange wellness smoothie blending sweet cantaloupe, fresh orange juice, ground turmeric, ginger, a subtle pinch of cracked black pepper, Greek yogurt, and flaxseed oil.",
+      "image": "black-pepper/black-pepper-syn-smoothie-cantaloupe-ginger-turmeric.webp",
+      "image_alt": "A golden orange cantaloupe, ginger, and yogurt smoothie fills a short clear glass on pale oak.",
       "ingredients": ["black pepper", "cantaloupe", "turmeric", "ginger", "orange", "flaxseed oil", "greek yogurt"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -1340,6 +1424,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Authentic chilled masala-chai smoothie blending brewed black tea, frozen banana, milk, cinnamon, ground clove, ginger, and a warming pinch of cracked black pepper.",
+      "image": "black-pepper/black-pepper-syn-smoothie-black-tea-cinnamon-banana.webp",
+      "image_alt": "A pale tan spiced black tea and banana smoothie sits in a clear glass with fine bubbles.",
       "ingredients": ["black pepper", "black tea", "cinnamon", "clove", "banana", "ginger", "milk"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -1372,6 +1458,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Berry-cocoa smoothie blending raspberries, dark sweet cherries, ripe banana, 70% dark chocolate, cinnamon, and an aromatic whisper of finely cracked black pepper.",
+      "image": "black-pepper/black-pepper-syn-smoothie-raspberry-dark-choc-cherry.webp",
+      "image_alt": "A deep burgundy raspberry, cherry, and chocolate smoothie with a smooth surface fills a glass.",
       "ingredients": ["black pepper", "raspberry", "cherry", "dark chocolate", "banana", "cinnamon", "oat milk"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -1404,6 +1492,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Citrus-gold smoothie blending peeled sweet orange, ripe banana, turmeric, fresh ginger, finely cracked black pepper, plain kefir, and cold-pressed walnut oil.",
+      "image": "black-pepper/black-pepper-syn-smoothie-orange-turmeric-walnut.webp",
+      "image_alt": "A creamy yellow orange, ginger, and turmeric smoothie fills a straight-sided tumbler on light stone.",
       "ingredients": ["black pepper", "orange", "turmeric", "ginger", "walnut oil", "banana", "kefir"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -1436,6 +1526,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp golden tonic blending sweet orange juice, fresh celery stalk, grated ginger, ground turmeric, and a gentle pinch of cracked black pepper, strained sparkling smooth.",
+      "image": "black-pepper/black-pepper-syn-juice-turmeric-orange-celery-ginger.webp",
+      "image_alt": "A bright orange turmeric and celery press is poured over ice in a clear tumbler.",
       "ingredients": ["black pepper", "turmeric", "orange", "celery stalk", "ginger", "ice"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -1467,6 +1559,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hydrating summer melon press combining ripe cantaloupe, fresh celery stalk, cool spearmint, ginger, and a bright finishing twist of cracked black pepper.",
+      "image": "black-pepper/black-pepper-syn-juice-cantaloupe-spearmint-ginger.webp",
+      "image_alt": "A muted golden cantaloupe and celery cooler fills a low glass with clear ice cubes.",
       "ingredients": ["black pepper", "cantaloupe", "spearmint", "ginger", "celery stalk", "water", "ice"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "freshly cracked black pepper" },
@@ -1499,6 +1593,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Garden-inspired jewel-purple cooler combining 100% grape juice, lightly muddled fresh basil and lemon balm, grated ginger, sparkling water, and finely cracked black pepper.",
+      "image": "black-pepper/black-pepper-syn-juice-grape-basil-lemon-balm.webp",
+      "image_alt": "A tall glass holds a clear purple grape and basil press with ice and a few bubbles.",
       "ingredients": ["black pepper", "grape", "basil", "lemon balm", "ginger", "sparkling water", "ice"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -1531,6 +1627,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep-ruby antioxidant juice blending sweet blueberries and 100% tart cherry juice with golden turmeric, grated ginger, and a tiny bioavailable pinch of cracked black pepper.",
+      "image": "black-pepper/black-pepper-syn-juice-blueberry-cherry-turmeric.webp",
+      "image_alt": "A ruby blueberry and tart cherry press is served over ice in a small clear tumbler.",
       "ingredients": ["black pepper", "blueberry", "cherry", "turmeric", "ginger", "water", "ice"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "finely cracked black pepper" },
@@ -1563,6 +1661,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Spiced iced tea-juice hybrid steeping black tea with sliced fresh ginger, cinnamon, and cracked black pepper, finished over bright freshly squeezed orange juice.",
+      "image": "black-pepper/black-pepper-syn-juice-black-tea-orange-cinnamon.webp",
+      "image_alt": "An amber black tea, orange, and ginger tonic fills a tall glass with ice at the surface.",
       "ingredients": ["black pepper", "black tea", "orange", "ginger", "cinnamon", "ice"],
       "ingredient_details": [
         { "key": "black pepper", "amount": 0.125, "unit": "tsp", "item": "coarsely cracked black pepper" },

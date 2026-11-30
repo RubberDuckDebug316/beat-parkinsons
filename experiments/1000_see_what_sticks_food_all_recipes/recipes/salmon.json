@@ -11,6 +11,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Cloud-soft scrambled eggs folded gently with flaky poached salmon, fresh dill, chives, and a squeeze of bright lemon.",
+      "image": "salmon/salmon-breakfast-soft-dill-scramble.webp",
+      "image_alt": "Soft scrambled eggs are folded around flaky salmon and scattered with fresh dill and chopped chives.",
       "ingredients": ["salmon", "egg", "olive oil", "dill", "chives", "lemon"],
       "ingredient_details": [
         { "key": "salmon", "amount": 3, "unit": "oz", "item": "flaked poached salmon" },
@@ -42,6 +44,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Warm whole-grain toast spread with creamy ricotta and ripe avocado, crowned with moist flakes of poached salmon and lemon zest.",
+      "image": "salmon/salmon-breakfast-avocado-ricotta-toast.webp",
+      "image_alt": "Flaked salmon, avocado slices, and whipped ricotta are layered on toast and finished with dill.",
       "ingredients": ["salmon", "whole grain bread", "ricotta", "avocado", "lemon", "dill"],
       "ingredient_details": [
         { "key": "salmon", "amount": 3, "unit": "oz", "item": "flaked chilled poached salmon" },
@@ -73,6 +77,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Classic Japanese-style nourishing breakfast bowl combining warm rice, tender poached salmon, wilted spinach, scallions, and a drop of sesame oil.",
+      "image": "salmon/salmon-breakfast-japanese-rice-bowl.webp",
+      "image_alt": "Salmon flakes and chopped scallions top a rice bowl beside glossy dark green wilted spinach.",
       "ingredients": ["salmon", "rice", "spinach", "scallion", "soy sauce", "sesame oil"],
       "ingredient_details": [
         { "key": "salmon", "amount": 4, "unit": "oz", "item": "salmon fillet", "note": "gently poached 7 minutes and flaked" },
@@ -104,6 +110,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Soothing, hydrating Japanese comfort breakfast pouring freshly brewed mild green tea over warm rice, flaked poached salmon, and ginger.",
+      "image": "salmon/salmon-breakfast-ochazuke-tea-rice.webp",
+      "image_alt": "Flaked salmon, grated ginger, and sliced scallions sit on warm rice surrounded by clear green tea broth.",
       "ingredients": ["salmon", "rice", "green tea", "ginger", "scallion", "sesame seed"],
       "ingredient_details": [
         { "key": "salmon", "amount": 3, "unit": "oz", "item": "flaked poached salmon" },
@@ -135,6 +143,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Tender folded omelet filled with flaked poached salmon, creamy cottage cheese, and wilted baby spinach.",
+      "image": "salmon/salmon-breakfast-spinach-cottage-omelet.webp",
+      "image_alt": "A golden folded omelet shows a filling of salmon flakes, cottage cheese, and wilted spinach.",
       "ingredients": ["salmon", "egg", "cottage cheese", "spinach", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "salmon", "amount": 3, "unit": "oz", "item": "flaked poached salmon" },
@@ -166,6 +176,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Nordic-inspired savory morning porridge of rolled oats cooked in light broth, topped with tender poached salmon, cucumber, dill, and olive oil.",
+      "image": "salmon/salmon-breakfast-savory-dill-oats.webp",
+      "image_alt": "Flaked salmon, diced cucumber, and dill sit on creamy savory oats in a ceramic bowl.",
       "ingredients": ["salmon", "oats", "vegetable broth", "dill", "lemon", "olive oil", "cucumber"],
       "ingredient_details": [
         { "key": "salmon", "amount": 3, "unit": "oz", "item": "flaked poached salmon" },
@@ -198,6 +210,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Tender crustless mini frittatas baked in a muffin tin with eggs, milk, finely chopped asparagus, and moist poached salmon.",
+      "image": "salmon/salmon-breakfast-baked-egg-cups.webp",
+      "image_alt": "Six small baked egg cups show flaky salmon and finely chopped asparagus in their golden tops.",
       "ingredients": ["salmon", "egg", "milk", "asparagus", "dill", "olive oil"],
       "ingredient_details": [
         { "key": "salmon", "amount": 6, "unit": "oz", "item": "flaked poached salmon" },
@@ -229,6 +243,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Velvety warm mashed sweet potato topped with tender flaked poached salmon, a soft poached egg, olive oil, and snipped chives.",
+      "image": "salmon/salmon-breakfast-sweet-potato-rosettes.webp",
+      "image_alt": "A soft poached egg and salmon flakes top orange sweet potato mash with snipped chives.",
       "ingredients": ["salmon", "sweet potato", "egg", "olive oil", "chives", "lemon"],
       "ingredient_details": [
         { "key": "salmon", "amount": 6, "unit": "oz", "item": "flaked warm poached salmon" },
@@ -260,6 +276,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Freshly poached salmon flaked cool and folded with Greek yogurt, crisp cucumber, celery, fresh dill, and bright lemon juice.",
+      "image": "salmon/salmon-lunch-lemon-dill-yogurt-salad.webp",
+      "image_alt": "Flaked salmon, crisp diced cucumber, and creamy dill dressing are piled on a bed of leafy greens.",
       "ingredients": ["salmon", "greek yogurt", "cucumber", "celery stalk", "dill", "lemon", "olive oil"],
       "ingredient_details": [
         { "key": "salmon", "amount": 10, "unit": "oz", "item": "salmon fillets", "note": "gently poached 9 minutes, cooled, and flaked" },
@@ -292,6 +310,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Scandinavian lunch plate pairing moist poached salmon with tender boiled baby potatoes, thin cucumber ribbons, and lemon-mustard yogurt sauce.",
+      "image": "salmon/salmon-lunch-nordic-potato-cucumber-bowl.webp",
+      "image_alt": "A poached salmon portion sits beside baby potatoes and cucumber ribbons with a creamy dill sauce.",
       "ingredients": ["salmon", "potato", "cucumber", "greek yogurt", "mustard", "dill", "lemon"],
       "ingredient_details": [
         { "key": "salmon", "amount": 10, "unit": "oz", "item": "salmon fillets", "note": "poached gently 9 minutes" },
@@ -324,6 +344,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright grain bowl combining chilled poached salmon, fluffy quinoa, juicy orange segments, avocado, spinach, and extra-virgin olive oil.",
+      "image": "salmon/salmon-lunch-avocado-quinoa-citrus-bowl.webp",
+      "image_alt": "Flaked salmon, orange segments, and avocado cubes rest on quinoa and spinach in a grain bowl.",
       "ingredients": ["salmon", "quinoa", "orange", "avocado", "spinach", "olive oil", "lemon"],
       "ingredient_details": [
         { "key": "salmon", "amount": 8, "unit": "oz", "item": "flaked poached salmon" },
@@ -356,6 +378,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Lightened Nicoise lunch featuring flaky poached salmon, tender steamed green beans, cherry tomatoes, soft-boiled egg, olives, and lemon vinaigrette.",
+      "image": "salmon/salmon-lunch-nicoise-inspired-green-bean-salad.webp",
+      "image_alt": "Poached salmon, green beans, halved soft-boiled eggs, olives, and cherry tomatoes are arranged on a pale plate.",
       "ingredients": ["salmon", "green beans", "tomato", "egg", "olive", "olive oil", "lemon"],
       "ingredient_details": [
         { "key": "salmon", "amount": 8, "unit": "oz", "item": "flaked poached salmon" },
@@ -388,6 +412,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Restorative Japanese-style broth soup gently poaching salmon chunks alongside silken tofu, spinach, rice noodles, and sweet white miso.",
+      "image": "salmon/salmon-lunch-miso-broth-poached-salmon-soup.webp",
+      "image_alt": "Salmon chunks, silken tofu, rice noodles, spinach, and scallions sit in a bowl of miso broth.",
       "ingredients": ["salmon", "miso", "tofu", "spinach", "rice noodles", "ginger", "scallion"],
       "ingredient_details": [
         { "key": "salmon", "amount": 8, "unit": "oz", "item": "skinless salmon", "note": "cut into 1-inch cubes" },
@@ -420,6 +446,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook Mediterranean lunch uniting creamy cannellini beans, moist poached salmon, cherry tomatoes, parsley, olive oil, and lemon.",
+      "image": "salmon/salmon-lunch-white-bean-fennel-salad.webp",
+      "image_alt": "Flaked salmon and white beans are tossed with cherry tomatoes and parsley beside a piece of bread.",
       "ingredients": ["salmon", "cannellini beans", "tomato", "parsley", "olive oil", "lemon", "black pepper"],
       "ingredient_details": [
         { "key": "salmon", "amount": 8, "unit": "oz", "item": "flaked poached salmon" },
@@ -452,6 +480,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sushi-roll-inspired soft whole-wheat wrap filled with flaky poached salmon, creamy avocado, crisp cucumber strips, and sesame-rice vinegar dressing.",
+      "image": "salmon/salmon-lunch-sesame-cucumber-wrap.webp",
+      "image_alt": "Two diagonally sliced wrap halves reveal salmon flakes, creamy avocado, and crisp cucumber strips.",
       "ingredients": ["salmon", "avocado", "cucumber", "tortilla", "sesame oil", "rice vinegar", "spinach"],
       "ingredient_details": [
         { "key": "salmon", "amount": 8, "unit": "oz", "item": "flaked chilled poached salmon" },
@@ -484,6 +514,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Soft spoonable whole-wheat orzo cooked with bright green peas, lemon zest, olive oil, and generous warm flakes of poached salmon.",
+      "image": "salmon/salmon-lunch-creamy-orzo-pea-bowl.webp",
+      "image_alt": "Salmon flakes and green peas are stirred through lemon-herb orzo in a shallow bowl.",
       "ingredients": ["salmon", "orzo", "peas", "lemon", "olive oil", "dill", "parmesan"],
       "ingredient_details": [
         { "key": "salmon", "amount": 8, "unit": "oz", "item": "flaked poached salmon" },
@@ -516,6 +548,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Melt-in-your-mouth salmon fillets gently poached in fragrant lemon, shallot, black peppercorn, and dill broth, served with velvety yogurt-dill sauce.",
+      "image": "salmon/salmon-dinner-classic-lemon-dill-poached-salmon.webp",
+      "image_alt": "A poached salmon fillet is served with translucent lemon slices and a spoonful of yogurt dill sauce.",
       "ingredients": ["salmon", "lemon", "dill", "onion", "vegetable broth", "greek yogurt", "black pepper"],
       "ingredient_details": [
         { "key": "salmon", "amount": 2, "unit": "fillets", "item": "salmon fillets", "note": "about 5 to 6 oz each" },
@@ -548,6 +582,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky salmon poached directly inside a soothing golden broth of light coconut milk, grated ginger, turmeric, lime, and baby spinach.",
+      "image": "salmon/salmon-dinner-coconut-turmeric-poached-salmon.webp",
+      "image_alt": "A salmon fillet rests in golden coconut broth with wilted spinach and fluffy white rice.",
       "ingredients": ["salmon", "coconut milk", "ginger", "turmeric", "spinach", "lime", "garlic"],
       "ingredient_details": [
         { "key": "salmon", "amount": 2, "unit": "fillets", "item": "salmon fillets", "note": "about 5 oz each" },
@@ -580,6 +616,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Beloved lightened Finnish salmon soup simmering baby potatoes, sweet carrots, and mild leek, then poaching silky salmon chunks right in the broth.",
+      "image": "salmon/salmon-dinner-finnish-lohikeitto-soup.webp",
+      "image_alt": "Salmon chunks, baby potatoes, carrots, leeks, and fresh dill fill a bowl of creamy soup.",
       "ingredients": ["salmon", "potato", "carrot", "leek", "vegetable broth", "milk", "dill"],
       "ingredient_details": [
         { "key": "salmon", "amount": 1, "unit": "lb", "item": "skinless salmon", "note": "cut into 1-inch chunks" },
@@ -612,6 +650,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Buttery tender salmon fillets gently poached in fragrant extra-virgin olive oil, bursting cherry tomatoes, garlic, lemon, and fresh basil.",
+      "image": "salmon/salmon-dinner-olive-oil-tomato-poached-salmon.webp",
+      "image_alt": "Two salmon portions sit in a ceramic dish among soft cherry tomatoes, lemon slices, and torn basil.",
       "ingredients": ["salmon", "olive oil", "tomato", "garlic", "lemon", "basil"],
       "ingredient_details": [
         { "key": "salmon", "amount": 2, "unit": "fillets", "item": "salmon fillets", "note": "about 5 oz each" },
@@ -643,6 +683,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Clean East Asian supper poaching salmon and tender baby bok choy in aromatic ginger, garlic, soy sauce, and sesame oil broth.",
+      "image": "salmon/salmon-dinner-ginger-soy-broth-poached-salmon.webp",
+      "image_alt": "A tender salmon fillet rests on rice in ginger soy broth with baby bok choy and scallions.",
       "ingredients": ["salmon", "bok choy", "ginger", "scallion", "soy sauce", "sesame oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "salmon", "amount": 2, "unit": "fillets", "item": "salmon fillets", "note": "about 5 oz each" },
@@ -675,6 +717,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Light, antioxidant-rich salmon gently poached in freshly steeped green tea, orange peel, and ginger alongside tender steamed broccoli.",
+      "image": "salmon/salmon-dinner-green-tea-poached-salmon.webp",
+      "image_alt": "Tea-poached salmon portions sit beside steamed broccoli florets in a shallow pool of orange-tinted juices.",
       "ingredients": ["salmon", "green tea", "orange", "ginger", "broccoli", "olive oil"],
       "ingredient_details": [
         { "key": "salmon", "amount": 2, "unit": "fillets", "item": "salmon fillets", "note": "about 5 oz each" },
@@ -706,6 +750,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Fragrant Provençal-style salmon fillets poached gently on a bed of thinly sliced fennel bulb, sweet orange juice, garlic, and thyme.",
+      "image": "salmon/salmon-dinner-fennel-orange-poached-salmon.webp",
+      "image_alt": "A poached salmon fillet rests on soft fennel strips with orange pieces and a light thyme broth.",
       "ingredients": ["salmon", "fennel", "orange", "garlic", "thyme", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "salmon", "amount": 2, "unit": "fillets", "item": "salmon fillets", "note": "about 5 oz each" },
@@ -738,6 +784,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Moist lemon-poached salmon plated over vivid green sweet-pea and Yukon Gold potato mash finished with olive oil and mint.",
+      "image": "salmon/salmon-dinner-herb-buttermilk-poached-salmon.webp",
+      "image_alt": "A pink poached salmon fillet is plated over bright green pea and potato mash with chopped mint.",
       "ingredients": ["salmon", "potato", "peas", "olive oil", "lemon", "spearmint", "milk"],
       "ingredient_details": [
         { "key": "salmon", "amount": 2, "unit": "fillets", "item": "salmon fillets", "note": "about 5 oz each" },
@@ -770,6 +818,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Short pasta coated in a 2-minute no-cream lemon ricotta sauce with baby spinach and generous moist flakes of poached salmon.",
+      "image": "salmon/salmon-dinner-creamy-spinach-pasta-salmon.webp",
+      "image_alt": "Flakes of salmon and wilted spinach are scattered through short pasta in a creamy ricotta sauce.",
       "ingredients": ["salmon", "pasta", "ricotta", "spinach", "lemon", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "salmon", "amount": 8, "unit": "oz", "item": "salmon fillet", "note": "poached gently 8 minutes and flaked" },
@@ -802,6 +852,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Hydrating morning rice bowl bathing tender flaked poached salmon in freshly brewed smooth black tea with grated fresh ginger, aromatic shiso ribbons, and toasted sesame oil.",
+      "image": "salmon/salmon-syn-breakfast-black-tea-shiso-ochazuke.webp",
+      "image_alt": "Amber tea surrounds white rice topped with flaked salmon, thin shiso ribbons, and grated ginger.",
       "ingredients": ["salmon", "rice", "black tea", "shiso", "ginger", "sesame oil"],
       "ingredient_details": [
         { "key": "salmon", "amount": 3, "unit": "oz", "item": "flaked poached salmon" },
@@ -833,6 +885,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Cloud-soft morning scrambled eggs folded gently with flaky poached salmon, fresh tarragon, delicate thyme leaves, cracked black pepper, and cold-pressed walnut oil.",
+      "image": "salmon/salmon-syn-breakfast-tarragon-walnut-oil-scramble.webp",
+      "image_alt": "Soft scrambled eggs are studded with salmon flakes and topped with chopped tarragon and thyme.",
       "ingredients": ["salmon", "egg", "tarragon", "thyme", "walnut oil", "black pepper"],
       "ingredient_details": [
         { "key": "salmon", "amount": 3, "unit": "oz", "item": "flaked poached salmon" },
@@ -864,6 +918,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Savory warm pearl barley simmered with finely diced celery stalk, golden turmeric, cracked black pepper, fruity olive oil, and tender flakes of poached salmon.",
+      "image": "salmon/salmon-syn-breakfast-turmeric-barley-morning-bowl.webp",
+      "image_alt": "Flaked poached salmon crowns creamy golden barley dotted with finely chopped celery in a deep bowl.",
       "ingredients": ["salmon", "barley", "celery stalk", "turmeric", "black pepper", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "salmon", "amount": 5, "unit": "oz", "item": "flaked poached salmon" },
@@ -896,6 +952,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Toasted whole-grain bread layered with creamy ricotta, moist flakes of poached salmon, sweet diced navel orange, torn fresh basil, extra-virgin olive oil, and black pepper.",
+      "image": "salmon/salmon-syn-breakfast-basil-orange-ricotta-toast.webp",
+      "image_alt": "Toast spread with ricotta is topped with salmon flakes, diced orange, and fresh basil ribbons.",
       "ingredients": ["salmon", "whole grain bread", "ricotta", "orange", "basil", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "salmon", "amount": 3, "unit": "oz", "item": "chilled flaked poached salmon" },
@@ -928,6 +986,8 @@
       "cook_minutes": 6,
       "servings": 1,
       "summary": "Nourishing morning plate pairing soft-cooked eggs and tender flaked poached salmon with cumin-warmed mashed avocado, fresh cilantro, olive oil, and cracked black pepper.",
+      "image": "salmon/salmon-syn-breakfast-cilantro-cumin-avocado-eggs.webp",
+      "image_alt": "Soft cooked eggs and salmon flakes sit on mashed avocado with chopped cilantro and cracked pepper.",
       "ingredients": ["salmon", "egg", "avocado", "cilantro", "cumin", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "salmon", "amount": 3, "unit": "oz", "item": "warm flaked poached salmon" },
@@ -960,6 +1020,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Velvety warm morning rice congee simmered with grated ginger and rice bran oil, gently folded with flaky poached salmon, fragrant lemon balm leaves, and toasted sesame oil.",
+      "image": "salmon/salmon-syn-breakfast-lemon-balm-ginger-congee.webp",
+      "image_alt": "A bowl of creamy rice porridge holds pink salmon flakes and scattered fresh lemon balm leaves.",
       "ingredients": ["salmon", "rice", "lemon balm", "ginger", "sesame oil", "rice bran oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "salmon", "amount": 5, "unit": "oz", "item": "flaked poached salmon" },
@@ -992,6 +1054,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Fluffy Yukon gold potatoes whipped with warm olive oil infused with minced rosemary, fresh sage, and black pepper, crowned with moist flakes of gently poached salmon.",
+      "image": "salmon/salmon-syn-breakfast-rosemary-sage-potato-mash.webp",
+      "image_alt": "Flakes of poached salmon top soft mashed potatoes flecked with rosemary and sage in a shallow bowl.",
       "ingredients": ["salmon", "potato", "rosemary", "sage", "olive oil", "black pepper", "vegetable broth"],
       "ingredient_details": [
         { "key": "salmon", "amount": 6, "unit": "oz", "item": "flaked warm poached salmon" },
@@ -1024,6 +1088,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Whole-grain toast spread with cool cottage cheese, finely minced celery stalk, tender flaked poached salmon, lightly crushed fennel seed, ruby ground sumac, and olive oil.",
+      "image": "salmon/salmon-syn-breakfast-fennel-sumac-cottage-toast.webp",
+      "image_alt": "Sumac-dusted salmon flakes sit on creamy cottage cheese and diced fennel over whole grain toast.",
       "ingredients": ["salmon", "whole grain bread", "cottage cheese", "sumac", "fennel seed", "celery stalk", "olive oil"],
       "ingredient_details": [
         { "key": "salmon", "amount": 3, "unit": "oz", "item": "flaked chilled poached salmon" },
@@ -1056,6 +1122,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Mediterranean golden broth soup gently poaching tender salmon cubes with soft pearl barley, sweet celery stalks, toasted fennel seed, steeped saffron, and extra-virgin olive oil.",
+      "image": "salmon/salmon-syn-lunch-saffron-fennel-barley-soup.webp",
+      "image_alt": "Salmon cubes, pearl barley, and sliced celery are visible in a bowl of golden saffron broth.",
       "ingredients": ["salmon", "barley", "celery stalk", "saffron", "fennel seed", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "salmon", "amount": 8, "unit": "oz", "item": "skinless salmon fillet", "note": "cut into tender 1-inch cubes" },
@@ -1088,6 +1156,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright no-cook lunch bowl pairing chilled flaky poached salmon and tender quinoa with halved sweet cherries, diced celery stalk, torn fresh basil, and cold-pressed walnut oil.",
+      "image": "salmon/salmon-syn-lunch-cherry-walnut-oil-basil-salad.webp",
+      "image_alt": "Flaked salmon tops a quinoa bowl scattered with halved dark cherries and fresh basil.",
       "ingredients": ["salmon", "quinoa", "cherry", "basil", "walnut oil", "celery stalk", "lemon"],
       "ingredient_details": [
         { "key": "salmon", "amount": 6, "unit": "oz", "item": "chilled flaked poached salmon" },
@@ -1120,6 +1190,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Silky cooled soba noodles tossed with flaky poached salmon, grated fresh ginger, aromatic toasted sesame oil, crisp fresh shiso ribbons, and fragrant chopped cilantro.",
+      "image": "salmon/salmon-syn-lunch-shiso-sesame-ginger-soba.webp",
+      "image_alt": "A shallow bowl of soba noodles holds moist flakes of salmon, thin shiso ribbons, and chopped cilantro.",
       "ingredients": ["salmon", "soba noodles", "shiso", "ginger", "sesame oil", "cilantro", "rice vinegar"],
       "ingredient_details": [
         { "key": "salmon", "amount": 6, "unit": "oz", "item": "flaked poached salmon" },
@@ -1152,6 +1224,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool, creamy lunch salad combining flaked poached salmon, quartered sweet grapes, finely diced celery stalk, Greek yogurt, fresh tarragon, olive oil, and cracked black pepper.",
+      "image": "salmon/salmon-syn-lunch-grape-tarragon-yogurt-salad.webp",
+      "image_alt": "Creamy salmon and grape salad rests on butter lettuce leaves with chopped celery and fresh tarragon.",
       "ingredients": ["salmon", "greek yogurt", "grape", "tarragon", "celery stalk", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "salmon", "amount": 7, "unit": "oz", "item": "chilled flaked poached salmon" },
@@ -1184,6 +1258,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Silky split red lentils simmered in rice bran oil with golden turmeric, toasted nigella seed, and earthy cumin, topped with tender flaked poached salmon and fresh cilantro.",
+      "image": "salmon/salmon-syn-lunch-turmeric-nigella-lentil-bowl.webp",
+      "image_alt": "Salmon flakes and chopped cilantro sit over a bowl of golden spiced red lentils.",
       "ingredients": ["salmon", "red lentils", "turmeric", "nigella seed", "cumin", "rice bran oil", "cilantro", "vegetable broth"],
       "ingredient_details": [
         { "key": "salmon", "amount": 7, "unit": "oz", "item": "skinless salmon fillet", "note": "gently poached and flaked" },
@@ -1217,6 +1293,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunny Mediterranean lunch bowl layering tender warm farro and poached salmon flakes with juicy sweet orange, ruby ground sumac, cool fresh spearmint, and olive oil.",
+      "image": "salmon/salmon-syn-lunch-orange-sumac-spearmint-farro.webp",
+      "image_alt": "Orange segments and salmon flakes top farro with chopped spearmint and a dusting of sumac.",
       "ingredients": ["salmon", "farro", "orange", "sumac", "spearmint", "olive oil"],
       "ingredient_details": [
         { "key": "salmon", "amount": 6, "unit": "oz", "item": "flaked poached salmon" },
@@ -1248,6 +1326,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Creamy pureed butternut squash soup steeped with fresh sage, thyme, and black pepper, finished with warm flaky poached salmon and nutty emerald roasted pumpkin seed oil.",
+      "image": "salmon/salmon-syn-lunch-pumpkin-oil-sage-squash-soup.webp",
+      "image_alt": "Flaked salmon crowns velvety orange squash soup with a swirl of dark pumpkin seed oil.",
       "ingredients": ["salmon", "butternut squash", "sage", "thyme", "pumpkin seed oil", "black pepper", "vegetable broth"],
       "ingredient_details": [
         { "key": "salmon", "amount": 6, "unit": "oz", "item": "warm flaked poached salmon" },
@@ -1280,6 +1360,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Creamy warm mashed cannellini beans folded with finely minced celery stalk, fresh lemon balm, chopped tarragon, cold-pressed flaxseed oil, and tender flaked poached salmon.",
+      "image": "salmon/salmon-syn-lunch-lemon-balm-flaxseed-oil-white-bean.webp",
+      "image_alt": "Pink salmon flakes top a pale white bean mash dotted with chopped celery and green herbs.",
       "ingredients": ["salmon", "cannellini beans", "lemon balm", "celery stalk", "flaxseed oil", "tarragon", "lemon"],
       "ingredient_details": [
         { "key": "salmon", "amount": 6, "unit": "oz", "item": "warm flaked poached salmon" },
@@ -1312,6 +1394,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender salmon fillets gently poached in sweet orange juice and broth infused with golden saffron, crushed fennel seed, and extra-virgin olive oil, served over warm pearl barley.",
+      "image": "salmon/salmon-syn-dinner-saffron-fennel-orange-barley.webp",
+      "image_alt": "A salmon fillet sits over soft pearl barley in golden saffron broth with thin orange zest.",
       "ingredients": ["salmon", "saffron", "fennel seed", "orange", "barley", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "salmon", "amount": 10, "unit": "oz", "item": "two skinless salmon fillets" },
@@ -1344,6 +1428,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Moist parchment-steamed salmon fillets baked with halved sweet red grapes, extra-virgin olive oil, finely minced rosemary, fresh thyme, and cracked black pepper.",
+      "image": "salmon/salmon-syn-dinner-rosemary-thyme-grape-parchment.webp",
+      "image_alt": "A baked salmon fillet rests on opened parchment among soft red grapes, rosemary, and thyme.",
       "ingredients": ["salmon", "grape", "rosemary", "thyme", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "salmon", "amount": 10, "unit": "oz", "item": "two skinless salmon fillets" },
@@ -1375,6 +1461,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Delicate covered-pan steamed salmon fillets perfumed with julienned fresh ginger, a gentle whisper of ground Sichuan pepper, fresh shiso ribbons, and toasted sesame oil.",
+      "image": "salmon/salmon-syn-dinner-ginger-sichuan-shiso-steamed.webp",
+      "image_alt": "Thin ginger strips and sliced shiso top a steamed salmon fillet served on white jasmine rice.",
       "ingredients": ["salmon", "ginger", "sichuan pepper", "shiso", "sesame oil", "vegetable broth", "rice"],
       "ingredient_details": [
         { "key": "salmon", "amount": 10, "unit": "oz", "item": "two skinless salmon fillets" },
@@ -1407,6 +1495,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Velvety mild coconut curry poaching salmon fillets in rice bran oil bloomed with ginger, golden turmeric, cumin, and black pepper, finished with abundant fresh cilantro.",
+      "image": "salmon/salmon-syn-dinner-turmeric-cumin-cilantro-coconut.webp",
+      "image_alt": "A golden salmon fillet sits on jasmine rice with turmeric coconut sauce and chopped cilantro.",
       "ingredients": ["salmon", "coconut milk", "turmeric", "cumin", "cilantro", "ginger", "rice bran oil", "black pepper", "rice"],
       "ingredient_details": [
         { "key": "salmon", "amount": 10, "unit": "oz", "item": "two skinless salmon fillets" },
@@ -1441,6 +1531,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Moist covered-dish baked salmon perfumed with fresh tarragon, summer savory, olive oil, and black pepper, served over a silky braised celery stalk and potato mash.",
+      "image": "salmon/salmon-syn-dinner-tarragon-summer-savory-celery-bake.webp",
+      "image_alt": "Herb-flecked salmon sits over soft pale celery mash with tarragon and a light spoonful of cooking juices.",
       "ingredients": ["salmon", "celery stalk", "potato", "tarragon", "summer savory", "olive oil", "black pepper", "vegetable broth"],
       "ingredient_details": [
         { "key": "salmon", "amount": 10, "unit": "oz", "item": "two skinless salmon fillets" },
@@ -1474,6 +1566,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Melt-in-your-mouth salmon gently poached in warm extra-virgin olive oil scented with sweet orange peel, lightly crushed fennel seed, ruby sumac, and torn fresh sweet basil.",
+      "image": "salmon/salmon-syn-dinner-sumac-orange-basil-olive-oil.webp",
+      "image_alt": "Two poached salmon portions sit in orange-scented oil with torn basil, orange zest, and ground sumac.",
       "ingredients": ["salmon", "olive oil", "orange", "sumac", "basil", "fennel seed"],
       "ingredient_details": [
         { "key": "salmon", "amount": 10, "unit": "oz", "item": "two skinless salmon fillets" },
@@ -1505,6 +1599,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Moist skillet-poached salmon crowned with a spoon-soft compote of sweet dark cherries, fresh sage, thyme, cracked black pepper, and a nutty drizzle of cold-pressed walnut oil.",
+      "image": "salmon/salmon-syn-dinner-cherry-sage-walnut-oil-skillet.webp",
+      "image_alt": "Soft dark cherries in a glossy glaze spoon over a poached salmon fillet with sage leaves.",
       "ingredients": ["salmon", "cherry", "sage", "thyme", "walnut oil", "black pepper", "vegetable broth"],
       "ingredient_details": [
         { "key": "salmon", "amount": 10, "unit": "oz", "item": "two skinless salmon fillets" },
@@ -1537,6 +1633,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Aromatic evening broth bowl gently poaching salmon fillets and baby spinach in sweet orange juice infused with fragrant anise seed, fresh ginger, toasted sesame oil, and cilantro.",
+      "image": "salmon/salmon-syn-dinner-anise-orange-ginger-broth.webp",
+      "image_alt": "A poached salmon fillet and wilted spinach sit in clear orange ginger broth topped with cilantro.",
       "ingredients": ["salmon", "spinach", "anise seed", "orange", "ginger", "sesame oil", "cilantro", "vegetable broth"],
       "ingredient_details": [
         { "key": "salmon", "amount": 10, "unit": "oz", "item": "two skinless salmon fillets" },
@@ -1570,6 +1668,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Risotto-style creamy pearl barley simmered with tender celery stalk, extra-virgin olive oil, fresh lemon balm, and cool spearmint, topped with moist flakes of poached salmon.",
+      "image": "salmon/salmon-syn-dinner-lemon-balm-spearmint-barley-risotto.webp",
+      "image_alt": "Flakes of salmon top creamy pearl barley speckled with celery, lemon balm, and mint.",
       "ingredients": ["salmon", "barley", "celery stalk", "lemon balm", "spearmint", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "salmon", "amount": 8, "unit": "oz", "item": "warm flaked poached salmon" },

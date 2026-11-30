@@ -11,6 +11,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Dairy-free morning parfait layering cloud-whipped cinnamon-date cashew cream with juicy blueberries, sweet banana slices, hydrated chia gel, and flaxseed oil.",
+      "image": "cashew/cashew-breakfast-vanilla-cinnamon-cashew-yogurt-parfait.webp",
+      "image_alt": "Two clear glasses show layers of creamy cashew, chia pudding, sliced banana, and fresh blueberries.",
       "ingredients": [
         "cashew",
         "blueberry",
@@ -106,6 +108,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Cozy stovetop oatmeal simmered with diced dried apricots, bright orange zest, fresh ginger, cinnamon, sliced almonds, and a generous swirl of creamy cashew butter.",
+      "image": "cashew/cashew-breakfast-cardamom-orange-cashew-oats.webp",
+      "image_alt": "Sliced almonds and chopped cashews top warm oats with soft apricots and orange zest.",
       "ingredients": [
         "cashew",
         "oats",
@@ -199,6 +203,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Savory morning toast piled high with fluffy basil-thyme cashew ricotta, baby arugula, juicy tomatoes, ruby sumac, cracked black pepper, and extra-virgin olive oil.",
+      "image": "cashew/cashew-breakfast-herbed-cashew-ricotta-avocado-toast.webp",
+      "image_alt": "Cherry tomato halves and arugula sit on toast spread with whipped cashew ricotta and dusted with sumac.",
       "ingredients": [
         "cashew",
         "basil",
@@ -301,6 +307,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Toasty tender buckwheat groats infused with brewed coffee, cinnamon, and mashed banana, topped with melted dark chocolate cashew cream and fresh raspberries.",
+      "image": "cashew/cashew-breakfast-espresso-cacao-buckwheat-porridge.webp",
+      "image_alt": "Fresh raspberries and chopped dark chocolate top a bowl of buckwheat porridge swirled with chocolate cashew cream.",
       "ingredients": [
         "cashew",
         "buckwheat groats",
@@ -396,6 +404,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Fluffy skillet chickpea scramble seasoned with turmeric, cumin, and sweet bell pepper, finished with a cooling olive-oil cilantro cashew crema.",
+      "image": "cashew/cashew-breakfast-golden-turmeric-cashew-crepe-bowl.webp",
+      "image_alt": "Golden chickpea scramble and diced peppers are drizzled with pale green cilantro and cashew cream.",
       "ingredients": [
         "cashew",
         "chickpeas",
@@ -491,6 +501,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Skillet-stewed sweet apples and juicy blackberries infused with ginger, cinnamon, and clove, crowned with a tender walnut-oil toasted cashew and oat crumble.",
+      "image": "cashew/cashew-breakfast-spiced-apple-blackberry-crumble.webp",
+      "image_alt": "Soft apple slices and blackberries sit under a toasted oat and cashew crumble.",
       "ingredients": [
         "cashew",
         "apple",
@@ -584,6 +596,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Silky stovetop cornmeal polenta enriched with blended cashew cream and topped with olive-oil sautéed button mushrooms, celery, fresh rosemary, and thyme.",
+      "image": "cashew/cashew-breakfast-rosemary-mushroom-grits.webp",
+      "image_alt": "Sautéed button mushroom slices and herbs are piled on a shallow bowl of creamy yellow polenta.",
       "ingredients": [
         "cashew",
         "cornmeal",
@@ -687,6 +701,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead chilled breakfast jar combining tender pearl barley, whipped cashew-date cream, juicy sweet cherries, cinnamon, almond oil, and whisper-light lavender.",
+      "image": "cashew/cashew-breakfast-cherry-lavender-overnight-barley.webp",
+      "image_alt": "Halved sweet cherries and a swirl of cashew cream sit on chilled barley in a clear jar.",
       "ingredients": [
         "cashew",
         "barley",
@@ -782,6 +798,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Deli-inspired dairy-free breakfast spreading lemony dill-seed cashew schmear onto soft whole-grain toast with flaky salmon, crisp cucumber, arugula, and olive oil.",
+      "image": "cashew/cashew-breakfast-smoked-salmon-dill-cashew-bagel.webp",
+      "image_alt": "Flaked salmon, thin cucumber slices, and arugula sit on whole-grain toast spread with cashew cream.",
       "ingredients": [
         "cashew",
         "salmon",
@@ -876,6 +894,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Comforting morning bowl uniting warm brown rice, silky mashed butternut squash, cinnamon, ginger, dates, ruby cranberries, and buttery roasted cashews.",
+      "image": "cashew/cashew-breakfast-maple-squash-cashew-smooth-porridge.webp",
+      "image_alt": "Chopped toasted cashews top a bowl of creamy butternut and brown rice with pieces of dried fruit.",
       "ingredients": [
         "cashew",
         "brown rice",
@@ -969,6 +989,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Glowing golden-orange bisque simmering sweet carrots, fresh ginger, coriander seed, and turmeric blended directly with raw cashews for dairy-free velvet.",
+      "image": "cashew/cashew-lunch-roasted-carrot-coriander-cashew-bisque.webp",
+      "image_alt": "Chopped fresh cilantro tops a smooth orange carrot and cashew soup in a shallow bowl.",
       "ingredients": [
         "cashew",
         "carrot",
@@ -1070,6 +1092,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Juicy finely minced chicken sautéed with sweet bell pepper, grated carrot, toasted sesame oil, fresh ginger, sweet basil, cilantro, and crisp chopped cashews.",
+      "image": "cashew/cashew-lunch-thai-basil-chicken-cashew-lettuce-cups.webp",
+      "image_alt": "Soft lettuce cups hold finely chopped chicken, herbs, and toasted cashews topped with diced cucumber.",
       "ingredients": [
         "cashew",
         "chicken",
@@ -1182,6 +1206,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Satisfying grain salad uniting tender pearl barley, crisp-steamed broccoli, chickpeas, and peppery arugula tossed in garlicky thyme-olive oil cashew Caesar dressing.",
+      "image": "cashew/cashew-lunch-creamy-cashew-caesar-arugula-barley.webp",
+      "image_alt": "Pearl barley, broccoli florets, and chickpeas are tossed with creamy cashew dressing and tender leafy greens.",
       "ingredients": [
         "cashew",
         "barley",
@@ -1276,6 +1302,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Jewel-toned open-faced toast layered with fluffy tarragon cashew cream, thin slices of sweet roasted beetroot, celery, arugula, and roasted walnut oil.",
+      "image": "cashew/cashew-lunch-beetroot-tarragon-cashew-tartine.webp",
+      "image_alt": "Beetroot rounds, delicate celery slices, and arugula sit on toast spread with tarragon cashew cream.",
       "ingredients": [
         "cashew",
         "beetroot",
@@ -1372,6 +1400,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender whole-wheat pasta tossed in bright dairy-free basil-cashew pesto with soft quartered artichoke hearts, sweet bell pepper, crisp cucumber, and olive oil.",
+      "image": "cashew/cashew-lunch-artichoke-basil-cashew-pasta-salad.webp",
+      "image_alt": "Chilled fusilli, artichoke pieces, diced yellow bell pepper, and cucumber are tossed with basil and cashew pesto.",
       "ingredients": [
         "cashew",
         "whole wheat pasta",
@@ -1468,6 +1498,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic coronation-style chicken salad dressed in golden turmeric-coriander cashew mayo with diced sweet apple, juicy red grapes, celery, ginger, and cilantro.",
+      "image": "cashew/cashew-lunch-curried-apple-celery-cashew-chicken-salad.webp",
+      "image_alt": "Shredded chicken, red grapes, and diced apple sit over soft greens with a topping of chopped cashews.",
       "ingredients": [
         "cashew",
         "chicken",
@@ -1571,6 +1603,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Golden skillet wraps filled with warm mashed butternut squash, fragrant sage, sweet bell pepper, and velvety turmeric-cumin cashew queso.",
+      "image": "cashew/cashew-lunch-butternut-sage-cashew-quesadilla.webp",
+      "image_alt": "Four toasted tortilla wedges show an orange squash, red pepper, and creamy cashew filling.",
       "ingredients": [
         "cashew",
         "butternut squash",
@@ -1672,6 +1706,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Savory Eastern European-inspired skillet uniting tender buckwheat groats, golden olive-oil mushrooms, carrot, thyme, celery leaf, and tangy cashew sour cream.",
+      "image": "cashew/cashew-lunch-mushroom-buckwheat-stroganoff-bowl.webp",
+      "image_alt": "Buckwheat groats and sautéed mushrooms are topped with a spoonful of cashew cream and celery leaves.",
       "ingredients": [
         "cashew",
         "buckwheat groats",
@@ -1775,6 +1811,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Nourishing grain bowl combining flaky pan-steamed salmon, crisp-tender asparagus, cucumber, baby arugula, brown rice, olive oil, and fragrant dill-seed cashew crema.",
+      "image": "cashew/cashew-lunch-salmon-asparagus-cashew-dill-bowl.webp",
+      "image_alt": "Flaked salmon, asparagus, and diced cucumber sit on brown rice drizzled with a creamy cashew dressing.",
       "ingredients": [
         "cashew",
         "salmon",
@@ -1869,6 +1907,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Middle Eastern-inspired soft wraps filled with warm cumin-sumac chickpeas, crisp bell pepper, cool cucumber, olive oil, and bright cilantro-cashew sauce.",
+      "image": "cashew/cashew-lunch-sumac-chickpea-roasted-pepper-wrap.webp",
+      "image_alt": "Two soft wrap halves show chickpeas, cucumber, and diced bell pepper with a pale green dressing.",
       "ingredients": [
         "cashew",
         "chickpeas",
@@ -1972,6 +2012,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Velvety royal korma simmering tender chicken bites in blended cashew cream perfumed with fresh curry leaves, ginger, turmeric, coriander, and cinnamon over brown rice.",
+      "image": "cashew/cashew-dinner-malabar-curry-leaf-cashew-chicken.webp",
+      "image_alt": "Tender chicken and wilted curry leaves in golden cashew korma sit over warm brown rice.",
       "ingredients": [
         "cashew",
         "chicken",
@@ -2072,6 +2114,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Takeout favorite made gentle at home with bite-sized chicken, steamed-crisp broccoli, sweet bell pepper, shaved carrots, toasted sesame-ginger glaze, and roasted cashews.",
+      "image": "cashew/cashew-dinner-classic-ginger-cashew-chicken-stirfry.webp",
+      "image_alt": "Browned chicken, broccoli, and sliced peppers sit on brown rice with roasted cashews scattered on top.",
       "ingredients": [
         "cashew",
         "chicken",
@@ -2174,6 +2218,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Comforting golden mac-and-cheese reinvention blending roasted butternut squash and soaked cashews with sage, turmeric, olive oil, and black pepper over pasta and broccoli.",
+      "image": "cashew/cashew-dinner-velvet-butternut-cashew-mac.webp",
+      "image_alt": "Short pasta shells and broccoli florets are coated with a golden squash and cashew sauce.",
       "ingredients": [
         "cashew",
         "butternut squash",
@@ -2267,6 +2313,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Coastal supper steaming littleneck clams in golden saffron, crushed fennel seed, olive oil, celery, and velvety cashew cream finished with basil and orange zest.",
+      "image": "cashew/cashew-dinner-saffron-clams-cashew-fennel-stew.webp",
+      "image_alt": "Open clams sit in a creamy golden saffron broth with ribbons of basil and fine orange zest.",
       "ingredients": [
         "cashew",
         "clams",
@@ -2371,6 +2419,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Aromatic skillet pairing tender thin-sliced lean beef, asparagus, sweet bell pepper, toasted sesame oil, gentle citrusy Sichuan pepper, cilantro, and roasted cashews over brown rice.",
+      "image": "cashew/cashew-dinner-sichuan-pepper-beef-cashew-broccoli.webp",
+      "image_alt": "Shaved beef, asparagus, and yellow pepper sit on brown rice with chopped cashews and cilantro.",
       "ingredients": [
         "cashew",
         "beef",
@@ -2474,6 +2524,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Cozy one-skillet supper folding caramelized shredded Brussels sprouts, sautéed button mushrooms, and pearl barley into velvety rosemary-thyme olive oil cashew cream.",
+      "image": "cashew/cashew-dinner-roasted-brussels-mushroom-cashew-gratin.webp",
+      "image_alt": "Sliced mushrooms and shredded Brussels sprouts fill a creamy bowl of pearl barley.",
       "ingredients": [
         "cashew",
         "brussels sprouts",
@@ -2568,6 +2620,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Restaurant-quality dairy-free masala simmering tender chickpeas in fragrant ginger, cumin, coriander, turmeric, and cinnamon tomato sauce swirled with lush cashew cream.",
+      "image": "cashew/cashew-dinner-tikka-chickpea-cashew-masala.webp",
+      "image_alt": "Chickpeas sit in a thick red tomato sauce swirled with pale cashew cream and fresh cilantro.",
       "ingredients": [
         "cashew",
         "chickpeas",
@@ -2676,6 +2730,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky oven-baked salmon roasted beside broccoli and carrot ribbons, finished with a glossy toasted sesame-ginger cashew sauce and fragrant fresh shiso over brown rice.",
+      "image": "cashew/cashew-dinner-salmon-shiso-cashew-miso-glaze.webp",
+      "image_alt": "A baked salmon fillet and roasted vegetables sit over brown rice topped with cashew glaze and shiso.",
       "ingredients": [
         "cashew",
         "salmon",
@@ -2769,6 +2825,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Velvety Mediterranean potage simmering sweet carrots, celery, artichoke hearts, and chickpeas with bay leaf and rosemary, finished with silky olive oil cashew cream.",
+      "image": "cashew/cashew-dinner-artichoke-bay-leaf-white-bean-stew.webp",
+      "image_alt": "Artichoke quarters, chickpeas, and diced carrots sit in a creamy pale cashew broth.",
       "ingredients": [
         "cashew",
         "artichoke",
@@ -2880,6 +2938,8 @@
       "cook_minutes": 30,
       "servings": 2,
       "summary": "Tender aromatic stew braising small lean beef cubes with sweet carrots, jammy dried apricots, cinnamon, cumin, ginger, cilantro, and buttery roasted cashews.",
+      "image": "cashew/cashew-dinner-spiced-apricot-beef-cashew-tagine.webp",
+      "image_alt": "Tender beef, apricots, and carrots sit on pearl barley with chopped cashews and cilantro on top.",
       "ingredients": [
         "cashew",
         "beef",
@@ -2989,6 +3049,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Dessert-smooth purple shake blending soaked raw cashews, frozen wild blueberries, ripe banana, Medjool date, cinnamon, lemon zest, flaxseed oil, and oat milk.",
+      "image": "cashew/cashew-smoothie-blueberry-almond-cheesecake.webp",
+      "image_alt": "A clear glass holds a thick purple blueberry and cashew smoothie with a faint swirl.",
       "ingredients": [
         "cashew",
         "blueberry",
@@ -3082,6 +3144,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich dairy-free café shake whipping creamy cashews, chilled cold-brew coffee, grated dark chocolate, frozen banana, Medjool date, cinnamon, and almond milk.",
+      "image": "cashew/cashew-smoothie-chocolate-espresso-fudge.webp",
+      "image_alt": "A tall clear glass holds smooth cocoa-brown chocolate, cold brew coffee, and cashew smoothie.",
       "ingredients": [
         "cashew",
         "coffee",
@@ -3167,6 +3231,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Radiant anti-inflammatory smoothie spinning raw cashews, coconut water, ripe banana, sweet date, warming turmeric, fresh ginger, cinnamon, and cracked black pepper.",
+      "image": "cashew/cashew-smoothie-golden-milk-turmeric-banana.webp",
+      "image_alt": "A clear tumbler holds a creamy yellow banana, turmeric, and cashew smoothie with fine speckles.",
       "ingredients": [
         "cashew",
         "turmeric",
@@ -3259,6 +3325,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Calming rosy smoothie blending chilled chamomile tea with sweet raspberries, creamy cashews, banana, Medjool date, sweet almond oil, and oat milk.",
+      "image": "cashew/cashew-smoothie-raspberry-rose-chamomile.webp",
+      "image_alt": "A clear glass holds a smooth pink raspberry, chamomile, and cashew shake.",
       "ingredients": [
         "cashew",
         "chamomile",
@@ -3345,6 +3413,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Antioxidant powerhouse blending frozen blackberries and dark sweet cherries with rich cashews, dark chocolate, ripe banana, cinnamon, and almond milk.",
+      "image": "cashew/cashew-smoothie-blackberry-cherry-cacao.webp",
+      "image_alt": "A tall clear glass holds thick dark burgundy blackberry, cherry, and cashew smoothie.",
       "ingredients": [
         "cashew",
         "blackberry",
@@ -3429,6 +3499,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing peach-orange smoothie spinning juicy cantaloupe, ripe apricot, fresh orange, cooling spearmint, zesty ginger, and buttery soaked cashews.",
+      "image": "cashew/cashew-smoothie-cantaloupe-apricot-creamsicle.webp",
+      "image_alt": "Tiny foam bubbles top a clear glass of orange cantaloupe, apricot, and cashew smoothie.",
       "ingredients": [
         "cashew",
         "cantaloupe",
@@ -3514,6 +3586,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cozy slice-of-pie smoothie blending sweet peeled apple, frozen banana, Medjool date, soaked cashews, cinnamon, ginger, clove, and unsweetened oat milk.",
+      "image": "cashew/cashew-smoothie-apple-pie-cinnamon-clove.webp",
+      "image_alt": "A clear tumbler holds a pale beige apple and cinnamon cashew smoothie with a smooth surface.",
       "ingredients": [
         "cashew",
         "apple",
@@ -3607,6 +3681,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant jewel-magenta blend pairing pre-cooked sweet beetroot, wild blueberries, fresh orange, grated ginger, flaxseed oil, and silky soaked cashews.",
+      "image": "cashew/cashew-smoothie-beet-orange-berry-velvet.webp",
+      "image_alt": "A short clear glass holds smooth ruby-red beetroot, orange, and blueberry cashew smoothie.",
       "ingredients": [
         "cashew",
         "beetroot",
@@ -3691,6 +3767,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Harvest chai shake uniting chilled brewed black tea, cooked carrot and butternut squash, creamy cashews, sweet Medjool date, cinnamon, ginger, and clove.",
+      "image": "cashew/cashew-smoothie-carrot-butternut-chai.webp",
+      "image_alt": "A clear tumbler holds a thick golden orange carrot, butternut squash, and cashew chai smoothie.",
       "ingredients": [
         "cashew",
         "carrot",
@@ -3783,6 +3861,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp pale-green refresher spinning frozen green grapes, cool cucumber, sweet apple, garden basil, fresh ginger, coconut water, and creamy soaked cashews.",
+      "image": "cashew/cashew-smoothie-cucumber-grape-basil-silk.webp",
+      "image_alt": "A clear glass holds a frothy pale green grape, cucumber, and cashew smoothie.",
       "ingredients": [
         "cashew",
         "grape",
@@ -3868,6 +3948,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety no-grain horchata blending soaked cashews with cinnamon, fragrant anise seed, clove, bright orange zest, and sweet Medjool dates strained crisp over ice.",
+      "image": "cashew/cashew-juice-classic-cinnamon-date-horchata.webp",
+      "image_alt": "Ground cinnamon dusts the ice in a short glass of pale beige cashew horchata.",
       "ingredients": [
         "cashew",
         "water",
@@ -3954,6 +4036,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-toned Indian-inspired chilled cashew cooler infused with steeped saffron threads, fresh ginger, cinnamon, sweet apricot, and Medjool date.",
+      "image": "cashew/cashew-juice-saffron-cardamom-cashew-cooler.webp",
+      "image_alt": "A short clear glass holds smooth golden saffron, ginger, and apricot cashew milk.",
       "ingredients": [
         "cashew",
         "saffron",
@@ -4042,6 +4126,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Crisp iced masala chai pairing strong ginger-clove brewed black tea with homemade strained cinnamon-date cashew milk poured over ice.",
+      "image": "cashew/cashew-juice-iced-chai-cashew-latte.webp",
+      "image_alt": "Pale cashew milk swirls into amber iced black tea in a short tumbler.",
       "ingredients": [
         "cashew",
         "black tea",
@@ -4129,6 +4215,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant sunshine juice blending crisp fresh orange and carrot juices with light strained cashew milk, turmeric, fresh ginger, and a pinch of black pepper.",
+      "image": "cashew/cashew-juice-orange-carrot-turmeric-nectar.webp",
+      "image_alt": "Ice cubes float in a short glass of creamy bright orange carrot and cashew cooler.",
       "ingredients": [
         "cashew",
         "orange",
@@ -4214,6 +4302,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Gentle herbal refresher steeping chamomile and garden lemon balm, chilled and swirled with crisp cloudy apple juice, cinnamon, date, and fresh cashew milk.",
+      "image": "cashew/cashew-juice-chamomile-lemon-balm-moon-cooler.webp",
+      "image_alt": "A clear tumbler holds smooth pale beige chamomile, apple, and cashew milk.",
       "ingredients": [
         "cashew",
         "chamomile",
@@ -4301,6 +4391,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky café horchata marrying smooth cold-brew coffee with freshly blended dark chocolate-cinnamon cashew milk, Medjool date sweetness, and a hint of cayenne.",
+      "image": "cashew/cashew-juice-dark-cocoa-cold-brew-horchata.webp",
+      "image_alt": "Chocolate cashew horchata swirls through iced cold brew coffee in a clear tumbler.",
       "ingredients": [
         "cashew",
         "coffee",
@@ -4387,6 +4479,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mexican street-style creamy melon agua fresca spinning ripe cantaloupe, peeled cucumber, fresh spearmint, ginger, date, and light strained cashew milk.",
+      "image": "cashew/cashew-juice-cantaloupe-spearmint-agua-fresca.webp",
+      "image_alt": "A short clear glass holds pale orange cantaloupe and cashew milk agua fresca over ice.",
       "ingredients": [
         "cashew",
         "cantaloupe",
@@ -4473,6 +4567,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sparkling ruby refresher layering gently muddled rosemary, tart cranberry, sweet apple, and orange juice with chilled cinnamon cashew cream and bubbly water.",
+      "image": "cashew/cashew-juice-cranberry-apple-rosemary-cooler.webp",
+      "image_alt": "Pale cashew milk swirls through a bright red sparkling cranberry and apple spritz.",
       "ingredients": [
         "cashew",
         "cranberry",
@@ -4559,6 +4655,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp jade botanical tonic blending hydrating celery stalk, sweet green grapes, crisp apple, aromatic shiso leaves, fresh ginger, and a whisper of silky cashew milk.",
+      "image": "cashew/cashew-juice-celery-grape-shiso-refresher.webp",
+      "image_alt": "Ice cubes float in a short glass of pale green grape, celery, and cashew milk tonic.",
       "ingredients": [
         "cashew",
         "grape",
@@ -4646,6 +4744,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep crimson cooler uniting tart cherry juice, earthy beetroot, fresh orange, grated ginger, lemony sumac, and strained velvety cashew milk.",
+      "image": "cashew/cashew-juice-tart-cherry-beet-sumac-cooler.webp",
+      "image_alt": "A clear tumbler holds bright ruby tart cherry, beetroot, and cashew cooler with ice.",
       "ingredients": [
         "cashew",
         "cherry",
