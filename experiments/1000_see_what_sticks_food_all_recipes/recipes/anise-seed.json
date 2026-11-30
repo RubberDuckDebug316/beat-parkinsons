@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Mediterranean-scented creamy rolled oats simmered with milk, fragrant ground anise seed, fresh orange zest, honey, and sliced almonds.",
+      "image": "anise-seed/anise-seed-breakfast-orange-oats.webp",
+      "image_alt": "Creamy rolled oats are topped with orange segments, shredded orange zest, and toasted sliced almonds.",
       "ingredients": ["anise seed", "oats", "milk", "orange", "almond", "honey"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -42,6 +44,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Spoon-tender diced pears gently stewed with ground anise seed, cinnamon, and lemon, served warm over cool plain Greek yogurt.",
+      "image": "anise-seed/anise-seed-breakfast-poached-pears-yogurt.webp",
+      "image_alt": "Golden pieces of stewed pear and their cinnamon syrup are spooned over a bowl of creamy yogurt.",
       "ingredients": ["anise seed", "pear", "greek yogurt", "cinnamon", "lemon", "honey"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -73,6 +77,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp whole-grain toast layered with smooth ricotta, thin apple slices, and honey whisked warm with fragrant ground anise seed.",
+      "image": "anise-seed/anise-seed-breakfast-ricotta-fig-toast.webp",
+      "image_alt": "Whole grain toast is topped with whipped ricotta, thin apple slices, honey, and chopped walnuts.",
       "ingredients": ["anise seed", "whole grain bread", "ricotta", "apple", "honey", "walnut"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.125, "unit": "tsp", "item": "ground anise seed" },
@@ -104,6 +110,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Fluffy blender rolled-oat and banana pancakes warmly perfumed with ground anise seed and cinnamon, served with berries and yogurt.",
+      "image": "anise-seed/anise-seed-breakfast-spiced-banana-pancakes.webp",
+      "image_alt": "A stack of golden banana oat pancakes is served with yogurt and a mix of fresh berries.",
       "ingredients": ["anise seed", "oats", "banana", "egg", "milk", "baking powder", "olive oil"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.5, "unit": "tsp", "item": "ground anise seed" },
@@ -136,6 +144,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead creamy overnight oats inspired by Lebanese meghli spice blends: oat milk, chia seeds, chopped dates, cinnamon, and ground anise seed.",
+      "image": "anise-seed/anise-seed-breakfast-overnight-date-chia-oats.webp",
+      "image_alt": "A clear jar holds creamy overnight oats studded with chia seeds, dates, and ground spices.",
       "ingredients": ["anise seed", "oats", "almond milk", "chia seed", "date", "cinnamon"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.35, "unit": "tsp", "item": "ground anise seed" },
@@ -167,6 +177,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Silky orange carrot and red lentil soup delicately spiced with ground anise seed, sweet onion, olive oil, and fresh orange juice.",
+      "image": "anise-seed/anise-seed-lunch-velvet-carrot-anise-soup.webp",
+      "image_alt": "A ceramic bowl holds smooth orange carrot and anise soup with a gentle ladle swirl.",
       "ingredients": ["anise seed", "carrot", "red lentils", "onion", "orange", "vegetable broth", "olive oil"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.5, "unit": "tsp", "item": "ground anise seed" },
@@ -199,6 +211,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized butternut squash and chickpeas roasted with ground anise seed, cumin, and olive oil over fluffy quinoa and baby spinach.",
+      "image": "anise-seed/anise-seed-lunch-moroccan-chickpea-squash-bowl.webp",
+      "image_alt": "Roasted squash cubes and spiced chickpeas sit on warm quinoa and a bed of spinach.",
       "ingredients": ["anise seed", "butternut squash", "chickpea", "quinoa", "cumin", "olive oil", "spinach"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.5, "unit": "tsp", "item": "ground anise seed" },
@@ -231,6 +245,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-bright no-cook Mediterranean salad layering cooked beets, navel orange, baby spinach, and walnuts in a ground anise-citrus dressing.",
+      "image": "anise-seed/anise-seed-lunch-citrus-beet-anise-salad.webp",
+      "image_alt": "Steamed beet cubes and orange segments are tossed with spinach and finely chopped walnuts.",
       "ingredients": ["anise seed", "beet", "orange", "spinach", "walnut", "olive oil", "lemon"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -263,6 +279,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Cozy, mild one-pan lunch simmering creamy cannellini beans with crushed tomatoes, garlic, olive oil, baby spinach, and ground anise seed.",
+      "image": "anise-seed/anise-seed-lunch-warm-white-bean-tomato-anise.webp",
+      "image_alt": "Creamy white beans and wilted spinach are nestled in a chunky red tomato stew.",
       "ingredients": ["anise seed", "cannellini beans", "tomato", "garlic", "olive oil", "spinach"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.35, "unit": "tsp", "item": "ground anise seed" },
@@ -294,6 +312,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Light Vietnamese-inspired pho-style broth bowl warming shredded poached chicken, rice noodles, spinach, ginger, cinnamon, and ground anise seed.",
+      "image": "anise-seed/anise-seed-lunch-spiced-chicken-citrus-rice-bowl.webp",
+      "image_alt": "Shredded poached chicken, fine rice noodles, and baby spinach sit in a clear ginger anise broth.",
       "ingredients": ["anise seed", "chicken", "chicken broth", "rice noodles", "ginger", "cinnamon", "spinach"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -326,6 +346,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Moist boneless chicken thighs simmered in fresh orange juice, chicken broth, garlic, olive oil, and warm ground anise seed until fork-tender.",
+      "image": "anise-seed/anise-seed-dinner-braised-anise-orange-chicken.webp",
+      "image_alt": "Braised chicken pieces with a glossy orange zest sauce are served over fluffy couscous.",
       "ingredients": ["anise seed", "chicken", "orange", "chicken broth", "garlic", "olive oil", "thyme"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.5, "unit": "tsp", "item": "ground anise seed" },
@@ -358,6 +380,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Sweet diagonal carrot coins and flaky salmon fillets baked on one sheet pan with extra-virgin olive oil, garlic, lemon, and fragrant ground anise seed.",
+      "image": "anise-seed/anise-seed-dinner-citrus-anise-baked-salmon.webp",
+      "image_alt": "Two baked anise and lemon salmon portions are served on a bed of caramelized carrot slices.",
       "ingredients": ["anise seed", "salmon", "carrot", "olive oil", "garlic", "lemon"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.5, "unit": "tsp", "item": "ground anise seed", "note": "divided" },
@@ -389,6 +413,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Italian sausage-flavored lean ground turkey ragu created cleanly from scratch with ground anise seed, garlic, oregano, and crushed tomatoes over short pasta.",
+      "image": "anise-seed/anise-seed-dinner-italian-turkey-anise-pasta.webp",
+      "image_alt": "Short rigatoni tubes are tossed through a chunky cooked turkey, tomato, and anise ragù.",
       "ingredients": ["anise seed", "ground turkey", "pasta", "tomato", "garlic", "oregano", "olive oil"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.75, "unit": "tsp", "item": "ground anise seed" },
@@ -421,6 +447,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Tender seared pork tenderloin medallions bathed in a mild pan sauce of softened sweet apples, onion, broth, and fragrant ground anise seed.",
+      "image": "anise-seed/anise-seed-dinner-aromatic-pork-apple-skillet.webp",
+      "image_alt": "Browned pork medallions sit among tender apple slices and onions in a glossy pan sauce.",
       "ingredients": ["anise seed", "pork tenderloin", "apple", "onion", "chicken broth", "olive oil"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.5, "unit": "tsp", "item": "ground anise seed" },
@@ -452,6 +480,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Velvety plant-based stew simmering peeled diced eggplant, brown lentils, tomatoes, cinnamon, and ground anise seed until rich and tender.",
+      "image": "anise-seed/anise-seed-dinner-braised-eggplant-lentil-anise.webp",
+      "image_alt": "Eggplant, lentils, and tomato stew are spooned over fluffy couscous in a shallow bowl.",
       "ingredients": ["anise seed", "eggplant", "lentils", "tomato", "cinnamon", "olive oil", "onion"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.5, "unit": "tsp", "item": "ground anise seed" },
@@ -484,6 +514,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety chai-inspired breakfast smoothie blending ripe pear, rolled oats, oat milk, cinnamon, vanilla, and sweet ground anise seed.",
+      "image": "anise-seed/anise-seed-smoothie-pear-chai-oat.webp",
+      "image_alt": "A pale beige pear, oat, and anise smoothie fills a clear glass with a thin foamy rim.",
       "ingredients": ["anise seed", "pear", "oats", "oat milk", "cinnamon", "vanilla"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -515,6 +547,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny citrus smoothie uniting fresh sweet orange, Greek yogurt, milk, vanilla, frozen banana, and a gentle pinch of ground anise seed.",
+      "image": "anise-seed/anise-seed-smoothie-orange-vanilla-creamsicle.webp",
+      "image_alt": "A pale orange yogurt and anise creamsicle smoothie fills a short clear tumbler on stone.",
       "ingredients": ["anise seed", "orange", "greek yogurt", "milk", "banana", "vanilla"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.125, "unit": "tsp", "item": "ground anise seed" },
@@ -546,6 +580,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cozy autumn-spiced dairy-free blend pairing crisp sweet apple, Medjool date, almond milk, almond butter, and aromatic ground anise seed.",
+      "image": "anise-seed/anise-seed-smoothie-apple-date-spice.webp",
+      "image_alt": "A tall straight glass holds a tan apple and date almond smoothie with fine spice flecks.",
       "ingredients": ["anise seed", "apple", "date", "almond milk", "almond butter", "ice"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -577,6 +613,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety purple cultured smoothie combining plain kefir, frozen blueberries, ripe banana, honey, and a soothing whisper of ground anise seed.",
+      "image": "anise-seed/anise-seed-smoothie-blueberry-anise-kefir.webp",
+      "image_alt": "A deep purple blueberry and kefir anise smoothie fills a clear tumbler with a smooth surface.",
       "ingredients": ["anise seed", "blueberry", "kefir", "banana", "honey"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.125, "unit": "tsp", "item": "ground anise seed" },
@@ -607,6 +645,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich bakery-inspired smoothie uniting frozen dark cherries, unsweetened cocoa, frozen banana, oat milk, and warm ground anise seed.",
+      "image": "anise-seed/anise-seed-smoothie-cherry-cocoa-anise.webp",
+      "image_alt": "A dark garnet cherry and cocoa shake sits in a plain tumbler with a lightly frothy top.",
       "ingredients": ["anise seed", "cherry", "cocoa powder", "banana", "oat milk"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -637,6 +677,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Beloved Middle Eastern soothing anise infusion steeped gently with honey and freshly squeezed lemon juice, strained silky and poured over ice.",
+      "image": "anise-seed/anise-seed-juice-levantine-yansoon-lemon-cooler.webp",
+      "image_alt": "A tall clear glass holds pale yellow lemon and anise yansoon with several ice cubes.",
       "ingredients": ["anise seed", "lemon", "honey", "water", "ice"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.5, "unit": "tsp", "item": "ground anise seed" },
@@ -667,6 +709,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Freshly squeezed sweet orange juice lifted with a delicate strained infusion of ground anise seed and a splash of sparkling water.",
+      "image": "anise-seed/anise-seed-juice-orange-anise-mediterranean.webp",
+      "image_alt": "A bright golden orange and anise press with fine bubbles is served over ice in a clear glass.",
       "ingredients": ["anise seed", "orange", "water", "sparkling water", "ice"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.35, "unit": "tsp", "item": "ground anise seed" },
@@ -697,6 +741,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Crisp unfiltered apple cider infused briefly with ground anise seed and cinnamon, strained clean, brightened with lemon, and poured over ice.",
+      "image": "anise-seed/anise-seed-juice-spiced-apple-cider-anise.webp",
+      "image_alt": "Amber apple cider and anise cooler fills a short clear glass with ice across the top.",
       "ingredients": ["anise seed", "apple", "cinnamon", "lemon", "ice"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.5, "unit": "tsp", "item": "ground anise seed" },
@@ -727,6 +773,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Gentle pure pear juice paired with freshly steeped strained anise seed tea, crisp lemon juice, and a touch of fresh ginger.",
+      "image": "anise-seed/anise-seed-juice-pear-ginger-anise-press.webp",
+      "image_alt": "A pale pear and ginger anise press fills a clear tumbler with a few ice cubes.",
       "ingredients": ["anise seed", "pear", "ginger", "lemon", "water", "ice"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.35, "unit": "tsp", "item": "ground anise seed" },
@@ -758,6 +806,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Jewel-red Middle Eastern-inspired refresher combining 100% pomegranate juice, chilled steeped anise tea, spearmint, and sparkling water.",
+      "image": "anise-seed/anise-seed-juice-pomegranate-anise-tonic.webp",
+      "image_alt": "A ruby pomegranate and anise tonic shows spearmint leaves and clear ice in a short glass.",
       "ingredients": ["anise seed", "pomegranate", "spearmint", "water", "sparkling water", "ice"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.35, "unit": "tsp", "item": "ground anise seed" },
@@ -789,6 +839,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Creamy quick-cooking barley gently simmered with ground anise seed, cinnamon, and orange zest, finished with juicy blueberries and a drizzle of cold-pressed walnut oil.",
+      "image": "anise-seed/anise-seed-syn-breakfast-barley-blueberry-walnut.webp",
+      "image_alt": "Creamy pearl barley porridge is studded with blueberries and finished with orange zest and walnut oil.",
       "ingredients": ["anise seed", "barley", "blueberry", "cinnamon", "orange", "walnut oil", "milk"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.35, "unit": "tsp", "item": "ground anise seed" },
@@ -821,6 +873,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Velvety rolled oats sweetened naturally with mashed ripe banana and spiced with ground anise seed and cinnamon, swirled with melted dark chocolate and flaxseed oil.",
+      "image": "anise-seed/anise-seed-syn-breakfast-banana-dark-choc-flax-oats.webp",
+      "image_alt": "Banana slices rest on warm chocolate and anise oats with dark melted ribbons through the bowl.",
       "ingredients": ["anise seed", "banana", "dark chocolate", "cinnamon", "flaxseed oil", "oats", "milk"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -853,6 +907,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Golden saffron-scented sweet cherries gently warmed with ground anise seed, clove, and orange juice, spooned over cool Greek yogurt with a touch of walnut oil.",
+      "image": "anise-seed/anise-seed-syn-breakfast-saffron-cherry-yogurt-bowl.webp",
+      "image_alt": "Warm saffron cherries are spooned over thick Greek yogurt with a glossy colored syrup.",
       "ingredients": ["anise seed", "saffron", "cherry", "clove", "orange", "walnut oil", "greek yogurt"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -885,6 +941,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool whipped ricotta laced with ground anise seed and extra-virgin olive oil, topped with juicy cantaloupe, tender raspberries, orange zest, and chopped spearmint.",
+      "image": "anise-seed/anise-seed-syn-breakfast-cantaloupe-spearmint-ricotta.webp",
+      "image_alt": "Cantaloupe chunks, raspberries, and chopped spearmint top a bowl of whipped ricotta.",
       "ingredients": ["anise seed", "cantaloupe", "raspberry", "spearmint", "orange", "olive oil", "ricotta"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -917,6 +975,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Italian cafe-inspired whole-grain toast spread with ricotta whisked with strong brewed coffee, ground anise seed, and cinnamon, crowned with ripe banana and dark chocolate shavings.",
+      "image": "anise-seed/anise-seed-syn-breakfast-coffee-cinnamon-banana-toast.webp",
+      "image_alt": "Ricotta toast is topped with banana slices and a scattering of finely grated dark chocolate.",
       "ingredients": ["anise seed", "coffee", "cinnamon", "banana", "dark chocolate", "ricotta", "whole grain bread"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -949,6 +1009,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Restorative aromatic broth simmering shredded chicken, tender quick barley, sliced celery stalk, fresh ginger, ground anise seed, olive oil, and cracked black pepper.",
+      "image": "anise-seed/anise-seed-syn-lunch-barley-chicken-celery-broth.webp",
+      "image_alt": "Pearl barley, shredded chicken, and sliced celery sit in a bowl of warm golden anise broth.",
       "ingredients": ["anise seed", "chicken", "barley", "celery stalk", "ginger", "olive oil", "black pepper", "chicken broth"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.5, "unit": "tsp", "item": "ground anise seed" },
@@ -982,6 +1044,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Mediterranean warm barley bowl tossed with flaked cooked salmon, crisp diced celery stalk, sweet orange segments, ground anise seed, crushed fennel seed, and extra-virgin olive oil.",
+      "image": "anise-seed/anise-seed-syn-lunch-fennel-orange-olive-salmon.webp",
+      "image_alt": "Salmon flakes, orange segments, and diced celery are tossed into warm pearl barley in a bowl.",
       "ingredients": ["anise seed", "salmon", "fennel seed", "orange", "celery stalk", "barley", "olive oil"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -1014,6 +1078,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Silky golden red lentil and carrot soup bloomed in olive oil with ground anise seed, turmeric, cumin, fresh ginger, and black pepper, finished with fresh cilantro.",
+      "image": "anise-seed/anise-seed-syn-lunch-turmeric-cumin-carrot-lentil.webp",
+      "image_alt": "A velvety golden red lentil soup is speckled with spices and finished with chopped cilantro.",
       "ingredients": ["anise seed", "turmeric", "cumin", "ginger", "olive oil", "black pepper", "cilantro", "red lentils", "carrot"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.35, "unit": "tsp", "item": "ground anise seed" },
@@ -1048,6 +1114,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender diced poached chicken tossed with halved red grapes, crisp celery stalk, fresh thyme, ground anise seed, yogurt, and aromatic walnut oil.",
+      "image": "anise-seed/anise-seed-syn-lunch-grape-thyme-walnut-chicken.webp",
+      "image_alt": "A slice of toasted whole grain bread supports lettuce and a creamy chicken and red grape salad.",
       "ingredients": ["anise seed", "chicken", "grape", "thyme", "walnut oil", "celery stalk", "greek yogurt"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -1080,6 +1148,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant Levantine grain bowl layering tender barley and warm chickpeas with tangy sumac, ground anise seed, cumin, crisp celery stalk, fresh spearmint, and olive oil.",
+      "image": "anise-seed/anise-seed-syn-lunch-sumac-celery-barley-chickpea.webp",
+      "image_alt": "Warm barley and chickpeas are tossed with sliced celery, chopped spearmint, and tangy ground sumac.",
       "ingredients": ["anise seed", "sumac", "celery stalk", "barley", "olive oil", "spearmint", "cumin", "chickpeas"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -1113,6 +1183,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Silky olive-oil poached salmon fillets bathed in a golden Provençal broth of saffron threads, ground anise seed, crushed fennel seed, orange juice, and tender celery stalk.",
+      "image": "anise-seed/anise-seed-syn-dinner-saffron-salmon-fennel-olive.webp",
+      "image_alt": "Two poached salmon portions rest on softened pieces of fennel in a golden saffron anise broth.",
       "ingredients": ["anise seed", "salmon", "saffron", "fennel seed", "olive oil", "orange", "celery stalk"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.35, "unit": "tsp", "item": "ground anise seed" },
@@ -1145,6 +1217,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "One-skillet tender chicken braised in orange juice and olive oil with ground anise seed, fragrant rosemary, cracked black pepper, and creamy quick-cooking barley.",
+      "image": "anise-seed/anise-seed-syn-dinner-rosemary-orange-chicken-barley.webp",
+      "image_alt": "Tender braised chicken pieces and pearl barley fill a shallow bowl with visible orange zest.",
       "ingredients": ["anise seed", "chicken", "rosemary", "orange", "olive oil", "barley", "black pepper", "chicken broth"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.5, "unit": "tsp", "item": "ground anise seed" },
@@ -1178,6 +1252,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Mild Asian-inspired skillet chicken perfumed with ground anise seed, cinnamon, clove, grated fresh ginger, tender sliced celery stalk, and a finish of toasted sesame oil.",
+      "image": "anise-seed/anise-seed-syn-dinner-ginger-sesame-sichuan-chicken.webp",
+      "image_alt": "Golden strips of chicken and sliced celery are served over white rice with a glossy sesame finish.",
       "ingredients": ["anise seed", "chicken", "ginger", "cinnamon", "clove", "sesame oil", "celery stalk", "rice"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.35, "unit": "tsp", "item": "ground anise seed" },
@@ -1211,6 +1287,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Hearty plant-based Tuscan stew simmering cannellini beans, quick pearl barley, and diced celery stalk with ground anise seed, fragrant sage, thyme, olive oil, and black pepper.",
+      "image": "anise-seed/anise-seed-syn-dinner-thyme-sage-barley-white-bean.webp",
+      "image_alt": "Soft white beans, tender barley, and sliced celery fill a bowl of sage and thyme stew.",
       "ingredients": ["anise seed", "sage", "thyme", "barley", "olive oil", "celery stalk", "black pepper", "white beans", "vegetable broth"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.35, "unit": "tsp", "item": "ground anise seed" },
@@ -1245,6 +1323,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Oven-baked omega-3 salmon brushed with extra-virgin olive oil and a fragrant Levantine blend of ground anise seed, cumin, tangy sumac, and nigella seed, topped with fresh cilantro.",
+      "image": "anise-seed/anise-seed-syn-dinner-sumac-cumin-nigella-salmon.webp",
+      "image_alt": "Two salmon portions have a toasted spice crust and a scattering of chopped fresh cilantro.",
       "ingredients": ["anise seed", "salmon", "cumin", "sumac", "nigella seed", "olive oil", "cilantro"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -1277,6 +1357,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep-purple polyphenol smoothie blending juicy blueberries, ripe banana, ground anise seed, warming cinnamon, oat milk, and cold-pressed flaxseed oil.",
+      "image": "anise-seed/anise-seed-syn-smoothie-blueberry-banana-flax.webp",
+      "image_alt": "A tall clear glass holds a deep purple blueberry, banana, and ground anise smoothie.",
       "ingredients": ["anise seed", "blueberry", "banana", "cinnamon", "flaxseed oil", "oat milk"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -1308,6 +1390,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cafe-style chilled smoothie blending pitted sweet cherries, ripe banana, cooled brewed coffee, melted dark chocolate, ground anise seed, and cinnamon.",
+      "image": "anise-seed/anise-seed-syn-smoothie-dark-choc-cherry-coffee.webp",
+      "image_alt": "A frothy mocha-brown cherry, chocolate, and coffee smoothie fills a tall clear glass.",
       "ingredients": ["anise seed", "dark chocolate", "cherry", "coffee", "banana", "cinnamon", "milk"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -1340,6 +1424,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cooling pastel-orange smoothie blending sweet cantaloupe, fresh orange juice, grated ginger, fresh spearmint, ground anise seed, yogurt, and flaxseed oil.",
+      "image": "anise-seed/anise-seed-syn-smoothie-cantaloupe-ginger-spearmint.webp",
+      "image_alt": "A peach-colored cantaloupe, ginger, and yogurt smoothie fills a short glass with a fine layer of bubbles.",
       "ingredients": ["anise seed", "cantaloupe", "ginger", "spearmint", "orange", "flaxseed oil", "greek yogurt"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -1372,6 +1458,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright probiotic smoothie blending ruby raspberries, peeled sweet orange, calming fresh lemon balm, ripe banana, ground anise seed, and plain kefir.",
+      "image": "anise-seed/anise-seed-syn-smoothie-raspberry-orange-lemon-balm.webp",
+      "image_alt": "A bright pink raspberry, orange, and kefir smoothie fills a plain glass on pale stone.",
       "ingredients": ["anise seed", "raspberry", "orange", "lemon balm", "banana", "kefir"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -1403,6 +1491,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Chilled masala-chai smoothie built on brewed black tea, creamy banana, rolled oats, ground anise seed, clove, cinnamon, and grated ginger.",
+      "image": "anise-seed/anise-seed-syn-smoothie-black-tea-banana-clove.webp",
+      "image_alt": "A creamy tan black tea, banana, and oat smoothie shows fine foam in a short tumbler.",
       "ingredients": ["anise seed", "black tea", "banana", "clove", "cinnamon", "ginger", "oats", "milk"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -1436,6 +1526,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Crisp iced botanical press steeping black tea with ground anise seed and fresh ginger, poured bright over sweet orange juice and muddled spearmint.",
+      "image": "anise-seed/anise-seed-syn-juice-black-tea-orange-spearmint.webp",
+      "image_alt": "An amber orange black tea press with ice and bruised spearmint leaves fills a tall glass.",
       "ingredients": ["anise seed", "black tea", "orange", "spearmint", "ginger", "ice"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.35, "unit": "tsp", "item": "ground anise seed" },
@@ -1467,6 +1559,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Jewel-purple botanical refresher blending 100% Concord grape juice with a strained warm infusion of anise seed, fennel seed, ginger, and calming lemon balm.",
+      "image": "anise-seed/anise-seed-syn-juice-grape-lemon-balm-fennel.webp",
+      "image_alt": "A deep ruby grape, fennel, and anise cooler is served over ice in a clear tumbler.",
       "ingredients": ["anise seed", "grape", "fennel seed", "lemon balm", "ginger", "water", "ice"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -1499,6 +1593,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Crisp spa-style juice blending ripe cantaloupe, fresh celery stalk, and orange juice with strained steeped anise seed tea and cool spearmint.",
+      "image": "anise-seed/anise-seed-syn-juice-cantaloupe-celery-spearmint.webp",
+      "image_alt": "A glass of golden cantaloupe, celery, and anise juice is served over a few ice cubes.",
       "ingredients": ["anise seed", "cantaloupe", "celery stalk", "spearmint", "orange", "water", "ice"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -1531,6 +1627,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Mull-spiced chilled tonic pairing 100% tart cherry juice and sweet orange juice with a cleanly strained infusion of anise seed, ground clove, and cinnamon.",
+      "image": "anise-seed/anise-seed-syn-juice-cherry-clove-cinnamon-tonic.webp",
+      "image_alt": "A crimson tart cherry and cinnamon anise cooler fills a clear glass with ice near the top.",
       "ingredients": ["anise seed", "cherry", "clove", "cinnamon", "orange", "water", "ice"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },
@@ -1563,6 +1661,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Jewel-toned berry press blending juicy blueberries and raspberries with a chilled herbal infusion of anise seed, fresh lemon balm, and grated ginger, strained silky.",
+      "image": "anise-seed/anise-seed-syn-juice-blueberry-raspberry-lemon-balm.webp",
+      "image_alt": "A deep red blueberry and raspberry press shows fine bubbles around the ice in a clear tumbler.",
       "ingredients": ["anise seed", "blueberry", "raspberry", "lemon balm", "ginger", "water", "ice"],
       "ingredient_details": [
         { "key": "anise seed", "amount": 0.25, "unit": "tsp", "item": "ground anise seed" },

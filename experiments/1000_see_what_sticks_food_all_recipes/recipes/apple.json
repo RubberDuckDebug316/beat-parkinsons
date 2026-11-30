@@ -11,6 +11,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Creamy toasted buckwheat groats topped with fork-tender cinnamon-ginger stewed apples, sweet date ribbons, slivered almonds, and a silky swirl of walnut oil.",
+      "image": "apple/apple-breakfast-cinnamon-ginger-buckwheat-porridge.webp",
+      "image_alt": "Tender diced apples and sliced almonds crown a bowl of creamy cinnamon ginger buckwheat porridge.",
       "ingredients": [
         "apple",
         "buckwheat groats",
@@ -105,6 +107,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Sweet orchard apple halves baked meltingly tender and filled with finely chopped dried apricots, chia seeds, warm clove, cinnamon, and lightly toasted almonds.",
+      "image": "apple/apple-breakfast-baked-apricot-chia-halves.webp",
+      "image_alt": "Four tender baked apple halves are filled with apricot, chia, and toasted almond crumble.",
       "ingredients": [
         "apple",
         "apricot",
@@ -199,6 +203,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender, naturally sweet buckwheat griddle cakes folded with finely grated apple, mashed banana, bright orange zest, and warming cinnamon.",
+      "image": "apple/apple-breakfast-caramelized-banana-buckwheat-pancakes.webp",
+      "image_alt": "Four golden apple and buckwheat pancakes sit on a pale ceramic plate with a warm linen background.",
       "ingredients": [
         "apple",
         "banana",
@@ -294,6 +300,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Zero-cook chilled morning jars layering pre-cooked soft pearl barley with grated sweet apple, finely chopped dates, cinnamon, sliced almonds, and flaxseed oil.",
+      "image": "apple/apple-breakfast-overnight-barley-flax-jar.webp",
+      "image_alt": "A clear jar holds creamy apple and date barley porridge topped with slivered almonds.",
       "ingredients": [
         "apple",
         "barley",
@@ -380,6 +388,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "A comforting one-skillet morning hash combining diced sweet-tart apple, tender cubed butternut squash, shredded cooked chicken, rosemary, and thyme.",
+      "image": "apple/apple-breakfast-savory-chicken-squash-rosemary-hash.webp",
+      "image_alt": "Shredded chicken, golden butternut squash cubes, and diced apple are tossed into a warm rosemary hash.",
       "ingredients": [
         "apple",
         "butternut squash",
@@ -473,6 +483,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender apple wedges gently simmered in fragrant chamomile infusion with cinnamon, spooned warm over creamy almond yogurt with fresh blueberries and chia seeds.",
+      "image": "apple/apple-breakfast-chamomile-poached-yogurt-bowl.webp",
+      "image_alt": "Poached apple slices, blueberries, chia seeds, and sliced almonds sit over creamy yogurt with chamomile syrup.",
       "ingredients": [
         "apple",
         "chamomile",
@@ -560,6 +572,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "A warm, softly spiced single-serve oat-and-almond mug muffin studded with finely grated apple, sweet carrot, golden turmeric, and fresh ginger.",
+      "image": "apple/apple-breakfast-golden-turmeric-carrot-mug-muffin.webp",
+      "image_alt": "A ceramic mug holds a golden apple and carrot mug muffin with a puffed, textured top.",
       "ingredients": [
         "apple",
         "carrot",
@@ -665,6 +679,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Nordic-inspired toasted sourdough layered with silky smoked salmon, paper-thin apple and cucumber slices, peppery arugula, crushed dill seed, and olive oil.",
+      "image": "apple/apple-breakfast-smoked-salmon-dill-tartine.webp",
+      "image_alt": "Quartered toast pieces carry smoked salmon, thin apple slices, crisp cucumber, and a scattering of dill seed.",
       "ingredients": [
         "apple",
         "salmon",
@@ -758,6 +774,8 @@
       "cook_minutes": 30,
       "servings": 4,
       "summary": "A sliceable, custardy warm oat bake bursting with diced sweet apples, juicy pitted dark cherries, cinnamon, clove, dark chocolate nibs, and walnut oil.",
+      "image": "apple/apple-breakfast-spiced-cherry-dark-chocolate-oat-bake.webp",
+      "image_alt": "Dark cherries, diced apple, and melted chocolate are baked into oatmeal in a square ceramic dish.",
       "ingredients": [
         "apple",
         "cherry",
@@ -857,6 +875,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "A luxurious, naturally comforting Persian-style warm breakfast bowl blending cooked brown rice with saffron-infused almond milk, tender diced apple, dates, and cashew cream.",
+      "image": "apple/apple-breakfast-saffron-cashew-morning-rice.webp",
+      "image_alt": "Stewed apple pieces and saffron strands sit in a creamy golden rice porridge with cashew butter.",
       "ingredients": [
         "apple",
         "brown rice",
@@ -944,6 +964,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "A velvety golden soup simmering sweet orchard apples with tender butternut squash, fresh ginger, fragrant sage, turmeric, and a crack of black pepper.",
+      "image": "apple/apple-lunch-butternut-ginger-sage-veloute.webp",
+      "image_alt": "A bowl of smooth golden butternut squash and apple soup has a soft swirl on the surface.",
       "ingredients": [
         "apple",
         "butternut squash",
@@ -1037,6 +1059,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A bright, café-style chicken salad tossing tender shredded chicken with finely diced sweet apple, crisp celery stalk, fresh tarragon, sliced almonds, and walnut oil dressing.",
+      "image": "apple/apple-lunch-rotisserie-chicken-celery-tarragon-salad.webp",
+      "image_alt": "Shredded chicken, diced apple, and celery are tossed in creamy tarragon dressing with toasted sliced almonds.",
       "ingredients": [
         "apple",
         "chicken",
@@ -1130,6 +1154,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Gently smashed golden chickpeas warmed in olive oil with sweet diced apple, finely grated carrot, mild cumin, coriander seed, turmeric, and bright cilantro inside soft wraps.",
+      "image": "apple/apple-lunch-curried-chickpea-carrot-wrap.webp",
+      "image_alt": "Two whole grain wrap halves reveal spiced chickpeas, grated carrot, fresh cilantro, and diced apple.",
       "ingredients": [
         "apple",
         "chickpeas",
@@ -1230,6 +1256,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A vibrant midday grain bowl pairing warm brown rice with tender ready-to-eat ruby beets, shaved sweet apple, baby arugula, citrusy sumac, almonds, and walnut oil.",
+      "image": "apple/apple-lunch-arugula-beetroot-sumac-grain-bowl.webp",
+      "image_alt": "Thin apple slices, ruby beet cubes, and toasted almonds top brown rice and peppery arugula.",
       "ingredients": [
         "apple",
         "arugula",
@@ -1323,6 +1351,8 @@
       "cook_minutes": 28,
       "servings": 4,
       "summary": "A soothing, subtly sweet-savory broth brimming with plump pearl barley, softened sweet apples, diced carrots, celery stalk, toasted fennel seed, and thyme.",
+      "image": "apple/apple-lunch-fennel-seed-barley-apple-soup.webp",
+      "image_alt": "Soft apple pieces, diced carrots, and pearl barley sit in a warm fennel-scented broth.",
       "ingredients": [
         "apple",
         "barley",
@@ -1425,6 +1455,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A crisp, refreshing Japanese-inspired chilled rice bowl combining tender cooked salmon, matchstick apple and cucumber, aromatic shiso leaves, ginger, and toasted sesame oil.",
+      "image": "apple/apple-lunch-salmon-cucumber-shiso-rice-salad.webp",
+      "image_alt": "Salmon flakes, cucumber rounds, and shredded apple sit over brown rice topped with fresh shiso ribbons.",
       "ingredients": [
         "apple",
         "salmon",
@@ -1520,6 +1552,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender oven-roasted broccoli florets tossed warm with shredded sweet apple, sweet carrot ribbons, celery seed, black pepper, and a silky lemon-cashew drizzle.",
+      "image": "apple/apple-lunch-roasted-broccoli-cashew-apple-slaw.webp",
+      "image_alt": "Roasted broccoli florets, shredded carrots, and grated apple are coated with a creamy cashew dressing.",
       "ingredients": [
         "apple",
         "broccoli",
@@ -1612,6 +1646,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Nutty toasted buckwheat pilaf sautéed with sliced button mushrooms, caramelized diced apple, earthy thyme, sage, olive oil, and freshly cracked black pepper.",
+      "image": "apple/apple-lunch-mushroom-thyme-buckwheat-pilaf.webp",
+      "image_alt": "Cooked buckwheat is tossed with tender button mushroom slices, diced apple, and fresh thyme.",
       "ingredients": [
         "apple",
         "button mushroom",
@@ -1705,6 +1741,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "A sunny 15-minute skillet bowl warming jarred artichoke hearts, creamy white beans, diced crisp apple, orange zest, rosemary, olive oil, and wilted baby arugula.",
+      "image": "apple/apple-lunch-mediterranean-artichoke-white-bean-toss.webp",
+      "image_alt": "Tender artichoke quarters, white beans, diced apple, and wilted arugula fill a shallow ceramic bowl.",
       "ingredients": [
         "apple",
         "artichoke",
@@ -1799,6 +1837,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Aromatic warm chicken tossed with crisp sweet bell pepper, diced apple, toasted curry leaves, turmeric, fresh ginger, and crunchy sliced almonds over tender butter lettuce.",
+      "image": "apple/apple-lunch-curry-leaf-bell-pepper-chicken-cups.webp",
+      "image_alt": "Soft lettuce cups hold curry-leaf chicken, diced red pepper, apple pieces, and sliced almonds.",
       "ingredients": [
         "apple",
         "chicken",
@@ -1900,6 +1940,8 @@
       "cook_minutes": 28,
       "servings": 4,
       "summary": "Succulent boneless chicken thighs gently braised in apple cider with sliced sweet-tart apples, celery stalk, fresh sage, crushed fennel seed, and black pepper.",
+      "image": "apple/apple-dinner-cider-braised-chicken-sage-fennel.webp",
+      "image_alt": "Braised chicken thighs sit among tender apple slices and fennel in a glossy cider pan sauce.",
       "ingredients": [
         "apple",
         "chicken",
@@ -1994,6 +2036,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Flaky oven-baked salmon fillets roasted alongside caramelized apple wedges, tender broccoli florets, coin-sliced carrots, thyme, and olive oil on a single parchment pan.",
+      "image": "apple/apple-dinner-sheet-pan-salmon-broccoli-carrots.webp",
+      "image_alt": "Herb-baked salmon fillets are plated with roasted broccoli, carrot rounds, and slices of apple.",
       "ingredients": [
         "apple",
         "salmon",
@@ -2087,6 +2131,8 @@
       "cook_minutes": 75,
       "servings": 4,
       "summary": "Meltingly tender stew beef gently braised with grated sweet apple, diced carrots, sweet bell pepper, aromatic caraway seeds, and bay leaf until rich and velvety.",
+      "image": "apple/apple-dinner-caraway-beef-apple-stew.webp",
+      "image_alt": "Tender shredded beef, carrots, and pieces of apple fill a bowl of rich caraway stew.",
       "ingredients": [
         "apple",
         "beef",
@@ -2187,6 +2233,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Sweet roasted apples, tender halved Brussels sprouts, and golden chickpeas crisped with rosemary and olive oil, finished warm with citrusy sumac and fragrant walnut oil.",
+      "image": "apple/apple-dinner-sheet-pan-brussels-chickpea-sumac.webp",
+      "image_alt": "Roasted Brussels sprouts, apple pieces, and chickpeas are tossed with dark red ground sumac.",
       "ingredients": [
         "apple",
         "brussels sprouts",
@@ -2281,6 +2329,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "A fragrant golden one-skillet supper simmering tender chicken pieces with diced sweet apples, ginger, turmeric, saffron broth, cooked brown rice, and fresh cilantro.",
+      "image": "apple/apple-dinner-saffron-ginger-chicken-brown-rice.webp",
+      "image_alt": "Golden saffron rice is tossed with tender chicken, diced apple, and chopped fresh cilantro.",
       "ingredients": [
         "apple",
         "chicken",
@@ -2382,6 +2432,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Tender olive-oil-roasted salmon fillets resting over a naturally sweet, pillowy mash of steamed butternut squash, soft apple, sage, and rosemary.",
+      "image": "apple/apple-dinner-baked-salmon-apple-squash-mash.webp",
+      "image_alt": "A baked salmon fillet rests on a spoonful of golden apple and butternut squash mash.",
       "ingredients": [
         "apple",
         "salmon",
@@ -2477,6 +2529,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "An aromatic North African-inspired stew simmering chickpeas, sweet orchard apples, and plump dried apricots with cinnamon, cumin, and coriander seed over warm barley.",
+      "image": "apple/apple-dinner-moroccan-chickpea-apricot-apple-tagine.webp",
+      "image_alt": "Chickpeas, tender apple, and soft apricots are served as a tagine over cooked pearl barley.",
       "ingredients": [
         "apple",
         "chickpeas",
@@ -2579,6 +2633,8 @@
       "cook_minutes": 45,
       "servings": 4,
       "summary": "A comforting stovetop pot melding tender ground or finely diced lean beef, earthy button mushrooms, diced apple, plump pearl barley, thyme, and bay leaf.",
+      "image": "apple/apple-dinner-beef-mushroom-barley-apple-pot.webp",
+      "image_alt": "Ground beef, sliced button mushrooms, and diced apple are stirred into a warm pearl barley stew.",
       "ingredients": [
         "apple",
         "beef",
@@ -2678,6 +2734,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Bistro-style tender chicken cutlets pan-seared in olive oil and finished with golden apple slices, tender asparagus tips, fresh tarragon, and a light savory pan jus.",
+      "image": "apple/apple-dinner-chicken-asparagus-tarragon-jus.webp",
+      "image_alt": "Golden chicken portions with tender asparagus and apple slices are served in a light tarragon jus.",
       "ingredients": [
         "apple",
         "chicken",
@@ -2764,6 +2822,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "A mild, soothing golden curry simmering diced sweet apples and tender carrot coins in creamy coconut milk with fresh ginger, turmeric, cumin, coriander seed, and cashews.",
+      "image": "apple/apple-dinner-carrot-cashew-coconut-curry.webp",
+      "image_alt": "Carrot rounds and tender apple pieces sit in golden coconut curry topped with chopped cashews beside rice.",
       "ingredients": [
         "apple",
         "carrot",
@@ -2863,6 +2923,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy chilled smoothie capturing classic warm apple pie flavors with sweet apple, frozen banana, Medjool date, roasted almond butter, cinnamon, and flaxseed oil.",
+      "image": "apple/apple-smoothies-apple-pie-banana-cinnamon-almond.webp",
+      "image_alt": "A pale tan apple, banana, and cinnamon smoothie fills a clear glass on warm stone.",
       "ingredients": [
         "apple",
         "banana",
@@ -2948,6 +3010,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A cool, ultra-hydrating green smoothie blending juicy crisp apple with celery stalk, cucumber, fresh ginger, spearmint leaves, chia seeds, and coconut water.",
+      "image": "apple/apple-smoothies-green-celery-ginger-spearmint.webp",
+      "image_alt": "A vivid green apple, celery, and ginger smoothie fills a clear tumbler with fine surface bubbles.",
       "ingredients": [
         "apple",
         "celery stalk",
@@ -3034,6 +3098,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep violet smoothie uniting sweet orchard apple, frosty blueberries, creamy banana, warm cinnamon, chia seeds, and nutty cold-pressed walnut oil.",
+      "image": "apple/apple-smoothies-blueberry-walnut-oil-antioxidant.webp",
+      "image_alt": "A deep purple apple and blueberry smoothie fills a clear glass beside soft warm linen.",
       "ingredients": [
         "apple",
         "blueberry",
@@ -3118,6 +3184,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A comforting spiced pumpkin-pie-style shake blending sweet apple, chilled cooked butternut squash purée, soft date, cinnamon, clove, and sweet almond oil.",
+      "image": "apple/apple-smoothies-roasted-squash-clove-autumn-shake.webp",
+      "image_alt": "A creamy golden apple and butternut squash smoothie fills a clear tumbler with a smooth surface.",
       "ingredients": [
         "apple",
         "butternut squash",
@@ -3202,6 +3270,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A sunshine-bright smoothie pairing crisp sweet apple, juicy peeled orange, tender carrot, fresh ginger, golden turmeric, a pinch of black pepper, and flaxseed oil.",
+      "image": "apple/apple-smoothies-orange-carrot-turmeric-sunrise.webp",
+      "image_alt": "A vivid orange apple, carrot, and turmeric smoothie fills a clear glass on warm stone.",
       "ingredients": [
         "apple",
         "orange",
@@ -3294,6 +3364,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A luscious dessert-worthy smoothie swirling sweet apple, frozen dark cherries, finely grated dark chocolate, smooth cashew butter, cinnamon, and oat milk.",
+      "image": "apple/apple-smoothies-cherry-dark-chocolate-cashew.webp",
+      "image_alt": "A dusky pink cherry and chocolate cashew smoothie fills a clear tumbler with dark flecks.",
       "ingredients": [
         "apple",
         "cherry",
@@ -3371,6 +3443,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A gentle, calming evening sip blending chilled brewed chamomile tea with soft unsweetened apple, creamy banana, chia seeds, cinnamon, and sweet almond oil.",
+      "image": "apple/apple-smoothies-chamomile-stewed-apple-bedtime.webp",
+      "image_alt": "A creamy pale apple and chamomile smoothie has fine bubbles in a clear tumbler.",
       "ingredients": [
         "apple",
         "chamomile",
@@ -3454,6 +3528,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A striking jewel-red smoothie uniting crisp sweet apple, tender cooked beetroot, tart-sweet raspberries, juicy orange, fresh ginger, and flaxseed oil.",
+      "image": "apple/apple-smoothies-ruby-beetroot-raspberry-flax.webp",
+      "image_alt": "A vivid crimson apple, beetroot, and raspberry smoothie fills a short glass on pale stone.",
       "ingredients": [
         "apple",
         "beetroot",
@@ -3540,6 +3616,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "A light, breezy melon-orchard smoothie blending crisp sweet apple, chilled cantaloupe cubes, fragrant lemon balm leaves, fresh ginger, and creamy Brazil nuts.",
+      "image": "apple/apple-smoothies-cantaloupe-lemon-balm-brazil-nut.webp",
+      "image_alt": "A pastel peach apple and cantaloupe smoothie sits in a clear glass with a lightly frothy top.",
       "ingredients": [
         "apple",
         "cantaloupe",
@@ -3618,6 +3696,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "An energizing morning pick-me-up combining smooth cold-brew coffee with sweet apple, frozen banana, soft Medjool date, almond butter, cinnamon, and creamy oat milk.",
+      "image": "apple/apple-smoothies-espresso-date-cinnamon-shake.webp",
+      "image_alt": "A frothy tan apple and cold brew shake fills a clear glass with ice visible.",
       "ingredients": [
         "apple",
         "coffee",
@@ -3702,6 +3782,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A crisp, cooling green juice pressing sweet orchard apples with hydrating celery stalks, cool cucumber, lively ginger, and fragrant spearmint leaves.",
+      "image": "apple/apple-juices-orchard-celery-cucumber-spearmint.webp",
+      "image_alt": "A clear tumbler holds bright green apple, celery, and cucumber juice over plain ice.",
       "ingredients": [
         "apple",
         "celery stalk",
@@ -3783,6 +3865,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A jewel-orange classic pressing sweet apples, crisp carrots, juicy orange, fresh ginger, and golden turmeric finished with a tiny twist of black pepper.",
+      "image": "apple/apple-juices-golden-carrot-turmeric-pepper.webp",
+      "image_alt": "A vivid orange apple, carrot, and turmeric press fills a clear glass with a smooth surface.",
       "ingredients": [
         "apple",
         "carrot",
@@ -3862,6 +3946,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A bold, invigorating ruby juice balancing tart cranberries and earthy beetroot with sweet apples, juicy orange, crisp celery stalk, and zesty ginger.",
+      "image": "apple/apple-juices-ruby-beetroot-cranberry-ginger.webp",
+      "image_alt": "A deep ruby apple, beetroot, and cranberry press rests in a short glass with a faint foam rim.",
       "ingredients": [
         "apple",
         "beetroot",
@@ -3941,6 +4027,8 @@
       "cook_minutes": 15,
       "servings": 4,
       "summary": "A comforting, hearth-warm cloudy apple press gently steeped with fresh orange peel, cinnamon sticks, whole cloves, star anise seed, and sliced ginger.",
+      "image": "apple/apple-juices-spiced-warm-mulling-cider.webp",
+      "image_alt": "A clear handled mug holds strained warm amber apple cider beside a fold of linen.",
       "ingredients": [
         "apple",
         "orange",
@@ -4019,6 +4107,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A delicate sun-kissed press pairing sweet apple and fragrant cantaloupe with cooling cucumber, fresh lemon balm, and a whisper of chilled fennel-seed infusion.",
+      "image": "apple/apple-juices-cantaloupe-lemon-balm-fennel-cooler.webp",
+      "image_alt": "A pale golden apple and cantaloupe cooler fills a plain tumbler with clear ice cubes.",
       "ingredients": [
         "apple",
         "cantaloupe",
@@ -4099,6 +4189,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "An elevated non-alcoholic afternoon spritz layering fresh crisp apple juice with chilled brewed black tea, steeped rosemary-ginger essence, bright orange, and sparkling water.",
+      "image": "apple/apple-juices-black-tea-ginger-rosemary-spritz.webp",
+      "image_alt": "A tall clear glass holds an amber apple and black tea spritz over ice.",
       "ingredients": [
         "apple",
         "black tea",
@@ -4177,6 +4269,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A fragrant garden-inspired cold juice pressing crisp apples and juicy seedless grapes with aromatic shiso leaves, tender celery leaves, cucumber, and fresh ginger.",
+      "image": "apple/apple-juices-grape-shiso-celery-leaf-press.webp",
+      "image_alt": "A bright green apple, grape, and celery leaf press fills a short clear glass.",
       "ingredients": [
         "apple",
         "grape",
@@ -4255,6 +4349,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "A serene floral-fruit cooler uniting silky fresh apple juice with chilled steeped chamomile, a whisper of culinary lavender, fresh orange juice, and mild ginger.",
+      "image": "apple/apple-juices-chamomile-lavender-gentle-sipper.webp",
+      "image_alt": "A pale golden apple and chamomile sipper is poured over ice in a short clear glass.",
       "ingredients": [
         "apple",
         "chamomile",
@@ -4327,6 +4423,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A vibrant sunset-red tonic pressing sweet crisp apples, red bell pepper, juicy orange, carrots, fresh ginger, and a bright micro-pinch of warming cayenne pepper.",
+      "image": "apple/apple-juices-bell-pepper-carrot-cayenne-tonic.webp",
+      "image_alt": "A smooth bright orange-red apple, bell pepper, and carrot tonic fills a plain glass.",
       "ingredients": [
         "apple",
         "bell pepper",
@@ -4406,6 +4504,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A ruby-violet refresher blending and fine-straining sweet apples, ripe blackberries, cool cucumber, garden basil, and tangy sumac into a silky seed-free press.",
+      "image": "apple/apple-juices-blackberry-basil-sumac-refresher.webp",
+      "image_alt": "A deep red apple and blackberry refresher with a few ice cubes fills a clear tumbler.",
       "ingredients": [
         "apple",
         "blackberry",
