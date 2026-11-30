@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Soothing stovetop rolled oats simmered directly in freshly brewed lemon balm herbal tea and milk, topped with blueberries and honey.",
+      "image": "lemon-balm/lemon-balm-breakfast-tea-oats.webp",
+      "image_alt": "Warm rolled oats are topped with whole blueberries, a little honey, and fresh lemon zest.",
       "ingredients": ["lemon balm", "oats", "milk", "blueberry", "honey", "lemon"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.75, "unit": "cup", "item": "freshly brewed lemon balm tea", "note": "steeped covered 5 minutes from 1 tbsp dried or 2 tbsp fresh leaves" },
@@ -42,6 +44,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead silky oats soaked overnight in cooled brewed lemon balm tea, almond milk, chia seeds, vanilla, and diced sweet peaches.",
+      "image": "lemon-balm/lemon-balm-breakfast-overnight-peach-oats.webp",
+      "image_alt": "A jar of chilled peach and chia overnight oats is topped with freshly diced peach.",
       "ingredients": ["lemon balm", "oats", "almond milk", "chia seed", "peach", "vanilla"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.75, "unit": "cup", "item": "brewed lemon balm tea", "note": "steeped strong and cooled" },
@@ -73,6 +77,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Soft, fragrant pears gently simmered in freshly brewed lemon balm tea, honey, and ginger, served warm over cool plain Greek yogurt.",
+      "image": "lemon-balm/lemon-balm-breakfast-poached-pear-yogurt.webp",
+      "image_alt": "Two golden tea-poached pear halves rest on plain Greek yogurt with a little honey syrup.",
       "ingredients": ["lemon balm", "pear", "greek yogurt", "honey", "ginger"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 1.5, "unit": "cups", "item": "freshly brewed lemon balm tea", "note": "strained" },
@@ -103,6 +109,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Whole-grain toast spread with cool creamy ricotta and sweet berries, drizzled with a quick warm brewed lemon balm-honey glaze.",
+      "image": "lemon-balm/lemon-balm-breakfast-honey-ricotta-berry-toast.webp",
+      "image_alt": "Whole-grain ricotta toast holds raspberries and blueberries under a drizzle of lemon balm honey syrup.",
       "ingredients": ["lemon balm", "whole grain bread", "ricotta", "raspberry", "honey"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.25, "unit": "cup", "item": "strong freshly brewed lemon balm tea" },
@@ -133,6 +141,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Calm, silky no-cook chia pudding made with cooled brewed lemon balm tea, oat milk, vanilla, maple syrup, and sweet orange segments.",
+      "image": "lemon-balm/lemon-balm-breakfast-chia-pudding-citrus.webp",
+      "image_alt": "A chilled bowl of vanilla chia pudding is topped with a mound of diced sweet orange.",
       "ingredients": ["lemon balm", "chia seed", "oat milk", "orange", "vanilla", "maple syrup"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.75, "unit": "cup", "item": "strong brewed lemon balm tea", "note": "cooled" },
@@ -164,6 +174,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Fluffy quinoa simmered gently in freshly brewed lemon balm infusion, tossed with tender chickpeas, crisp cucumber, olive oil, and feta.",
+      "image": "lemon-balm/lemon-balm-lunch-tea-infused-quinoa-salad.webp",
+      "image_alt": "Lemon balm quinoa is tossed with tender chickpeas, diced cucumber, and crumbled feta.",
       "ingredients": ["lemon balm", "quinoa", "chickpea", "cucumber", "olive oil", "lemon", "feta"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 1.25, "unit": "cups", "item": "freshly brewed lemon balm tea", "note": "strained" },
@@ -196,6 +208,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Silky, restorative pureed carrot and sweet potato soup enriched with freshly brewed lemon balm tea and gentle ginger.",
+      "image": "lemon-balm/lemon-balm-lunch-soothing-carrot-ginger-soup.webp",
+      "image_alt": "A shallow ceramic bowl holds silky golden carrot, sweet potato, and ginger soup.",
       "ingredients": ["lemon balm", "carrot", "sweet potato", "ginger", "vegetable broth", "olive oil"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 1.5, "unit": "cups", "item": "freshly brewed lemon balm tea", "note": "strained" },
@@ -227,6 +241,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender spinach, sliced strawberries, toasted walnuts, and goat cheese tossed in a light fragrant brewed lemon balm, honey, and olive oil vinaigrette.",
+      "image": "lemon-balm/lemon-balm-lunch-tea-vinaigrette-spinach-berry-salad.webp",
+      "image_alt": "Baby spinach and sliced strawberries are tossed with herbal vinaigrette, toasted walnuts, and crumbled goat cheese.",
       "ingredients": ["lemon balm", "spinach", "strawberry", "olive oil", "apple cider vinegar", "walnut", "goat cheese"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 3, "unit": "tbsp", "item": "strong cooled brewed lemon balm tea" },
@@ -259,6 +275,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Light comforting soup-bowl warming tender poached chicken, cooked barley, and soft zucchini in savory chicken broth brightened with brewed lemon balm.",
+      "image": "lemon-balm/lemon-balm-lunch-poached-chicken-barley-bowl.webp",
+      "image_alt": "Shredded poached chicken, tender barley, and diced zucchini fill a bowl of golden lemon balm broth.",
       "ingredients": ["lemon balm", "chicken", "barley", "zucchini", "chicken broth", "olive oil"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 1, "unit": "cup", "item": "freshly brewed lemon balm tea", "note": "strained" },
@@ -290,6 +308,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook Mediterranean plate tossing tender cannellini beans, ripe diced pear, baby greens, and parsley in brewed lemon balm-Dijon dressing.",
+      "image": "lemon-balm/lemon-balm-lunch-white-bean-fennel-salad.webp",
+      "image_alt": "Cannellini beans, diced pear, and baby greens are tossed with parsley and lemon balm dressing.",
       "ingredients": ["lemon balm", "cannellini beans", "pear", "spinach", "olive oil", "mustard", "parsley"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 3, "unit": "tbsp", "item": "strong cooled brewed lemon balm tea" },
@@ -322,6 +342,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Delicate, buttery-soft salmon fillets and tender asparagus tips gently poached in freshly brewed lemon balm tea with garlic and olive oil.",
+      "image": "lemon-balm/lemon-balm-dinner-tea-poached-salmon.webp",
+      "image_alt": "A pale pink lemon balm tea poached salmon fillet rests beside tender asparagus and sliced garlic.",
       "ingredients": ["lemon balm", "salmon", "asparagus", "garlic", "olive oil", "lemon"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 2, "unit": "cups", "item": "freshly brewed lemon balm tea", "note": "steeped covered 5 minutes and strained" },
@@ -353,6 +375,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Moist chicken breasts poached in savory broth blended with freshly brewed lemon balm tea, served over fluffy tea-broth couscous and peas.",
+      "image": "lemon-balm/lemon-balm-dinner-herb-tea-poached-chicken.webp",
+      "image_alt": "Sliced poached chicken sits over fluffy whole-wheat couscous tossed with sweet green peas.",
       "ingredients": ["lemon balm", "chicken", "chicken broth", "couscous", "peas", "olive oil"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 1.5, "unit": "cups", "item": "freshly brewed lemon balm tea", "note": "strained" },
@@ -384,6 +408,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Delicate Japanese-style dinner cooking jasmine rice in brewed lemon balm tea and topping it with tender poached cod, ginger, and wilted spinach.",
+      "image": "lemon-balm/lemon-balm-dinner-tea-steamed-cod-rice.webp",
+      "image_alt": "White flakes of poached cod rest on jasmine rice with wilted spinach and olive oil.",
       "ingredients": ["lemon balm", "cod", "rice", "spinach", "ginger", "olive oil"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 2, "unit": "cups", "item": "freshly brewed lemon balm tea", "note": "divided for rice and fish" },
@@ -415,6 +441,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Warm plant-based supper uniting freshly brewed lemon balm tea, mild white miso, tender rice noodles, bok choy, and pillowy silken tofu.",
+      "image": "lemon-balm/lemon-balm-dinner-miso-lemon-balm-tofu-noodles.webp",
+      "image_alt": "Silken tofu cubes, bok choy, and rice noodles fill a bowl of light lemon balm miso broth.",
       "ingredients": ["lemon balm", "miso", "tofu", "rice noodles", "bok choy", "sesame oil"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 2, "unit": "cups", "item": "freshly brewed lemon balm tea", "note": "strained" },
@@ -446,6 +474,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "One-pan risotto-style orzo simmered in vegetable broth and freshly brewed lemon balm tea with sweet green peas, olive oil, and Parmesan.",
+      "image": "lemon-balm/lemon-balm-dinner-spring-pea-orzo-risotto.webp",
+      "image_alt": "Creamy risotto-style orzo with melted Parmesan and sweet green peas fills a shallow ceramic bowl.",
       "ingredients": ["lemon balm", "orzo", "vegetable broth", "peas", "olive oil", "parmesan"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 1, "unit": "cup", "item": "freshly brewed lemon balm tea", "note": "strained" },
@@ -477,6 +507,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Calming berry smoothie using chilled brewed lemon balm tea as the fragrant base with frozen blueberries, Greek yogurt, banana, and honey.",
+      "image": "lemon-balm/lemon-balm-smoothie-blueberry-yogurt.webp",
+      "image_alt": "A short clear glass holds a silky violet blueberry, banana, and yogurt smoothie.",
       "ingredients": ["lemon balm", "blueberry", "greek yogurt", "banana", "honey"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.75, "unit": "cup", "item": "chilled brewed lemon balm tea" },
@@ -507,6 +539,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny dairy-free smoothie combining chilled brewed lemon balm tea, frozen peaches, oat milk, fresh ginger, and sweet vanilla.",
+      "image": "lemon-balm/lemon-balm-smoothie-peach-ginger-calm.webp",
+      "image_alt": "A clear glass holds a thick golden peach and ginger smoothie with a smooth surface.",
       "ingredients": ["lemon balm", "peach", "oat milk", "ginger", "vanilla"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.5, "unit": "cup", "item": "chilled brewed lemon balm tea" },
@@ -537,6 +571,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Wholesome pink smoothie blending chilled brewed lemon balm tea, almond milk, frozen strawberries, rolled oats, and ripe banana.",
+      "image": "lemon-balm/lemon-balm-smoothie-strawberry-oats.webp",
+      "image_alt": "A short clear glass holds a creamy pink strawberry, banana, and rolled oat smoothie.",
       "ingredients": ["lemon balm", "strawberry", "oats", "almond milk", "banana"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.5, "unit": "cup", "item": "chilled brewed lemon balm tea" },
@@ -567,6 +603,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hydrating green smoothie blending chilled brewed lemon balm tea, baby spinach, sweet frozen mango, ripe banana, and chia seeds.",
+      "image": "lemon-balm/lemon-balm-smoothie-mango-spinach-zen.webp",
+      "image_alt": "A clear glass holds a smooth bright green mango, spinach, and lemon balm tea smoothie.",
       "ingredients": ["lemon balm", "mango", "spinach", "banana", "chia seed"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 1, "unit": "cup", "item": "chilled brewed lemon balm tea" },
@@ -597,6 +635,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Peaceful evening wind-down smoothie combining chilled brewed lemon balm tea, plain kefir, frozen tart cherries, and banana.",
+      "image": "lemon-balm/lemon-balm-smoothie-cherry-kefir-evening.webp",
+      "image_alt": "A clear glass holds a frothy rosy tart cherry, banana, and kefir smoothie.",
       "ingredients": ["lemon balm", "cherry", "kefir", "banana", "honey"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.5, "unit": "cup", "item": "chilled brewed lemon balm tea" },
@@ -627,6 +667,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Classic herbal garden cooler pouring strong freshly brewed lemon balm tea over ice with freshly squeezed lemon juice and a touch of honey.",
+      "image": "lemon-balm/lemon-balm-juice-honey-lemon-cooler.webp",
+      "image_alt": "A tall clear glass holds golden lemon balm tea, lemon juice, and honey poured over ice.",
       "ingredients": ["lemon balm", "lemon", "honey", "ice"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 1, "unit": "cup", "item": "freshly brewed lemon balm tea", "note": "steeped covered 5 minutes and cooled" },
@@ -656,6 +698,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ultra-refreshing botanical tonic mixing chilled brewed lemon balm tea, fresh cucumber juice, crisp apple juice, and spearmint.",
+      "image": "lemon-balm/lemon-balm-juice-cucumber-mint-spa.webp",
+      "image_alt": "A tall glass holds a pale green cucumber and apple cooler with ice and lightly bruised spearmint leaves.",
       "ingredients": ["lemon balm", "cucumber", "apple", "spearmint", "ice"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.5, "unit": "cup", "item": "chilled brewed lemon balm tea" },
@@ -686,6 +730,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bubbly botanical citrus press combining chilled brewed lemon balm tea, freshly squeezed orange juice, ginger juice, and sparkling water.",
+      "image": "lemon-balm/lemon-balm-juice-orange-ginger-spritz.webp",
+      "image_alt": "A clear glass holds a golden orange and ginger spritz with ice and tiny bubbles.",
       "ingredients": ["lemon balm", "orange", "ginger", "sparkling water", "ice"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.5, "unit": "cup", "item": "chilled strong brewed lemon balm tea" },
@@ -716,6 +762,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-toned berry-herbal cooler pressing fresh blueberries straight into chilled brewed lemon balm tea with a squeeze of bright lime.",
+      "image": "lemon-balm/lemon-balm-juice-blueberry-lime-press.webp",
+      "image_alt": "A ruby blueberry and lime cooler fills a short tumbler with several clear ice cubes.",
       "ingredients": ["lemon balm", "blueberry", "lime", "honey", "ice"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.75, "unit": "cup", "item": "chilled brewed lemon balm tea" },
@@ -746,6 +794,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Mellow orchard-tropical iced press layering chilled brewed lemon balm tea with pure pear juice, pineapple juice, and a drop of lemon.",
+      "image": "lemon-balm/lemon-balm-juice-pineapple-pear-cooler.webp",
+      "image_alt": "A golden pear and pineapple cooler fills a short clear glass with ice.",
       "ingredients": ["lemon balm", "pear", "pineapple", "lemon", "ice"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.5, "unit": "cup", "item": "chilled brewed lemon balm tea" },
@@ -776,6 +826,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Calm morning rolled oats simmered in covered brewed lemon balm tea with mashed banana and ground cinnamon, crowned with sweet blueberries and cold-pressed walnut oil.",
+      "image": "lemon-balm/lemon-balm-syn-breakfast-banana-cinnamon-walnut-oats.webp",
+      "image_alt": "A bowl of creamy banana and cinnamon oats is topped with blueberries and walnut oil.",
       "ingredients": ["lemon balm", "oats", "banana", "blueberry", "cinnamon", "walnut oil", "milk"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.75, "unit": "cup", "item": "freshly brewed lemon balm tea", "note": "steeped covered 5 minutes" },
@@ -808,6 +860,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool morning bowl pairing plain Greek yogurt and cold-pressed flaxseed oil with ripe cantaloupe, juicy navel orange, snipped fresh lemon balm, and cool spearmint leaves.",
+      "image": "lemon-balm/lemon-balm-syn-breakfast-cantaloupe-spearmint-flaxseed-yogurt.webp",
+      "image_alt": "Creamy Greek yogurt is topped with cantaloupe, orange, snipped lemon balm, mint, and orange zest.",
       "ingredients": ["lemon balm", "greek yogurt", "cantaloupe", "orange", "spearmint", "flaxseed oil"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 2, "unit": "tbsp", "item": "fresh lemon balm leaves", "note": "finely snipped" },
@@ -839,6 +893,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Warm whole-grain pearl barley simmered with finely diced celery stalk, golden turmeric, cracked black pepper, and olive oil, finished with fragrant snipped fresh lemon balm.",
+      "image": "lemon-balm/lemon-balm-syn-breakfast-barley-celery-turmeric-porridge.webp",
+      "image_alt": "Golden turmeric pearl barley porridge is flecked with diced celery, chopped lemon balm, and black pepper.",
       "ingredients": ["lemon balm", "barley", "celery stalk", "turmeric", "black pepper", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 3, "unit": "tbsp", "item": "fresh lemon balm leaves", "note": "finely snipped" },
@@ -871,6 +927,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Silky low-heat olive-oil scrambled eggs folded gently with flaky poached salmon, finely snipped fresh lemon balm, fragrant tarragon, and cracked black pepper.",
+      "image": "lemon-balm/lemon-balm-syn-breakfast-salmon-tarragon-soft-eggs.webp",
+      "image_alt": "Soft golden scrambled eggs are folded with flaked poached salmon and finely snipped fresh herbs.",
       "ingredients": ["lemon balm", "egg", "salmon", "tarragon", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 1.5, "unit": "tbsp", "item": "fresh lemon balm leaves", "note": "finely snipped" },
@@ -902,6 +960,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Cozy sweet morning pearl barley warmed in freshly brewed lemon balm tea with ground cinnamon, a pinch of clove, juicy dark cherries, and melting shaved dark chocolate.",
+      "image": "lemon-balm/lemon-balm-syn-breakfast-cherry-dark-chocolate-barley.webp",
+      "image_alt": "A warm bowl of tender pearl barley holds dark cherries and melting dark chocolate shavings.",
       "ingredients": ["lemon balm", "barley", "cherry", "dark chocolate", "cinnamon", "clove", "oat milk"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 1, "unit": "cup", "item": "freshly brewed lemon balm tea", "note": "steeped covered 5 minutes" },
@@ -934,6 +994,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool garden chicken salad pairing shredded poached chicken, halved red grapes, and finely diced celery stalk with fresh lemon balm, chopped tarragon, Greek yogurt, and walnut oil.",
+      "image": "lemon-balm/lemon-balm-syn-lunch-chicken-grape-celery-walnut-salad.webp",
+      "image_alt": "Poached chicken, halved red grapes, and diced celery are tossed in yogurt over soft lettuce.",
       "ingredients": ["lemon balm", "chicken", "grape", "celery stalk", "tarragon", "walnut oil", "greek yogurt"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 3, "unit": "tbsp", "item": "fresh lemon balm leaves", "note": "finely snipped" },
@@ -966,6 +1028,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Creamy mashed cannellini beans folded with finely minced celery stalk, extra-virgin olive oil, black pepper, fresh lemon balm, sweet basil, and spearmint over toasted bread.",
+      "image": "lemon-balm/lemon-balm-syn-lunch-basil-spearmint-white-bean-toast.webp",
+      "image_alt": "A slice of golden toast is spread with mashed white beans, finely diced celery, and chopped herbs.",
       "ingredients": ["lemon balm", "cannellini beans", "basil", "spearmint", "celery stalk", "olive oil", "black pepper", "whole grain bread"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 2, "unit": "tbsp", "item": "fresh lemon balm leaves", "note": "finely snipped" },
@@ -999,6 +1063,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Golden garden soup simmering pearl barley and sliced celery stalks in vegetable broth infused with saffron, crushed fennel seed, olive oil, and freshly brewed lemon balm.",
+      "image": "lemon-balm/lemon-balm-syn-lunch-saffron-fennel-barley-soup.webp",
+      "image_alt": "A bowl of golden saffron broth holds pearl barley and sliced celery scattered with lemon balm.",
       "ingredients": ["lemon balm", "barley", "celery stalk", "saffron", "fennel seed", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.5, "unit": "cup", "item": "strong brewed lemon balm tea", "note": "plus 2 tbsp snipped fresh leaves for garnish" },
@@ -1031,6 +1097,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Chilled silky rice vermicelli and moist flaked poached salmon tossed with grated fresh ginger, toasted sesame oil, fragrant fresh lemon balm, crisp shiso, and cilantro.",
+      "image": "lemon-balm/lemon-balm-syn-lunch-shiso-ginger-sesame-salmon-noodles.webp",
+      "image_alt": "Flaked poached salmon sits on rice vermicelli tossed with shiso, lemon balm, and ginger dressing.",
       "ingredients": ["lemon balm", "salmon", "rice noodles", "shiso", "ginger", "sesame oil", "cilantro"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 3, "unit": "tbsp", "item": "fresh lemon balm leaves", "note": "thinly snipped" },
@@ -1063,6 +1131,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Tender warm lentils tossed with finely diced celery stalk, sweet navel orange segments, warm ground cumin, ruby sumac, snipped fresh lemon balm, and roasted pumpkin seed oil.",
+      "image": "lemon-balm/lemon-balm-syn-lunch-sumac-orange-pumpkin-oil-lentils.webp",
+      "image_alt": "Warm lentils and diced celery are tossed with orange segments, sumac, and chopped lemon balm.",
       "ingredients": ["lemon balm", "lentils", "orange", "celery stalk", "sumac", "cumin", "pumpkin seed oil"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 3, "unit": "tbsp", "item": "fresh lemon balm leaves", "note": "finely snipped" },
@@ -1095,6 +1165,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Moist chicken strips gently poached in covered brewed lemon balm tea and chicken broth scented with fresh thyme, sage, and olive oil, spooned over tender pearl barley.",
+      "image": "lemon-balm/lemon-balm-syn-dinner-thyme-sage-poached-chicken-barley.webp",
+      "image_alt": "Sliced poached chicken and herb broth are spooned over warm pearl barley with snipped lemon balm.",
       "ingredients": ["lemon balm", "chicken", "barley", "thyme", "sage", "olive oil", "chicken broth"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.75, "unit": "cup", "item": "freshly brewed lemon balm tea", "note": "plus 2 tbsp snipped fresh leaves" },
@@ -1127,6 +1199,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Buttery salmon fillets gently poached in fragrant brewed lemon balm tea, sweet orange juice, saffron threads, crushed fennel seed, and extra-virgin olive oil.",
+      "image": "lemon-balm/lemon-balm-syn-dinner-saffron-orange-fennel-salmon.webp",
+      "image_alt": "Poached salmon sits in warm golden saffron and orange pan juices with fresh lemon balm leaves.",
       "ingredients": ["lemon balm", "salmon", "saffron", "orange", "fennel seed", "olive oil"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 1, "unit": "cup", "item": "strong freshly brewed lemon balm tea", "note": "steeped covered 5 minutes, plus 1 tbsp fresh leaves" },
@@ -1158,6 +1232,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soothing split red lentil dal bloomed in rice bran oil with fresh ginger, golden turmeric, cumin, and black pepper, finished off-heat with bright fresh lemon balm and cilantro.",
+      "image": "lemon-balm/lemon-balm-syn-dinner-turmeric-ginger-cilantro-dal.webp",
+      "image_alt": "Red lentils simmered with turmeric and ginger fill a bowl flecked with lemon balm and cilantro.",
       "ingredients": ["lemon balm", "red lentils", "turmeric", "ginger", "cumin", "cilantro", "rice bran oil", "black pepper", "vegetable broth"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 3, "unit": "tbsp", "item": "fresh lemon balm leaves", "note": "finely snipped" },
@@ -1192,6 +1268,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Comforting Tuscan-style soup stewing creamy cannellini beans, diced Yukon potatoes, and tender celery stalks with olive oil, rosemary, summer savory, black pepper, and fresh lemon balm.",
+      "image": "lemon-balm/lemon-balm-syn-dinner-rosemary-summer-savory-potato-stew.webp",
+      "image_alt": "Cannellini beans, diced Yukon potatoes, and tender celery fill a thick herb stew.",
       "ingredients": ["lemon balm", "cannellini beans", "potato", "celery stalk", "rosemary", "summer savory", "olive oil", "black pepper", "vegetable broth"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 3, "unit": "tbsp", "item": "fresh lemon balm leaves", "note": "finely snipped" },
@@ -1226,6 +1304,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Serene evening bowl warming custard-soft silken tofu in brewed lemon balm and vegetable broth steeped with anise seed, grated ginger, rice bran oil, sesame oil, and fresh shiso.",
+      "image": "lemon-balm/lemon-balm-syn-dinner-shiso-anise-ginger-tofu-rice.webp",
+      "image_alt": "Silken tofu cubes and jasmine rice sit in anise and ginger broth topped with snipped green herbs.",
       "ingredients": ["lemon balm", "tofu", "shiso", "anise seed", "ginger", "sesame oil", "rice bran oil", "vegetable broth", "rice"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.75, "unit": "cup", "item": "freshly brewed lemon balm tea", "note": "plus 2 tbsp snipped fresh leaves" },
@@ -1260,6 +1340,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Calm violet smoothie blending cooled brewed lemon balm tea and fresh leaves with wild blueberries, creamy banana, zesty fresh ginger, oat milk, and cold-pressed flaxseed oil.",
+      "image": "lemon-balm/lemon-balm-syn-smoothies-blueberry-banana-flaxseed.webp",
+      "image_alt": "A clear glass holds a thick violet blueberry and banana smoothie with a fine foam rim.",
       "ingredients": ["lemon balm", "blueberry", "banana", "ginger", "flaxseed oil", "oat milk"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.5, "unit": "cup", "item": "chilled brewed lemon balm tea", "note": "plus 6 fresh leaves if available" },
@@ -1291,6 +1373,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny peach-hued smoothie blending fresh lemon balm and cool spearmint leaves with chilled sweet cantaloupe, juicy navel orange, plain yogurt, and flaxseed oil.",
+      "image": "lemon-balm/lemon-balm-syn-smoothies-cantaloupe-orange-spearmint.webp",
+      "image_alt": "A plain glass holds a smooth peach-orange cantaloupe and yogurt smoothie with light foam.",
       "ingredients": ["lemon balm", "cantaloupe", "orange", "spearmint", "flaxseed oil", "greek yogurt"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 8, "unit": "leaves", "item": "fresh lemon balm leaves" },
@@ -1322,6 +1406,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant probiotic kefir smoothie pairing fresh lemon balm and sweet basil with frozen raspberries, juicy purple grapes, and a velvety teaspoon of walnut oil.",
+      "image": "lemon-balm/lemon-balm-syn-smoothies-raspberry-grape-basil-kefir.webp",
+      "image_alt": "A tall clear tumbler holds a smooth rosy raspberry and grape kefir smoothie.",
       "ingredients": ["lemon balm", "raspberry", "grape", "basil", "walnut oil", "kefir"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 8, "unit": "leaves", "item": "fresh lemon balm leaves" },
@@ -1353,6 +1439,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Unwinding evening smoothie blending chilled brewed lemon balm tea and oat milk with dark sweet cherries, banana, rich dark chocolate, and warming ground cinnamon.",
+      "image": "lemon-balm/lemon-balm-syn-smoothies-cherry-cocoa-cinnamon-banana.webp",
+      "image_alt": "Dark reddish-brown cherry and chocolate smoothie fills a clear glass with a smooth surface.",
       "ingredients": ["lemon balm", "dark chocolate", "cherry", "cinnamon", "banana", "oat milk"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.5, "unit": "cup", "item": "chilled freshly brewed lemon balm tea" },
@@ -1384,6 +1472,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous botanical smoothie blending fresh lemon balm and green shiso with peeled sweet orange, creamy banana, golden turmeric, fresh ginger, and chilled oat milk.",
+      "image": "lemon-balm/lemon-balm-syn-smoothies-banana-turmeric-orange-shiso.webp",
+      "image_alt": "A tall clear glass holds a golden turmeric, orange, and banana smoothie with fine green flecks.",
       "ingredients": ["lemon balm", "orange", "turmeric", "shiso", "banana", "ginger", "oat milk"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 8, "unit": "leaves", "item": "fresh lemon balm leaves" },
@@ -1416,6 +1506,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright pressed juice blending fresh lemon balm leaves and hydrating celery stalks with sweet navel orange, zesty fresh ginger, and golden ground turmeric.",
+      "image": "lemon-balm/lemon-balm-syn-juices-celery-orange-ginger-turmeric.webp",
+      "image_alt": "A short tumbler holds golden celery, orange, and turmeric juice served over clear ice cubes.",
       "ingredients": ["lemon balm", "celery stalk", "orange", "ginger", "turmeric"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 10, "unit": "leaves", "item": "fresh lemon balm leaves" },
@@ -1446,6 +1538,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Serene chilled garden cooler blending fresh lemon balm, spearmint, and sweet basil leaves with ripe cantaloupe and seedless green grapes, strained silky smooth.",
+      "image": "lemon-balm/lemon-balm-syn-juices-cantaloupe-grape-spearmint-cooler.webp",
+      "image_alt": "A clear glass holds yellow-green cantaloupe, green grape, and spearmint cooler over ice.",
       "ingredients": ["lemon balm", "cantaloupe", "grape", "spearmint", "basil"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 10, "unit": "leaves", "item": "fresh lemon balm leaves" },
@@ -1476,6 +1570,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ruby herbal cooler uniting chilled brewed lemon balm tea with 100% dark cherry juice, crushed ripe raspberries, zesty fresh ginger, and citrusy ground sumac.",
+      "image": "lemon-balm/lemon-balm-syn-juices-cherry-raspberry-sumac-spritz.webp",
+      "image_alt": "A tall clear glass holds deep ruby dark cherry and raspberry spritz over ice.",
       "ingredients": ["lemon balm", "cherry", "raspberry", "sumac", "ginger"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.75, "unit": "cup", "item": "chilled freshly brewed lemon balm tea" },
@@ -1506,6 +1602,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Aromatic iced tea press steeping lemon balm leaves with smooth black tea and a single whole clove, shaken chilled with crushed blueberries and sweet squeezed orange juice.",
+      "image": "lemon-balm/lemon-balm-syn-juices-blueberry-black-tea-clove-cooler.webp",
+      "image_alt": "Ruby blueberry, orange, and black tea cooler is served over ice in a clear glass.",
       "ingredients": ["lemon balm", "black tea", "blueberry", "orange", "clove"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 1, "unit": "tbsp", "item": "dried lemon balm leaves (or 2 tbsp fresh)", "note": "steeped covered and strained" },
@@ -1536,6 +1634,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp green digestive press uniting chilled fennel-seed lemon balm infusion with freshly blended celery stalk, sweet apple, bright cilantro, and grated ginger, strained silky clear.",
+      "image": "lemon-balm/lemon-balm-syn-juices-celery-cilantro-fennel-apple-press.webp",
+      "image_alt": "A clear tumbler holds pale green celery, cilantro, and apple juice over ice.",
       "ingredients": ["lemon balm", "celery stalk", "cilantro", "fennel seed", "ginger", "apple"],
       "ingredient_details": [
         { "key": "lemon balm", "amount": 0.5, "unit": "cup", "item": "chilled brewed lemon balm tea", "note": "steeped with fennel seed and strained" },

@@ -11,6 +11,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Plush stovetop rolled oats swirled with silky roasted macadamia butter, tender ginger-warmed pineapple tidbits, pure vanilla, chia seeds, and flaxseed oil.",
+      "image": "macadamia-nut/macadamia-nut-breakfast-hawaiian-macadamia-butter-pineapple-oats.webp",
+      "image_alt": "Warm oats with pineapple tidbits are finished with finely chopped macadamias and a sheen of flaxseed oil.",
       "ingredients": [
         "macadamia nut",
         "oats",
@@ -104,6 +106,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Chilled spoon-soft chia pudding steeped in freshly blended macadamia milk and layered with sweet mango purée, lime zest, and vanilla.",
+      "image": "macadamia-nut/macadamia-nut-breakfast-roasted-macadamia-mango-chia-pudding.webp",
+      "image_alt": "A bowl of macadamia milk chia pudding is topped with smooth mango purée and fresh lime zest.",
       "ingredients": [
         "macadamia nut",
         "chia seed",
@@ -191,6 +195,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender toasted buckwheat groats simmered plush in oat milk with bursting wild blueberries, Ceylon cinnamon, buttery crushed macadamias, and hemp hearts.",
+      "image": "macadamia-nut/macadamia-nut-breakfast-warm-macadamia-blueberry-buckwheat-bowl.webp",
+      "image_alt": "Warm blueberry buckwheat is topped with crushed macadamia nuts and a scattering of hemp hearts.",
       "ingredients": [
         "macadamia nut",
         "buckwheat groats",
@@ -278,6 +284,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Toasted whole-grain bread layered with fluffy dairy-free lemon-macadamia ricotta, warm cinnamon-softened pear slices, fresh thyme, and walnut oil.",
+      "image": "macadamia-nut/macadamia-nut-breakfast-whipped-macadamia-ricotta-spiced-pear-toast.webp",
+      "image_alt": "Cinnamon-softened pear slices sit on toast spread with whipped macadamia ricotta and fresh thyme.",
       "ingredients": [
         "macadamia nut",
         "whole grain bread",
@@ -366,6 +374,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender skillet-steamed sweet potato cubes sautéed with yellow onion, golden turmeric, black pepper, wilted baby spinach, bright lemon, and buttery macadamia crumbles.",
+      "image": "macadamia-nut/macadamia-nut-breakfast-golden-turmeric-macadamia-sweet-potato-hash.webp",
+      "image_alt": "Golden sweet potato hash with wilted spinach is topped with finely chopped toasted macadamias.",
       "ingredients": [
         "macadamia nut",
         "sweet potato",
@@ -459,6 +469,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Fluffy warm quinoa simmered in oat milk and whisked with vibrant ceremonial matcha, velvety macadamia butter, ripe banana slices, and hemp hearts.",
+      "image": "macadamia-nut/macadamia-nut-breakfast-matcha-macadamia-cream-quinoa-porridge.webp",
+      "image_alt": "Green matcha quinoa porridge is finished with banana slices, macadamia butter, and hulled hemp hearts.",
       "ingredients": [
         "macadamia nut",
         "quinoa",
@@ -545,6 +557,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Soothing slow-simmered brown rice congee enriched with blended raw macadamia cream, fragrant fresh ginger, tender shiitake mushrooms, mellow white miso, and toasted sesame oil.",
+      "image": "macadamia-nut/macadamia-nut-breakfast-savory-macadamia-miso-congee-ginger.webp",
+      "image_alt": "Creamy brown rice congee holds shiitake slices under a scattering of sliced green onion tops.",
       "ingredients": [
         "macadamia nut",
         "brown rice",
@@ -640,6 +654,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Caramelized soft banana coins and sweet Medjool dates baked beneath a golden cinnamon-oat and finely crushed macadamia crumble in one small skillet.",
+      "image": "macadamia-nut/macadamia-nut-breakfast-roasted-macadamia-banana-date-skillet-bake.webp",
+      "image_alt": "Soft baked banana slices and dates sit under a golden oat and chopped macadamia crumble.",
       "ingredients": [
         "macadamia nut",
         "banana",
@@ -734,6 +750,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Plump pre-cooked pearl barley warmed in almond milk with meltingly soft cardamom-ginger diced apples, smooth macadamia butter, and golden flaxseed.",
+      "image": "macadamia-nut/macadamia-nut-breakfast-cardamom-macadamia-apple-barley-bowl.webp",
+      "image_alt": "A shallow ceramic bowl holds creamy pearl barley with soft diced apple and folded macadamia butter.",
       "ingredients": [
         "macadamia nut",
         "barley",
@@ -819,6 +837,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool tangy kefir layered with juicy lemon-macerated strawberries, finely grated dark chocolate, ground flaxseed, and buttery crushed roasted macadamia nuts.",
+      "image": "macadamia-nut/macadamia-nut-breakfast-kefir-strawberry-macadamia-cacao-parfait.webp",
+      "image_alt": "A clear glass layers kefir, macerated strawberries, crushed macadamias, and dark chocolate shavings.",
       "ingredients": [
         "macadamia nut",
         "kefir",
@@ -906,6 +926,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Cloud-smooth ivory bisque simmering tender cauliflower, sweet yellow onion, garlic, rosemary, and raw macadamia nuts in vegetable broth before puréeing to dairy-free velvet.",
+      "image": "macadamia-nut/macadamia-nut-lunch-velvet-cauliflower-rosemary-macadamia-bisque.webp",
+      "image_alt": "A smooth ivory cauliflower bisque is topped with finely crushed macadamias.",
       "ingredients": [
         "macadamia nut",
         "cauliflower",
@@ -1001,6 +1023,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Sautéed tender chickpeas, zucchini ribbons, and sweet cherry tomatoes tossed in a vibrant dairy-free basil, garlic, lemon, and buttery macadamia nut pesto.",
+      "image": "macadamia-nut/macadamia-nut-lunch-macadamia-basil-pesto-chickpea-zucchini-bowl.webp",
+      "image_alt": "Zucchini ribbons, chickpeas, and halved cherry tomatoes are tossed in a bright green macadamia pesto.",
       "ingredients": [
         "macadamia nut",
         "chickpeas",
@@ -1096,6 +1120,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Australian-inspired luminous carrot bisque spiced with ginger, cumin, coriander seed, and sweet orange zest, puréed velvety with lightly roasted macadamia nuts.",
+      "image": "macadamia-nut/macadamia-nut-lunch-australian-bush-spice-carrot-macadamia-soup.webp",
+      "image_alt": "Silky orange carrot and macadamia bisque fills a shallow stoneware bowl with a smooth surface.",
       "ingredients": [
         "macadamia nut",
         "carrot",
@@ -1189,6 +1215,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool cooked quinoa tossed with diced avocado, seedless cucumber, juicy tomatoes, hemp hearts, and a silky blended cilantro-lime macadamia crema.",
+      "image": "macadamia-nut/macadamia-nut-lunch-avocado-macadamia-cilantro-lime-quinoa-salad.webp",
+      "image_alt": "Quinoa with diced avocado, cucumber, and tomato is dressed with cilantro-lime macadamia crema and hemp hearts.",
       "ingredients": [
         "macadamia nut",
         "quinoa",
@@ -1284,6 +1312,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Aromatic pan-seared crumbled tofu sautéed with finely minced bell pepper, fresh ginger, garlic, tamari, lime, cilantro, and finely chopped toasted macadamia nuts in tender lettuce cups.",
+      "image": "macadamia-nut/macadamia-nut-lunch-thai-inspired-macadamia-ginger-tofu-lettuce-cups.webp",
+      "image_alt": "Soft butter lettuce cups hold crumbled tofu with bell pepper, cilantro, and finely chopped macadamias.",
       "ingredients": [
         "macadamia nut",
         "tofu",
@@ -1388,6 +1418,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-toned tender pre-roasted beetroot slices and juicy sweet orange segments arranged over whipped dairy-free macadamia ricotta with tender arugula, parsley, and olive oil.",
+      "image": "macadamia-nut/macadamia-nut-lunch-roasted-beet-orange-macadamia-ricotta-plate.webp",
+      "image_alt": "Beetroot slices, sweet orange, and arugula sit on whipped macadamia ricotta with chopped parsley.",
       "ingredients": [
         "macadamia nut",
         "beetroot",
@@ -1483,6 +1515,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Luminous dairy-free cream of broccoli soup simmering sweet onion, tender broccoli florets, spinach, and fresh tarragon before blending silky with soaked macadamia nuts.",
+      "image": "macadamia-nut/macadamia-nut-lunch-creamy-macadamia-broccoli-tarragon-soup.webp",
+      "image_alt": "An even emerald-green surface fills a stoneware bowl of smooth broccoli and macadamia soup.",
       "ingredients": [
         "macadamia nut",
         "broccoli",
@@ -1577,6 +1611,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Comforting tender red lentils and caramel-soft roasted sweet potato coins finished with chopped parsley and a silky blended lemon-garlic macadamia cream.",
+      "image": "macadamia-nut/macadamia-nut-lunch-warm-lentil-sweet-potato-macadamia-lemon-bowl.webp",
+      "image_alt": "Roasted sweet potato rounds sit over soft red lentils with lemon macadamia cream and chopped parsley.",
       "ingredients": [
         "macadamia nut",
         "lentils",
@@ -1671,6 +1707,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Gently mashed chickpeas folded with whipped dairy-free lemon-macadamia cream, finely diced celery, fresh parsley, and baby spinach tucked into soft whole-grain wraps.",
+      "image": "macadamia-nut/macadamia-nut-lunch-mediterranean-smashed-chickpea-macadamia-wraps.webp",
+      "image_alt": "Two whole-grain wrap halves show mashed chickpeas, diced celery, spinach, and lemon macadamia cream.",
       "ingredients": [
         "macadamia nut",
         "chickpeas",
@@ -1767,6 +1805,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Warm brown rice and tender steamed asparagus spears draped in velvety Catalan-inspired romesco sauce blended from roasted sweet red bell peppers, toasted macadamia nuts, garlic, paprika, and olive oil.",
+      "image": "macadamia-nut/macadamia-nut-lunch-smoky-paprika-red-pepper-macadamia-romesco-bowl.webp",
+      "image_alt": "Brown rice and pieces of steamed asparagus are covered with a smooth red pepper macadamia romesco.",
       "ingredients": [
         "macadamia nut",
         "bell pepper",
@@ -1860,6 +1900,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky wild salmon fillets baked under a delicate ground macadamia, fresh ginger, and lime zest crust served alongside tender steamed broccoli and sweet diced mango-cilantro salsa.",
+      "image": "macadamia-nut/macadamia-nut-dinner-hawaiian-macadamia-crusted-baked-salmon-mango.webp",
+      "image_alt": "Macadamia-crusted salmon is served beside steamed broccoli and a bright diced mango and cilantro salsa.",
       "ingredients": [
         "macadamia nut",
         "salmon",
@@ -1956,6 +1998,8 @@
       "cook_minutes": 30,
       "servings": 2,
       "summary": "Plump golden pearl barley gently simmered with fragrant saffron threads, sautéed shiitake mushrooms, garlic, and fresh thyme, finished off-heat with silky blended macadamia cream.",
+      "image": "macadamia-nut/macadamia-nut-dinner-creamy-macadamia-saffron-shiitake-barley-risotto.webp",
+      "image_alt": "Sautéed shiitake mushrooms sit in creamy golden saffron barley risotto enriched with blended macadamias.",
       "ingredients": [
         "macadamia nut",
         "barley",
@@ -2058,6 +2102,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Mild, royal Indian-style korma simmering tender chickpeas, cauliflower florets, ginger, turmeric, cardamom, and silky blended macadamia sauce finished with wilted baby spinach.",
+      "image": "macadamia-nut/macadamia-nut-dinner-golden-macadamia-korma-chickpea-spinach-curry.webp",
+      "image_alt": "Cauliflower, tender chickpeas, and wilted spinach fill a bowl of golden macadamia cream korma.",
       "ingredients": [
         "macadamia nut",
         "chickpeas",
@@ -2165,6 +2211,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Tender bite-size chicken medallions gently braised with sweet cubed butternut squash, garlic, fresh sage, chicken broth, lemon, and a velvety blended macadamia pan sauce.",
+      "image": "macadamia-nut/macadamia-nut-dinner-roasted-macadamia-sage-chicken-butternut-skillet.webp",
+      "image_alt": "Pieces of chicken and orange butternut squash are coated with a creamy macadamia and sage sauce.",
       "ingredients": [
         "macadamia nut",
         "chicken",
@@ -2268,6 +2316,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Golden seared tofu cubes and fork-tender steamed sweet potato rounds coated in a bright ginger-lime-tamari glaze and showered with buttery toasted macadamia nuts and cilantro.",
+      "image": "macadamia-nut/macadamia-nut-dinner-island-lime-macadamia-glazed-tofu-sweet-potato.webp",
+      "image_alt": "Golden tofu cubes rest on sweet potato rounds with chopped macadamias and fresh cilantro.",
       "ingredients": [
         "macadamia nut",
         "tofu",
@@ -2364,6 +2414,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Cozy Italian one-pan stew simmering tender chickpeas, sweet crushed tomatoes, garlic, rosemary, and wilted spinach enriched with velvety blended macadamia cream.",
+      "image": "macadamia-nut/macadamia-nut-dinner-tuscan-chickpea-spinach-macadamia-cream-stew.webp",
+      "image_alt": "A rose-colored tomato and macadamia cream stew holds chickpeas and wilted spinach in a shallow bowl.",
       "ingredients": [
         "macadamia nut",
         "chickpeas",
@@ -2459,6 +2511,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Silky olive-oil roasted eggplant medallions nestled in garlicky basil-tomato sauce and finished beneath a savory lemon-garlic toasted macadamia nut crumble.",
+      "image": "macadamia-nut/macadamia-nut-dinner-roasted-eggplant-tomato-macadamia-herb-bake.webp",
+      "image_alt": "Roasted eggplant rounds sit in tomato sauce under a golden garlic and macadamia crumble.",
       "ingredients": [
         "macadamia nut",
         "eggplant",
@@ -2555,6 +2609,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Roasting sweet sliced carrots and flaky salmon on one pan dusted with warm Egyptian-inspired cumin, coriander, sesame, and crushed macadamia dukkah over fluffy lemon quinoa.",
+      "image": "macadamia-nut/macadamia-nut-dinner-sheet-pan-macadamia-dukkah-carrot-salmon-bowl.webp",
+      "image_alt": "Macadamia dukkah crusts a baked salmon fillet served over quinoa with roasted sliced carrots.",
       "ingredients": [
         "macadamia nut",
         "salmon",
@@ -2656,6 +2712,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Satin-smooth garlic and cracked black pepper macadamia cream sauce enveloping soft brown rice pasta, juicy poached chicken strips, steamed broccoli florets, and fresh parsley.",
+      "image": "macadamia-nut/macadamia-nut-dinner-creamy-macadamia-garlic-alfredo-broccoli-chicken.webp",
+      "image_alt": "Chicken strips, broccoli florets, and brown rice pasta are coated with creamy garlic macadamia Alfredo.",
       "ingredients": [
         "macadamia nut",
         "chicken",
@@ -2758,6 +2816,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Aromatic North African one-pot stew simmering sweet cubed butternut squash, tender chickpeas, chopped dried apricots, Ceylon cinnamon, ginger, cumin, and buttery roasted macadamias.",
+      "image": "macadamia-nut/macadamia-nut-dinner-moroccan-spiced-squash-apricot-macadamia-tagine.webp",
+      "image_alt": "A butternut squash and chickpea tagine is topped with chopped roasted macadamias and fresh cilantro.",
       "ingredients": [
         "macadamia nut",
         "butternut squash",
@@ -2867,6 +2927,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush Hawaiian-style golden smoothie blending soaked macadamia nuts, frozen sweet mango, ripe banana, fresh grated ginger, lime zest, and chilled coconut water.",
+      "image": "macadamia-nut/macadamia-nut-smoothies-maui-macadamia-mango-banana-sunshine.webp",
+      "image_alt": "A clear tumbler holds a creamy golden mango, banana, and macadamia smoothie.",
       "ingredients": [
         "macadamia nut",
         "mango",
@@ -2945,6 +3007,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep indigo berry smoothie whirling frozen wild blueberries with smooth macadamia butter, pure vanilla, chia seeds, cold-pressed flaxseed oil, and oat milk.",
+      "image": "macadamia-nut/macadamia-nut-smoothies-blueberry-macadamia-butter-vanilla-velvet.webp",
+      "image_alt": "A plain tumbler holds thick indigo blueberry and macadamia butter smoothie with a smooth surface.",
       "ingredients": [
         "macadamia nut",
         "blueberry",
@@ -3021,6 +3085,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Decadent café-style smoothie blending pitted dark sweet cherries, roasted macadamia butter, melted or finely shaved dark chocolate, Medjool date, vanilla, and almond milk.",
+      "image": "macadamia-nut/macadamia-nut-smoothies-dark-chocolate-macadamia-cherry-truffle.webp",
+      "image_alt": "A clear glass holds a smooth dark cherry and chocolate smoothie with a deep reddish-brown color.",
       "ingredients": [
         "macadamia nut",
         "cherry",
@@ -3098,6 +3164,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Balanced emerald smoothie pairing silky soaked macadamias, juicy cored pear, tender baby spinach, ceremonial matcha, frozen banana, and cold oat milk.",
+      "image": "macadamia-nut/macadamia-nut-smoothies-creamy-matcha-macadamia-spinach-pear.webp",
+      "image_alt": "A rounded glass holds a smooth green matcha, spinach, pear, and macadamia smoothie.",
       "ingredients": [
         "macadamia nut",
         "pear",
@@ -3176,6 +3244,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Tangy Indian-inspired tropical lassi blending plain yogurt, frozen pineapple, soaked macadamias, golden turmeric, cracked black pepper, fresh ginger, and a drizzle of honey.",
+      "image": "macadamia-nut/macadamia-nut-smoothies-golden-turmeric-pineapple-macadamia-lassi.webp",
+      "image_alt": "A tall clear glass holds a vivid golden pineapple and turmeric lassi with fine foam.",
       "ingredients": [
         "macadamia nut",
         "pineapple",
@@ -3267,6 +3337,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Garden-bright rose-pink smoothie blending chilled strawberries, fresh sweet basil leaves, velvety macadamia butter, hemp hearts, bright lemon zest, and oat milk.",
+      "image": "macadamia-nut/macadamia-nut-smoothies-strawberry-basil-macadamia-cream-shake.webp",
+      "image_alt": "A clear glass holds a smooth rosy strawberry and basil macadamia shake.",
       "ingredients": [
         "macadamia nut",
         "strawberry",
@@ -3350,6 +3422,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cozy custard-smooth blend of chilled roasted sweet potato, velvety macadamia butter, Medjool date, Ceylon cinnamon, green cardamom, vanilla, and almond milk.",
+      "image": "macadamia-nut/macadamia-nut-smoothies-roasted-sweet-potato-cinnamon-macadamia-pie.webp",
+      "image_alt": "A short clear glass holds a creamy orange sweet potato and macadamia butter shake.",
       "ingredients": [
         "macadamia nut",
         "sweet potato",
@@ -3433,6 +3507,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky coffeehouse smoothie combining chilled brewed coffee, roasted macadamia butter, frozen ripe banana, Medjool date, shaved dark chocolate, and cold oat milk.",
+      "image": "macadamia-nut/macadamia-nut-smoothies-iced-espresso-macadamia-date-frappe.webp",
+      "image_alt": "A clear glass holds a light mocha espresso and macadamia frappe with a fine froth.",
       "ingredients": [
         "macadamia nut",
         "coffee",
@@ -3516,6 +3592,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep ruby probiotic smoothie blending tart-sweet blackberries, tangy plain kefir, smooth macadamia butter, freshly grated ginger, ground flaxseed, and vanilla.",
+      "image": "macadamia-nut/macadamia-nut-smoothies-blackberry-ginger-kefir-macadamia-swirl.webp",
+      "image_alt": "A clear tumbler holds a thick deep ruby blackberry, ginger, and kefir macadamia smoothie.",
       "ingredients": [
         "macadamia nut",
         "blackberry",
@@ -3600,6 +3678,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Light, ultra-hydrating summer smoothie blending ripe sweet cantaloupe, fresh spearmint leaves, lime juice, soaked raw macadamia nuts, chia seeds, and chilled water.",
+      "image": "macadamia-nut/macadamia-nut-smoothies-cantaloupe-spearmint-lime-macadamia-cooler.webp",
+      "image_alt": "A tall clear glass holds pale orange cantaloupe and spearmint smoothie with fine green flecks.",
       "ingredients": [
         "macadamia nut",
         "cantaloupe",
@@ -3684,6 +3764,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Chilled island horchata blending lightly toasted soaked macadamia nuts with coconut water, sweet Medjool dates, fresh lime zest, and vanilla, pressed silky-smooth through fine mesh.",
+      "image": "macadamia-nut/macadamia-nut-juices-hawaiian-strained-macadamia-coconut-lime-horchata.webp",
+      "image_alt": "Pale ivory macadamia and coconut horchata is served over clear ice in a short tumbler.",
       "ingredients": [
         "macadamia nut",
         "coconut water",
@@ -3764,6 +3846,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety chilled dairy-free horchata blending soaked roasted macadamia nuts with fragrant sweet orange zest, Ceylon cinnamon, pitted Medjool dates, and cold filtered water.",
+      "image": "macadamia-nut/macadamia-nut-juices-roasted-macadamia-cinnamon-orange-blossom-tonic.webp",
+      "image_alt": "A clear short glass holds pale tan roasted macadamia horchata served over clear ice.",
       "ingredients": [
         "macadamia nut",
         "orange",
@@ -3843,6 +3927,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunlit tropical refresher blending juicy fresh pineapple, raw soaked macadamia nuts, peeled ginger, spearmint leaves, and chilled water, fine-strained to pale-gold silk.",
+      "image": "macadamia-nut/macadamia-nut-juices-strained-macadamia-pineapple-ginger-cooler.webp",
+      "image_alt": "A short tumbler holds golden pineapple and macadamia cooler served over clear ice cubes.",
       "ingredients": [
         "macadamia nut",
         "pineapple",
@@ -3922,6 +4008,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Luminous chilled botanical nut tonic steeping precious saffron threads and crushed green cardamom, blended with soaked macadamia nuts, honey, and orange zest before straining.",
+      "image": "macadamia-nut/macadamia-nut-juices-cardamom-saffron-macadamia-milk-elixir.webp",
+      "image_alt": "A short clear tumbler holds smooth golden saffron and cardamom macadamia milk served over ice.",
       "ingredients": [
         "macadamia nut",
         "saffron",
@@ -4001,6 +4089,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp, delicate autumn agua fresca blending cored sweet apples, raw soaked macadamias, lightly crushed fennel seed, lemon juice, and cold water, strained velvet-clear.",
+      "image": "macadamia-nut/macadamia-nut-juices-pressed-apple-fennel-macadamia-orchard-cooler.webp",
+      "image_alt": "Pale golden apple, fennel, and macadamia cooler fills a clear glass over ice.",
       "ingredients": [
         "macadamia nut",
         "apple",
@@ -4080,6 +4170,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Caffeine-free South African ruby rooibos tea swirled over ice with freshly strained vanilla-date macadamia milk and fragrant fresh orange zest.",
+      "image": "macadamia-nut/macadamia-nut-juices-rooibos-orange-vanilla-macadamia-ruby-cooler.webp",
+      "image_alt": "A pale macadamia milk float swirls into ruby iced rooibos in a tall clear glass.",
       "ingredients": [
         "macadamia nut",
         "rooibos",
@@ -4160,6 +4252,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp jade-green agua fresca blending peeled English cucumber, fresh spearmint, raw soaked macadamia nuts, lime juice, and a touch of honey, strained crystal-smooth.",
+      "image": "macadamia-nut/macadamia-nut-juices-strained-macadamia-cucumber-mint-lime-tonic.webp",
+      "image_alt": "A clear glass holds pale green cucumber and macadamia agua fresca served over ice.",
       "ingredients": [
         "macadamia nut",
         "cucumber",
@@ -4238,6 +4332,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Calming floral infusion blending chilled steeped chamomile blossoms with soaked raw macadamia nuts, fresh lemon peel, vanilla, and raw honey, strained satin-smooth.",
+      "image": "macadamia-nut/macadamia-nut-juices-chamomile-honey-lemon-macadamia-evening-tonic.webp",
+      "image_alt": "A clear tumbler holds creamy pale chamomile and macadamia tonic served over ice.",
       "ingredients": [
         "macadamia nut",
         "chamomile",
@@ -4318,6 +4414,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light, silky iced chocolate horchata blending lightly toasted soaked macadamia nuts with finely grated dark chocolate, Ceylon cinnamon, Medjool dates, vanilla, and cold water, strained smooth.",
+      "image": "macadamia-nut/macadamia-nut-juices-spiced-cacao-date-macadamia-iced-horchata.webp",
+      "image_alt": "A tall clear glass holds light cocoa macadamia horchata served over clear ice cubes.",
       "ingredients": [
         "macadamia nut",
         "dark chocolate",
@@ -4397,6 +4495,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Radiant sunshine-orange tonic blending crisp sweet carrots, fresh ginger, golden turmeric, cracked black pepper, juicy orange, and soaked macadamias, fine-strained without a juicer.",
+      "image": "macadamia-nut/macadamia-nut-juices-golden-turmeric-carrot-ginger-macadamia-nectar.webp",
+      "image_alt": "Vivid orange carrot, turmeric, and macadamia nectar fills a clear glass with a thin foam rim.",
       "ingredients": [
         "macadamia nut",
         "carrot",

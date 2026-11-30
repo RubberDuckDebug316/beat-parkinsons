@@ -11,6 +11,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Velvety rolled oats brightened with freshly grated lemon zest, bursting wild blueberries, toasted walnuts, chia seeds, and cold-pressed flaxseed oil.",
+      "image": "lemon/lemon-breakfast-blueberry-zest-oat-porridge.webp",
+      "image_alt": "Warm blueberry and chia oats are topped with more blueberries and finely chopped toasted walnuts.",
       "ingredients": [
         "lemon",
         "oats",
@@ -104,6 +106,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool probiotic yogurt ribboned with fragrant Meyer lemon zest, raw honey, soft quartered figs, crushed pistachios, and ground flaxseed.",
+      "image": "lemon/lemon-breakfast-yogurt-honey-pistachio-fig-bowl.webp",
+      "image_alt": "Quartered ripe figs, crushed pistachios, torn spearmint, and honey top creamy whipped lemon yogurt.",
       "ingredients": [
         "lemon",
         "yogurt",
@@ -192,6 +196,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Warm toasted sourdough layered with tangy lemon-thyme yogurt, olive-oil smashed green peas, cracked black pepper, and nutty hemp hearts.",
+      "image": "lemon/lemon-breakfast-smashed-pea-yogurt-thyme-toast.webp",
+      "image_alt": "Warm sourdough toast is layered with lemon thyme yogurt, smashed green peas, and scattered hemp hearts.",
       "ingredients": [
         "lemon",
         "sourdough bread",
@@ -285,6 +291,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Egg-free, dairy-free buckwheat pancakes flecked with fresh lemon zest and chia gel, served under a juicy warm lemon-blueberry spoon compote.",
+      "image": "lemon/lemon-breakfast-buckwheat-chia-blueberry-griddle-cakes.webp",
+      "image_alt": "A small stack of golden buckwheat griddle cakes is spooned over with glossy warm blueberry compote.",
       "ingredients": [
         "lemon",
         "buckwheat",
@@ -379,6 +387,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Caramelized pan-charred lemon squeezed over creamy mashed avocado, warm olive-oil chickpeas, fresh cilantro, and toasted seeded rye.",
+      "image": "lemon/lemon-breakfast-avocado-charred-lemon-chickpea-rye.webp",
+      "image_alt": "Two rye toasts are topped with mashed avocado, warmly spiced chickpeas, and chopped fresh cilantro.",
       "ingredients": [
         "lemon",
         "avocado",
@@ -474,6 +484,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead creamy rolled oats infused overnight with grated sweet apple, fragrant green cardamom, lemon zest, ground flaxseed, and chopped almonds.",
+      "image": "lemon/lemon-breakfast-cardamom-apple-overnight-oats.webp",
+      "image_alt": "A glass jar of lemon cardamom oats with grated apple is topped with toasted slivered almonds.",
       "ingredients": [
         "lemon",
         "oats",
@@ -567,6 +579,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Soft golden-curd silken-firm tofu folded with anti-inflammatory turmeric, black pepper, wilted baby spinach, fragrant dill weed, and a lively lemon finish.",
+      "image": "lemon/lemon-breakfast-turmeric-dill-tofu-spinach-scramble.webp",
+      "image_alt": "A bowl of turmeric tofu scramble holds wilted baby spinach and chopped dill with fine lemon zest.",
       "ingredients": [
         "lemon",
         "firm tofu",
@@ -661,6 +675,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Pourable probiotic kefir layered with lemon-macerated ripe strawberries, fragrant fresh lemon balm, toasted oat-pumpkin seed crumble, and chia.",
+      "image": "lemon/lemon-breakfast-kefir-strawberry-lemon-balm-parfait.webp",
+      "image_alt": "A wide glass shows layers of lemon balm kefir and juicy strawberries under toasted oats and pumpkin seeds.",
       "ingredients": [
         "lemon",
         "kefir",
@@ -748,6 +764,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Fluffy simmered whole millet perfumed with fresh ginger and lemon peel strips, topped with spoon-soft pear wedges, walnuts, and flaxseed oil.",
+      "image": "lemon/lemon-breakfast-golden-ginger-pear-millet-porridge.webp",
+      "image_alt": "A bowl of warm ginger and lemon millet porridge is topped with poached pear slices and toasted pumpkin seeds.",
       "ingredients": [
         "lemon",
         "millet",
@@ -842,6 +860,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Omega-3-rich smoked salmon brightened with quick lemon-pickled shallots, crisp cucumber ribbons, fresh dill weed, olive oil, and whole-grain rye.",
+      "image": "lemon/lemon-breakfast-nordic-smoked-salmon-dill-rye-plate.webp",
+      "image_alt": "Rye toast is layered with cool cucumber slices, smoked salmon, pink pickled shallots, dill, and lemon zest.",
       "ingredients": [
         "lemon",
         "salmon",
@@ -937,6 +957,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Egg-free Greek avgolemono-inspired comfort soup whisking creamy sesame tahini and fresh lemon juice into warm golden chickpea, carrot, and brown rice broth.",
+      "image": "lemon/lemon-lunch-velvety-tahini-lemon-chickpea-rice-soup.webp",
+      "image_alt": "A bowl of creamy lemon tahini soup holds chickpeas, brown rice, diced vegetables, and fresh dill.",
       "ingredients": [
         "lemon",
         "chickpeas",
@@ -1040,6 +1062,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Fluffy lemon-dressed quinoa brimming with emerald parsley, spearmint, crisp diced cucumber, juicy tomato, extra-virgin olive oil, and toasted walnuts.",
+      "image": "lemon/lemon-lunch-herb-quinoa-tabbouleh-walnut-bowl.webp",
+      "image_alt": "A bowl of quinoa tabbouleh holds chopped parsley, mint, cucumber, and tomato under finely chopped toasted walnuts.",
       "ingredients": [
         "lemon",
         "quinoa",
@@ -1138,6 +1162,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing crunch of paper-thin fennel bulb, sweet orchard apple, peppery arugula, and toasted walnuts glossed in bright lemon-thyme olive oil.",
+      "image": "lemon/lemon-lunch-shaved-fennel-apple-lemon-thyme-salad.webp",
+      "image_alt": "Shaved fennel and thin apple slices are tossed with arugula, toasted walnuts, and feathery fennel fronds.",
       "ingredients": [
         "lemon",
         "fennel bulb",
@@ -1233,6 +1259,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Brothy garlic-and-rosemary cannellini beans simmered with tender shredded kale and crowned with warm olive oil and bright squeezed lemon.",
+      "image": "lemon/lemon-lunch-tuscan-white-bean-rosemary-charred-lemon-bowl.webp",
+      "image_alt": "Cannellini beans and wilted kale sit in a creamy rosemary and lemon broth in a stoneware bowl.",
       "ingredients": [
         "lemon",
         "white beans",
@@ -1327,6 +1355,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Sunlit crimson lentils simmered silky with onion, ginger, golden turmeric, and toasted cumin, woken up at the end with abundant fresh lemon juice and cilantro.",
+      "image": "lemon/lemon-lunch-moroccan-lemon-turmeric-red-lentil-soup.webp",
+      "image_alt": "A bowl of golden red lentil soup shows diced carrots and cilantro with finely grated lemon zest.",
       "ingredients": [
         "lemon",
         "red lentils",
@@ -1436,6 +1466,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Sweet honey-roasted baby carrots and spiced chickpeas tucked inside warm whole-wheat wraps with garlicky lemon-tahini sauce and peppery arugula.",
+      "image": "lemon/lemon-lunch-tahini-roasted-carrot-chickpea-wrap.webp",
+      "image_alt": "Two whole wheat wrap halves reveal roasted carrots, chickpeas, arugula, and creamy lemon tahini sauce.",
       "ingredients": [
         "lemon",
         "carrot",
@@ -1530,6 +1562,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Niçoise-inspired lunch bowl pairing tender baby potatoes, crisp-tender green beans, olive-oil-packed tuna, olives, and bright lemon-shallot vinaigrette.",
+      "image": "lemon/lemon-lunch-mediterranean-olive-oil-tuna-lemon-bowl.webp",
+      "image_alt": "Flaked tuna, halved potatoes, green beans, and dark olives are dressed with lemon shallot vinaigrette and parsley.",
       "ingredients": [
         "lemon",
         "tuna",
@@ -1627,6 +1661,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Refreshing Japanese-inspired nutty buckwheat soba noodles tossed with bright lemon-ginger tamari dressing, shelled edamame, crisp cucumber, and sesame seeds.",
+      "image": "lemon/lemon-lunch-chilled-soba-ginger-lemon-edamame.webp",
+      "image_alt": "Chilled buckwheat soba is tossed with shelled edamame, cucumber, and scallions under toasted sesame seeds.",
       "ingredients": [
         "lemon",
         "soba noodles",
@@ -1727,6 +1763,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Nutty chewy farro tossed with poached shredded chicken, ruby sumac, crisp cucumber, sweet cherry tomatoes, fresh dill weed, and lemon-olive oil emulsion.",
+      "image": "lemon/lemon-lunch-sumac-lemon-chicken-cucumber-farro-salad.webp",
+      "image_alt": "A shallow bowl holds sumac lemon farro, shredded chicken, diced cucumber, halved cherry tomatoes, and dill.",
       "ingredients": [
         "lemon",
         "chicken",
@@ -1819,6 +1857,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-toned steamed beetroot wedges and earthy beluga black lentils brightened by fresh lemon, cool spearmint, extra-virgin olive oil, and toasted almonds.",
+      "image": "lemon/lemon-lunch-ruby-beet-black-lentil-lemon-mint-plate.webp",
+      "image_alt": "Ruby beetroot wedges sit with black lentils, fresh spearmint, and toasted sliced almonds in lemon dressing.",
       "ingredients": [
         "lemon",
         "beetroot",
@@ -1914,6 +1954,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Crisp-skinned wild salmon finished in a fragrant garlic-lemon-dill olive oil pan glaze alongside velvety smashed sweet potato and tender steamed broccoli.",
+      "image": "lemon/lemon-dinner-pan-seared-salmon-lemon-dill-sweet-potato.webp",
+      "image_alt": "Pan seared salmon with cooked lemon rounds and dill is plated with smashed sweet potato and steamed broccoli.",
       "ingredients": [
         "lemon",
         "salmon",
@@ -2008,6 +2050,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Juicy oregano-rubbed chicken thighs braised in one skillet with golden Yukon potatoes, tender zucchini coins, garlic, olive oil, and plenty of bright lemon.",
+      "image": "lemon/lemon-dinner-greek-lemon-oregano-skillet-chicken.webp",
+      "image_alt": "Tender oregano chicken, golden potato wedges, and soft zucchini slices are served with fine lemon zest.",
       "ingredients": [
         "lemon",
         "chicken",
@@ -2103,6 +2147,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Whole-wheat pasta cloaked in an ultra-smooth lemon-garlic soaked cashew sauce with tender marinated artichoke hearts, wilted spinach, and cracked black pepper.",
+      "image": "lemon/lemon-dinner-creamy-cashew-lemon-artichoke-pasta.webp",
+      "image_alt": "Whole wheat penne, artichoke hearts, and wilted spinach are tossed in a creamy lemon cashew sauce.",
       "ingredients": [
         "lemon",
         "whole wheat pasta",
@@ -2198,6 +2244,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Omega-3-rich mackerel roasted on a single sheet pan over sweet blistered cherry tomatoes, olive-oil fennel ribbons, thyme, and juicy roasted lemon wedges.",
+      "image": "lemon/lemon-dinner-mackerel-caramelized-fennel-charred-lemon.webp",
+      "image_alt": "Roasted mackerel fillets sit over caramelized fennel, cherry tomatoes, and roasted lemon, with chopped parsley.",
       "ingredients": [
         "lemon",
         "mackerel",
@@ -2292,6 +2340,8 @@
       "cook_minutes": 12,
       "servings": 3,
       "summary": "Fragrant chitranna-inspired skillet tempering mustard-warmed turmeric, ginger, curry leaves, chickpeas, and toasted peanuts or cashews with bright lemon over brown rice.",
+      "image": "lemon/lemon-dinner-south-indian-lemon-turmeric-chickpea-rice.webp",
+      "image_alt": "Golden turmeric brown rice is tossed with chickpeas, toasted cashews, cooked curry leaves, and chopped cilantro.",
       "ingredients": [
         "lemon",
         "brown rice",
@@ -2391,6 +2441,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender pan-golden tofu medallions bathed in a lively lemon-caper-parsley pan jus served over creamy olive oil polenta with sweet blistered green beans.",
+      "image": "lemon/lemon-dinner-crispy-lemon-caper-tofu-piccata-polenta.webp",
+      "image_alt": "Golden tofu cutlets sit over creamy polenta with green beans and spooned lemon caper sauce.",
       "ingredients": [
         "lemon",
         "firm tofu",
@@ -2494,6 +2546,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Aromatic tagine-style chicken gently simmered with golden saffron threads, sweet onion, ginger, green olives, and fragrant lemon rind over warm millet.",
+      "image": "lemon/lemon-dinner-moroccan-lemon-olive-saffron-chicken-millet.webp",
+      "image_alt": "Saffron braised chicken, tender onion, and green olives sit over cooked millet with chopped cilantro.",
       "ingredients": [
         "lemon",
         "chicken",
@@ -2605,6 +2659,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Quick Mediterranean skillet glazing sweet sautéed zucchini and creamy white beans in vibrant fresh lemon, basil, and omega-3 walnut pesto.",
+      "image": "lemon/lemon-dinner-basil-walnut-lemon-pesto-zucchini-beans.webp",
+      "image_alt": "Tender sliced zucchini and white beans are coated in a glossy green basil walnut lemon pesto.",
       "ingredients": [
         "lemon",
         "zucchini",
@@ -2700,6 +2756,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Nutty roasted cauliflower florets and caramelized red onion draped in velvety lemon-garlic tahini over chewy pearl barley with parsley and pomegranate arils.",
+      "image": "lemon/lemon-dinner-roasted-cauliflower-lemon-tahini-barley.webp",
+      "image_alt": "Roasted cauliflower and red onion sit over barley with lemon tahini ribbons, parsley, and pomegranate arils.",
       "ingredients": [
         "lemon",
         "cauliflower",
@@ -2802,6 +2860,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Savory-sweet white miso and Meyer lemon glaze broiled to glossy perfection over tender salmon, served alongside ginger-steamed baby bok choy and brown rice.",
+      "image": "lemon/lemon-dinner-miso-meyer-lemon-salmon-bok-choy-rice.webp",
+      "image_alt": "Miso lemon glazed salmon rests on brown rice beside tender bok choy and sliced scallions.",
       "ingredients": [
         "lemon",
         "salmon",
@@ -2896,6 +2956,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Pie-bright purple smoothie uniting wild blueberries, tangy plain kefir, freshly grated lemon zest, creamy almond butter, and hydrating chia seeds.",
+      "image": "lemon/lemon-smoothies-blueberry-zest-kefir-cream.webp",
+      "image_alt": "A clear glass holds thick violet blueberry, chia, and kefir smoothie with a smooth bare surface.",
       "ingredients": [
         "lemon",
         "blueberry",
@@ -2974,6 +3036,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Dessert-smooth citrus cream blending tender soaked cashews, rolled oats, fresh lemon zest, ripe banana, ground flaxseed, and vanilla in chilled oat milk.",
+      "image": "lemon/lemon-smoothies-creamy-lemon-bar-oat-cashew-blend.webp",
+      "image_alt": "A pale creamy lemon, oat, and cashew smoothie has a tiny pinch of yellow lemon zest on top.",
       "ingredients": [
         "lemon",
         "oat milk",
@@ -3060,6 +3124,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sun-bright ruby smoothie blending sweet frozen strawberries, fresh lemon, garden basil leaves, creamy hemp hearts, and chilled coconut water.",
+      "image": "lemon/lemon-smoothies-strawberry-lemonade-basil-hemp-shake.webp",
+      "image_alt": "A tall clear glass holds a uniformly pink strawberry lemonade smoothie with a fine natural froth.",
       "ingredients": [
         "lemon",
         "strawberry",
@@ -3137,6 +3203,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ultra-creamy emerald green smoothie balancing mild baby spinach and plush avocado with crisp green apple, lively ginger, and sparkling fresh lemon.",
+      "image": "lemon/lemon-smoothies-green-spinach-avocado-lemon-ginger.webp",
+      "image_alt": "A clear glass holds smooth emerald green spinach, avocado, green apple, and lemon smoothie.",
       "ingredients": [
         "lemon",
         "spinach",
@@ -3222,6 +3290,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunlit lassi-style blend pairing lush frozen mango, creamy coconut yogurt, fresh lemon, aromatic turmeric, cracked black pepper, and green cardamom.",
+      "image": "lemon/lemon-smoothies-mango-turmeric-lemon-coconut-lassi.webp",
+      "image_alt": "A plain glass holds a bright golden mango, turmeric, and lemon coconut yogurt smoothie.",
       "ingredients": [
         "lemon",
         "mango",
@@ -3306,6 +3376,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-pink antioxidant blend marrying ruby raspberries, fragrant lemon balm, bright lemon zest, ripe pear, chia seeds, and creamy oat milk.",
+      "image": "lemon/lemon-smoothies-raspberry-lemon-balm-chia-frost.webp",
+      "image_alt": "A short glass holds a smooth bright raspberry and lemon oat milk smoothie with tiny bubbles.",
       "ingredients": [
         "lemon",
         "raspberry",
@@ -3385,6 +3457,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Breezy spa-cool green-gold smoothie whipping frozen pineapple, crisp cucumber, fresh spearmint, cold-pressed flaxseed oil, and bright lemon in coconut water.",
+      "image": "lemon/lemon-smoothies-pineapple-cucumber-mint-lemon-cooler.webp",
+      "image_alt": "A pale green pineapple, cucumber, and lemon smoothie fills a clear glass with fine spearmint flecks.",
       "ingredients": [
         "lemon",
         "pineapple",
@@ -3462,6 +3536,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Calming sunset-gold smoothie blending chilled brewed chamomile tea, sweet frozen peaches, creamy oat yogurt, rolled oats, honey, and gentle lemon zest.",
+      "image": "lemon/lemon-smoothies-peach-chamomile-lemon-oat-silk.webp",
+      "image_alt": "A clear glass holds a pale peach, chamomile, lemon, and oat smoothie with a smooth surface.",
       "ingredients": [
         "lemon",
         "peach",
@@ -3539,6 +3615,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Plush blackberry-lemon blend enriched with omega-3 soaked walnuts, tangy probiotic yogurt, frozen banana, and almond milk.",
+      "image": "lemon/lemon-smoothies-blackberry-walnut-lemon-yogurt-velvet.webp",
+      "image_alt": "A plain clear glass holds a thick violet blackberry, lemon, and walnut yogurt smoothie.",
       "ingredients": [
         "lemon",
         "blackberry",
@@ -3618,6 +3696,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety spiced amber smoothie pairing cooled baked sweet potato with fragrant Meyer lemon zest, fresh ginger, Ceylon cinnamon, almond butter, and oat milk.",
+      "image": "lemon/lemon-smoothies-sweet-potato-lemon-ginger-cinnamon.webp",
+      "image_alt": "A clear glass holds a creamy light orange roasted sweet potato, lemon, and ginger smoothie.",
       "ingredients": [
         "lemon",
         "sweet potato",
@@ -3702,6 +3782,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Invigorating sunrise tonic blending freshly squeezed lemon juice, zingy ginger root, golden turmeric, a pinch of black pepper, and raw honey in cool water.",
+      "image": "lemon/lemon-juices-golden-ginger-turmeric-pepper-tonic.webp",
+      "image_alt": "Golden strained lemon, ginger, and turmeric tonic fills a short clear glass on warm stone.",
       "ingredients": [
         "lemon",
         "ginger",
@@ -3782,6 +3864,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ultra-clean emerald press balancing hydrating cucumber and savory celery stalk with sweet-tart green apple, fresh mint, and a bright finish of lemon.",
+      "image": "lemon/lemon-juices-cucumber-celery-green-apple-press.webp",
+      "image_alt": "Vivid green cucumber, celery, apple, and lemon juice fills a clear tumbler over ice cubes.",
       "ingredients": [
         "lemon",
         "cucumber",
@@ -3864,6 +3948,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-red press uniting earthy sweet beetroot and beta-carotene carrots with peppery fresh ginger and a lively splash of lemon juice.",
+      "image": "lemon/lemon-juices-ruby-beetroot-carrot-ginger-lemon.webp",
+      "image_alt": "A short clear glass holds deep ruby beetroot and carrot juice with a layer of natural foam.",
       "ingredients": [
         "lemon",
         "beetroot",
@@ -3947,6 +4033,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Sparkling ruby-crimson botanical cooler steeping tart dried hibiscus petals with fresh spearmint, freshly squeezed lemon, a touch of honey, and bubbly water.",
+      "image": "lemon/lemon-juices-hibiscus-lemon-spearmint-sparkler.webp",
+      "image_alt": "A sparkling crimson hibiscus and lemon spritz is topped with a thin lemon wheel and fresh spearmint.",
       "ingredients": [
         "lemon",
         "hibiscus",
@@ -4026,6 +4114,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Thirst-quenching coral-red agua fresca blending juicy ripe watermelon cubes with torn garden basil, sparkling lemon juice, and a pinch of sea salt.",
+      "image": "lemon/lemon-juices-watermelon-basil-lemon-cooler.webp",
+      "image_alt": "A clear tumbler holds red watermelon and lemon cooler over ice with a fresh basil sprig.",
       "ingredients": [
         "lemon",
         "watermelon",
@@ -4104,6 +4194,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Gentle, soothing pale-gold juice blending crisp sweet fennel bulb, mellow orchard pear, fragrant lemon balm, fresh lemon juice, and a touch of ginger.",
+      "image": "lemon/lemon-juices-fennel-pear-lemon-balm-press.webp",
+      "image_alt": "A short clear glass holds pale green gold fennel, pear, and lemon juice with a thin foam ring.",
       "ingredients": [
         "lemon",
         "fennel bulb",
@@ -4185,6 +4277,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky, non-bitter cold-steeped green tea brightened with fragrant Meyer lemon juice, bruised fresh thyme sprigs, and a light kiss of raw honey.",
+      "image": "lemon/lemon-juices-cold-brew-sencha-lemon-thyme-infusion.webp",
+      "image_alt": "Pale sencha and Meyer lemon tea fills a clear glass with thin lemon slices tucked among the ice.",
       "ingredients": [
         "lemon",
         "green tea",
@@ -4257,6 +4351,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Festive jewel-red spritzer combining pressed ruby pomegranate arils, sweet fresh orange, bright lemon, aromatic rosemary, and effervescent sparkling water.",
+      "image": "lemon/lemon-juices-pomegranate-orange-lemon-rosemary-elixir.webp",
+      "image_alt": "A sparkling red pomegranate and citrus elixir is served with ice and a fresh rosemary sprig.",
       "ingredients": [
         "lemon",
         "pomegranate arils",
@@ -4336,6 +4432,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Gentle afternoon refresher marrying floral steeped chamomile and a whisper of culinary lavender with crisp pressed sweet apple and bright lemon juice.",
+      "image": "lemon/lemon-juices-chamomile-apple-lemon-lavender-cooler.webp",
+      "image_alt": "Pale golden pressed apple, chamomile, and lemon cooler fills a short clear glass over ice.",
       "ingredients": [
         "lemon",
         "chamomile",
@@ -4416,6 +4514,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mexican-inspired cooling agua fresca swirling vibrant crushed blueberries, bright lemon juice, zesty ginger, and plump hydrated chia seeds in cold water.",
+      "image": "lemon/lemon-juices-blueberry-ginger-lemon-chia-fresca.webp",
+      "image_alt": "A clear tumbler holds a purple blueberry, lemon, and ginger agua fresca flecked with hydrated chia seeds.",
       "ingredients": [
         "lemon",
         "blueberry",

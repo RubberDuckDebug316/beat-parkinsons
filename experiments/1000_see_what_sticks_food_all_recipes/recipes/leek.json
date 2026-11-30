@@ -11,6 +11,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Comforting savory rolled oats folded with slow-sweated sweet leek rings, fresh thyme, cracked black pepper, lemon zest, olive oil, and crunchy toasted pumpkin seeds.",
+      "image": "leek/leek-breakfast-braised-leek-thyme-savory-oatmeal.webp",
+      "image_alt": "Soft leek rings and savory oats fill a bowl with lemon zest and toasted pumpkin seeds.",
       "ingredients": [
         "leek",
         "oats",
@@ -96,6 +98,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Crisp whole-grain rye slices crowned with olive-oil melted leeks, rosemary, lemon-brightened cannellini beans, and freshly cracked black pepper.",
+      "image": "leek/leek-breakfast-melted-leek-white-bean-rye-tartine.webp",
+      "image_alt": "Olive-oil softened leeks and creamy cannellini beans are piled onto a slice of crisp toasted rye.",
       "ingredients": [
         "leek",
         "cannellini beans",
@@ -182,6 +186,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Velvety Japanese-inspired morning brown-rice congee simmered with fresh ginger and sweet miso, topped with golden pan-charred leek coins and toasted sesame oil.",
+      "image": "leek/leek-breakfast-charred-leek-ginger-miso-brown-rice-congee.webp",
+      "image_alt": "Golden charred leek coins and sesame seeds top creamy brown rice congee with a toasted sesame oil sheen.",
       "ingredients": [
         "leek",
         "brown rice",
@@ -267,6 +273,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender egg-free savory chickpea-flour pancake folded directly with sweet olive-oil softened leeks, abundant fresh dill weed, lemon zest, and cracked pepper.",
+      "image": "leek/leek-breakfast-leek-dill-chickpea-flour-breakfast-crepe.webp",
+      "image_alt": "Wedges of golden chickpea pancake with soft leeks are served beside plain yogurt topped with fresh dill.",
       "ingredients": [
         "leek",
         "chickpea flour",
@@ -353,6 +361,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Toasty morning buckwheat kasha folded with golden button mushrooms, silky olive-oil sweated leeks, fragrant fresh sage, and nutty cold-pressed walnut oil.",
+      "image": "leek/leek-breakfast-leek-button-mushroom-buckwheat-groats.webp",
+      "image_alt": "Toasted buckwheat groats are tossed with browned button mushrooms, softened leek rings, and a glossy finish.",
       "ingredients": [
         "leek",
         "buckwheat groats",
@@ -438,6 +448,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Cloud-tender morning scramble folding slow-melted sweet leeks and wilted baby spinach into golden turmeric-spiced crumbled tofu with chives, olive oil, and black pepper.",
+      "image": "leek/leek-breakfast-leek-turmeric-tofu-spinach-morning-pan.webp",
+      "image_alt": "Golden crumbled tofu is folded with soft leek rings, wilted spinach, and a scattering of lemon zest.",
       "ingredients": [
         "leek",
         "tofu",
@@ -523,6 +535,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Warm, naturally sweet savory millet porridge simmered with olive-oil sweated leeks, finely grated carrot, ginger, toasted cumin, and chopped fresh cilantro.",
+      "image": "leek/leek-breakfast-leek-carrot-ginger-morning-millet-porridge.webp",
+      "image_alt": "Golden millet porridge holds grated carrots and softened leeks beneath a scattering of fresh cilantro.",
       "ingredients": [
         "leek",
         "millet",
@@ -608,6 +622,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Inspired by northern Spain's beloved porrusalda, simmering tender rounds of leek, diced sweet potato, carrot, bay leaf, and extra-virgin olive oil into a soothing morning soup.",
+      "image": "leek/leek-breakfast-basque-porrusalda-leek-sweet-potato-breakfast-broth.webp",
+      "image_alt": "Tender leek rounds, carrot coins, and sweet potato cubes fill a bowl of golden Basque-style broth.",
       "ingredients": [
         "leek",
         "sweet potato",
@@ -695,6 +711,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Cool lemon-zested yogurt spread over warm breakfast plates, topped with jammy olive-oil caramelized leeks, crunchy toasted walnuts, fresh dill, and toasted rye.",
+      "image": "leek/leek-breakfast-leek-walnut-yogurt-rye-breakfast-bowl.webp",
+      "image_alt": "Caramelized leeks and walnuts sit on lemon yogurt with fresh dill and slices of warm rye toast.",
       "ingredients": [
         "leek",
         "yogurt",
@@ -787,6 +805,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Steaming morning pearl barley congee crowned with silky braised leeks, deeply browned shiitake caps, fresh ginger, tamari, and toasted sesame oil.",
+      "image": "leek/leek-breakfast-leek-shiitake-sesame-barley-congee.webp",
+      "image_alt": "Creamy barley congee is topped with glossy braised leeks and deeply browned shiitake slices.",
       "ingredients": [
         "leek",
         "barley",
@@ -872,6 +892,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Bright Mediterranean morning skillet softening sweet leeks with burst cherry tomatoes, tender chickpeas, fresh anise-scented tarragon, olive oil, and lemon.",
+      "image": "leek/leek-breakfast-leek-tomato-chickpea-tarragon-skillet.webp",
+      "image_alt": "Soft leek rings, burst cherry tomatoes, and tender chickpeas are tossed with chopped tarragon in a shallow bowl.",
       "ingredients": [
         "leek",
         "tomato",
@@ -958,6 +980,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Spring-green breakfast tartines pairing slow-sweated tender leeks with lemony smashed fava beans, fresh spearmint, cumin, and fruity olive oil on toasted rye.",
+      "image": "leek/leek-breakfast-leek-fava-bean-spearmint-rye-toast.webp",
+      "image_alt": "Toasted rye is topped with coarsely mashed fava beans, softened leek slices, and fresh spearmint.",
       "ingredients": [
         "leek",
         "fava beans",
@@ -1043,6 +1067,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Energizing warm breakfast quinoa bowl tossed with olive-oil softened leeks, crisp-tender asparagus tips, lemon zest, toasted almonds, and fresh basil.",
+      "image": "leek/leek-breakfast-leek-asparagus-lemon-quinoa-breakfast-bowl.webp",
+      "image_alt": "Asparagus tips and softened leek rings are tossed with lemon quinoa, ribboned basil, and toasted almonds.",
       "ingredients": [
         "leek",
         "asparagus",
@@ -1135,6 +1161,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Golden pan-sauteed morning hash blending silky sweated leeks, diced sweet red bell pepper, lightly crushed chickpeas, toasted coriander seed, thyme, and olive oil.",
+      "image": "leek/leek-breakfast-leek-bell-pepper-coriander-chickpea-hash.webp",
+      "image_alt": "Soft leek rings, diced red pepper, and lightly crushed chickpeas are tossed together in a golden hash.",
       "ingredients": [
         "leek",
         "bell pepper",
@@ -1228,6 +1256,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Autumnal savory breakfast marrying sweet olive-oil braised leeks, tender diced crisp apple, fragrant fresh sage, fluffy buckwheat groats, and toasted walnuts.",
+      "image": "leek/leek-breakfast-leek-apple-sage-buckwheat-skillet.webp",
+      "image_alt": "Tender apple pieces, braised leeks, and buckwheat are topped with toasted walnuts and sage.",
       "ingredients": [
         "leek",
         "apple",
@@ -1322,6 +1352,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Savory open-faced rye breakfast layering olive-oil softened leeks, chopped artichoke hearts, silky lemon-dill crumbled tofu, and cracked black pepper.",
+      "image": "leek/leek-breakfast-leek-artichoke-dill-tofu-rye-tartine.webp",
+      "image_alt": "Crumbled tofu, chopped artichoke hearts, and softened leeks are spooned over warm toasted rye.",
       "ingredients": [
         "leek",
         "artichoke",
@@ -1415,6 +1447,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Timeless Parisian bistro lunch of tender steamed leek batons bathed in Dijon-walnut oil vinaigrette alongside warm cannellini beans, fresh tarragon, and toasted walnuts.",
+      "image": "leek/leek-lunch-french-poireaux-vinaigrette-walnut-tarragon.webp",
+      "image_alt": "Steamed leek batons and warm white beans are dressed with vinaigrette and topped with walnuts and tarragon.",
       "ingredients": [
         "leek",
         "cannellini beans",
@@ -1508,6 +1542,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Classic Aegean cold-or-warm olive-oil braised leeks simmered gently with diagonal carrot coins, brown rice, fresh orange juice, lemon, and dill weed.",
+      "image": "leek/leek-lunch-turkish-zeytinyagli-pirasa-orange-carrot.webp",
+      "image_alt": "Olive-oil braised leeks and diagonal carrot slices sit over tender brown rice with freshly chopped dill.",
       "ingredients": [
         "leek",
         "carrot",
@@ -1602,6 +1638,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Beloved Greek farmhouse lunch melding mountains of sweet olive-oil braised leeks with fluffy brown rice, abundant fresh dill weed, lemon juice, and tender chickpeas.",
+      "image": "leek/leek-lunch-greek-prasorizo-lemon-dill-brown-rice.webp",
+      "image_alt": "Soft braised leek rounds and chickpeas are folded into brown rice with finely chopped fresh dill.",
       "ingredients": [
         "leek",
         "brown rice",
@@ -1695,6 +1733,8 @@
       "cook_minutes": 1,
       "servings": 2,
       "summary": "Refreshing Central European surówka z pora pairing briefly blanched paper-thin sweet leek ribbons with crisp apple, grated carrot, walnuts, dill, and lemon-yogurt over rye.",
+      "image": "leek/leek-lunch-polish-leek-crisp-apple-walnut-yogurt-slaw.webp",
+      "image_alt": "Thin leeks, shredded carrots, and apple in yogurt dressing sit beside rye bread beneath toasted walnuts.",
       "ingredients": [
         "leek",
         "apple",
@@ -1789,6 +1829,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Lush modern vichyssoise served warm or chilled, blending sweet olive-oil sweated leeks, golden sweet potato, raw cashews, thyme, bay leaf, and fresh chives.",
+      "image": "leek/leek-lunch-dairy-free-leek-sweet-potato-cashew-vichyssoise.webp",
+      "image_alt": "A ceramic bowl holds smooth orange leek and sweet potato soup scattered with finely snipped chives.",
       "ingredients": [
         "leek",
         "sweet potato",
@@ -1882,6 +1924,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Vibrant Georgian pkhali spread folding tender steamed sweet leeks with ground toasted walnuts, coriander seed, garlic, cilantro, pomegranate arils, and warm rye toast.",
+      "image": "leek/leek-lunch-georgian-braised-leek-walnut-pkhali-rye-plate.webp",
+      "image_alt": "A mound of leek and walnut pkhali is studded with pomegranate arils beside slices of toasted rye.",
       "ingredients": [
         "leek",
         "walnut",
@@ -1974,6 +2018,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Rustic Italian lunchtime soup blending slow-sweated leeks, rosemary, and half a pot of creamy cannellini beans with lemon zest, baby kale, and fruity olive oil.",
+      "image": "leek/leek-lunch-leek-cannellini-rosemary-tuscan-potage.webp",
+      "image_alt": "Tender kale and whole cannellini beans sit in creamy leek potage with fine lemon zest.",
       "ingredients": [
         "leek",
         "cannellini beans",
@@ -2059,6 +2105,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Nordic-inspired lunch bowl layering sweet blistered leek medallions and tender flaked salmon over warm pearl barley with cucumber, fresh dill weed, and lemon-olive oil.",
+      "image": "leek/leek-lunch-charred-leek-salmon-barley-dill-bowl.webp",
+      "image_alt": "Charred leek medallions, flaked salmon, and diced cucumber top warm pearl barley with fresh dill.",
       "ingredients": [
         "leek",
         "salmon",
@@ -2153,6 +2201,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Warm Japanese-inspired 100% buckwheat soba tossed with deeply browned bias-cut leek batons, shelled edamame, freshly grated ginger, tamari, and toasted sesame oil.",
+      "image": "leek/leek-lunch-leek-edamame-sesame-soba-noodle-bowl.webp",
+      "image_alt": "Warm buckwheat soba is tossed with browned leek batons, shelled edamame, and toasted sesame seeds.",
       "ingredients": [
         "leek",
         "buckwheat noodles",
@@ -2245,6 +2295,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Earthy French bistro salad pairing silky braised leeks, tender green lentils, sweet ruby beetroot, arugula, apple cider vinegar, and toasted walnut oil.",
+      "image": "leek/leek-lunch-leek-lentil-roasted-beetroot-walnut-oil-salad.webp",
+      "image_alt": "Braised leeks, green lentils, and roasted beet wedges rest on arugula with chopped toasted walnuts.",
       "ingredients": [
         "leek",
         "lentils",
@@ -2346,6 +2398,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Luminous autumn soup uniting olive-oil melted leeks, cubed butternut squash, protein-rich split red lentils, fragrant fresh sage, ginger, and cracked black pepper.",
+      "image": "leek/leek-lunch-leek-butternut-squash-sage-red-lentil-soup.webp",
+      "image_alt": "A smooth orange squash and lentil soup is topped with crispy sage leaves and toasted pumpkin seeds.",
       "ingredients": [
         "leek",
         "butternut squash",
@@ -2438,6 +2492,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Satisfying midday bowl combining olive-oil melted leeks, caramelized broccoli florets, warm chickpeas, fluffy quinoa, fresh tarragon, lemon zest, and pumpkin seeds.",
+      "image": "leek/leek-lunch-leek-broccoli-tarragon-chickpea-quinoa-bowl.webp",
+      "image_alt": "Roasted broccoli and chickpeas sit over warm leek quinoa with toasted pumpkin seeds and lemon zest.",
       "ingredients": [
         "leek",
         "broccoli",
@@ -2531,6 +2587,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Clear, soothing midday chicken-barley broth built on a generous sweet foundation of braised leeks, crisp celery stalk, carrot, fresh thyme, dill weed, and bright lemon.",
+      "image": "leek/leek-lunch-leek-celery-chicken-lemon-barley-soup.webp",
+      "image_alt": "Shredded chicken, softened leeks, barley, carrots, and celery sit in clear broth flecked with dill.",
       "ingredients": [
         "leek",
         "chicken",
@@ -2630,6 +2688,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Mediterranean lunch bowl layering jammy olive-oil braised leeks, flaked tuna, creamy white beans, briny capers, lemon zest, and fresh arugula.",
+      "image": "leek/leek-lunch-leek-tuna-capers-arugula-warm-bean-salad.webp",
+      "image_alt": "Flaked tuna tops warm braised leeks, creamy white beans, capers, and a bed of arugula.",
       "ingredients": [
         "leek",
         "tuna",
@@ -2724,6 +2784,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Savory open-faced rye tartines heaped with deeply browned torn oyster mushrooms, sweet golden braised leeks, fresh thyme, garlic, and toasted walnuts.",
+      "image": "leek/leek-lunch-leek-oyster-mushroom-thyme-rye-tartines.webp",
+      "image_alt": "Toasted rye is topped with browned oyster mushrooms, caramelized leeks, and finely chopped toasted walnuts.",
       "ingredients": [
         "leek",
         "oyster mushroom",
@@ -2817,6 +2879,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Silky, dairy-free golden soup blending butter-soft olive-oil sweated leeks and tender cauliflower with ground coriander seed, turmeric, black pepper, and oat milk.",
+      "image": "leek/leek-lunch-leek-cauliflower-turmeric-coriander-veloute.webp",
+      "image_alt": "A bowl of smooth golden leek and cauliflower soup is topped with a handful of toasted pumpkin seeds.",
       "ingredients": [
         "leek",
         "cauliflower",
@@ -2909,6 +2973,8 @@
       "cook_minutes": 30,
       "servings": 2,
       "summary": "Classic Scottish cock-a-leekie simmering tender chicken thighs with generous silky leek medallions, pearl barley, fresh thyme, bay leaf, carrot, and sweet dried plums.",
+      "image": "leek/leek-dinner-scottish-cock-a-leekie-barley-plum-chicken-stew.webp",
+      "image_alt": "Tender chicken, carrot coins, leek rounds, and dried plum halves are visible in a golden barley broth.",
       "ingredients": [
         "leek",
         "chicken",
@@ -3010,6 +3076,8 @@
       "cook_minutes": 35,
       "servings": 2,
       "summary": "Heartwarming Welsh supper braising lean lamb, sweet sliced leeks, carrot, celery stalk, sweet potato, bay leaf, and fresh thyme into a fragrant golden-herbed broth.",
+      "image": "leek/leek-dinner-welsh-cawl-tender-lamb-leek-carrot-pot.webp",
+      "image_alt": "Tender lamb pieces, leek rounds, carrots, and sweet potato cubes fill a bowl of golden broth.",
       "ingredients": [
         "leek",
         "lamb",
@@ -3110,6 +3178,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Bistro-quality dairy-free dinner resting flaky lemon-tarragon roasted salmon fillets over a cloud-soft bed of slow-sweated olive-oil leek fondue and lemon zest.",
+      "image": "leek/leek-dinner-french-leek-fondue-baked-salmon-tarragon.webp",
+      "image_alt": "A flaky salmon fillet rests on silky olive-oil leek fondue with chopped tarragon and lemon zest.",
       "ingredients": [
         "leek",
         "salmon",
@@ -3197,6 +3267,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Plump black mussels steamed open in a fragrant alcohol-free Belgian pot of slow-sweated leeks, tender celery stalk, bay leaf, thyme, garlic, lemon, and toasted rye.",
+      "image": "leek/leek-dinner-belgian-braised-leeks-shiitake-mussels-cazuela.webp",
+      "image_alt": "Opened mussels sit in fragrant leek and celery broth with fine lemon zest and toasted rye.",
       "ingredients": [
         "leek",
         "mussels",
@@ -3296,6 +3368,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Aromatic coastal supper steaming littleneck clams over slow-melted leeks infused with golden saffron threads, crushed fennel seed, cherry tomatoes, and pearl barley.",
+      "image": "leek/leek-dinner-leek-clams-saffron-fennel-seed-barley-skillet.webp",
+      "image_alt": "Opened littleneck clams and soft leeks top warm pearl barley in a golden saffron and tomato broth.",
       "ingredients": [
         "leek",
         "clams",
@@ -3389,6 +3463,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Caramelized thick leek rounds and golden pan-seared firm tofu glazed in savory white miso, grated ginger, and toasted sesame oil over steaming brown rice and bok choy.",
+      "image": "leek/leek-dinner-japanese-negi-miso-charred-leek-tofu-rice.webp",
+      "image_alt": "Golden tofu triangles, charred leek batons, and bok choy are served over brown rice with miso glaze.",
       "ingredients": [
         "leek",
         "tofu",
@@ -3483,6 +3559,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Lemony Greek-style stovetop braise softening sweet leek batons with quartered artichoke hearts, tender chickpeas, carrot, fresh dill weed, and abundant extra-virgin olive oil.",
+      "image": "leek/leek-dinner-leek-chickpea-artichoke-lemon-olive-oil-braise.webp",
+      "image_alt": "Braised leek batons, artichoke hearts, chickpeas, and carrots are tossed with fresh dill and lemon.",
       "ingredients": [
         "leek",
         "artichoke",
@@ -3577,6 +3655,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Hearty Eastern European-inspired skillet uniting tender seared lean beef strips, deeply browned button mushrooms, silky olive-oil melted leeks, thyme, and fluffy buckwheat groats.",
+      "image": "leek/leek-dinner-leek-beef-button-mushroom-thyme-buckwheat-skillet.webp",
+      "image_alt": "Seared beef strips, browned button mushrooms, and softened leeks sit over a bed of buckwheat groats.",
       "ingredients": [
         "leek",
         "beef",
@@ -3670,6 +3750,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Mediterranean sheet-pan supper roasting sweet sliced leeks with orange segments, crushed fennel seed, and thyme before crowning with flaky omega-3-rich mackerel fillets.",
+      "image": "leek/leek-dinner-leek-mackerel-fennel-orange-sheet-pan.webp",
+      "image_alt": "Crisp-skinned roasted mackerel rests on caramelized leeks and thin orange slices with a fennel seed finish.",
       "ingredients": [
         "leek",
         "mackerel",
@@ -3764,6 +3846,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Toasty autumn oven bake combining olive-oil melted leeks, caramelized brussels sprouts, chewy pearl barley, fragrant sage, apple cider vinegar, and toasted walnuts.",
+      "image": "leek/leek-dinner-leek-brussels-sprouts-walnut-sage-barley-bake.webp",
+      "image_alt": "Roasted Brussels sprouts and softened leeks are folded into pearl barley beneath chopped toasted walnuts.",
       "ingredients": [
         "leek",
         "brussels sprouts",
@@ -3857,6 +3941,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Cozy French farmhouse skillet braising golden chicken thighs over slow-melted sweet leeks, cannellini beans, rosemary, tender lacinato kale, and lemon.",
+      "image": "leek/leek-dinner-leek-kale-cannellini-garlic-braised-chicken-pan.webp",
+      "image_alt": "A golden braised chicken thigh sits over soft leeks, white beans, and wilted lacinato kale.",
       "ingredients": [
         "leek",
         "chicken",
@@ -3951,6 +4037,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Aromatic Eastern Mediterranean stew simmering sweet olive-oil braised leeks with custardy eggplant cubes, ripe tomatoes, chickpeas, tart sumac, cumin, and spearmint.",
+      "image": "leek/leek-dinner-leek-eggplant-tomato-chickpea-sumac-stew.webp",
+      "image_alt": "Soft eggplant, braised leeks, tomatoes, and chickpeas are spooned over brown rice with chopped spearmint.",
       "ingredients": [
         "leek",
         "eggplant",
@@ -4052,6 +4140,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Deeply savory weeknight bowl uniting golden pan-charred leek batons, thoroughly browned shiitake caps, tender broccoli florets, fresh ginger, tamari, and brown rice.",
+      "image": "leek/leek-dinner-leek-shiitake-ginger-broccoli-brown-rice-bowl.webp",
+      "image_alt": "Browned shiitake caps, charred leek batons, and tender broccoli sit over steaming brown rice.",
       "ingredients": [
         "leek",
         "shiitake mushroom",
@@ -4145,6 +4235,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Vibrant spiced dinner pairing dry-seared crisp okra and silky olive-oil melted leeks with warm brown lentils, diced tomato, toasted cumin, coriander seed, and lemon.",
+      "image": "leek/leek-dinner-leek-okra-tomato-cumin-lentil-skillet.webp",
+      "image_alt": "Charred okra rounds, warm brown lentils, softened leeks, and diced tomatoes are tossed with chopped cilantro.",
       "ingredients": [
         "leek",
         "okra",
@@ -4245,6 +4337,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Golden comfort-food casserole combining olive-oil melted leeks, sweet cubed butternut squash, buckwheat groats, thyme, and velvety blended cashew-garlic sauce.",
+      "image": "leek/leek-dinner-leek-butternut-thyme-cashew-buckwheat-gratin.webp",
+      "image_alt": "A small bowl of creamy buckwheat gratin shows roasted squash cubes, softened leeks, and toasted pumpkin seeds.",
       "ingredients": [
         "leek",
         "butternut squash",
@@ -4344,6 +4438,8 @@
       "cook_minutes": 34,
       "servings": 2,
       "summary": "Fragrant North African braise melding lean lamb, silky sweet leeks, diced dried apricots, warm cumin, cinnamon, ginger, toasted almonds, and tender pearl barley.",
+      "image": "leek/leek-dinner-leek-lamb-apricot-cumin-barley-tagine.webp",
+      "image_alt": "Tender lamb, braised leeks, and halved apricots top warm barley beneath a scattering of toasted almonds.",
       "ingredients": [
         "leek",
         "lamb",
@@ -4445,6 +4541,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Light, bright spring supper tossing olive-oil melted leeks, golden seared oyster mushrooms, crisp asparagus, fluffy quinoa, lemon zest, fresh dill, and pistachios.",
+      "image": "leek/leek-dinner-leek-asparagus-oyster-mushroom-dill-quinoa-pilaf.webp",
+      "image_alt": "Seared oyster mushrooms, asparagus bites, and softened leeks are tossed with quinoa, fresh dill, and chopped pistachios.",
       "ingredients": [
         "leek",
         "oyster mushroom",
@@ -4546,6 +4644,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Effortless weeknight sheet-pan roast uniting thick sweet leek coins, cubed sweet potato, fragrant rosemary, juicy chicken thighs, wilted baby spinach, and lemon.",
+      "image": "leek/leek-dinner-leek-sweet-potato-spinach-rosemary-chicken-bake.webp",
+      "image_alt": "Roasted chicken thighs are plated with thick caramelized leek coins, sweet potato cubes, and wilted baby spinach.",
       "ingredients": [
         "leek",
         "chicken",
