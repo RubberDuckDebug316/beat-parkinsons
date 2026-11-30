@@ -11,6 +11,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Soft-simmered sweet red bell peppers and crushed tomatoes perfumed with mild ground cumin and coriander seed, cradling silky poached eggs and snipped fresh cilantro.",
+      "image": "bell-pepper/bell-pepper-breakfast-gentle-sweet-shakshuka.webp",
+      "image_alt": "Four soft eggs sit in a chunky red pepper and tomato sauce scattered with chopped cilantro.",
       "ingredients": [
         "bell pepper",
         "egg",
@@ -103,6 +105,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Warm whole-grain toast spread with cool creamy ricotta, silky peeled roasted sweet red bell pepper ribbons, torn sweet basil, thyme, toasted almonds, and olive oil.",
+      "image": "bell-pepper/bell-pepper-breakfast-roasted-pepper-ricotta-toast.webp",
+      "image_alt": "Roasted red pepper ribbons and sliced almonds sit on ricotta toast with torn basil and thyme.",
       "ingredients": [
         "bell pepper",
         "whole grain bread",
@@ -196,6 +200,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Soft crumbled tofu sautéed with sweet yellow bell pepper, golden turmeric, mild cumin, olive oil, baby arugula, and snipped celery leaves for a sunny plant-based morning.",
+      "image": "bell-pepper/bell-pepper-breakfast-golden-turmeric-tofu-scramble.webp",
+      "image_alt": "Golden crumbled tofu, yellow bell pepper pieces, and wilted arugula fill a shallow ceramic bowl.",
       "ingredients": [
         "bell pepper",
         "tofu",
@@ -288,6 +294,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Tender baked egg cups brimming with finely diced sweet orange bell pepper, button mushrooms, lightly crushed fennel seed, fresh thyme, olive oil, and parmesan.",
+      "image": "bell-pepper/bell-pepper-breakfast-fennel-mushroom-egg-muffins.webp",
+      "image_alt": "Small baked egg cups flecked with mushrooms and bell peppers sit on a ceramic plate.",
       "ingredients": [
         "bell pepper",
         "egg",
@@ -381,6 +389,8 @@
       "cook_minutes": 14,
       "servings": 1,
       "summary": "Toasted buckwheat groats simmered tender with sweet orange bell pepper, finely grated carrot, fresh sage, rosemary, olive oil, and a runny soft-cooked egg.",
+      "image": "bell-pepper/bell-pepper-breakfast-savory-buckwheat-pepper-hash.webp",
+      "image_alt": "A soft egg with a runny yolk tops cooked buckwheat groats with orange pepper and sage.",
       "ingredients": [
         "bell pepper",
         "buckwheat groats",
@@ -481,6 +491,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Custardy stovetop frittata studded with soft-sauteed sweet red bell pepper, flaky smoked salmon, crushed dill seed, fresh tarragon, and a bright finish of baby arugula.",
+      "image": "bell-pepper/bell-pepper-breakfast-smoked-salmon-pepper-frittata.webp",
+      "image_alt": "A golden frittata with smoked salmon and red pepper is cut into wedges and topped with arugula.",
       "ingredients": [
         "bell pepper",
         "salmon",
@@ -575,6 +587,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Whole-grain toast slathered with velvety sweet red bell pepper and almond romesco, topped with mashed avocado, ruby sumac, and a soft-folded olive-oil egg.",
+      "image": "bell-pepper/bell-pepper-breakfast-romesco-avocado-egg-toast.webp",
+      "image_alt": "A soft egg dusted with sumac sits on toast spread with green avocado and orange romesco.",
       "ingredients": [
         "bell pepper",
         "almond",
@@ -677,6 +691,8 @@
       "cook_minutes": 10,
       "servings": 1,
       "summary": "Creamy broth-simmered rolled oats folded with tender diced sweet red bell pepper, warm chickpeas, golden turmeric, snipped rosemary, olive oil, and cracked black pepper.",
+      "image": "bell-pepper/bell-pepper-breakfast-sweet-pepper-chickpea-oats.webp",
+      "image_alt": "Cooked oats flecked with red pepper and rosemary hold chickpeas in a shallow bowl.",
       "ingredients": [
         "bell pepper",
         "oats",
@@ -768,6 +784,8 @@
       "cook_minutes": 6,
       "servings": 1,
       "summary": "Silky Asian-inspired folded omelet cradling soft sweet red bell pepper, fine carrot shreds, fragrant fresh ginger, rice bran oil, toasted sesame oil, and snipped cilantro.",
+      "image": "bell-pepper/bell-pepper-breakfast-ginger-carrot-pepper-skillet.webp",
+      "image_alt": "Shredded carrot and red pepper peek from a folded golden omelet sprinkled with chopped cilantro.",
       "ingredients": [
         "bell pepper",
         "egg",
@@ -861,6 +879,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Warm cooked pearl barley tossed with jammy diced sweet yellow bell pepper, sweet cherry tomatoes, torn garden basil, crumbled feta, cracked black pepper, and walnut oil.",
+      "image": "bell-pepper/bell-pepper-breakfast-barley-tomato-basil-bowl.webp",
+      "image_alt": "Pearl barley, bell pepper, and halved tomatoes sit under torn basil and crumbled feta.",
       "ingredients": [
         "bell pepper",
         "barley",
@@ -953,6 +973,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Silky ruby soup simmering sweet red bell peppers and carrots with thyme, garlic, creamy soaked cashews, olive oil, and torn sweet basil until effortlessly spoonable.",
+      "image": "bell-pepper/bell-pepper-lunch-velvet-roasted-red-pepper-soup.webp",
+      "image_alt": "A shallow ceramic bowl holds smooth red pepper and carrot soup with a faint ladle swirl.",
       "ingredients": [
         "bell pepper",
         "carrot",
@@ -1052,6 +1074,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Nourishing Catalan-inspired bowl layering warm brown rice, tender chickpeas, baby arugula, and a generous swirl of sweet red bell pepper, almond, sumac, and olive oil romesco.",
+      "image": "bell-pepper/bell-pepper-lunch-almond-romesco-chickpea-bowl.webp",
+      "image_alt": "Chickpeas in smooth roasted pepper romesco sit over brown rice beside a handful of tender arugula.",
       "ingredients": [
         "bell pepper",
         "chickpeas",
@@ -1151,6 +1175,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy Greek-yogurt and olive-oil shredded chicken salad folded with finely diced sweet bell pepper, crisp cucumber, celery stalk, and fresh tarragon, served beside sweet bell pepper scoops.",
+      "image": "bell-pepper/bell-pepper-lunch-mediterranean-tuna-or-chicken-boats.webp",
+      "image_alt": "Two bell pepper halves are filled with creamy diced chicken, cucumber, and fresh tarragon.",
       "ingredients": [
         "bell pepper",
         "chicken",
@@ -1245,6 +1271,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Golden Mediterranean pilaf tossing cooked pearl barley with tender sweet yellow bell pepper, quartered artichoke hearts, steeped saffron, toasted fennel seed, and fresh cilantro.",
+      "image": "bell-pepper/bell-pepper-lunch-saffron-barley-artichoke-pilaf.webp",
+      "image_alt": "Pearl barley, yellow bell pepper, and quartered artichokes sit together in a saffron pilaf topped with cilantro.",
       "ingredients": [
         "bell pepper",
         "barley",
@@ -1339,6 +1367,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Levantine chopped lunch bowl combining finely diced sweet orange bell pepper, peeled cucumber, tender chickpeas, fresh spearmint, ruby sumac, lemon, and walnut-olive oil.",
+      "image": "bell-pepper/bell-pepper-lunch-orange-pepper-cucumber-sumac-salad.webp",
+      "image_alt": "Diced orange bell pepper and cucumber are tossed with chickpeas and sumac in a shallow bowl.",
       "ingredients": [
         "bell pepper",
         "cucumber",
@@ -1440,6 +1470,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Silky buckwheat soba noodles tossed with gently steamed sweet red bell pepper strips, flaky poached salmon, cool cucumber, fresh ginger, aromatic shiso, and toasted sesame oil.",
+      "image": "bell-pepper/bell-pepper-lunch-ginger-sesame-salmon-noodle-bowl.webp",
+      "image_alt": "Flaked salmon, sliced cucumber, pepper strips, and thin shiso ribbons sit over soba noodles.",
       "ingredients": [
         "bell pepper",
         "salmon",
@@ -1534,6 +1566,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Comforting golden-orange bisque simmering sweet orange bell peppers, creamy cannellini beans, fresh rosemary, sage, garlic, and olive oil, pureed silky smooth.",
+      "image": "bell-pepper/bell-pepper-lunch-white-bean-pepper-rosemary-bisque.webp",
+      "image_alt": "Smooth golden bell pepper and white bean bisque fills a shallow ceramic bowl.",
       "ingredients": [
         "bell pepper",
         "white bean",
@@ -1627,6 +1661,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soft whole-wheat flatbread spread with homemade silky roasted sweet red pepper and cumin chickpea hummus, layered with cool cucumber, sumac, olive oil, and baby arugula.",
+      "image": "bell-pepper/bell-pepper-lunch-sweet-pepper-hummus-avocado-wrap.webp",
+      "image_alt": "A sliced whole-grain wrap shows roasted pepper hummus, cucumber slices, and baby arugula inside.",
       "ingredients": [
         "bell pepper",
         "chickpeas",
@@ -1720,6 +1756,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Fragrant Moroccan-style bowl pairing soft red lentils, finely diced sweet red bell pepper, snipped apricots, gentle cumin, coriander seed, olive oil, and fresh cilantro.",
+      "image": "bell-pepper/bell-pepper-lunch-warm-lentil-pepper-apricot-salad.webp",
+      "image_alt": "Fresh cilantro tops a bowl of soft red lentils, bell pepper pieces, and stewed apricots.",
       "ingredients": [
         "bell pepper",
         "lentil",
@@ -1821,6 +1859,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Sicilian-inspired sweet bell pepper and celery stalk stew simmered jammy with ripe tomato, balsamic vinegar, torn sweet basil, olive oil, and toasted almonds over warm toast.",
+      "image": "bell-pepper/bell-pepper-lunch-caponata-style-pepper-tomato-toast.webp",
+      "image_alt": "Braised red and yellow bell peppers, celery, and toasted almond slices are piled on whole-grain toast.",
       "ingredients": [
         "bell pepper",
         "celery stalk",
@@ -1922,6 +1962,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Tender baked sweet red bell pepper halves brimming with shredded herb chicken, warm brown rice, tomato sauce, fresh thyme, rosemary, garlic, and olive oil.",
+      "image": "bell-pepper/bell-pepper-dinner-cozy-brown-rice-chicken-stuffed-peppers.webp",
+      "image_alt": "Two soft red pepper halves hold a rice and shredded chicken filling flecked with thyme.",
       "ingredients": [
         "bell pepper",
         "chicken",
@@ -2020,6 +2062,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Moist baked salmon nestled beside sweet red and yellow bell pepper strips and thin asparagus glazed in olive oil, sweet orange slices, crushed fennel seed, and fresh thyme.",
+      "image": "bell-pepper/bell-pepper-dinner-sheet-pan-salmon-sweet-peppers-fennel.webp",
+      "image_alt": "Roasted salmon fillets with orange slices sit over sweet pepper strips and asparagus tips.",
       "ingredients": [
         "bell pepper",
         "salmon",
@@ -2112,6 +2156,8 @@
       "cook_minutes": 32,
       "servings": 3,
       "summary": "Central European comfort stew simmering tender beef strips, sweet red bell peppers, sliced carrots, ripe tomato, caraway seed, fresh thyme, and bay leaf until spoon-soft.",
+      "image": "bell-pepper/bell-pepper-dinner-hungarian-sweet-pepper-beef-braise.webp",
+      "image_alt": "Braised beef and soft red bell pepper pieces sit in a tomato sauce spooned over tender grains.",
       "ingredients": [
         "bell pepper",
         "beef",
@@ -2217,6 +2263,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Fragrant mild coconut-milk curry simmering sweet orange bell pepper, tender broccoli florets, and chickpeas with fresh ginger, turmeric, cumin, coriander seed, and fresh cilantro.",
+      "image": "bell-pepper/bell-pepper-dinner-golden-coconut-turmeric-pepper-curry.webp",
+      "image_alt": "Broccoli florets, orange pepper, and chickpeas sit in golden turmeric curry topped with chopped cilantro.",
       "ingredients": [
         "bell pepper",
         "chickpeas",
@@ -2330,6 +2378,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Short whole-grain penne enveloped in a rosy velvet sauce blended from peeled roasted sweet red bell peppers, soaked cashews, garlic, olive oil, and walnut oil, folded with baby arugula and basil.",
+      "image": "bell-pepper/bell-pepper-dinner-creamy-roasted-pepper-cashew-pasta.webp",
+      "image_alt": "Penne and arugula tumble together in a creamy orange-red bell pepper and cashew sauce.",
       "ingredients": [
         "bell pepper",
         "pasta",
@@ -2430,6 +2480,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Halved sweet yellow bell peppers baked soft and brimming with warm pearl barley, lightly mashed chickpeas, diced tomato, fresh sage, cumin, olive oil, and grated parmesan.",
+      "image": "bell-pepper/bell-pepper-dinner-mediterranean-chickpea-stuffed-peppers.webp",
+      "image_alt": "Two baked yellow pepper halves hold a barley and chickpea filling with grated Parmesan.",
       "ingredients": [
         "bell pepper",
         "chickpeas",
@@ -2530,6 +2582,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Gentle stove-braised sweet red bell pepper strips, pre-sliced button mushrooms, and soft tofu cubes glossy with fresh ginger, garlic, rice bran oil, toasted sesame oil, and cilantro over brown rice.",
+      "image": "bell-pepper/bell-pepper-dinner-sesame-ginger-pepper-mushroom-stir-fry.webp",
+      "image_alt": "Browned tofu cubes, button mushrooms, and red pepper strips sit over brown rice with a cilantro topping.",
       "ingredients": [
         "bell pepper",
         "button mushroom",
@@ -2636,6 +2690,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Aromatic golden broth brimming with tender baby clams, meltingly soft sweet yellow bell pepper, toasted fennel seed, garlic, saffron, bay leaf, and fresh sweet basil.",
+      "image": "bell-pepper/bell-pepper-dinner-saffron-clams-sweet-pepper-broth.webp",
+      "image_alt": "Whole baby clams sit in golden saffron broth with sweet yellow bell pepper and torn basil.",
       "ingredients": [
         "bell pepper",
         "clams",
@@ -2742,6 +2798,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Autumn-bright one-pan dinner roasting boneless chicken thighs alongside pre-cubed sweet butternut squash, colorful sweet bell peppers, fresh rosemary, sage, garlic, and olive oil.",
+      "image": "bell-pepper/bell-pepper-dinner-roasted-squash-pepper-chicken-sheet-pan.webp",
+      "image_alt": "Roasted chicken pieces and butternut cubes sit with glossy red pepper pieces and chopped rosemary.",
       "ingredients": [
         "bell pepper",
         "chicken",
@@ -2836,6 +2894,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Provençal one-skillet supper simmering sweet red and yellow bell peppers with ripe tomatoes, toasted buckwheat groats, fresh basil, thyme, summer savory, garlic, and olive oil.",
+      "image": "bell-pepper/bell-pepper-dinner-buckwheat-ratatouille-herb-skillet.webp",
+      "image_alt": "Soft tomato, bell pepper, and buckwheat groats fill a shallow bowl flecked with fresh basil.",
       "ingredients": [
         "bell pepper",
         "buckwheat groats",
@@ -2941,6 +3001,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous golden-coral smoothie pairing velvety frozen mango and juicy Valencia orange with crisp sweet red bell pepper, fresh ginger, golden turmeric, black pepper, and flaxseed oil.",
+      "image": "bell-pepper/bell-pepper-smoothie-mango-orange-red-pepper-glow.webp",
+      "image_alt": "A short clear glass holds a smooth orange mango and red bell pepper smoothie.",
       "ingredients": [
         "bell pepper",
         "mango",
@@ -3032,6 +3094,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky apricot-gold smoothie blending chilled sweet cantaloupe, ripe apricots, honey-sweet yellow bell pepper, fresh ginger, chia seed, and delicate almond oil.",
+      "image": "bell-pepper/bell-pepper-smoothie-cantaloupe-apricot-yellow-pepper.webp",
+      "image_alt": "A lightly speckled orange cantaloupe, apricot, and bell pepper smoothie fills a clear glass.",
       "ingredients": [
         "bell pepper",
         "cantaloupe",
@@ -3116,6 +3180,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rosy pink breakfast smoothie blending sweet red bell pepper with ripe strawberries, frozen banana, smooth almond butter, warm Ceylon cinnamon, and flaxseed oil in almond milk.",
+      "image": "bell-pepper/bell-pepper-smoothie-strawberry-red-pepper-almond-velvet.webp",
+      "image_alt": "A creamy pink strawberry, banana, and bell pepper smoothie sits in a short glass.",
       "ingredients": [
         "bell pepper",
         "strawberry",
@@ -3199,6 +3265,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamsicle-smooth orange smoothie combining sweet orange bell pepper, tender steamed carrots, fresh orange juice, smooth cashew butter, ginger, and cinnamon.",
+      "image": "bell-pepper/bell-pepper-smoothie-carrot-orange-pepper-cashew-cream.webp",
+      "image_alt": "A short tumbler holds a smooth bright orange bell pepper and carrot smoothie.",
       "ingredients": [
         "bell pepper",
         "carrot",
@@ -3282,6 +3350,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep crimson antioxidant smoothie pairing sweet red bell pepper with frozen dark cherries, raspberries, ripe banana, chia seed, flaxseed oil, and unsweetened almond milk.",
+      "image": "bell-pepper/bell-pepper-smoothie-raspberry-cherry-red-pepper-ruby.webp",
+      "image_alt": "A dark ruby raspberry, cherry, and red bell pepper smoothie fills a short clear glass.",
       "ingredients": [
         "bell pepper",
         "cherry",
@@ -3366,6 +3436,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing tropical-garden smoothie uniting sweet yellow bell pepper, chilled pineapple chunks, peeled cucumber, fresh spearmint, ginger, chia seed, and coconut water.",
+      "image": "bell-pepper/bell-pepper-smoothie-pineapple-yellow-pepper-spearmint.webp",
+      "image_alt": "A lightly foamy yellow-green pineapple, cucumber, and bell pepper smoothie fills a clear tumbler.",
       "ingredients": [
         "bell pepper",
         "pineapple",
@@ -3450,6 +3522,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp everyday fruit-and-pepper smoothie blending sweet orange bell pepper, cored honeycrisp apple, creamy banana, fresh ginger, golden turmeric, black pepper, and almond oil.",
+      "image": "bell-pepper/bell-pepper-smoothie-apple-banana-orange-pepper-zing.webp",
+      "image_alt": "A clear glass holds a creamy orange bell pepper, apple, and banana smoothie.",
       "ingredients": [
         "bell pepper",
         "apple",
@@ -3541,6 +3615,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hearty violet-berry morning smoothie pairing sweet red bell pepper, wild blueberries, quick-cooking oats, ripe banana, almond butter, Ceylon cinnamon, and flaxseed oil in oat milk.",
+      "image": "bell-pepper/bell-pepper-smoothie-blueberry-red-pepper-oat-cream.webp",
+      "image_alt": "A smooth deep purple blueberry, oat, and bell pepper smoothie fills a short glass near the rim.",
       "ingredients": [
         "bell pepper",
         "blueberry",
@@ -3631,6 +3707,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Orchard-sweet stone-fruit smoothie uniting frozen peach slices, sweet yellow bell pepper, ripe apricot, fresh orange juice, creamy cashew butter, and garden lemon balm.",
+      "image": "bell-pepper/bell-pepper-smoothie-peach-apricot-pepper-lemon-balm.webp",
+      "image_alt": "A clear tumbler holds a smooth golden peach, apricot, and yellow bell pepper smoothie.",
       "ingredients": [
         "bell pepper",
         "peach",
@@ -3714,6 +3792,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant ruby smoothie balancing crisp cranberries with sweet red bell pepper, juicy orange, honeycrisp apple, soft Medjool date, fresh ginger, and chia seed.",
+      "image": "bell-pepper/bell-pepper-smoothie-cranberry-date-red-pepper-citrus.webp",
+      "image_alt": "Fine foam covers the surface of a red cranberry and bell pepper smoothie in a tall glass.",
       "ingredients": [
         "bell pepper",
         "cranberry",
@@ -3806,6 +3886,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant sunrise pressed juice uniting sweet red bell pepper, crisp carrots, juicy Valencia orange, zesty fresh ginger, golden turmeric, and a tiny whisper of black pepper.",
+      "image": "bell-pepper/bell-pepper-juice-classic-carrot-pepper-orange-press.webp",
+      "image_alt": "A clear tumbler holds vivid orange juice pressed from red bell pepper, carrot, and orange.",
       "ingredients": [
         "bell pepper",
         "carrot",
@@ -3885,6 +3967,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshingly cool Spanish gazpacho-style pressed juice blending sweet red bell pepper, tomato juice, peeled cucumber, celery stalk, fresh basil, cracked black pepper, and olive oil.",
+      "image": "bell-pepper/bell-pepper-juice-chilled-gazpacho-cucumber-basil-press.webp",
+      "image_alt": "A smooth red-orange tomato, cucumber, and bell pepper press sits in a clear tumbler.",
       "ingredients": [
         "bell pepper",
         "tomato",
@@ -3971,6 +4055,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crystal-bright golden press combining honey-sweet yellow bell pepper, crisp apple, cool peeled cucumber, fresh ginger, fragrant spearmint, and fresh lemon.",
+      "image": "bell-pepper/bell-pepper-juice-golden-yellow-pepper-apple-lemon.webp",
+      "image_alt": "Clear ice cubes float in bright yellow bell pepper, apple, and cucumber juice.",
       "ingredients": [
         "bell pepper",
         "apple",
@@ -4049,6 +4135,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep crimson tonic pressing sweet red bell pepper, tender beetroot, navel orange, crisp apple, fresh ginger, and a delicate whisper of crushed fennel seed.",
+      "image": "bell-pepper/bell-pepper-juice-ruby-beet-red-pepper-orange-elixir.webp",
+      "image_alt": "A short glass holds dark ruby beetroot and red bell pepper juice with a thin foam ring.",
       "ingredients": [
         "bell pepper",
         "beetroot",
@@ -4127,6 +4215,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Dewy sunset refresher blending chilled cantaloupe, sweet orange bell pepper, seedless grapes, fragrant lemon balm, fresh ginger, and a bright splash of lime.",
+      "image": "bell-pepper/bell-pepper-juice-cantaloupe-orange-pepper-lemon-balm.webp",
+      "image_alt": "A clear tumbler holds opaque orange cantaloupe, pepper, and grape juice with a smooth surface.",
       "ingredients": [
         "bell pepper",
         "cantaloupe",
@@ -4204,6 +4294,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny tropical-herb press uniting sweet yellow bell pepper, chilled pineapple chunks, crisp celery stalk, peeled cucumber, fresh cilantro, and bright lime.",
+      "image": "bell-pepper/bell-pepper-juice-celery-yellow-pepper-pineapple-press.webp",
+      "image_alt": "A clear glass holds a bright yellow-green celery, yellow bell pepper, and pineapple press.",
       "ingredients": [
         "bell pepper",
         "pineapple",
@@ -4282,6 +4374,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-red antioxidant tonic blending pure cherry juice, sweet red bell pepper, crushed raspberries, fresh ginger, citrusy ground sumac, and chilled water.",
+      "image": "bell-pepper/bell-pepper-juice-cherry-red-pepper-sumac-cooler.webp",
+      "image_alt": "A short tumbler holds a dark red cherry, raspberry, and pepper press with ice cubes on top.",
       "ingredients": [
         "bell pepper",
         "cherry",
@@ -4359,6 +4453,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp autumn-bright ruby press pairing honeycrisp apple, sweet red bell pepper, tart cranberries, sweet orange, fresh ginger, and a warming dusting of Ceylon cinnamon.",
+      "image": "bell-pepper/bell-pepper-juice-cranberry-apple-red-pepper-cinnamon.webp",
+      "image_alt": "A clear tumbler holds red cranberry, apple, and bell pepper juice with a smooth surface.",
       "ingredients": [
         "bell pepper",
         "apple",
@@ -4444,6 +4540,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Grounding savory vegetable press combining sweet orange bell pepper, sweet carrots, crisp celery stalk, fresh cilantro, golden turmeric, cracked black pepper, and olive oil.",
+      "image": "bell-pepper/bell-pepper-juice-savory-carrot-pepper-celery-olive.webp",
+      "image_alt": "A short clear glass holds smooth bright orange carrot, bell pepper, and celery juice.",
       "ingredients": [
         "bell pepper",
         "carrot",
@@ -4530,6 +4628,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Delicate garden refresher pressing seedless green grapes, peeled cucumber, sweet yellow bell pepper, sweet orange juice, aromatic shiso, and cooling spearmint.",
+      "image": "bell-pepper/bell-pepper-juice-grape-yellow-pepper-shiso-spritz.webp",
+      "image_alt": "A clear tumbler holds smooth yellow-green grape, bell pepper, and shiso juice with a level surface.",
       "ingredients": [
         "bell pepper",
         "grape",

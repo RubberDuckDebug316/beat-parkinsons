@@ -11,6 +11,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Velvety brown rice congee simmered with grated ginger, finely minced carrot, tender lean ground beef, fragrant celery leaf, and toasted sesame oil.",
+      "image": "beef/beef-breakfast-ginger-scallion-congee.webp",
+      "image_alt": "Scallion rings and fresh celery leaves top a bowl of soft rice congee with ground beef.",
       "ingredients": [
         "beef",
         "brown rice",
@@ -111,6 +113,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Sweet cubes of tender butternut squash and red bell pepper sautéed in olive oil with lean ground beef, fragrant fresh sage, rosemary, and cracked black pepper.",
+      "image": "beef/beef-breakfast-butternut-sage-hash.webp",
+      "image_alt": "Roasted butternut cubes, red pepper pieces, and crumbled beef are tossed with chopped sage and rosemary.",
       "ingredients": [
         "beef",
         "butternut squash",
@@ -202,6 +206,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Moist golden-turmeric scrambled eggs folded with finely minced steamed broccoli florets, diced bell pepper, fresh thyme, and tender lean ground beef.",
+      "image": "beef/beef-breakfast-turmeric-broccoli-scramble.webp",
+      "image_alt": "Soft golden scrambled eggs, finely chopped broccoli, and browned ground beef sit in a shallow bowl.",
       "ingredients": [
         "beef",
         "egg",
@@ -293,6 +299,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Hearty cooked pearl barley simmered down into a comforting brothy porridge with tender shredded braised beef, sautéed button mushrooms, celery stalk, thyme, and bay leaf.",
+      "image": "beef/beef-breakfast-savory-barley-mushroom-porridge.webp",
+      "image_alt": "Shredded beef and sliced mushrooms rest on thick pearl barley porridge with small pieces of celery.",
       "ingredients": [
         "beef",
         "barley",
@@ -390,6 +398,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Fragrant South Asian-inspired breakfast keema of finely crumbled lean beef simmered with diced dried apricots, fresh ginger, cumin, coriander seed, warm cinnamon, and fresh cilantro.",
+      "image": "beef/beef-breakfast-cinnamon-apricot-keema-skillet.webp",
+      "image_alt": "Crumbled beef and plump apricot pieces fill a bowl with a scattering of fresh cilantro.",
       "ingredients": [
         "beef",
         "apricot",
@@ -493,6 +503,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Nutty toasted buckwheat groats topped with thinly shaved tender sirloin, gently wilted baby arugula, sweet red bell pepper, fresh rosemary, and roasted walnut oil.",
+      "image": "beef/beef-breakfast-buckwheat-arugula-sirloin-bowl.webp",
+      "image_alt": "Shaved sirloin, wilted arugula, and red pepper strips sit over cooked buckwheat groats.",
       "ingredients": [
         "beef",
         "buckwheat groats",
@@ -584,6 +596,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soft eggs gently poached in a richly spiced tomato and bell pepper skillet sauce studded with tender lean ground beef, cumin, coriander seed, a hint of cayenne, and fresh cilantro.",
+      "image": "beef/beef-breakfast-shakshuka-cumin-beef.webp",
+      "image_alt": "Two soft eggs sit in a chunky red pepper and ground beef sauce topped with fresh cilantro.",
       "ingredients": [
         "beef",
         "egg",
@@ -687,6 +701,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Earthy pre-cooked diced beetroot and sweet carrots crisped gently in olive oil with toasted caraway seeds, tender shredded beef, thyme, and fresh celery leaves.",
+      "image": "beef/beef-breakfast-beetroot-caraway-hash.webp",
+      "image_alt": "Ruby beetroot cubes, shredded beef, and diced carrot sit in a shallow bowl topped with celery leaves.",
       "ingredients": [
         "beef",
         "beetroot",
@@ -776,6 +792,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Juicy, tender skillet breakfast patties blending lean ground beef with finely grated sweet apple, grated carrot, crushed fennel seed, sage, and thyme.",
+      "image": "beef/beef-breakfast-apple-thyme-beef-patties.webp",
+      "image_alt": "Four browned beef patties flecked with thyme sit on a pale ceramic plate.",
       "ingredients": [
         "beef",
         "apple",
@@ -867,6 +885,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Tender sliceable frittata filled with fennel-spiced lean ground beef, finely chopped broccoli, sweet red bell pepper, torn sweet basil, and extra-virgin olive oil.",
+      "image": "beef/beef-breakfast-fennel-tomato-frittata.webp",
+      "image_alt": "A wedge is cut from a golden frittata flecked with ground beef, tomato, and fresh basil.",
       "ingredients": [
         "beef",
         "egg",
@@ -958,6 +978,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Korean-inspired morning bowl layering warm brown rice, ginger-seared thin-sliced beef, silky shredded carrot, cool diced cucumber, fresh cilantro, and toasted sesame oil.",
+      "image": "beef/beef-breakfast-sesame-brown-rice-bibimbap.webp",
+      "image_alt": "Shaved beef, shredded carrot, and diced cucumber sit in separate piles over brown rice.",
       "ingredients": [
         "beef",
         "brown rice",
@@ -1055,6 +1077,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Creamy rolled oats simmered in savory broth with finely diced carrot and celery stalk, aromatic rosemary and thyme, tender shredded beef, and fruity olive oil.",
+      "image": "beef/beef-breakfast-savory-oats-rosemary-beef.webp",
+      "image_alt": "Shredded braised beef and celery leaves top a bowl of savory oats flecked with cracked pepper.",
       "ingredients": [
         "beef",
         "oats",
@@ -1159,6 +1183,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Soft whole-wheat pita pockets tucked with cumin-and-sumac spiced ground beef, fluffy scrambled eggs, cool diced cucumber, fresh cilantro, and bright spearmint.",
+      "image": "beef/beef-breakfast-sumac-egg-pita-pocket.webp",
+      "image_alt": "Two whole-grain pita halves hold softly scrambled eggs, spiced ground beef, diced cucumber, and fresh herbs.",
       "ingredients": [
         "beef",
         "egg",
@@ -1264,6 +1290,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender diced sweet potatoes and red bell pepper gently warmed with fragrant cinnamon, ground clove, rosemary, lean ground beef, and wilted baby arugula.",
+      "image": "beef/beef-breakfast-sweet-potato-clove-beef-hash.webp",
+      "image_alt": "Ground beef crumbles, sweet potato cubes, and wilted arugula fill a shallow bowl of breakfast hash.",
       "ingredients": [
         "beef",
         "sweet potato",
@@ -1360,6 +1388,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Toasted whole-grain sourdough layered with peppery arugula, tender sautéed asparagus tips, thinly shaved sirloin, delicate fresh tarragon, and runny poached eggs.",
+      "image": "beef/beef-breakfast-tarragon-asparagus-sirloin-eggs.webp",
+      "image_alt": "A poached egg with a runny yolk sits over asparagus, shaved beef, and arugula on toast.",
       "ingredients": [
         "beef",
         "egg",
@@ -1460,6 +1490,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Persian-inspired morning brown rice bowl scented with golden saffron, ginger, cinnamon, sweet chopped dates, lean ground beef, and toasted sliced almonds.",
+      "image": "beef/beef-breakfast-saffron-date-beef-rice-porridge.webp",
+      "image_alt": "Brown rice tinted with saffron holds ground beef, chopped dates, and sliced almonds in a shallow bowl.",
       "ingredients": [
         "beef",
         "brown rice",
@@ -1559,6 +1591,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Quick Vietnamese-inspired aromatic broth simmered with fresh ginger, anise seed, cinnamon, and clove, poured steaming over tender rice noodles, thinly shaved sirloin, basil, and cilantro.",
+      "image": "beef/beef-lunch-pho-inspired-ginger-broth.webp",
+      "image_alt": "Thin rice noodles and shaved sirloin sit in clear golden broth topped with basil and cilantro.",
       "ingredients": [
         "beef",
         "ginger",
@@ -1664,6 +1698,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Juicy citrus-bright lunch salad pairing tender warm shaved sirloin with peppery baby arugula, sweet orange segments, sliced almonds, ground sumac, olive oil, and walnut oil.",
+      "image": "beef/beef-lunch-mediterranean-arugula-sirloin-salad.webp",
+      "image_alt": "Shaved sirloin, orange segments, and sliced toasted almonds sit on arugula in a shallow bowl.",
       "ingredients": [
         "beef",
         "arugula",
@@ -1755,6 +1791,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Nourishing soup pot of tender shredded beef, plump pearl barley, sweet diced carrots, celery stalk, golden turmeric, thyme, and bay leaf.",
+      "image": "beef/beef-lunch-turmeric-barley-beef-soup.webp",
+      "image_alt": "Shredded beef, pearl barley, and diced vegetables fill a bowl of golden turmeric broth.",
       "ingredients": [
         "beef",
         "barley",
@@ -1862,6 +1900,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Crisp butter-lettuce cups spooned with savory ginger-sesame lean ground beef, finely diced red bell pepper, shredded carrot, cool cucumber, and fresh cilantro.",
+      "image": "beef/beef-lunch-sesame-cucumber-beef-lettuce-cups.webp",
+      "image_alt": "Butter lettuce cups hold ground beef and red pepper, topped with finely diced cucumber.",
       "ingredients": [
         "beef",
         "bell pepper",
@@ -1959,6 +1999,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Warm Moroccan-spiced skillet of tender lean ground beef, creamy drained chickpeas, sweet diced carrots, cumin, coriander seed, and cinnamon served over fluffy brown rice with cilantro.",
+      "image": "beef/beef-lunch-moroccan-chickpea-beef-bowl.webp",
+      "image_alt": "Ground beef, chickpeas, and carrots sit over brown rice with chopped cilantro scattered on top.",
       "ingredients": [
         "beef",
         "chickpeas",
@@ -2064,6 +2106,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Italian wedding-style lunch soup brimming with tender marble-sized fennel-and-basil lean beef meatballs, soft broccoli florets, diced carrots, and celery in savory olive-oil broth.",
+      "image": "beef/beef-lunch-italian-basil-beef-meatball-soup.webp",
+      "image_alt": "Small beef meatballs, broccoli florets, and carrot cubes float in a clear golden broth.",
       "ingredients": [
         "beef",
         "broccoli",
@@ -2162,6 +2206,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Cozy stroganoff-inspired skillet of thinly shaved sirloin, sautéed button mushrooms, caraway, and thyme folded into silky dairy-free cashew cream over warm buckwheat groats.",
+      "image": "beef/beef-lunch-buckwheat-mushroom-stroganoff-skillet.webp",
+      "image_alt": "Sliced mushrooms and beef in creamy cashew sauce sit over warm cooked buckwheat groats.",
       "ingredients": [
         "beef",
         "buckwheat groats",
@@ -2260,6 +2306,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Jewel-toned Eastern European borscht simmering pre-cooked beetroot, sweet grated carrot, finely diced celery, aromatic dill seed, bay leaf, and fork-tender shredded beef.",
+      "image": "beef/beef-lunch-beetroot-dill-borscht-shredded-beef.webp",
+      "image_alt": "Shredded beef and tender carrot pieces fill a bowl of deep ruby beetroot broth.",
       "ingredients": [
         "beef",
         "beetroot",
@@ -2358,6 +2406,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Tender pan-cooked sumac and cumin lean beef strips rolled into soft flatbread with diced red bell pepper, cool cucumber, fresh cilantro, spearmint, and olive oil.",
+      "image": "beef/beef-lunch-sumac-kofta-hummus-wrap.webp",
+      "image_alt": "Two soft whole-grain wraps show browned beef kofta, diced cucumber, and red bell pepper at the open ends.",
       "ingredients": [
         "beef",
         "sumac",
@@ -2462,6 +2512,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Takeout-inspired classic made tender and lighter at home: ginger-seared thin sirloin, steamed-tender broccoli florets, carrot coins, red bell pepper, and toasted sesame oil over brown rice.",
+      "image": "beef/beef-lunch-broccoli-ginger-beef-brown-rice.webp",
+      "image_alt": "Slices of beef, broccoli florets, carrot rounds, and red pepper strips sit over brown rice.",
       "ingredients": [
         "beef",
         "broccoli",
@@ -2559,6 +2611,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Cloud-soft olive oil polenta spooned with a velvety ragu of finely crumbled lean beef, mashed roasted butternut squash, carrot, celery, fresh sage, and rosemary.",
+      "image": "beef/beef-lunch-butternut-sage-beef-ragu-polenta.webp",
+      "image_alt": "A ladleful of ground beef and butternut squash ragu sits on a bowl of smooth yellow polenta.",
       "ingredients": [
         "beef",
         "butternut squash",
@@ -2665,6 +2719,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Plush warm pearl barley tossed with fork-tender shredded beef, ruby dried cranberries, peppery baby arugula, bright celery leaves, fresh thyme, and toasted walnut oil.",
+      "image": "beef/beef-lunch-cranberry-walnut-beef-barley-salad.webp",
+      "image_alt": "Shredded beef, cooked barley, cranberries, and fresh greens are tossed together in a shallow bowl.",
       "ingredients": [
         "beef",
         "barley",
@@ -2761,6 +2817,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Silky rice noodles tossed with finely crumbled lean ground beef, sweet red bell pepper, grated carrot, fragrant mild Sichuan pepper, fresh ginger, cilantro, and sesame oil.",
+      "image": "beef/beef-lunch-sichuan-pepper-bell-pepper-beef-noodles.webp",
+      "image_alt": "Soft rice noodles with ground beef, red pepper strips, shredded carrot, and fresh cilantro fill a ceramic bowl.",
       "ingredients": [
         "beef",
         "sichuan pepper",
@@ -2858,6 +2916,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender quartered artichoke hearts and sweet red bell pepper sautéed in olive oil with thinly shaved beef sirloin, fragrant fresh tarragon, thyme, and wilted baby arugula.",
+      "image": "beef/beef-lunch-artichoke-tarragon-beef-skillet.webp",
+      "image_alt": "Shaved beef, artichoke hearts, yellow bell pepper, and wilted arugula fill a shallow bowl.",
       "ingredients": [
         "beef",
         "artichoke",
@@ -2955,6 +3015,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "South Indian-inspired midday bowl simmering lean ground beef with aromatic curry leaves, golden turmeric, fresh ginger, finely diced carrot, light coconut milk, and fresh cilantro over brown rice.",
+      "image": "beef/beef-lunch-curry-leaf-coconut-beef-bowl.webp",
+      "image_alt": "Ground beef and carrots in a golden coconut sauce sit over brown rice with chopped cilantro.",
       "ingredients": [
         "beef",
         "curry leaf",
@@ -3059,6 +3121,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Quick pan-seared shaved sirloin layered over warm buckwheat groats with tender shredded Brussels sprouts, sweet diced apple, fresh thyme, and roasted walnut oil.",
+      "image": "beef/beef-lunch-roasted-brussels-apple-beef-bowl.webp",
+      "image_alt": "Shaved beef and shredded Brussels sprouts with apple sit in a bowl of cooked buckwheat groats.",
       "ingredients": [
         "beef",
         "brussels sprouts",
@@ -3149,6 +3213,8 @@
       "cook_minutes": 95,
       "servings": 4,
       "summary": "Classic cozy dinner stew of lean chuck slowly braised in savory broth with sweet carrots, celery stalks, button mushrooms, rosemary, thyme, and aromatic bay leaf until fork-tender.",
+      "image": "beef/beef-dinner-rosemary-bay-braised-stew.webp",
+      "image_alt": "Tender beef chunks, carrot rounds, celery, and sliced mushrooms sit in a glossy brown broth.",
       "ingredients": [
         "beef",
         "carrot",
@@ -3256,6 +3322,8 @@
       "cook_minutes": 85,
       "servings": 4,
       "summary": "Aromatic Moroccan dinner braise simmering fork-tender beef with plump dried apricots, fresh ginger, cumin, coriander seed, cinnamon, cilantro, and toasted sliced almonds.",
+      "image": "beef/beef-dinner-moroccan-apricot-almond-tagine.webp",
+      "image_alt": "Braised beef and soft apricots fill a shallow bowl topped with toasted almond slices and chopped cilantro.",
       "ingredients": [
         "beef",
         "apricot",
@@ -3368,6 +3436,8 @@
       "cook_minutes": 35,
       "servings": 4,
       "summary": "One-pot Italian comfort supper combining tender shredded braised beef, pearl barley, diced carrot and celery, crushed tomatoes, sage, rosemary, and bay leaf.",
+      "image": "beef/beef-dinner-tuscan-barley-sage-beef-braise.webp",
+      "image_alt": "Shredded beef, pearl barley, and carrot cubes sit in a thick tomato broth flecked with sage.",
       "ingredients": [
         "beef",
         "barley",
@@ -3481,6 +3551,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Bulgogi-inspired weeknight dinner of thinly shaved beef marinated briefly in grated sweet apple, fresh ginger, and sesame oil, served over warm brown rice with tender broccoli and carrots.",
+      "image": "beef/beef-dinner-korean-sesame-pear-shaved-beef.webp",
+      "image_alt": "Shaved beef, shredded carrots, and tender broccoli sit side by side on a bowl of brown rice.",
       "ingredients": [
         "beef",
         "apple",
@@ -3579,6 +3651,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Velvety dairy-free evening curry simmering lean ground beef and cubes of sweet butternut squash in golden turmeric, ginger, cumin, coriander seed, silky cashew cream, and fresh cilantro.",
+      "image": "beef/beef-dinner-turmeric-butternut-beef-curry.webp",
+      "image_alt": "Ground beef and soft squash cubes sit in a golden cashew curry topped with chopped cilantro.",
       "ingredients": [
         "beef",
         "butternut squash",
@@ -3692,6 +3766,8 @@
       "cook_minutes": 35,
       "servings": 4,
       "summary": "Rich dairy-free Italian meat sauce simmering finely crumbled lean beef with finely grated carrot and celery, crushed fennel seed, bay leaf, tomato, olive oil, and torn sweet basil.",
+      "image": "beef/beef-dinner-italian-fennel-basil-bolognese.webp",
+      "image_alt": "Short pasta shells are coated with thick beef and tomato sauce with torn basil leaves mixed through.",
       "ingredients": [
         "beef",
         "carrot",
@@ -3798,6 +3874,8 @@
       "cook_minutes": 35,
       "servings": 4,
       "summary": "Sweet halved bell peppers baked until fork-tender around a savory filling of lean ground beef, brown rice, diced tomato, cumin, fresh thyme, basil, and fruity olive oil.",
+      "image": "beef/beef-dinner-stuffed-bell-peppers-brown-rice-beef.webp",
+      "image_alt": "Red and orange pepper halves are baked around a filling of beef, brown rice, and herbs.",
       "ingredients": [
         "beef",
         "bell pepper",
@@ -3896,6 +3974,8 @@
       "cook_minutes": 90,
       "servings": 4,
       "summary": "Velvety Hungarian-style goulash slowly braising lean beef chuck with sweet bell peppers, carrots, toasted caraway seeds, sweet paprika, fresh thyme, and bay leaf.",
+      "image": "beef/beef-dinner-hungarian-caraway-paprika-goulash.webp",
+      "image_alt": "Braised beef chunks, carrot rounds, and peppers sit in a deep orange paprika broth.",
       "ingredients": [
         "beef",
         "bell pepper",
@@ -4001,6 +4081,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Easy one-pan dinner roasting juicy rosemary-and-thyme lean beef meatballs alongside olive-oil tossed broccoli florets, halved button mushrooms, and sweet carrot coins.",
+      "image": "beef/beef-dinner-sheet-pan-broccoli-mushroom-beef.webp",
+      "image_alt": "Browned herb meatballs sit with roasted broccoli, halved mushrooms, and carrot coins on a ceramic plate.",
       "ingredients": [
         "beef",
         "broccoli",
@@ -4091,6 +4173,8 @@
       "cook_minutes": 16,
       "servings": 4,
       "summary": "Fragrant Persian-inspired supper layering fluffy golden saffron-and-turmeric brown rice with juicy sumac-spiced lean ground beef, cinnamon, olive oil, and fresh cilantro.",
+      "image": "beef/beef-dinner-persian-saffron-sumac-beef-rice.webp",
+      "image_alt": "Golden saffron rice and ground beef are flecked with cilantro and sumac in a shallow bowl.",
       "ingredients": [
         "beef",
         "brown rice",
@@ -4197,6 +4281,8 @@
       "cook_minutes": 95,
       "servings": 4,
       "summary": "Provençal-style slow braise infusing tender beef chuck, sweet carrots, and button mushrooms with strips of fresh orange peel, thyme, bay leaf, olive oil, and delicate tarragon.",
+      "image": "beef/beef-dinner-french-tarragon-carrot-beef-daube.webp",
+      "image_alt": "Braised beef, carrot slices, and button mushrooms sit in a dark glossy broth topped with tarragon.",
       "ingredients": [
         "beef",
         "carrot",
@@ -4304,6 +4390,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Aromatic tomato-ginger skillet masala uniting finely crumbled lean beef, creamy canned chickpeas, ground clove, turmeric, cumin, coriander seed, wilted spinach, and cilantro.",
+      "image": "beef/beef-dinner-indian-clove-chickpea-beef-masala.webp",
+      "image_alt": "Crumbled beef, chickpeas, and wilted spinach fill a thick spiced sauce topped with fresh cilantro.",
       "ingredients": [
         "beef",
         "chickpeas",
@@ -4423,6 +4511,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Bright Mediterranean supper simmering tender shredded braised beef with quartered artichoke hearts, sweet carrots, celery stalk, fresh rosemary, sweet basil, and extra-virgin olive oil.",
+      "image": "beef/beef-dinner-mediterranean-artichoke-olive-beef-skillet.webp",
+      "image_alt": "Shredded beef, artichoke quarters, carrots, and celery fill a shallow bowl with torn basil.",
       "ingredients": [
         "beef",
         "artichoke",
@@ -4528,6 +4618,8 @@
       "cook_minutes": 40,
       "servings": 2,
       "summary": "Caramelized roasted butternut squash boats heaped with fragrant cumin-and-cinnamon lean ground beef, sweet chopped dates, toasted sliced almonds, and bright fresh cilantro.",
+      "image": "beef/beef-dinner-cinnamon-date-beef-stuffed-squash.webp",
+      "image_alt": "Two roasted butternut halves hold browned beef and chopped dates topped with sliced almonds and cilantro.",
       "ingredients": [
         "beef",
         "butternut squash",
@@ -4628,6 +4720,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fragrant Japanese-inspired soba noodle supper tossing thinly shaved sirloin, tender broccoli florets, red bell pepper, shredded carrot, ginger, toasted sesame oil, and ribboned fresh shiso.",
+      "image": "beef/beef-dinner-ginger-shiso-beef-broccoli-noodles.webp",
+      "image_alt": "Thin soba noodles with shaved beef, broccoli, and red pepper are topped with fresh shiso ribbons.",
       "ingredients": [
         "beef",
         "broccoli",
@@ -4735,6 +4829,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Warm one-dish evening bake combining fork-tender shredded beef, pre-cooked ruby beetroot, shaved Brussels sprouts, fresh thyme and sage, olive oil, and a finish of walnut oil.",
+      "image": "beef/beef-dinner-savory-brussels-beetroot-beef-casserole.webp",
+      "image_alt": "Shredded beef, roast beetroot cubes, and roasted Brussels sprout leaves fill a shallow ceramic bowl.",
       "ingredients": [
         "beef",
         "beetroot",
@@ -4833,6 +4929,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Tender Mediterranean baked beef meatballs perfumed with fresh spearmint and a whisper of cinnamon, served over fluffy pearl barley with diced bell pepper, cool cucumber, and olive oil.",
+      "image": "beef/beef-dinner-greek-spearmint-beef-meatballs-barley.webp",
+      "image_alt": "Browned beef meatballs sit over pearl barley with pieces of cucumber and red bell pepper.",
       "ingredients": [
         "beef",
         "spearmint",
@@ -4932,6 +5030,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fast weeknight dinner tossing thinly shaved sirloin with tender steamed asparagus tips, sweet red bell pepper, fresh ginger, toasted cashews, and sesame oil over brown rice.",
+      "image": "beef/beef-dinner-asparagus-cashew-beef-stir-fry.webp",
+      "image_alt": "Shaved beef, asparagus, and red pepper sit over brown rice with chopped toasted cashews.",
       "ingredients": [
         "beef",
         "asparagus",
