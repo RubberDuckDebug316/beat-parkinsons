@@ -11,6 +11,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool thick Greek yogurt layered with halved crisp raw red grapes, chopped walnuts, cinnamon, and golden honey.",
+      "image": "grape/grape-breakfast-yogurt-walnut-bowl.webp",
+      "image_alt": "Halved red grapes, chopped walnuts, toasted oats, honey, and cinnamon top a bowl of Greek yogurt.",
       "ingredients": [
         "grape",
         "greek yogurt",
@@ -87,6 +89,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Warm whole-grain toast spread with lemony ricotta and topped with juicy halved raw grapes, fresh thyme, and olive oil.",
+      "image": "grape/grape-breakfast-ricotta-thyme-toast.webp",
+      "image_alt": "A slice of whole grain toast holds lemon ricotta, halved red grapes, thyme, and olive oil.",
       "ingredients": [
         "grape",
         "ricotta",
@@ -170,6 +174,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Simple no-cook plate pairing cool creamy cottage cheese with halved raw grapes, sliced almonds, mint, and cracked black pepper.",
+      "image": "grape/grape-breakfast-cottage-walnut-plate.webp",
+      "image_alt": "Cottage cheese and chilled grape halves share a dish with sliced almonds, fresh mint, and lemon zest.",
       "ingredients": [
         "grape",
         "cottage cheese",
@@ -246,6 +252,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Warm rolled oats topped with halved crisp raw red grapes, chopped walnuts, cinnamon, and a splash of vanilla milk.",
+      "image": "grape/grape-breakfast-warm-oat-grape-bowl.webp",
+      "image_alt": "Creamy cinnamon oats are topped with halved raw red grapes and chopped walnuts in a stoneware bowl.",
       "ingredients": [
         "grape",
         "oats",
@@ -323,6 +331,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool make-ahead chia pudding swirled with lightly crushed thawed frozen grapes, vanilla, cinnamon, and sliced almonds.",
+      "image": "grape/grape-breakfast-frozen-grape-chia-bowl.webp",
+      "image_alt": "A clear jar of almond milk chia pudding is topped with frosty halved grapes and sliced almonds.",
       "ingredients": [
         "grape",
         "chia seed",
@@ -399,6 +409,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Beloved classic chicken salad tossed with Greek yogurt, lemon, halved raw grapes, diced celery stalk, toasted walnuts, and black pepper.",
+      "image": "grape/grape-lunch-classic-chicken-walnut-salad.webp",
+      "image_alt": "Poached chicken, grape halves, celery, and chopped walnuts in a creamy dressing sit on tender lettuce leaves.",
       "ingredients": [
         "grape",
         "chicken",
@@ -486,6 +498,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lightly smashed chickpeas folded with halved red grapes, crisp celery stalk, diced apple, lemon-olive oil dressing, and walnuts.",
+      "image": "grape/grape-lunch-chickpea-waldorf-salad.webp",
+      "image_alt": "A bowl of chickpeas, halved red grapes, diced apple, celery, and walnuts is served over mixed greens.",
       "ingredients": [
         "grape",
         "chickpea",
@@ -580,6 +594,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky Andalusian cold soup blending raw blanched almonds, olive oil, a hint of garlic, and lemon, garnished with crisp halved grapes.",
+      "image": "grape/grape-lunch-chilled-almond-grape-soup.webp",
+      "image_alt": "Halved red grapes float on smooth chilled almond and garlic soup with drops of golden olive oil.",
       "ingredients": [
         "grape",
         "almond",
@@ -664,6 +680,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool fluffy quinoa tossed with tender spinach, halved crisp green grapes, cucumber, fresh parsley, olive oil, and lemon.",
+      "image": "grape/grape-lunch-quinoa-spinach-grape-salad.webp",
+      "image_alt": "A bowl of tender quinoa, baby spinach, diced cucumber, and fresh parsley is dotted with halved green grapes.",
       "ingredients": [
         "grape",
         "quinoa",
@@ -759,6 +777,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Flaky olive-oil tuna tossed with sweet halved grapes, crisp celery stalk, fresh dill, lemon juice, and black pepper in tender lettuce cups.",
+      "image": "grape/grape-lunch-tuna-grape-lettuce-cups.webp",
+      "image_alt": "Three butter lettuce cups hold olive oil tuna salad with halved red grapes, diced celery, and dill.",
       "ingredients": [
         "grape",
         "tuna",
@@ -853,6 +873,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Golden roasted chicken thighs nestled with sweet red grapes, red onion wedges, garlic, fresh rosemary, olive oil, and black pepper.",
+      "image": "grape/grape-dinner-rosemary-roasted-chicken-grapes.webp",
+      "image_alt": "Golden rosemary chicken thighs are surrounded by jammy roasted red grapes, softened red onion wedges, and garlic.",
       "ingredients": [
         "grape",
         "chicken",
@@ -946,6 +968,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Delicate flaky baked cod topped with warm blistered green grapes, garlic, olive oil, lemon, black pepper, and fresh parsley.",
+      "image": "grape/grape-dinner-baked-cod-grape-capers.webp",
+      "image_alt": "A flaky baked cod fillet is topped with softened green grape halves, sliced garlic, and chopped parsley.",
       "ingredients": [
         "grape",
         "cod",
@@ -1031,6 +1055,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Creamy garlic-sage white beans simmered in olive oil with sweet blistered red grapes, lemon zest, and cracked black pepper.",
+      "image": "grape/grape-dinner-roasted-grape-white-beans.webp",
+      "image_alt": "A bowl of saucy cannellini beans, blistered red grapes, and cooked sage is served with warm bread.",
       "ingredients": [
         "grape",
         "white bean",
@@ -1117,6 +1143,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender gently poached salmon served over warm pearl barley with cool halved raw grapes, toasted walnuts, parsley, and lemon.",
+      "image": "grape/grape-dinner-salmon-walnut-grape-bowl.webp",
+      "image_alt": "Poached salmon rests on pearl barley with halved red grapes, chopped walnuts, and sprinkles of parsley.",
       "ingredients": [
         "grape",
         "salmon",
@@ -1210,6 +1238,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Golden cumin-spiced cauliflower florets and chickpeas roasted with sweet onion, olive oil, and jammy red grapes.",
+      "image": "grape/grape-dinner-roasted-cauliflower-grape-tray.webp",
+      "image_alt": "Roasted cauliflower, chickpeas, red onion wedges, and softened red grapes fill a shallow ceramic bowl.",
       "ingredients": [
         "grape",
         "cauliflower",
@@ -1303,6 +1333,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sorbet-cold green smoothie blending frozen seedless grapes, baby spinach, crisp cucumber, bright lime, and chilled water.",
+      "image": "grape/grape-smoothie-frozen-grape-spinach.webp",
+      "image_alt": "A bright green grape, spinach, and lime smoothie fills a clear glass with a smooth top.",
       "ingredients": [
         "grape",
         "spinach",
@@ -1371,6 +1403,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Nostalgic peanut-butter-and-jelly smoothie blending frozen red grapes, creamy peanut butter, rolled oats, and chilled milk.",
+      "image": "grape/grape-smoothie-pbj-oat-shake.webp",
+      "image_alt": "A short clear glass holds a muted purple red grape, peanut butter, and oat smoothie.",
       "ingredients": [
         "grape",
         "peanut butter",
@@ -1439,6 +1473,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep violet smoothie blending frozen red grapes, blueberries, plain Greek yogurt, lemon juice, and chilled milk.",
+      "image": "grape/grape-smoothie-yogurt-blueberry.webp",
+      "image_alt": "A thick violet grape and blueberry yogurt smoothie sits in a clear tumbler on pale stone.",
       "ingredients": [
         "grape",
         "blueberry",
@@ -1507,6 +1543,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Smooth, gently spiced fruit blend pairing frozen green grapes with ripe banana, grated ginger, fresh mint, and cold coconut water.",
+      "image": "grape/grape-smoothie-banana-ginger.webp",
+      "image_alt": "A clear glass holds a frothy pale green grape, banana, and ginger smoothie with fine mint flecks.",
       "ingredients": [
         "grape",
         "banana",
@@ -1576,6 +1614,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky pale-green smoothie pairing sweet frozen green grapes with creamy avocado, Greek yogurt, lime juice, and cold water.",
+      "image": "grape/grape-smoothie-avocado-lime-green.webp",
+      "image_alt": "A creamy pale green avocado, grape, and lime smoothie fills a clear tumbler on matte stone.",
       "ingredients": [
         "grape",
         "avocado",
@@ -1644,6 +1684,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Pure, crisp freshly pressed raw red grape juice brightened with a squeeze of fresh lemon and chilled water.",
+      "image": "grape/grape-juice-fresh-pressed-lemon.webp",
+      "image_alt": "A short clear glass holds freshly pressed red grape and lemon juice over ice cubes.",
       "ingredients": [
         "grape",
         "lemon",
@@ -1700,6 +1742,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright emerald juice balancing crisp raw green grapes with mineral-fresh celery stalk, green apple, and lemon.",
+      "image": "grape/grape-juice-green-apple-celery-press.webp",
+      "image_alt": "A plain glass holds brightly colored green grape, celery, and apple juice with a smooth surface.",
       "ingredients": [
         "grape",
         "celery stalk",
@@ -1764,6 +1808,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light, ultra-hydrating pressed drink combining raw green grapes, cool cucumber, garden mint, lime juice, and cold water.",
+      "image": "grape/grape-juice-cucumber-mint-spritz.webp",
+      "image_alt": "A plain clear glass of green grape and cucumber refresher contains ice and tiny sparkling bubbles.",
       "ingredients": [
         "grape",
         "cucumber",
@@ -1834,6 +1880,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Aromatic pressed red grape juice awakened with fresh ginger, a whisper of rosemary, and bright lemon.",
+      "image": "grape/grape-juice-ginger-rosemary-tonic.webp",
+      "image_alt": "Ruby grape and ginger tonic is served over ice in a plain glass on pale stone.",
       "ingredients": [
         "grape",
         "ginger",
@@ -1904,6 +1952,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant garnet juice pressing raw red grapes, sweet orange, scrubbed red beet, and fresh ginger.",
+      "image": "grape/grape-juice-beet-orange-press.webp",
+      "image_alt": "A clear tumbler holds a deep garnet blend of red grape, beetroot, and orange juice.",
       "ingredients": [
         "grape",
         "beet",
@@ -1967,6 +2017,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Creamy morning oats lightly sweetened with mashed banana and warmed halved grapes, crowned with blueberries, cinnamon, and cold-pressed walnut oil.",
+      "image": "grape/grape-syn-breakfast-grape-banana-blueberry-walnut-oats.webp",
+      "image_alt": "Fresh blueberries top a bowl of banana and cinnamon oats with softened red grape halves.",
       "ingredients": [
         "grape",
         "banana",
@@ -2052,6 +2104,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Blistered sweet red grapes roasted with finely minced rosemary, orange zest, and olive oil, spooned warm over whipped ricotta with black pepper.",
+      "image": "grape/grape-syn-breakfast-grape-rosemary-olive-oil-ricotta-bowl.webp",
+      "image_alt": "Soft oven roasted red grapes are spooned over creamy white ricotta and finished with fine orange zest.",
       "ingredients": [
         "grape",
         "rosemary",
@@ -2129,6 +2183,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender quick-cooking barley warmed with halved purple grapes, grated ginger, ground cinnamon, sweet orange zest, and cold-pressed flaxseed oil.",
+      "image": "grape/grape-syn-breakfast-grape-barley-cinnamon-flax-porridge.webp",
+      "image_alt": "A bowl of creamy cinnamon pearl barley porridge holds grape halves, fine orange zest, and flaxseed oil.",
       "ingredients": [
         "grape",
         "barley",
@@ -2212,6 +2268,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool creamy yogurt topped with quartered red grapes, dark sweet cherries, finely shaved 70% dark chocolate, fresh spearmint, and pumpkin seed oil.",
+      "image": "grape/grape-syn-breakfast-grape-cherry-dark-choc-yogurt-parfait.webp",
+      "image_alt": "Quartered grapes, dark cherries, shaved chocolate, and torn spearmint leaves top a bowl of Greek yogurt.",
       "ingredients": [
         "grape",
         "cherry",
@@ -2292,6 +2350,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Juicy halved grapes gently poached in mild black tea with fresh thyme leaves and a tiny pinch of clove, served over soft cottage cheese.",
+      "image": "grape/grape-syn-breakfast-grape-black-tea-clove-thyme-compote.webp",
+      "image_alt": "Soft tea poached grapes in glossy syrup are spooned over a bowl of white cottage cheese.",
       "ingredients": [
         "grape",
         "black tea",
@@ -2369,6 +2429,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Beloved tender chicken salad combining halved red grapes, finely diced celery stalk, fresh tarragon, black pepper, and cold-pressed walnut oil.",
+      "image": "grape/grape-syn-lunch-grape-chicken-celery-tarragon-walnut-salad.webp",
+      "image_alt": "A creamy salad of shredded poached chicken, halved red grapes, and celery sits over baby spinach.",
       "ingredients": [
         "grape",
         "chicken",
@@ -2454,6 +2516,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Savory Mediterranean barley salad pairing halved grapes, diced celery stalk, minced rosemary, tangy sumac, fresh basil, and extra-virgin olive oil.",
+      "image": "grape/grape-syn-lunch-grape-barley-rosemary-sumac-olive-bowl.webp",
+      "image_alt": "Pearl barley is tossed with red grape halves, finely diced celery, basil, and ruby sumac dressing.",
       "ingredients": [
         "grape",
         "barley",
@@ -2539,6 +2603,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright coastal lunch pairing flaky poached salmon, halved red grapes, orange segments, lightly crushed fennel seed, cilantro, and olive oil.",
+      "image": "grape/grape-syn-lunch-grape-salmon-fennel-seed-orange-plate.webp",
+      "image_alt": "Flakes of poached salmon, halved red grapes, and orange segments sit on baby spinach with fresh cilantro.",
       "ingredients": [
         "grape",
         "salmon",
@@ -2623,6 +2689,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating midday plate pairing halved grapes, diced cantaloupe, crisp celery stalk, torn spearmint, ginger, and roasted pumpkin seed oil over soft cottage cheese.",
+      "image": "grape/grape-syn-lunch-grape-cantaloupe-spearmint-pumpkin-oil-salad.webp",
+      "image_alt": "Cottage cheese is topped with grape halves, diced cantaloupe, sliced celery, and torn spearmint.",
       "ingredients": [
         "grape",
         "cantaloupe",
@@ -2709,6 +2777,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Lightly warmed chickpeas tossed with blistered grapes, diced celery stalk, golden turmeric, cumin, black pepper, cilantro, and olive oil.",
+      "image": "grape/grape-syn-lunch-grape-turmeric-cumin-chickpea-salad.webp",
+      "image_alt": "Warm yellow chickpeas, halved red grapes, and diced celery are tossed with chopped fresh cilantro.",
       "ingredients": [
         "grape",
         "celery stalk",
@@ -2800,6 +2870,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender baked salmon fillets surrounded by jammy roasted red grapes, minced rosemary, thyme leaves, black pepper, and extra-virgin olive oil.",
+      "image": "grape/grape-syn-dinner-grape-salmon-rosemary-thyme-sheet-pan.webp",
+      "image_alt": "Soft roasted red grapes and cooked herbs are spooned over a flaky roasted salmon fillet.",
       "ingredients": [
         "grape",
         "salmon",
@@ -2876,6 +2948,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Classic Tuscan-inspired chicken braised gently with halved grapes, fresh sage, diced celery stalk, pearl barley, black pepper, and olive oil.",
+      "image": "grape/grape-syn-dinner-grape-chicken-sage-barley-skillet.webp",
+      "image_alt": "Tender chicken pieces, cooked barley, softened red grapes, and celery are coated in sage pan sauce.",
       "ingredients": [
         "grape",
         "chicken",
@@ -2961,6 +3035,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Aromatic pan-braised turkey gently simmered with saffron-steeped orange juice, sweet grapes, grated ginger, cilantro, and rice bran oil.",
+      "image": "grape/grape-syn-dinner-grape-saffron-orange-turkey-braise.webp",
+      "image_alt": "Small turkey meatballs and softened halved grapes in saffron orange sauce sit over cooked pearl barley.",
       "ingredients": [
         "grape",
         "saffron",
@@ -3046,6 +3122,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Velvety roasted squash and burst red grapes folded into warm pearl barley with fresh thyme, cinnamon, black pepper, and cold-pressed walnut oil.",
+      "image": "grape/grape-syn-dinner-grape-walnut-oil-thyme-roasted-squash.webp",
+      "image_alt": "Roasted cubes of butternut squash and blistered red grape halves are folded into warm pearl barley.",
       "ingredients": [
         "grape",
         "barley",
@@ -3130,6 +3208,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Gentle warm skillet pairing soft cubed tofu, halved sweet grapes, grated ginger, ribboned fresh shiso, orange juice, and toasted sesame oil.",
+      "image": "grape/grape-syn-dinner-grape-shiso-sesame-ginger-tofu-skillet.webp",
+      "image_alt": "Cubed tofu and halved grapes in a glossy orange glaze are finished with thin green shiso ribbons.",
       "ingredients": [
         "grape",
         "shiso",
@@ -3208,6 +3288,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety anthocyanin-rich smoothie blending frozen purple grapes, wild blueberries, ripe banana, ground cinnamon, and cold-pressed flaxseed oil.",
+      "image": "grape/grape-syn-smoothie-grape-blueberry-banana-flax-smoothie.webp",
+      "image_alt": "A short clear glass holds a thick purple grape, blueberry, and banana smoothie with fine berry flecks.",
       "ingredients": [
         "grape",
         "blueberry",
@@ -3283,6 +3365,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich purple-chocolate smoothie pairing frozen red grapes, dark sweet cherries, finely chopped 70% dark chocolate, ginger, and walnut oil.",
+      "image": "grape/grape-syn-smoothie-grape-cherry-dark-choc-walnut-smoothie.webp",
+      "image_alt": "A deep burgundy grape, dark cherry, and chocolate smoothie fills a clear tumbler with a thick smooth top.",
       "ingredients": [
         "grape",
         "cherry",
@@ -3359,6 +3443,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cooling light-green smoothie combining frozen green grapes, ripe cantaloupe, celery stalk, fresh spearmint, and mild olive oil.",
+      "image": "grape/grape-syn-smoothie-grape-cantaloupe-spearmint-celery-smoothie.webp",
+      "image_alt": "A clear glass holds a pale green gold grape, cantaloupe, and celery smoothie with fine mint flecks.",
       "ingredients": [
         "grape",
         "cantaloupe",
@@ -3435,6 +3521,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Gentle fruit-and-grain smoothie uniting frozen red grapes, raspberries, fresh lemon balm, soft chilled barley, and pumpkin seed oil.",
+      "image": "grape/grape-syn-smoothie-grape-raspberry-lemon-balm-barley-smoothie.webp",
+      "image_alt": "A clear tumbler holds a smooth magenta grape and raspberry smoothie blended with cooked barley.",
       "ingredients": [
         "grape",
         "raspberry",
@@ -3511,6 +3599,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright sunny blend uniting frozen green grapes, sweet orange, turmeric, a pinch of black pepper, fresh ginger, and sunflower oil.",
+      "image": "grape/grape-syn-smoothie-grape-orange-turmeric-ginger-smoothie.webp",
+      "image_alt": "Bright golden grape, orange, and turmeric smoothie fills a plain clear glass with a smooth surface.",
       "ingredients": [
         "grape",
         "orange",
@@ -3593,6 +3683,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing orchard-garden juice pressing sweet red grapes with celery stalk, grated fresh ginger, and cooling spearmint leaves.",
+      "image": "grape/grape-syn-juice-grape-celery-ginger-spearmint-press.webp",
+      "image_alt": "A glass of ruby red grape and celery juice has a thin ring of natural foam.",
       "ingredients": [
         "grape",
         "celery stalk",
@@ -3663,6 +3755,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep purple polyphenol-packed juice blending fresh purple grapes, blueberries, sweet orange juice, and aromatic lemon balm.",
+      "image": "grape/grape-syn-juice-grape-blueberry-lemon-balm-orange-juice.webp",
+      "image_alt": "A clear glass holds dark purple grape and blueberry juice with a smooth strained finish.",
       "ingredients": [
         "grape",
         "blueberry",
@@ -3725,6 +3819,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Alcohol-free chilled ruby tea press blending strained red grape juice with mild black tea, cinnamon, a hint of anise seed, and orange juice.",
+      "image": "grape/grape-syn-juice-grape-black-tea-cinnamon-anise-cooler.webp",
+      "image_alt": "A short clear tumbler holds a translucent red brown grape and black tea press on warm stone.",
       "ingredients": [
         "grape",
         "black tea",
@@ -3794,6 +3890,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright floral pressed tonic uniting sweet red grapes, fresh raspberries, aromatic shiso leaves, and a hint of fresh ginger.",
+      "image": "grape/grape-syn-juice-grape-shiso-raspberry-ginger-tonic.webp",
+      "image_alt": "A plain clear glass holds vivid ruby red grape and raspberry tonic with a smooth surface.",
       "ingredients": [
         "grape",
         "raspberry",
@@ -3863,6 +3961,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sun-bright green-gold juice pressing seedless green grapes and cantaloupe with fresh basil, turmeric, and a tiny crack of black pepper.",
+      "image": "grape/grape-syn-juice-grape-turmeric-basil-cantaloupe-press.webp",
+      "image_alt": "Golden green grape and cantaloupe juice fills a short clear glass on a lightly textured stone surface.",
       "ingredients": [
         "grape",
         "cantaloupe",

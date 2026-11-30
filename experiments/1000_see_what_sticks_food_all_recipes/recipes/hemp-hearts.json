@@ -11,6 +11,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Buttery warm rolled oats enriched off-heat with tender hemp hearts, bursting wild blueberries, Ceylon cinnamon, mashed banana, and chia seeds.",
+      "image": "hemp-hearts/hemp-hearts-breakfast-creamy-hemp-heart-cinnamon-berry-porridge.webp",
+      "image_alt": "Warm blueberry and cinnamon porridge is sprinkled with ivory hulled hemp hearts in a stoneware bowl.",
       "ingredients": [
         "hemp hearts",
         "oats",
@@ -97,6 +99,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Toasted whole-grain rye spread with bright lemony avocado, juicy cherry tomatoes, fresh dill weed, cracked black pepper, and buttery hemp hearts.",
+      "image": "hemp-hearts/hemp-hearts-breakfast-lemon-dill-avocado-hemp-rye-toast.webp",
+      "image_alt": "Mashed avocado and cherry tomatoes top rye toast with fresh dill, lemon zest, and hemp hearts.",
       "ingredients": [
         "hemp hearts",
         "rye bread",
@@ -191,6 +195,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool plain yogurt topped with ripe sliced plum, buttery hulled hemp hearts, finely chopped pistachios, Ceylon cinnamon, and a swirl of date syrup.",
+      "image": "hemp-hearts/hemp-hearts-breakfast-greek-yogurt-plum-pistachio-hemp-bowl.webp",
+      "image_alt": "Plain yogurt is topped with sliced plum, chopped pistachios, and hemp hearts under a date syrup swirl.",
       "ingredients": [
         "hemp hearts",
         "yogurt",
@@ -277,6 +283,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Cozy toasted buckwheat groats simmered with peeled diced apple, ginger, and cinnamon, enriched at the table with freshly blended 30-second dairy-free hemp cream.",
+      "image": "hemp-hearts/hemp-hearts-breakfast-warm-apple-buckwheat-hemp-cream-cereal.webp",
+      "image_alt": "Warm buckwheat groats with diced apple are finished with a drizzle of pale hemp cream.",
       "ingredients": [
         "hemp hearts",
         "buckwheat groats",
@@ -365,6 +373,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead breakfast jars uniting tangy plain kefir, hydrated chia seeds, buttery hemp hearts, juicy chopped strawberries, and pure vanilla.",
+      "image": "hemp-hearts/hemp-hearts-breakfast-overnight-kefir-strawberry-hemp-chia-jar.webp",
+      "image_alt": "A clear jar of kefir chia pudding is topped with diced strawberries, almonds, and hemp hearts.",
       "ingredients": [
         "hemp hearts",
         "kefir",
@@ -451,6 +461,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Warm savory breakfast bowl of creamy vegetable-broth pearl barley topped with garlicky sautéed shiitake mushrooms, fresh thyme, lemon, and toasted hemp hearts.",
+      "image": "hemp-hearts/hemp-hearts-breakfast-savory-shiitake-spinach-hemp-polenta-bowl.webp",
+      "image_alt": "Creamy barley is topped with sautéed shiitake mushrooms and lemon-thyme hemp heart crumble.",
       "ingredients": [
         "hemp hearts",
         "barley",
@@ -552,6 +564,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Caramelized pre-baked sweet potato halves split open and layered with creamy almond butter, ripe banana coins, Ceylon cinnamon, and buttery hemp hearts.",
+      "image": "hemp-hearts/hemp-hearts-breakfast-roasted-sweet-potato-almond-hemp-boats.webp",
+      "image_alt": "Baked sweet potato halves carry almond butter, banana slices, blueberries, cinnamon, and hulled hemp hearts.",
       "ingredients": [
         "hemp hearts",
         "sweet potato",
@@ -630,6 +644,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead cold-soaked rolled oats steeped in fresh homemade hemp milk with finely shaved 70% dark chocolate, ruby raspberries, and pure vanilla.",
+      "image": "hemp-hearts/hemp-hearts-breakfast-dark-chocolate-raspberry-hemp-bircher.webp",
+      "image_alt": "A glass jar of hemp-milk overnight oats is topped with raspberries, dark chocolate shavings, and hemp hearts.",
       "ingredients": [
         "hemp hearts",
         "oats",
@@ -717,6 +733,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Warm golden brown rice pudding gently simmered with finely diced apricots, turmeric, grated ginger, and a pinch of black pepper, swirled lushly with fresh hemp cream.",
+      "image": "hemp-hearts/hemp-hearts-breakfast-golden-turmeric-apricot-hemp-millet-bowl.webp",
+      "image_alt": "Warm golden brown rice pudding with diced apricots is finished with a swirl of hemp cream.",
       "ingredients": [
         "hemp hearts",
         "brown rice",
@@ -810,6 +828,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender peeled apple slices gently stewed in fragrant chamomile infusion with Medjool dates and walnuts, served under cool whipped vanilla-hemp cream.",
+      "image": "hemp-hearts/hemp-hearts-breakfast-chamomile-poached-apple-walnut-hemp-compote.webp",
+      "image_alt": "Warm chamomile-poached apples are topped with vanilla hemp cream and finely chopped walnuts.",
       "ingredients": [
         "hemp hearts",
         "apple",
@@ -903,6 +923,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp no-cook Levantine tabbouleh swapping grain bulgur for protein-rich hulled hemp hearts tossed with finely diced cucumber, tomato, spearmint, cilantro, lemon, and olive oil.",
+      "image": "hemp-hearts/hemp-hearts-lunch-lebanese-hemp-heart-herb-tabbouleh-salad.webp",
+      "image_alt": "Hemp-heart tabbouleh with diced cucumber, tomato, and herbs is served beside crisp romaine leaves.",
       "ingredients": [
         "hemp hearts",
         "cucumber",
@@ -996,6 +1018,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Bright emerald hemp-heart and fresh basil pesto tossed over warm brown rice, tender steamed broccoli florets, chickpeas, and sweet cherry tomatoes.",
+      "image": "hemp-hearts/hemp-hearts-lunch-creamy-hemp-basil-pesto-chickpea-bowl.webp",
+      "image_alt": "Brown rice, chickpeas, broccoli, and cherry tomatoes are tossed with green basil and hemp pesto.",
       "ingredients": [
         "hemp hearts",
         "basil",
@@ -1094,6 +1118,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Luminous ginger-carrot and sweet potato soup blended directly with hulled hemp hearts for effortless dairy-free velvet body and bright sweet orange zest.",
+      "image": "hemp-hearts/hemp-hearts-lunch-golden-carrot-ginger-soup-hemp-cream-swirl.webp",
+      "image_alt": "Smooth orange carrot and ginger soup is topped with fresh orange zest and hemp hearts.",
       "ingredients": [
         "hemp hearts",
         "carrot",
@@ -1193,6 +1219,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Chopped romaine, crisp cucumber, cherry tomatoes, and tender cooked chicken tossed in a zesty, dairy-free blended hemp heart, fresh dill weed, and garlic dressing.",
+      "image": "hemp-hearts/hemp-hearts-lunch-hemp-ranch-dill-chopped-romaine-chicken-salad.webp",
+      "image_alt": "Chopped romaine, cucumber, tomatoes, and chicken are coated with a pale creamy hemp-dill dressing.",
       "ingredients": [
         "hemp hearts",
         "chicken",
@@ -1293,6 +1321,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Pre-cooked ruby beetroot slices, sweet orange segments, and peppery arugula arranged over tangy yogurt and finished with fragrant hemp heart, walnut, sesame, and sumac dukkah.",
+      "image": "hemp-hearts/hemp-hearts-lunch-mediterranean-beetroot-sumac-hemp-dukkah-plate.webp",
+      "image_alt": "Beetroot and orange sit over arugula and yogurt with a scattering of hemp and walnut dukkah.",
       "ingredients": [
         "hemp hearts",
         "beetroot",
@@ -1394,6 +1424,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Cloud-smooth blended artichoke heart, hulled hemp heart, lemon, garlic, and fresh thyme spread piled on crisp rye toast with sweet cucumber coins.",
+      "image": "hemp-hearts/hemp-hearts-lunch-creamy-hemp-artichoke-lemon-spread-rye-tartines.webp",
+      "image_alt": "Thin cucumber slices and whole hemp hearts top rye toast spread with creamy artichoke purée.",
       "ingredients": [
         "hemp hearts",
         "artichoke",
@@ -1488,6 +1520,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Earthy toasted buckwheat groats, sautéed shiitake mushrooms, and crisp-tender asparagus tips coated in a velvety blended garlic, lemon, and hemp heart cream sauce.",
+      "image": "hemp-hearts/hemp-hearts-lunch-warm-buckwheat-asparagus-shiitake-hemp-bowl.webp",
+      "image_alt": "Buckwheat groats, sliced shiitake mushrooms, and asparagus are tossed in a creamy garlic-hemp sauce.",
       "ingredients": [
         "hemp hearts",
         "buckwheat groats",
@@ -1587,6 +1621,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook flaky olive-oil tuna folded with mashed ripe avocado, crisp celery, fresh cilantro, lemon juice, and nutty hulled hemp hearts inside chilled romaine boats.",
+      "image": "hemp-hearts/hemp-hearts-lunch-creamy-avocado-tuna-cilantro-hemp-lettuce-cups.webp",
+      "image_alt": "Crisp romaine cups are filled with creamy avocado tuna salad and topped with hulled hemp hearts.",
       "ingredients": [
         "hemp hearts",
         "tuna",
@@ -1678,6 +1714,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Gentle simmered butternut squash and chickpeas scented with turmeric, cumin, and fresh ginger, paired with a cooling dairy-free cucumber, spearmint, and blended hemp-heart raita.",
+      "image": "hemp-hearts/hemp-hearts-lunch-spiced-butternut-chickpea-curry-hemp-raita.webp",
+      "image_alt": "Golden butternut squash and chickpeas are topped with a cool swirl of cucumber hemp raita.",
       "ingredients": [
         "hemp hearts",
         "butternut squash",
@@ -1785,6 +1823,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp colorful salad of chilled cooked buckwheat groats, delicate carrot ribbons, sweet bell pepper, and cilantro tossed in a silky blended ginger, sesame, and hemp heart dressing.",
+      "image": "hemp-hearts/hemp-hearts-lunch-sesame-ginger-carrot-ribbon-hemp-noodle-salad.webp",
+      "image_alt": "Carrot ribbons and red pepper are tossed with buckwheat groats and topped with hulled hemp hearts.",
       "ingredients": [
         "hemp hearts",
         "buckwheat groats",
@@ -1884,6 +1924,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender oven-baked wild salmon crowned with a delicate crust of hulled hemp hearts, bright lemon zest, fresh thyme, and garlic alongside sweet roasted carrots.",
+      "image": "hemp-hearts/hemp-hearts-dinner-hemp-heart-lemon-thyme-crusted-salmon.webp",
+      "image_alt": "Baked salmon with a golden hemp-heart and thyme crust is served beside roasted carrot rounds.",
       "ingredients": [
         "hemp hearts",
         "salmon",
@@ -1978,6 +2020,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Sautéed diced chicken breast and tender steamed broccoli florets folded with warm pearl barley in a silky, dairy-free blended garlic, lemon, and hemp heart sauce.",
+      "image": "hemp-hearts/hemp-hearts-dinner-creamy-hemp-alfredo-chicken-broccoli-barley.webp",
+      "image_alt": "Diced chicken and broccoli are folded with pearl barley in a smooth pale hemp cream sauce.",
       "ingredients": [
         "hemp hearts",
         "chicken",
@@ -2084,6 +2128,8 @@
       "cook_minutes": 12,
       "servings": 4,
       "summary": "Juicy lean ground beef medallions studded with tender hemp hearts, rosemary, and garlic, paired with cool grated cucumber and fresh dill weed yogurt.",
+      "image": "hemp-hearts/hemp-hearts-dinner-herbed-beef-hemp-heart-skillet-kofta-tzatziki.webp",
+      "image_alt": "Browned beef kofta patties are plated beside cool cucumber and dill yogurt.",
       "ingredients": [
         "hemp hearts",
         "beef",
@@ -2185,6 +2231,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Deeply savory sautéed shiitake and button mushrooms with sweet leeks and thyme swirled off-heat with silky blended hemp-heart cream over warm brown rice.",
+      "image": "hemp-hearts/hemp-hearts-dinner-silky-mushroom-leek-hemp-stroganoff-brown-rice.webp",
+      "image_alt": "Cooked mushrooms and leeks are coated in creamy hemp sauce and served over brown rice.",
       "ingredients": [
         "hemp hearts",
         "shiitake mushroom",
@@ -2291,6 +2339,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Juicy oven-baked chicken cutlets blanketed in vibrant sweet basil and hemp-heart pesto beside tender roasted red bell pepper strips and bursting cherry tomatoes.",
+      "image": "hemp-hearts/hemp-hearts-dinner-hemp-pesto-stuffed-baked-chicken-bell-peppers.webp",
+      "image_alt": "Baked chicken cutlets topped with green hemp pesto sit with roasted red pepper and cherry tomatoes.",
       "ingredients": [
         "hemp hearts",
         "chicken",
@@ -2384,6 +2434,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "One-pan dinner pairing sweet roasted diced sweet potato and tender Brussels sprouts with rosemary-hemp-crusted salmon fillets.",
+      "image": "hemp-hearts/hemp-hearts-dinner-crispy-hemp-crusted-salmon-brussels-sweet-potato.webp",
+      "image_alt": "Hemp-crusted baked salmon sits beside roasted Brussels sprouts and diced sweet potatoes.",
       "ingredients": [
         "hemp hearts",
         "salmon",
@@ -2476,6 +2528,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Hearty Tuscan stew simmering tender chickpeas, crushed tomatoes, sweet carrots, celery, and rosemary, crowned at serving with savory lemon-garlic hemp heart parmesan.",
+      "image": "hemp-hearts/hemp-hearts-dinner-tuscan-chickpea-rosemary-stew-hemp-parmesan.webp",
+      "image_alt": "Chickpeas, tomatoes, and diced vegetables fill a rosemary stew topped with savory hemp crumble.",
       "ingredients": [
         "hemp hearts",
         "chickpeas",
@@ -2583,6 +2637,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Aromatic South Indian-inspired chicken and sweet carrot simmer spiced with curry leaves, ginger, turmeric, and coriander, finished off-heat with silky hemp-heart cream.",
+      "image": "hemp-hearts/hemp-hearts-dinner-golden-curry-leaf-chicken-hemp-coconut-simmer.webp",
+      "image_alt": "Chicken pieces and sliced carrots sit in golden curry-leaf sauce topped with chopped fresh cilantro.",
       "ingredients": [
         "hemp hearts",
         "chicken",
@@ -2689,6 +2745,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Quick-seared tender sirloin beef strips and crisp-tender asparagus spears dressed in a bright Argentine-style cilantro, sweet basil, garlic, lemon, and hemp-heart chimichurri.",
+      "image": "hemp-hearts/hemp-hearts-dinner-herb-roasted-beef-asparagus-hemp-chimichurri.webp",
+      "image_alt": "Seared beef strips and asparagus spears are topped with green hemp-heart chimichurri.",
       "ingredients": [
         "hemp hearts",
         "beef",
@@ -2790,6 +2848,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Cozy autumn bake layering sweet cubes of butternut squash, fragrant fresh sage, sautéed leek, and cooked buckwheat groats in a creamy blended garlic-hemp heart sauce.",
+      "image": "hemp-hearts/hemp-hearts-dinner-velvety-butternut-sage-hemp-cream-buckwheat-bake.webp",
+      "image_alt": "A golden buckwheat bake with butternut squash and leek is topped with chopped walnuts.",
       "ingredients": [
         "hemp hearts",
         "butternut squash",
@@ -2892,6 +2952,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cloud-smooth berry smoothie blending frozen wild blueberries, ripe banana, Ceylon cinnamon, cold water, and three buttery tablespoons of hulled hemp hearts.",
+      "image": "hemp-hearts/hemp-hearts-smoothies-blueberry-banana-hemp-protein-silk.webp",
+      "image_alt": "A clear glass holds a thick purple blueberry, banana, and hemp-heart smoothie with a smooth surface.",
       "ingredients": [
         "hemp hearts",
         "blueberry",
@@ -2969,6 +3031,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky pink probiotic shake blending sweet frozen strawberries, ripe banana, plain kefir, pure vanilla, rolled oats, and nutty hulled hemp hearts.",
+      "image": "hemp-hearts/hemp-hearts-smoothies-strawberry-banana-kefir-hemp-shake.webp",
+      "image_alt": "A tall clear glass holds a pink strawberry and banana kefir shake with fine foam.",
       "ingredients": [
         "hemp hearts",
         "strawberry",
@@ -3045,6 +3109,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush dessert-worthy shake blending 70% dark chocolate, pitted Medjool dates, smooth almond butter, frozen banana, cinnamon, almond milk, and hulled hemp hearts.",
+      "image": "hemp-hearts/hemp-hearts-smoothies-dark-chocolate-almond-date-hemp-fudge.webp",
+      "image_alt": "A creamy dark chocolate, almond, and date shake fills a tall clear glass.",
       "ingredients": [
         "hemp hearts",
         "dark chocolate",
@@ -3130,6 +3196,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp garden-green smoothie uniting sweet peeled apple, tender celery stalk, fragrant basil, fresh ginger, lemon juice, coconut water, and creamy hulled hemp hearts.",
+      "image": "hemp-hearts/hemp-hearts-smoothies-emerald-celery-apple-basil-hemp-smoothie.webp",
+      "image_alt": "A plain glass holds pale green celery, apple, and basil smoothie with a frothy surface.",
       "ingredients": [
         "hemp hearts",
         "apple",
@@ -3214,6 +3282,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous lassi-style blend pairing steamed sweet carrot, peeled orange, plain yogurt, golden turmeric, grated ginger, cracked black pepper, and buttery hemp hearts.",
+      "image": "hemp-hearts/hemp-hearts-smoothies-golden-turmeric-carrot-orange-hemp-lassi.webp",
+      "image_alt": "A clear tumbler holds golden carrot, orange, and turmeric lassi with a fine foam.",
       "ingredients": [
         "hemp hearts",
         "carrot",
@@ -3305,6 +3375,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-toned recovery smoothie blending frozen dark cherries, blackberries, fresh grated ginger, Medjool date, oat milk, and protein-rich hulled hemp hearts.",
+      "image": "hemp-hearts/hemp-hearts-smoothies-tart-cherry-blackberry-ginger-hemp-blend.webp",
+      "image_alt": "A clear glass holds a deep purple cherry and blackberry smoothie with a bare surface.",
       "ingredients": [
         "hemp hearts",
         "cherry",
@@ -3383,6 +3455,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety autumn-spiced shake blending chilled roasted sweet potato, toasted pumpkin seeds, Ceylon cinnamon, clove, Medjool date, oat milk, and hulled hemp hearts.",
+      "image": "hemp-hearts/hemp-hearts-smoothies-spiced-pumpkin-seed-sweet-potato-hemp-shake.webp",
+      "image_alt": "A tall glass holds a golden sweet potato hemp shake dusted lightly with ground cinnamon.",
       "ingredients": [
         "hemp hearts",
         "sweet potato",
@@ -3467,6 +3541,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing pastel-coral summer smoothie uniting juicy cantaloupe, ripe pitted apricots, cool spearmint leaves, cold water, and buttery hulled hemp hearts.",
+      "image": "hemp-hearts/hemp-hearts-smoothies-cantaloupe-apricot-spearmint-hemp-cooler.webp",
+      "image_alt": "A tall clear glass holds a pale coral cantaloupe and apricot smoothie with fine green flecks.",
       "ingredients": [
         "hemp hearts",
         "cantaloupe",
@@ -3543,6 +3619,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Aromatic iced chai shake blending chilled brewed black tea, frozen banana, Medjool date, fresh ginger, cinnamon, clove, and creamy hulled hemp hearts.",
+      "image": "hemp-hearts/hemp-hearts-smoothies-iced-black-tea-cardamom-date-hemp-chai.webp",
+      "image_alt": "A clear tumbler holds a frothy tan black tea shake blended with banana and date.",
       "ingredients": [
         "hemp hearts",
         "black tea",
@@ -3627,6 +3705,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Brilliant magenta smoothie blending pre-cooked chilled beetroot, frozen raspberries, pomegranate arils, sweet orange juice, cold water, and velvety hulled hemp hearts.",
+      "image": "hemp-hearts/hemp-hearts-smoothies-pomegranate-raspberry-beet-hemp-velvet.webp",
+      "image_alt": "A clear tumbler holds vivid magenta pomegranate, raspberry, and beetroot smoothie with an even surface.",
       "ingredients": [
         "hemp hearts",
         "beetroot",
@@ -3705,6 +3785,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic chilled horchata-style tonic blending unsoaked hulled hemp hearts with sweet Medjool dates, Ceylon cinnamon, pure vanilla, and bright orange zest, strained whisper-smooth.",
+      "image": "hemp-hearts/hemp-hearts-juices-classic-cinnamon-date-hemp-horchata.webp",
+      "image_alt": "A clear tumbler holds creamy pale hemp horchata with whole ice cubes visible at the surface.",
       "ingredients": [
         "hemp hearts",
         "date",
@@ -3783,6 +3865,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Radiant golden juice elixir combining cold-pressed carrot juice with freshly strained hemp-heart milk, fresh ginger, golden turmeric, sweet date, and cracked black pepper.",
+      "image": "hemp-hearts/hemp-hearts-juices-golden-turmeric-carrot-hemp-milk-elixir.webp",
+      "image_alt": "A tall clear glass holds golden carrot and turmeric hemp milk with light foam.",
       "ingredients": [
         "hemp hearts",
         "carrot",
@@ -3868,6 +3952,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Caffeine-free ruby iced rooibos infused with Ceylon cinnamon and bright sweet orange zest, softened with freshly strained vanilla-date hemp milk.",
+      "image": "hemp-hearts/hemp-hearts-juices-iced-rooibos-orange-hemp-cream-cooler.webp",
+      "image_alt": "A short glass holds copper-colored rooibos and orange tea mixed with hemp milk over ice.",
       "ingredients": [
         "hemp hearts",
         "rooibos",
@@ -3954,6 +4040,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Satin-rose pressed juice blending pre-cooked chilled beetroot, sweet crisp apple, peeled fresh ginger, and unsoaked hulled hemp hearts, strained completely smooth.",
+      "image": "hemp-hearts/hemp-hearts-juices-ruby-beetroot-apple-ginger-hemp-velvet-juice.webp",
+      "image_alt": "Ruby beetroot, apple, and ginger juice with hemp milk is served over clear ice.",
       "ingredients": [
         "hemp hearts",
         "beetroot",
@@ -4033,6 +4121,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Gentle floral evening tonic steeping chamomile blossoms and fresh lemon balm, blended with magnesium-rich hulled hemp hearts, Medjool date, and pure vanilla, then strained silky.",
+      "image": "hemp-hearts/hemp-hearts-juices-chamomile-honey-lemon-balm-hemp-moon-cooler.webp",
+      "image_alt": "A clear tumbler holds a pale beige chamomile and hemp cooler with a light foam rim.",
       "ingredients": [
         "hemp hearts",
         "chamomile",
@@ -4112,6 +4202,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cooling pastel-jade agua fresca blending peeled cucumber, tender celery stalk, fresh spearmint, and a light touch of hulled hemp hearts, strained crystal-smooth.",
+      "image": "hemp-hearts/hemp-hearts-juices-crisp-cucumber-celery-spearmint-hemp-fresca.webp",
+      "image_alt": "A clear glass holds pale green cucumber, celery, and spearmint agua fresca over ice.",
       "ingredients": [
         "hemp hearts",
         "cucumber",
@@ -4197,6 +4289,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Satin-lavender berry cooler uniting fresh blueberries, sweet seedless purple grapes, soothing basil leaves, and unsoaked hemp hearts, strained completely seed-free.",
+      "image": "hemp-hearts/hemp-hearts-juices-pressed-blueberry-purple-grape-hemp-nectar.webp",
+      "image_alt": "Pale purple blueberry and grape hemp cooler is served over ice in a straight-sided clear tumbler.",
       "ingredients": [
         "hemp hearts",
         "blueberry",
@@ -4267,6 +4361,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Café-smooth iced coffee tonic pouring bold chilled cold-brew coffee over freshly strained Medjool date, Ceylon cinnamon, vanilla, and hulled hemp milk.",
+      "image": "hemp-hearts/hemp-hearts-juices-spiced-cold-brew-cinnamon-hemp-milk-tonic.webp",
+      "image_alt": "Pale cinnamon hemp milk swirls into dark iced cold brew in a tall clear glass.",
       "ingredients": [
         "hemp hearts",
         "coffee",
@@ -4345,6 +4441,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunlit creamsicle cooler pairing pressed cantaloupe and aromatic fresh shiso with freshly strained hemp-heart milk and bright sweet orange juice.",
+      "image": "hemp-hearts/hemp-hearts-juices-cantaloupe-orange-shiso-hemp-creamsicle-press.webp",
+      "image_alt": "A clear tumbler holds golden cantaloupe, orange, and hemp milk cooler over ice.",
       "ingredients": [
         "hemp hearts",
         "cantaloupe",
@@ -4422,6 +4520,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety jewel-red cooler blending pitted dark sweet cherries, juicy pomegranate arils, a whisper of clove, and hulled hemp hearts, strained completely seed-free.",
+      "image": "hemp-hearts/hemp-hearts-juices-dark-cherry-pomegranate-clove-hemp-ruby-press.webp",
+      "image_alt": "A short clear glass holds deep red cherry and pomegranate hemp press over ice.",
       "ingredients": [
         "hemp hearts",
         "cherry",

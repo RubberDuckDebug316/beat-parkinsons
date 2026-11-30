@@ -11,6 +11,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Crisp toasted rye bread rubbed generously with sweet halved garlic, spooned with grated ripe tomato pulp, basil, cracked black pepper, and fruity extra-virgin olive oil.",
+      "image": "garlic/garlic-breakfast-catalan-rubbed-garlic-tomato-rye-toast.webp",
+      "image_alt": "Grated tomato pulp, ribboned basil, and cracked pepper cover a slice of garlic-rubbed toasted rye.",
       "ingredients": [
         "garlic",
         "rye bread",
@@ -91,6 +93,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Creamy pan-softened garlic and rosemary mashed into warm cannellini beans with lemon zest, olive oil, and thyme over toasted whole-grain rye.",
+      "image": "garlic/garlic-breakfast-roasted-garlic-white-bean-sage-toast.webp",
+      "image_alt": "A slice of toasted rye is piled with creamy cannellini bean mash and glossy olive oil.",
       "ingredients": [
         "garlic",
         "cannellini beans",
@@ -178,6 +182,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Filipino-inspired breakfast fried brown rice fragrant with golden pan-toasted garlic chips, thoroughly browned shiitake caps, grated ginger, scallion, and toasted sesame oil.",
+      "image": "garlic/garlic-breakfast-filipino-sinangag-ginger-brown-rice.webp",
+      "image_alt": "Toasted garlic chips and sliced scallions top fried brown rice with browned shiitakes and ginger.",
       "ingredients": [
         "garlic",
         "brown rice",
@@ -272,6 +278,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Silky savory rolled oats simmered with olive-oil softened garlic cloves, finely grated sweet carrot, fresh thyme, toasted pumpkin seeds, and cracked black pepper.",
+      "image": "garlic/garlic-breakfast-confit-garlic-savory-steel-cut-oats.webp",
+      "image_alt": "A bowl of savory oats holds grated carrot and softened garlic beneath toasted pumpkin seeds.",
       "ingredients": [
         "garlic",
         "oats",
@@ -357,6 +365,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Golden Niçoise-style chickpea-flour skillet flatbread studded with minced rested garlic, fresh rosemary, olive oil, and warm cherry tomatoes for a savory egg-free breakfast.",
+      "image": "garlic/garlic-breakfast-garlic-chickpea-flour-herb-socca.webp",
+      "image_alt": "A golden chickpea socca is cut into wedges with baked cherry tomato halves and fresh lemon alongside.",
       "ingredients": [
         "garlic",
         "chickpea flour",
@@ -444,6 +454,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Traditional southern French restorative morning soup of gently simmered whole garlic cloves, fresh sage, bay leaf, thyme, and olive oil ladled over toasted rye.",
+      "image": "garlic/garlic-breakfast-provencal-aigo-boulido-morning-broth.webp",
+      "image_alt": "Toasted rye cubes and soft whole garlic cloves sit in golden broth with cooked sage leaves.",
       "ingredients": [
         "garlic",
         "sage",
@@ -530,6 +542,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Levantine-inspired warm morning chickpeas folded with silky lemon-garlic tahini sauce, cumin, tart sumac, fresh parsley, and extra-virgin olive oil.",
+      "image": "garlic/garlic-breakfast-garlic-tahini-warm-chickpea-bowl.webp",
+      "image_alt": "Warm chickpeas are drizzled with garlic-lemon tahini and scattered with ruby sumac and chopped cilantro.",
       "ingredients": [
         "garlic",
         "chickpeas",
@@ -623,6 +637,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Comforting Indian-inspired savory millet khichdi folded with tender baby spinach and crowned with a fragrant olive-oil sizzle of golden garlic, cumin, and turmeric.",
+      "image": "garlic/garlic-breakfast-lasooni-garlic-spinach-millet-porridge.webp",
+      "image_alt": "Golden spinach and millet porridge is topped with sizzled garlic slices in fragrant cumin oil.",
       "ingredients": [
         "garlic",
         "millet",
@@ -717,6 +733,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Thick strained yogurt swirled with rested minced garlic, fresh dill weed, cucumber ribbons, toasted walnuts, walnut oil, and warm toasted rye bread soldiers.",
+      "image": "garlic/garlic-breakfast-garlic-walnut-yogurt-rye-soldiers.webp",
+      "image_alt": "Thick dill and garlic yogurt is served with chopped toasted walnuts, sliced cucumber, and rye toast strips.",
       "ingredients": [
         "garlic",
         "yogurt",
@@ -812,6 +830,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Earthy toasted buckwheat groats tossed with browned button mushrooms, sweet pan-mellowed garlic slices, fresh thyme, lemon zest, and olive oil.",
+      "image": "garlic/garlic-breakfast-garlic-seared-button-mushroom-buckwheat.webp",
+      "image_alt": "Toasted buckwheat groats are tossed with browned button mushrooms, soft garlic slices, and a little thyme.",
       "ingredients": [
         "garlic",
         "buckwheat groats",
@@ -898,6 +918,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Golden egg-free morning scramble of soft-crumbled tofu folded with generous minced garlic, diced red bell pepper, turmeric, cumin, and fresh cilantro.",
+      "image": "garlic/garlic-breakfast-turmeric-tofu-garlic-bell-pepper-hash.webp",
+      "image_alt": "Golden crumbled tofu is cooked with diced red bell pepper and topped with chopped fresh cilantro.",
       "ingredients": [
         "garlic",
         "tofu",
@@ -992,6 +1014,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Egyptian ful-inspired breakfast mash of warm tender fava beans infused with lemon-mellowed garlic, cumin, fresh spearmint, and olive oil over toasted rye.",
+      "image": "garlic/garlic-breakfast-garlic-fava-bean-lemon-rye-tartine.webp",
+      "image_alt": "Garlic-smashed fava beans top toasted rye with diced tomato, spearmint, and a light olive oil drizzle.",
       "ingredients": [
         "garlic",
         "fava beans",
@@ -1085,6 +1109,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Caramelized small-diced sweet potato skillet softened with whole crushed garlic cloves, tender lacinato kale ribbons, fresh sage, pumpkin seeds, and olive oil.",
+      "image": "garlic/garlic-breakfast-roasted-garlic-sweet-potato-kale-skillet.webp",
+      "image_alt": "Caramelized sweet potato cubes, wilted kale, and softened garlic cloves are scattered with toasted pumpkin seeds.",
       "ingredients": [
         "garlic",
         "sweet potato",
@@ -1179,6 +1205,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soothing Japanese-inspired savory pearl barley porridge simmered with crushed garlic cloves and ginger, finished off the heat with white miso, scallions, and sesame oil.",
+      "image": "garlic/garlic-breakfast-garlic-miso-scallion-barley-congee.webp",
+      "image_alt": "Creamy pearl barley congee with soft garlic and diced carrot is topped with sliced scallions.",
       "ingredients": [
         "garlic",
         "barley",
@@ -1265,6 +1293,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Egg-free North African morning skillet of blistered tomatoes, generous sliced garlic, warm chickpeas, cumin, coriander seed, and cool yogurt swirled overtop.",
+      "image": "garlic/garlic-breakfast-garlic-roasted-tomato-chickpea-shakshuka-pan.webp",
+      "image_alt": "Jammy tomatoes and warm chickpeas fill a shallow bowl with a swirl of cool plain yogurt.",
       "ingredients": [
         "garlic",
         "tomato",
@@ -1359,6 +1389,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Zesty savory breakfast tartines piled with warm pan-sizzled garlic, chopped artichoke hearts, silky white beans, fresh tarragon, lemon zest, and olive oil.",
+      "image": "garlic/garlic-breakfast-garlic-artichoke-herb-white-bean-mash.webp",
+      "image_alt": "Crisp rye toast is heaped with mashed white beans, chopped artichoke hearts, and fresh tarragon.",
       "ingredients": [
         "garlic",
         "artichoke",
@@ -1453,6 +1485,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Classic Greek almond-and-garlic skordalia whipped with olive oil and lemon, served alongside warm wedges of ruby beetroot, fresh dill weed, and toasted walnuts.",
+      "image": "garlic/garlic-lunch-greek-skordalia-walnut-roasted-beets.webp",
+      "image_alt": "Roasted beetroot wedges sit over whipped almond-garlic skordalia with toasted walnuts and fresh dill.",
       "ingredients": [
         "garlic",
         "almond",
@@ -1547,6 +1581,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Deeply comforting Castilian sopa de ajo made egg-free with olive-oil toasted garlic slices, sweet smoked paprika, hearty rye bread, white beans, bay leaf, and thyme.",
+      "image": "garlic/garlic-lunch-spanish-sopa-de-ajo-smoked-paprika-rye.webp",
+      "image_alt": "Soft rye bread and white beans sit in smoky paprika broth dotted with toasted garlic slices.",
       "ingredients": [
         "garlic",
         "rye bread",
@@ -1641,6 +1677,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Warm tri-color quinoa tossed with crisp-tender roasted broccoli florets, sweet roasted garlic cloves, lemon-garlic tahini dressing, and crunchy pumpkin seeds.",
+      "image": "garlic/garlic-lunch-garlic-tahini-roasted-broccoli-quinoa.webp",
+      "image_alt": "Charred broccoli, roasted garlic cloves, and pumpkin seeds top tri-color quinoa with lemon tahini sauce.",
       "ingredients": [
         "garlic",
         "broccoli",
@@ -1733,6 +1771,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Ribollita-inspired Tuscan lunch soup brimming with sweet olive-oil softened garlic, carrot, celery stalk, rosemary, lacinato kale, and creamy crushed cannellini beans.",
+      "image": "garlic/garlic-lunch-garlicky-tuscan-kale-cannellini-soup.webp",
+      "image_alt": "Tender kale, cannellini beans, diced carrots, and celery fill a bowl of rustic Tuscan soup.",
       "ingredients": [
         "garlic",
         "kale",
@@ -1827,6 +1867,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Caramelized olive-oil roasted eggplant cubes and warm cumin-scented brown lentils layered over cool whipped garlic-yogurt, mint, and jewel-like pomegranate arils.",
+      "image": "garlic/garlic-lunch-lebanese-garlic-yogurt-eggplant-lentil-plate.webp",
+      "image_alt": "Roasted eggplant cubes and brown lentils sit on whipped garlic yogurt with torn mint and pomegranate arils.",
       "ingredients": [
         "garlic",
         "eggplant",
@@ -1920,6 +1962,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Chilled or room-temperature pure buckwheat noodles coated in warm toasted-sesame garlic-ginger tamari glaze with shelled edamame, crisp cucumber, carrot, and cilantro.",
+      "image": "garlic/garlic-lunch-garlic-ginger-edamame-soba-noodle-bowl.webp",
+      "image_alt": "Buckwheat noodles are tossed with edamame, cucumber matchsticks, shredded carrots, and cilantro in sesame-garlic dressing.",
       "ingredients": [
         "garlic",
         "buckwheat noodles",
@@ -2012,6 +2056,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Golden autumn soup blending caramelized whole head of sweet roasted garlic with tender butternut squash, oat milk, toasted walnut oil, and fragrant sage.",
+      "image": "garlic/garlic-lunch-roasted-garlic-butternut-sage-veloute.webp",
+      "image_alt": "A bowl of smooth golden butternut and roasted garlic soup is topped with thin ribbons of sage.",
       "ingredients": [
         "garlic",
         "butternut squash",
@@ -2103,6 +2149,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Sweet roasted carrots and warm chickpeas tossed in a lively Moroccan garlic-cilantro chermoula laced with cumin, coriander seed, lemon juice, olive oil, and arugula.",
+      "image": "garlic/garlic-lunch-chermoula-garlic-carrot-chickpea-salad.webp",
+      "image_alt": "Roasted carrots and chickpeas are served over baby arugula with generous spoonfuls of garlic chermoula.",
       "ingredients": [
         "garlic",
         "carrot",
@@ -2205,6 +2253,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Mediterranean no-fuss lunch tossing olive-oil poached tuna and creamy cannellini beans with gently warmed garlic oil, lemon zest, cherry tomatoes, and peppery arugula.",
+      "image": "garlic/garlic-lunch-garlic-lemon-tuna-white-bean-arugula.webp",
+      "image_alt": "Flaked tuna tops arugula, cannellini beans, and cherry tomatoes dressed with a glossy lemon-garlic vinaigrette.",
       "ingredients": [
         "garlic",
         "tuna",
@@ -2300,6 +2350,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Classic Italian aglio e olio reimagined as a tender pearl barley and crisp-tender asparagus lunch skillet infused with slow-sizzled sliced garlic, basil, and lemon.",
+      "image": "garlic/garlic-lunch-aglio-e-olio-asparagus-barley-risotto.webp",
+      "image_alt": "Pearl barley is tossed with tender asparagus, sliced garlic, torn basil, and pieces of toasted walnut.",
       "ingredients": [
         "garlic",
         "barley",
@@ -2393,6 +2445,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Golden crisp-edged oyster mushrooms tossed in resting minced garlic, black pepper, ginger, tamari, and toasted sesame oil, tucked into crunchy romaine lettuce boats.",
+      "image": "garlic/garlic-lunch-black-pepper-garlic-oyster-mushroom-wraps.webp",
+      "image_alt": "Two crisp romaine boats hold seared oyster mushrooms with browned edges and cracked black pepper.",
       "ingredients": [
         "garlic",
         "oyster mushroom",
@@ -2487,6 +2541,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Nordic open-faced rye sandwiches layered with mellow garlic-dill yogurt crema, tender flaked poached salmon, thin cucumber ribbons, lemon zest, and cracked pepper.",
+      "image": "garlic/garlic-lunch-garlic-dill-cucumber-salmon-rye-tartine.webp",
+      "image_alt": "Poached salmon flakes, thin cucumber, and dill fronds top toasted rye spread with garlic-dill yogurt.",
       "ingredients": [
         "garlic",
         "salmon",
@@ -2581,6 +2637,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Velvety split red lentil dal finished with sizzling golden garlic-cumin olive oil, topped with tender turmeric-roasted cauliflower florets and fresh cilantro.",
+      "image": "garlic/garlic-lunch-garlic-cumin-roasted-cauliflower-red-lentil.webp",
+      "image_alt": "Golden red lentil dal is topped with turmeric-roasted cauliflower, cilantro, and sizzling sliced garlic.",
       "ingredients": [
         "garlic",
         "red lentils",
@@ -2683,6 +2741,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Restorative midday broth brimming with twelve sweet simmered garlic cloves, shredded chicken, tender celery stalk and leaf, carrot, pearl barley, and fresh thyme.",
+      "image": "garlic/garlic-lunch-garlic-herb-chicken-celery-barley-broth.webp",
+      "image_alt": "Shredded chicken, pearl barley, sliced carrots, celery, and whole garlic cloves fill a golden broth.",
       "ingredients": [
         "garlic",
         "chicken",
@@ -2782,6 +2842,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Syrian-inspired bowl centering velvety roasted garlic, red bell pepper, and toasted walnut muhammara alongside warm brown rice, crisp cucumber, chickpeas, and parsley.",
+      "image": "garlic/garlic-lunch-roasted-garlic-bell-pepper-walnut-muhammara-bowl.webp",
+      "image_alt": "A swoosh of red roasted pepper and walnut muhammara sits beside brown rice, chickpeas, and diced cucumber.",
       "ingredients": [
         "garlic",
         "bell pepper",
@@ -2882,6 +2944,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Glossy Cantonese-style lunch bowl pairing tender garlic-braised baby bok choy and thoroughly browned shiitake caps with ginger, tamari, sesame oil, and brown rice.",
+      "image": "garlic/garlic-lunch-garlic-sesame-bok-choy-shiitake-brown-rice.webp",
+      "image_alt": "Glossy braised bok choy and browned shiitake caps rest over a bed of warm brown rice.",
       "ingredients": [
         "garlic",
         "bok choy",
@@ -2976,6 +3040,8 @@
       "cook_minutes": 30,
       "servings": 2,
       "summary": "Classic French bistro braised chicken thighs nestled with twenty whole sweet simmered garlic cloves, fresh rosemary, bay leaf, thyme, and lemon over crusty rye or barley.",
+      "image": "garlic/garlic-dinner-forty-clove-garlic-rosemary-chicken-braise.webp",
+      "image_alt": "Golden braised chicken thighs sit in lemon pan juices with softened whole garlic cloves and rosemary.",
       "ingredients": [
         "garlic",
         "chicken",
@@ -3067,6 +3133,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Dairy-free take on Georgian shkmeruli simmering crisp-seared chicken in a velvety toasted-walnut, generous garlic, coriander seed, and fresh cilantro pan sauce.",
+      "image": "garlic/garlic-dinner-georgian-shkmeruli-walnut-garlic-chicken.webp",
+      "image_alt": "Golden pieces of chicken sit in a creamy walnut and coriander sauce scattered with fresh cilantro.",
       "ingredients": [
         "garlic",
         "chicken",
@@ -3160,6 +3228,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Sheet-pan dinner roasting flaky salmon fillets under an aromatic olive-oil crust of rested minced garlic, fresh dill weed, lemon zest, and crisp-tender asparagus spears.",
+      "image": "garlic/garlic-dinner-garlic-herb-baked-salmon-asparagus-tray.webp",
+      "image_alt": "Roasted salmon with minced garlic, thin lemon slices, and dill is plated beside tender asparagus.",
       "ingredients": [
         "garlic",
         "salmon",
@@ -3248,6 +3318,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Mediterranean pot of plump mussels steamed open in a fragrant olive-oil broth of six sliced garlic cloves, crushed fennel seed, ripe cherry tomatoes, bay leaf, and toasted rye.",
+      "image": "garlic/garlic-dinner-garlic-steamed-mussels-fennel-tomato-broth.webp",
+      "image_alt": "Opened mussels sit in a garlicky cherry tomato and fennel broth beside slices of toasted rye.",
       "ingredients": [
         "garlic",
         "mussels",
@@ -3344,6 +3416,8 @@
       "cook_minutes": 35,
       "servings": 2,
       "summary": "Hearty Provençal-inspired stew combining seared lean lamb, twelve whole mellowed garlic cloves, creamy cannellini beans, carrot, tomato, rosemary, and bay leaf.",
+      "image": "garlic/garlic-dinner-confit-garlic-lamb-rosemary-white-bean-stew.webp",
+      "image_alt": "Tender lamb chunks, white beans, carrots, and softened whole garlic cloves sit in a rich tomato stew.",
       "ingredients": [
         "garlic",
         "lamb",
@@ -3444,6 +3518,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Weeknight wok skillet uniting golden-edged firm tofu, thoroughly browned shiitake caps, tender broccoli florets, generous rested garlic, ginger, and sesame oil.",
+      "image": "garlic/garlic-dinner-garlic-tamari-shiitake-broccoli-tofu-stirfry.webp",
+      "image_alt": "Golden tofu cubes, browned shiitake mushrooms, and bright broccoli florets are tossed in a glossy stir-fry.",
       "ingredients": [
         "garlic",
         "tofu",
@@ -3539,6 +3615,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Sun-drenched Mediterranean baked skillet of whole sweet garlic cloves, tender eggplant, red bell pepper, juicy tomatoes, chickpeas, thyme, basil, and olive oil.",
+      "image": "garlic/garlic-dinner-roasted-garlic-eggplant-chickpea-ratatouille.webp",
+      "image_alt": "Roasted eggplant, peppers, chickpeas, and whole garlic cloves fill a small baking dish beside toasted rye.",
       "ingredients": [
         "garlic",
         "eggplant",
@@ -3641,6 +3719,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Godeungeo-jorim inspired skillet gently braising omega-3-rich mackerel fillets over tender carrot coins in a savory garlic, ginger, tamari, scallion, and sesame glaze.",
+      "image": "garlic/garlic-dinner-korean-garlic-ginger-braised-mackerel-radish.webp",
+      "image_alt": "Braised mackerel, carrot rounds, and wilted scallion batons are served over brown rice in garlic-ginger juices.",
       "ingredients": [
         "garlic",
         "mackerel",
@@ -3736,6 +3816,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Golden Galician-inspired cazuela steaming sweet littleneck clams in olive-oil sizzled garlic, fragrant saffron threads, lemon juice, and warm pearl barley.",
+      "image": "garlic/garlic-dinner-garlic-saffron-clams-barley-cazuela.webp",
+      "image_alt": "Opened littleneck clams are served over warm pearl barley in saffron broth with diced tomato and garlic slices.",
       "ingredients": [
         "garlic",
         "clams",
@@ -3830,6 +3912,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Vietnamese-inspired savory wok skillet of thinly sliced lean beef, blistered green beans, golden garlic slices, cracked black pepper, tamari, and steaming brown rice.",
+      "image": "garlic/garlic-dinner-garlic-pepper-seared-beef-green-bean-rice.webp",
+      "image_alt": "Seared beef strips and blistered green beans sit over brown rice beneath a shower of crisp garlic slices.",
       "ingredients": [
         "garlic",
         "beef",
@@ -3924,6 +4008,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "North Indian lasooni palak blending vibrant green spinach, ginger, and turmeric into a velvety dairy-free chickpea curry crowned with golden roasted garlic and cumin.",
+      "image": "garlic/garlic-dinner-indian-lasooni-palak-chickpea-brown-rice.webp",
+      "image_alt": "Green spinach and chickpea curry is topped with golden garlic slices and served beside brown rice.",
       "ingredients": [
         "garlic",
         "spinach",
@@ -4025,6 +4111,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Hearty autumn sheet-pan dinner pairing whole roasted garlic cloves, halved brussels sprouts, and sweet potato cubes over fluffy thyme-scented buckwheat groats with walnut oil.",
+      "image": "garlic/garlic-dinner-garlic-thyme-roasted-brussels-sweet-potato-kasha.webp",
+      "image_alt": "Roasted Brussels sprouts halves, sweet potato cubes, and whole garlic cloves are piled over buckwheat kasha.",
       "ingredients": [
         "garlic",
         "brussels sprouts",
@@ -4118,6 +4206,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Lazio-inspired skillet braising tender artichoke hearts and creamy cannellini beans with abundant sliced garlic, bright capers, fresh spearmint, lemon zest, and olive oil.",
+      "image": "garlic/garlic-dinner-garlic-capers-tomato-braised-artichoke-hearts.webp",
+      "image_alt": "Braised artichoke hearts, white beans, garlic slices, and cherry tomatoes are served with crusty rye bread.",
       "ingredients": [
         "garlic",
         "artichoke",
@@ -4213,6 +4303,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Crisp, tender non-slimy pan-seared okra tossed with generous golden garlic, ripe tomato, turmeric, cumin, coriander seed, and warm chickpeas for a vibrant dinner.",
+      "image": "garlic/garlic-dinner-garlic-turmeric-okra-tomato-masala.webp",
+      "image_alt": "Pan-charred okra, diced tomato, garlic slices, and warm chickpeas are tossed together with turmeric and cumin.",
       "ingredients": [
         "garlic",
         "okra",
@@ -4314,6 +4406,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Cozy dairy-free baked casserole layering sweet roasted garlic puree, tender cubes of butternut squash, rosemary, leafy spinach, and buckwheat groats under a toasted walnut crumb.",
+      "image": "garlic/garlic-dinner-garlic-rosemary-butternut-walnut-buckwheat-bake.webp",
+      "image_alt": "A portion of squash and spinach buckwheat gratin is topped with a browned toasted walnut crumb.",
       "ingredients": [
         "garlic",
         "butternut squash",
@@ -4412,6 +4506,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Umami-rich baked salmon brushed with a sweet roasted-garlic, white miso, ginger, and sesame oil glaze alongside tender roasted carrots and steamed kale.",
+      "image": "garlic/garlic-dinner-garlic-miso-roasted-carrot-salmon-bowl.webp",
+      "image_alt": "Glazed salmon with a glossy roasted garlic and miso finish is plated with tender carrots and wilted kale.",
       "ingredients": [
         "garlic",
         "salmon",
@@ -4506,6 +4602,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Fragrant Levantine one-pan dinner uniting lean ground lamb browned with six garlic cloves, tart sumac, tender eggplant cubes, warm chickpeas, and cooling yogurt.",
+      "image": "garlic/garlic-dinner-garlic-sumac-lamb-eggplant-chickpea-skillet.webp",
+      "image_alt": "Spiced ground lamb, tender eggplant, and chickpeas are served with garlic yogurt and chopped spearmint.",
       "ingredients": [
         "garlic",
         "lamb",
@@ -4607,6 +4705,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Savory French-countryside pilaf folding sweet caramelized garlic cloves, golden button and thoroughly cooked shiitake mushrooms, pearl barley, fresh tarragon, and walnuts.",
+      "image": "garlic/garlic-dinner-roasted-garlic-mushroom-tarragon-barley-pilaf.webp",
+      "image_alt": "Pearl barley pilaf is tossed with browned mushrooms, softened whole garlic cloves, tarragon, and toasted walnuts.",
       "ingredients": [
         "garlic",
         "button mushroom",

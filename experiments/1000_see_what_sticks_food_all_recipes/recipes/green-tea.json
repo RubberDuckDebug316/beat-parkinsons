@@ -11,6 +11,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Restorative Japanese breakfast pouring gently steeped sencha green tea over warm brown rice crowned with flaked cooked salmon, toasted nori strips, ginger, scallions, and sesame seeds.",
+      "image": "green-tea/green-tea-breakfast-japanese-salmon-sesame-sencha-ochazuke.webp",
+      "image_alt": "Flaked salmon, toasted nori, ginger, and scallions top brown rice half submerged in warm sencha.",
       "ingredients": [
         "green tea",
         "salmon",
@@ -106,6 +108,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Plush rolled oats simmered in gently steeped green tea and unsweetened oat milk, finished with bursting wild blueberries, Ceylon cinnamon, chia seeds, toasted walnuts, and a kiss of honey.",
+      "image": "green-tea/green-tea-breakfast-creamy-sencha-blueberry-chia-rolled-oats.webp",
+      "image_alt": "Warm green tea oats are topped with wild blueberries, chopped walnuts, and a light honey drizzle.",
       "ingredients": [
         "green tea",
         "oats",
@@ -199,6 +203,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender pear wedges gently poached in aromatic jasmine green tea with fresh ginger and lemon peel, spooned warm over cool live-culture yogurt, ground flaxseed, and chopped almonds.",
+      "image": "green-tea/green-tea-breakfast-jasmine-poached-pear-almond-yogurt-bowl.webp",
+      "image_alt": "Jasmine tea poached pear wedges sit over plain yogurt scattered with flaxseed and toasted almonds.",
       "ingredients": [
         "green tea",
         "pear",
@@ -294,6 +300,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Toasty roasted-rice genmaicha green tea forms a soothing savory morning broth with simmered brown rice, tender shiitake caps, silky tofu cubes, ginger, and toasted sesame oil.",
+      "image": "green-tea/green-tea-breakfast-genmaicha-shiitake-tofu-savory-congee.webp",
+      "image_alt": "Shiitake slices and silken tofu sit in savory genmaicha brown rice congee topped with scallions.",
       "ingredients": [
         "green tea",
         "brown rice",
@@ -389,6 +397,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook tropical breakfast pudding steeping chia seeds overnight in smooth cold-brewed sencha green tea and light coconut milk, crowned with sweet mango, lime zest, pepitas, and spearmint.",
+      "image": "green-tea/green-tea-breakfast-cold-brew-sencha-mango-coconut-chia-pudding.webp",
+      "image_alt": "Diced mango, snipped mint, and toasted pepitas top a jar of coconut and sencha chia pudding.",
       "ingredients": [
         "green tea",
         "coconut milk",
@@ -476,6 +486,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Earthy toasted buckwheat groats cooked soft in brewed green tea and oat milk with sweet apple, grated ginger, Ceylon cinnamon, crushed walnuts, and cold-pressed walnut oil.",
+      "image": "green-tea/green-tea-breakfast-sencha-buckwheat-apple-walnut-porridge.webp",
+      "image_alt": "Buckwheat porridge holds soft diced apple beneath a scattering of crushed walnuts and walnut oil.",
       "ingredients": [
         "green tea",
         "buckwheat groats",
@@ -570,6 +582,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fragrant grab-and-go overnight oats steeped in chilled jasmine green tea and almond milk, layered with sliced strawberries, hemp hearts, pure maple syrup, and chopped pistachios.",
+      "image": "green-tea/green-tea-breakfast-jasmine-strawberry-pistachio-overnight-oats.webp",
+      "image_alt": "A jar of jasmine green tea overnight oats is layered with strawberries and topped with pistachios.",
       "ingredients": [
         "green tea",
         "oats",
@@ -656,6 +670,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Light, energizing savory breakfast pouring warm ginger-garlic bancha green tea over fluffy quinoa, tender chickpeas, baby spinach, lemon zest, olive oil, and black pepper.",
+      "image": "green-tea/green-tea-breakfast-bancha-spinach-chickpea-quinoa-broth-bowl.webp",
+      "image_alt": "Quinoa, chickpeas, and wilted spinach sit in golden bancha broth topped with fine lemon zest.",
       "ingredients": [
         "green tea",
         "quinoa",
@@ -758,6 +774,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender jade-tinted oat griddle cakes whisked with ceremonial green tea powder, mashed banana, ground flaxseed, and oat milk, dotted with warm blueberries and cinnamon.",
+      "image": "green-tea/green-tea-breakfast-matcha-banana-flax-griddled-oat-cakes.webp",
+      "image_alt": "A short stack of golden-green matcha oat griddle cakes is dotted with warm blueberries.",
       "ingredients": [
         "green tea",
         "oats",
@@ -853,6 +871,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Plump figs gently steeped in warm orange-scented sencha green tea and Ceylon cinnamon, spooned over cool live-culture kefir with chia seeds and crushed toasted almonds.",
+      "image": "green-tea/green-tea-breakfast-citrus-sencha-stewed-fig-almond-kefir-parfait.webp",
+      "image_alt": "Orange sencha stewed figs sit in creamy kefir scattered with chia seeds and crushed toasted almonds.",
       "ingredients": [
         "green tea",
         "fig",
@@ -941,6 +961,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Silky chilled buckwheat soba noodles splashed with cold-brew sencha green tea, toasted sesame oil, and rice vinegar, topped with shelled edamame, crisp cucumber, fresh shiso, ginger, and sesame seeds.",
+      "image": "green-tea/green-tea-lunch-chilled-sencha-soba-noodle-cucumber-edamame-bowl.webp",
+      "image_alt": "Chilled buckwheat soba sits in sencha dressing with edamame, cucumber, ribboned shiso, and toasted sesame seeds.",
       "ingredients": [
         "green tea",
         "soba noodles",
@@ -1043,6 +1065,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Juicy chicken gently poached in aromatic ginger-sencha green tea, sliced thin over shredded Napa cabbage, sweet carrot ribbons, scallions, and cilantro with toasted sesame-vinegar dressing.",
+      "image": "green-tea/green-tea-lunch-poached-chicken-napa-carrot-ginger-salad.webp",
+      "image_alt": "Tender tea-poached chicken slices lie over shredded Napa cabbage, carrot ribbons, scallions, and fresh cilantro.",
       "ingredients": [
         "green tea",
         "chicken",
@@ -1147,6 +1171,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Calming Japanese-style lunch soup blending gentle brewed sencha green tea with fermented white miso off-heat, silken tofu, wakame seaweed, sliced shiitake, baby bok choy, and ginger.",
+      "image": "green-tea/green-tea-lunch-miso-sencha-broth-tofu-wakame-mushroom-soup.webp",
+      "image_alt": "A bowl of sencha miso broth holds silken tofu, shiitake, wakame, and bok choy with chopped scallions.",
       "ingredients": [
         "green tea",
         "miso",
@@ -1244,6 +1270,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp no-cook Mediterranean lunch tossing tender chickpeas, peppery baby arugula, cucumber, parsley, and toasted walnuts in a fragrant chilled jasmine green tea, lemon, and olive oil vinaigrette.",
+      "image": "green-tea/green-tea-lunch-mediterranean-jasmine-lemon-chickpea-arugula-salad.webp",
+      "image_alt": "Tender chickpeas, cucumber, and arugula are tossed in a jasmine vinaigrette topped with chopped toasted walnuts.",
       "ingredients": [
         "green tea",
         "chickpeas",
@@ -1347,6 +1375,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mayo-free vibrant lunch folding flaked tuna, finely diced celery, and cilantro into avocado mashed with a whisper of sifted green tea matcha, fresh lime juice, olive oil, and black pepper.",
+      "image": "green-tea/green-tea-lunch-matcha-avocado-tuna-celery-lettuce-cups.webp",
+      "image_alt": "Romaine cups hold flaked tuna, mashed avocado, diced celery, and chopped fresh cilantro.",
       "ingredients": [
         "green tea",
         "tuna",
@@ -1449,6 +1479,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Aromatic roasted-rice genmaicha green tea perfumes tender brown rice beneath roasted sweet potato cubes, garlicky baby kale, toasted pepitas, and a silky tahini-lemon-tea drizzle.",
+      "image": "green-tea/green-tea-lunch-genmaicha-brown-rice-sweet-potato-kale-bowl.webp",
+      "image_alt": "Roasted sweet potatoes, kale, and genmaicha brown rice are topped with tahini sauce and toasted pepitas.",
       "ingredients": [
         "green tea",
         "brown rice",
@@ -1551,6 +1583,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Emerald-green chilled soup blending peeled English cucumber, ripe avocado, cold-brewed sencha green tea, fresh spearmint, lime juice, olive oil, garlic, and hemp hearts.",
+      "image": "green-tea/green-tea-lunch-chilled-cucumber-avocado-sencha-mint-gazpacho.webp",
+      "image_alt": "Smooth green cucumber and avocado soup is topped with finely diced cucumber, hemp hearts, and olive oil.",
       "ingredients": [
         "green tea",
         "cucumber",
@@ -1650,6 +1684,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Inspired by classic Moroccan mint green tea, this ruby salad dresses cooked green lentils, diced beetroot, and orange segments in a chilled spearmint-sencha cumin vinaigrette with pistachios.",
+      "image": "green-tea/green-tea-lunch-moroccan-mint-green-tea-lentil-beet-salad.webp",
+      "image_alt": "Green lentils, beetroot, and orange segments are tossed with spearmint and chopped toasted pistachios.",
       "ingredients": [
         "green tea",
         "lentils",
@@ -1752,6 +1788,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Light springtime plate simmering quinoa in fragrant sencha green tea alongside crisp-tender asparagus spears, flaked cooked salmon, fresh dill weed, scallions, lemon, and extra-virgin olive oil.",
+      "image": "green-tea/green-tea-lunch-steamed-quinoa-salmon-asparagus-dill-plate.webp",
+      "image_alt": "Flaked salmon crowns green tea quinoa tossed with tender asparagus, chopped dill, and scallions.",
       "ingredients": [
         "green tea",
         "quinoa",
@@ -1856,6 +1894,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Comforting Italian-meets-Japanese midday bowl warming creamy cannellini beans, thinly sliced celery, cherry tomatoes, garlic, and ginger in mild brewed sencha green tea with fresh basil and olive oil.",
+      "image": "green-tea/green-tea-lunch-sencha-ginger-white-bean-basil-herb-bowl.webp",
+      "image_alt": "Creamy cannellini beans, celery, cherry tomatoes, and torn basil fill a bowl of warm sencha broth.",
       "ingredients": [
         "green tea",
         "white beans",
@@ -1960,6 +2000,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Silky salmon fillets gently poached in fragrant ginger-sencha green tea alongside tender baby bok choy, served over warm short-grain brown rice with scallions, tamari, lemon, and sesame oil.",
+      "image": "green-tea/green-tea-dinner-sencha-poached-salmon-bok-choy-ginger-rice.webp",
+      "image_alt": "Sencha-poached salmon and baby bok choy sit over brown rice in a little broth topped with scallions.",
       "ingredients": [
         "green tea",
         "salmon",
@@ -2061,6 +2103,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Tender chicken simmered gently in floral jasmine green tea with sweet onion, garlic, carrots, fresh thyme, and savory shiitake caps for a clean, deeply comforting dinner pot.",
+      "image": "green-tea/green-tea-dinner-jasmine-tea-braised-chicken-carrot-shiitake-pot.webp",
+      "image_alt": "Tea-braised chicken, sweet carrots, shiitake mushrooms, and onions sit in a light golden broth.",
       "ingredients": [
         "green tea",
         "chicken",
@@ -2165,6 +2209,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Steaming buckwheat soba noodles nestled in a clear sencha green tea and seaweed broth with omega-3 rich flaked mackerel, wilted baby spinach, ginger, scallions, tamari, and sesame oil.",
+      "image": "green-tea/green-tea-dinner-soba-noodle-mackerel-spinach-sencha-dashi.webp",
+      "image_alt": "A clear sencha broth holds buckwheat soba, flaked mackerel, wilted spinach, wakame, and sliced scallions.",
       "ingredients": [
         "green tea",
         "soba noodles",
@@ -2267,6 +2313,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Golden hulled millet steamed directly in nutty genmaicha green tea forms a fragrant bed for ginger-garlic seared tofu, crisp-tender broccoli, scallions, tamari, and sesame oil.",
+      "image": "green-tea/green-tea-dinner-crispy-tofu-broccoli-genmaicha-millet-skillet.webp",
+      "image_alt": "Golden seared tofu, crisp broccoli, and sliced scallions are spooned over warm genmaicha millet.",
       "ingredients": [
         "green tea",
         "tofu",
@@ -2369,6 +2417,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Fragrant North African vegetable stew gently simmering sweet butternut squash, chickpeas, caramelized onion, cumin, and Ceylon cinnamon in spearmint-steeped green tea with bright lemon.",
+      "image": "green-tea/green-tea-dinner-moroccan-spearmint-green-tea-squash-chickpea-stew.webp",
+      "image_alt": "Tender cubes of butternut squash and chickpeas fill a tea-simmered stew scattered with ribboned spearmint.",
       "ingredients": [
         "green tea",
         "butternut squash",
@@ -2473,6 +2523,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Aromatic roasted salmon brushed with olive oil, lemon zest, fresh dill, and finely crushed sencha green tea leaves, served over silky garlic-steamed cauliflower puree and parsley.",
+      "image": "green-tea/green-tea-dinner-green-tea-dill-crusted-salmon-cauliflower-mash.webp",
+      "image_alt": "Green tea and dill crusted salmon rests on smooth cauliflower purée scattered with chopped parsley.",
       "ingredients": [
         "green tea",
         "salmon",
@@ -2576,6 +2628,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Earthy low-caffeine bancha green tea builds an antioxidant-rich broth for split red lentils, small-diced sweet potato, sweet onion, garlic, golden turmeric, black pepper, and ribboned kale.",
+      "image": "green-tea/green-tea-dinner-bancha-braised-lentil-kale-sweet-potato-stew.webp",
+      "image_alt": "Sweet potato and ribbons of Tuscan kale sit in a golden bancha red lentil stew.",
       "ingredients": [
         "green tea",
         "lentils",
@@ -2679,6 +2733,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Mediterranean dinner steaming fluffy quinoa in mild brewed green tea with rosemary and lemon, served beneath quickly seared lean lamb strips, tender zucchini ribbons, garlic, and olive oil.",
+      "image": "green-tea/green-tea-dinner-rosemary-green-tea-quinoa-seared-lamb-zucchini.webp",
+      "image_alt": "Herb-seared lamb strips and tender zucchini are served over a mound of rosemary green tea quinoa.",
       "ingredients": [
         "green tea",
         "lamb",
@@ -2783,6 +2839,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Melt-in-your-mouth cubes of eggplant braised in brewed sencha green tea, ginger, garlic, and mellow white miso with shelled edamame, scallions, and toasted sesame oil over warm brown rice.",
+      "image": "green-tea/green-tea-dinner-miso-sencha-braised-eggplant-edamame-rice.webp",
+      "image_alt": "Glazed eggplant cubes, shelled edamame, and sliced scallions top warm brown rice in a ceramic bowl.",
       "ingredients": [
         "green tea",
         "eggplant",
@@ -2886,6 +2944,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Silky blended white bean soup lightened with freshly brewed mild green tea, ginger, garlic, and vegetable broth, swirled at serving with tender baby arugula, bright lemon, and walnut oil.",
+      "image": "green-tea/green-tea-dinner-ginger-white-bean-arugula-walnut-oil-soup.webp",
+      "image_alt": "Creamy white bean soup holds wilted arugula and a golden swirl of walnut oil.",
       "ingredients": [
         "green tea",
         "white beans",
@@ -2989,6 +3049,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Antioxidant violet breakfast smoothie uniting cold-brewed sencha green tea, wild blueberries, frozen ripe banana, unsweetened oat milk, chia seeds, lemon juice, and flaxseed oil.",
+      "image": "green-tea/green-tea-smoothies-velvet-sencha-blueberry-banana-flax-blend.webp",
+      "image_alt": "A tall clear glass holds a frothy purple blueberry, banana, and sencha smoothie.",
       "ingredients": [
         "green tea",
         "blueberry",
@@ -3073,6 +3135,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush emerald shake blending ceremonial matcha green tea with buttery avocado, baby spinach, frozen banana, light coconut milk, shelled hemp hearts, and crisp lime juice.",
+      "image": "green-tea/green-tea-smoothies-creamy-matcha-avocado-spinach-lime-shake.webp",
+      "image_alt": "A smooth emerald green matcha, avocado, and spinach smoothie fills a short clear glass.",
       "ingredients": [
         "green tea",
         "avocado",
@@ -3158,6 +3222,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Floral golden anti-inflammatory smoothie blending chilled jasmine green tea with frozen sweet mango, almond milk, freshly grated ginger, ground turmeric, black pepper, and lime.",
+      "image": "green-tea/green-tea-smoothies-mango-ginger-turmeric-jasmine-tea-smoothie.webp",
+      "image_alt": "A tall plain glass holds a thick golden mango, ginger, and jasmine tea smoothie.",
       "ingredients": [
         "green tea",
         "mango",
@@ -3242,6 +3308,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy pink shake pairing smooth cold-brew sencha green tea and unsweetened almond milk with frozen strawberries, smooth almond butter, ripe banana, and chia seeds.",
+      "image": "green-tea/green-tea-smoothies-strawberry-almond-butter-sencha-cream.webp",
+      "image_alt": "A plain clear glass holds a creamy blush-pink strawberry and almond butter smoothie.",
       "ingredients": [
         "green tea",
         "strawberry",
@@ -3319,6 +3387,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Light revitalizing garden blend combining cold-brew green tea, peeled English cucumber, ripe pear, fresh spearmint, ginger, pepitas, lemon juice, and unsweetened oat milk.",
+      "image": "green-tea/green-tea-smoothies-pear-cucumber-spearmint-matcha-refresher.webp",
+      "image_alt": "A pale green pear, cucumber, and mint smoothie fills a clear glass with light foam.",
       "ingredients": [
         "green tea",
         "pear",
@@ -3413,6 +3483,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety polyphenol powerhouse blending mild chilled bancha green tea, unsweetened oat milk, pitted dark cherries, unsweetened cacao powder, toasted walnuts, banana, and cinnamon.",
+      "image": "green-tea/green-tea-smoothies-dark-cherry-cacao-walnut-bancha-smoothie.webp",
+      "image_alt": "A dark cherry, cacao, and bancha smoothie fills a plain clear glass.",
       "ingredients": [
         "green tea",
         "cherry",
@@ -3497,6 +3569,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Zesty tropical-green shake blending cold-brew sencha green tea and light coconut milk with sweet frozen pineapple, tender baby kale, fresh ginger, ground flaxseed, and lime.",
+      "image": "green-tea/green-tea-smoothies-pineapple-kale-ginger-coconut-sencha-blend.webp",
+      "image_alt": "A bright green pineapple, kale, and coconut smoothie fills a clear glass with a frothy top.",
       "ingredients": [
         "green tea",
         "pineapple",
@@ -3581,6 +3655,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Probiotic lassi-style smoothie swirling chilled jasmine green tea and plain live-culture kefir with frozen ripe peaches, fragrant green cardamom, banana, almond milk, and a whisper of honey.",
+      "image": "green-tea/green-tea-smoothies-peach-cardamom-kefir-jasmine-tea-lassi.webp",
+      "image_alt": "A clear glass holds a creamy golden peach and jasmine tea kefir smoothie.",
       "ingredients": [
         "green tea",
         "peach",
@@ -3665,6 +3741,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Calming berry-herb smoothie uniting cold-brewed sencha green tea, frozen blackberries, fresh lemon balm leaves, hemp hearts, banana, unsweetened oat milk, and cold-pressed flaxseed oil.",
+      "image": "green-tea/green-tea-smoothies-blackberry-hemp-lemon-balm-sencha-shake.webp",
+      "image_alt": "A short glass holds a thick deep pink blackberry, hemp, and sencha smoothie.",
       "ingredients": [
         "green tea",
         "blackberry",
@@ -3749,6 +3827,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cozy roasted-grain smoothie blending chilled genmaicha green tea and oat milk with plump honeyed figs, shelled pistachios, frozen banana, and a warm pinch of Ceylon cinnamon.",
+      "image": "green-tea/green-tea-smoothies-fig-pistachio-genmaicha-oat-velvet.webp",
+      "image_alt": "A short clear glass holds a frothy tan fig, pistachio, and genmaicha smoothie.",
       "ingredients": [
         "green tea",
         "fig",
@@ -3827,6 +3907,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crystal-clear overnight cold-brewed sencha green tea brightened with freshly squeezed lemon juice, crisp pressed ginger juice, bruised spearmint sprigs, and a hint of raw honey.",
+      "image": "green-tea/green-tea-juices-cold-brew-sencha-lemon-ginger-spearmint-cooler.webp",
+      "image_alt": "An amber iced sencha cooler fills a tall glass with lemon wheels and fresh spearmint.",
       "ingredients": [
         "green tea",
         "lemon",
@@ -3908,6 +3990,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic North African flavors served crisp over ice, uniting gently steeped gunpowder green tea, abundant crushed spearmint, fresh sweet orange juice, lemon zest, and a whisper of Ceylon cinnamon.",
+      "image": "green-tea/green-tea-juices-moroccan-spearmint-sweet-orange-green-tea-cooler.webp",
+      "image_alt": "Clear ice and a fresh spearmint sprig top a golden orange and green tea cooler.",
       "ingredients": [
         "green tea",
         "spearmint",
@@ -3989,6 +4073,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Spa-crisp green cooler layering fragrant cold-brew jasmine green tea with freshly strained English cucumber, celery stalk, sweet basil, and zesty fresh lime juice.",
+      "image": "green-tea/green-tea-juices-jasmine-cucumber-celery-lime-botanical-tonic.webp",
+      "image_alt": "A clear tumbler holds bright green cucumber, celery, and jasmine tea served over ice.",
       "ingredients": [
         "green tea",
         "cucumber",
@@ -4069,6 +4155,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-violet iced refresher combining chilled cold-brew sencha green tea with finely strained wild blueberry juice, fragrant fresh lemon balm, ginger, and bright lemon.",
+      "image": "green-tea/green-tea-juices-sencha-wild-blueberry-lemon-balm-ruby-iced-tea.webp",
+      "image_alt": "A tall clear glass holds deep violet blueberry and lemon balm sencha served over ice.",
       "ingredients": [
         "green tea",
         "blueberry",
@@ -4147,6 +4235,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp Japanese-summer cooler blending chilled cold-brew sencha green tea with strained sweet watermelon, English cucumber, aromatic green shiso leaves, and bright lime juice.",
+      "image": "green-tea/green-tea-juices-watermelon-shiso-lime-cold-brew-sencha-press.webp",
+      "image_alt": "A short clear glass holds smooth coral-red watermelon, shiso, and cold-brewed sencha cooler.",
       "ingredients": [
         "green tea",
         "watermelon",
@@ -4226,6 +4316,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Evening-friendly garnet press pairing chilled decaffeinated bancha green tea and steeped hibiscus with strained dark sweet cherry juice, fresh orange juice, and a hint of Ceylon cinnamon.",
+      "image": "green-tea/green-tea-juices-dark-cherry-hibiscus-bancha-evening-cooler.webp",
+      "image_alt": "An iced clear tumbler holds garnet dark cherry, hibiscus, and bancha green tea.",
       "ingredients": [
         "green tea",
         "cherry",
@@ -4305,6 +4397,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lively golden cooler combining crisp cold-brew sencha green tea with freshly strained sweet pineapple, ground turmeric, a tiny crack of black pepper, cooling peppermint, and lime.",
+      "image": "green-tea/green-tea-juices-golden-turmeric-pineapple-peppermint-sencha.webp",
+      "image_alt": "A clear glass holds golden pineapple and turmeric sencha served over clear ice cubes.",
       "ingredients": [
         "green tea",
         "pineapple",
@@ -4390,6 +4484,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Orchard-floral ruby press uniting chilled jasmine green tea with freshly strained crisp apple, ruby pomegranate arils, zingy grated ginger, and bright lemon juice.",
+      "image": "green-tea/green-tea-juices-pomegranate-apple-ginger-jasmine-tea-elixir.webp",
+      "image_alt": "A short clear glass holds ruby pomegranate, apple, and jasmine tea served over ice.",
       "ingredients": [
         "green tea",
         "pomegranate",
@@ -4469,6 +4565,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Rosy chilled garden tea pressing juicy fresh strawberries and fragrant sweet basil leaves cleanly into overnight cold-brewed sencha green tea with fresh lemon juice and a touch of honey.",
+      "image": "green-tea/green-tea-juices-strawberry-sweet-basil-lemon-cold-brew-sencha.webp",
+      "image_alt": "A clear tumbler holds rosy strawberry and basil cold-brewed sencha served over ice.",
       "ingredients": [
         "green tea",
         "strawberry",
@@ -4548,6 +4646,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Garnet botanical press combining fennel-steeped chilled bancha green tea with freshly strained sweet red grapes, sweet beetroot, and bright lemon juice for a crisp midday refresher.",
+      "image": "green-tea/green-tea-juices-beetroot-red-grape-fennel-bancha-garden-press.webp",
+      "image_alt": "A short clear glass holds garnet beetroot, red grape, and bancha tea over ice.",
       "ingredients": [
         "green tea",
         "beetroot",
