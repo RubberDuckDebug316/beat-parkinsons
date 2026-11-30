@@ -11,6 +11,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook make-ahead rolled oats soaked overnight in tangy plain live-culture kefir with wild blueberries, chia seeds, Ceylon cinnamon, toasted walnuts, and flaxseed oil.",
+      "image": "kefir/kefir-breakfast-wild-blueberry-chia-walnut-overnight-kefir-oats.webp",
+      "image_alt": "A glass jar of blueberry and chia kefir overnight oats is topped with finely chopped toasted walnuts.",
       "ingredients": [
         "kefir",
         "oats",
@@ -95,6 +97,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Velvety chilled plain kefir layered with lightly cooled skillet-softened pear slices, grated fresh ginger, Ceylon cinnamon, toasted pumpkin seeds, and chopped almonds.",
+      "image": "kefir/kefir-breakfast-warm-cinnamon-pear-ginger-compote-kefir-bowl.webp",
+      "image_alt": "Cinnamon ginger pear compote, toasted sliced almonds, and pumpkin seeds are spooned over chilled plain kefir.",
       "ingredients": [
         "kefir",
         "pear",
@@ -181,6 +185,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp-meets-creamy probiotic parfait layering chilled plain kefir with cooked tender buckwheat groats, juicy sliced strawberries, banana coins, hemp hearts, spearmint, and raw honey.",
+      "image": "kefir/kefir-breakfast-buckwheat-strawberry-hemp-kefir-parfait.webp",
+      "image_alt": "Layers of cooked buckwheat, creamy kefir, and strawberries are topped with banana, hemp hearts, and snipped mint.",
       "ingredients": [
         "kefir",
         "buckwheat groats",
@@ -268,6 +274,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool savory Mediterranean morning bowl pairing garlicky plain kefir with finely diced cucumber, tender chickpeas, fresh dill weed, toasted walnuts, lemon zest, olive oil, and black pepper.",
+      "image": "kefir/kefir-breakfast-turkish-savory-dill-cucumber-walnut-kefir-bowl.webp",
+      "image_alt": "A shallow bowl of savory kefir is topped with diced cucumber, chickpeas, fresh dill, walnuts, and olive oil.",
       "ingredients": [
         "kefir",
         "cucumber",
@@ -371,6 +379,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Light, tangy buttermilk-style oat griddle cakes mixed with effervescent kefir, mashed banana, ground flaxseed, and cinnamon, then finished with cool live kefir and wild blueberries.",
+      "image": "kefir/kefir-breakfast-flax-bound-kefir-banana-blueberry-oat-griddle-cakes.webp",
+      "image_alt": "Warm blueberry oat griddle cakes are topped with cool white kefir and a handful of fresh blueberries.",
       "ingredients": [
         "kefir",
         "oats",
@@ -458,6 +468,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lassi-inspired chilled breakfast chia pudding blending live-culture kefir and light coconut milk with sweet mango puree, green cardamom, bright lime zest, and crushed pistachios.",
+      "image": "kefir/kefir-breakfast-golden-mango-cardamom-pistachio-kefir-chia-jar.webp",
+      "image_alt": "A glass jar of kefir chia pudding is topped with golden mango and chopped pistachios.",
       "ingredients": [
         "kefir",
         "mango",
@@ -544,6 +556,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Cozy ginger-cinnamon apple millet porridge cooled slightly off the burner, then swirled generously with live-culture plain kefir, toasted pecans, and a ribbon of pure maple syrup.",
+      "image": "kefir/kefir-breakfast-apple-pecan-cinnamon-millet-kefir-swirl.webp",
+      "image_alt": "Cooked apple and millet porridge is swirled with white kefir and topped with chopped toasted pecans.",
       "ingredients": [
         "kefir",
         "millet",
@@ -630,6 +644,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Five-minute no-cook breakfast swirling unsweetened dark cacao powder and smooth almond butter into chilled live kefir with juicy dark cherries, banana slices, and chia seeds.",
+      "image": "kefir/kefir-breakfast-cherry-dark-cacao-almond-kefir-bowl.webp",
+      "image_alt": "Dark cherries, banana slices, chia, and toasted almonds sit over cacao and almond butter swirled kefir.",
       "ingredients": [
         "kefir",
         "cherry",
@@ -710,6 +726,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Hearty savory morning bowl uniting tender roasted sweet potato cubes and garlic-wilted Tuscan kale with cool lemon-parsley probiotic kefir, toasted pepitas, and olive oil.",
+      "image": "kefir/kefir-breakfast-savory-roasted-sweet-potato-kale-kefir-drizzle.webp",
+      "image_alt": "Roasted sweet potato and garlicky kale are topped with lemon herb kefir sauce and toasted pumpkin seeds.",
       "ingredients": [
         "kefir",
         "sweet potato",
@@ -805,6 +823,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic chilled Swiss Bircher muesli revitalized with live-culture kefir, freshly grated sweet apple, diced figs, bright orange juice, ground flaxseed, cinnamon, and crushed walnuts.",
+      "image": "kefir/kefir-breakfast-swiss-grated-apple-fig-walnut-kefir-bircher.webp",
+      "image_alt": "A stoneware bowl holds apple and fig kefir Bircher oats under a scattering of chopped toasted walnuts.",
       "ingredients": [
         "kefir",
         "apple",
@@ -900,6 +920,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant magenta cold soup inspired by Lithuanian saltibarsciai, whisking chilled plain live-culture kefir with grated cooked beetroot, crisp cucumber, scallions, abundant fresh dill, lemon, and olive oil.",
+      "image": "kefir/kefir-lunch-slavic-chilled-beetroot-cucumber-dill-kefir-soup.webp",
+      "image_alt": "A bowl of fuchsia beetroot kefir soup shows diced cucumber, dill, scallions, and an olive oil sheen.",
       "ingredients": [
         "kefir",
         "beetroot",
@@ -996,6 +1018,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp omega-3 lunch bowl pairing flaked cooked salmon, peppery baby arugula, English cucumber, and sliced celery with a silky lemon-dill live-culture kefir and olive oil dressing.",
+      "image": "kefir/kefir-lunch-mediterranean-flaked-salmon-arugula-dill-kefir-bowl.webp",
+      "image_alt": "Flaked poached salmon, cucumber, celery, and arugula are drizzled with creamy lemon dill kefir dressing.",
       "ingredients": [
         "kefir",
         "salmon",
@@ -1098,6 +1122,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Middle Eastern lunch plate contrasting warm cumin-roasted carrots and tender chickpeas over a cool swoosh of garlicky spearmint kefir, ruby pomegranate arils, parsley, and olive oil.",
+      "image": "kefir/kefir-lunch-levantine-chickpea-roasted-carrot-garlic-kefir-plate.webp",
+      "image_alt": "Roasted carrots and chickpeas sit on garlic mint kefir topped with herbs and ruby pomegranate arils.",
       "ingredients": [
         "kefir",
         "carrot",
@@ -1201,6 +1227,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Beloved Balkan cold soup uniting chilled tangy kefir, crisp diced English cucumber, finely crushed toasted walnuts, fresh dill fronds, a whisper of garlic, lemon, and olive oil.",
+      "image": "kefir/kefir-lunch-bulgarian-tarator-cold-cucumber-walnut-kefir-soup.webp",
+      "image_alt": "White chilled kefir soup holds finely diced cucumber and dill under crushed walnuts and olive oil.",
       "ingredients": [
         "kefir",
         "cucumber",
@@ -1297,6 +1325,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Zesty green goddess lunch salad tossing fluffy quinoa, shelled edamame, diced sweet bell pepper, and avocado in a blender-whipped cilantro-lime probiotic kefir dressing topped with pepitas.",
+      "image": "kefir/kefir-lunch-cilantro-lime-kefir-quinoa-avocado-edamame-salad.webp",
+      "image_alt": "Quinoa, avocado, edamame, and red pepper are coated in green cilantro lime kefir and topped with pepitas.",
       "ingredients": [
         "kefir",
         "quinoa",
@@ -1396,6 +1426,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Comforting ginger-turmeric red lentil dal with wilted baby spinach served beside a cool, tangy probiotic kefir raita flecked with grated cucumber, fresh spearmint, and roasted cumin.",
+      "image": "kefir/kefir-lunch-indian-turmeric-lentil-spinach-mint-kefir-raita-bowl.webp",
+      "image_alt": "Warm golden lentils with wilted spinach sit beside a generous helping of creamy cucumber mint kefir raita.",
       "ingredients": [
         "kefir",
         "lentils",
@@ -1497,6 +1529,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light, bright Waldorf-style chicken salad bound in tangy plain kefir, lemon juice, flat-leaf parsley, and black pepper with sweet diced apple, celery, and toasted walnuts in romaine cups.",
+      "image": "kefir/kefir-lunch-herbed-chicken-apple-celery-kefir-lettuce-cups.webp",
+      "image_alt": "Three crisp romaine leaves hold chilled chicken, diced apple, diced celery, and walnuts in herb kefir.",
       "ingredients": [
         "kefir",
         "chicken",
@@ -1600,6 +1634,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Lively taco-bowl inspired lunch piling cumin-turmeric roasted cauliflower, warm black beans, and finely shredded cabbage under a cooling drizzle of fresh cilantro-lime probiotic kefir.",
+      "image": "kefir/kefir-lunch-turmeric-cauliflower-black-bean-cilantro-kefir-bowl.webp",
+      "image_alt": "Roasted turmeric cauliflower, black beans, and purple cabbage are drizzled with creamy cilantro lime kefir.",
       "ingredients": [
         "kefir",
         "cauliflower",
@@ -1702,6 +1738,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Sunlit Aegean lunch uniting warm olive-oil and oregano cannellini beans with juicy cherry tomatoes, crisp cucumber, and a generous swirl of cool tzatziki-style garlic-dill probiotic kefir.",
+      "image": "kefir/kefir-lunch-greek-white-bean-tomato-oregano-kefir-tzatziki-bowl.webp",
+      "image_alt": "Warm white beans, cherry tomato halves, and diced cucumber share a bowl with creamy garlic dill kefir.",
       "ingredients": [
         "kefir",
         "white beans",
@@ -1805,6 +1843,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Scandinavian-style chilled salad pairing buttery flaked Atlantic mackerel, baby arugula, crisp apple, and thinly sliced celery with a cool scallion-dill live-culture kefir and walnut oil dressing.",
+      "image": "kefir/kefir-lunch-nordic-mackerel-apple-celery-dill-kefir-salad.webp",
+      "image_alt": "Flaked mackerel, apple matchsticks, and celery sit over arugula beneath a light lemon dill kefir dressing.",
       "ingredients": [
         "kefir",
         "mackerel",
@@ -1908,6 +1948,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Lactic-acid tenderized chicken marinated briefly in garlicky rosemary kefir and roasted alongside sweet potato cubes and broccoli florets, finished at the table with cool lemon-herb live kefir.",
+      "image": "kefir/kefir-dinner-marinated-herb-baked-chicken-broccoli-sweet-potato.webp",
+      "image_alt": "Baked chicken strips, broccoli, and sweet potato are served with a generous spoonful of lemon garlic kefir.",
       "ingredients": [
         "kefir",
         "chicken",
@@ -2012,6 +2054,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky baked wild salmon and olive-oil roasted zucchini half-moons over fluffy quinoa, topped generously at serving with velvety cool lemon, garlic, and sweet basil probiotic kefir.",
+      "image": "kefir/kefir-dinner-roasted-salmon-zucchini-lemon-basil-kefir-sauce.webp",
+      "image_alt": "Baked salmon over quinoa and roasted zucchini is topped with creamy lemon basil kefir sauce.",
       "ingredients": [
         "kefir",
         "salmon",
@@ -2113,6 +2157,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Inspired by Persian mast-o-khiar, tender garlic-sauteed lamb and wilted baby spinach over warm brown rice meet a luscious cold side of cucumber, crushed walnut, and spearmint probiotic kefir.",
+      "image": "kefir/kefir-dinner-persian-herb-lamb-mint-walnut-kefir-rice-bowl.webp",
+      "image_alt": "Tender lamb pieces and wilted spinach sit alongside brown rice and creamy cucumber mint walnut kefir.",
       "ingredients": [
         "kefir",
         "lamb",
@@ -2215,6 +2261,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Golden one-pot stew simmering sweet butternut squash, chickpeas, caramelized onion, ginger, turmeric, and Ceylon cinnamon, cooled briefly off the burner and swirled with creamy live kefir and cilantro.",
+      "image": "kefir/kefir-dinner-moroccan-butternut-chickpea-off-heat-kefir-stew.webp",
+      "image_alt": "Golden butternut squash and chickpea stew is swirled with white kefir and topped with chopped cilantro.",
       "ingredients": [
         "kefir",
         "butternut squash",
@@ -2317,6 +2365,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Caramelized olive-oil roasted eggplant halves spooned generously with cool whipped garlic-tahini probiotic kefir, crushed toasted walnuts, flat-leaf parsley, lemon, and ruby pomegranate arils.",
+      "image": "kefir/kefir-dinner-roasted-eggplant-garlic-tahini-pomegranate-kefir.webp",
+      "image_alt": "Two roasted eggplant halves are topped with tahini kefir ribbons, toasted walnuts, parsley, and pomegranate arils.",
       "ingredients": [
         "kefir",
         "eggplant",
@@ -2418,6 +2468,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Golden cauliflower florets and chickpeas tossed in a spiced ginger-turmeric-cumin kefir marinade, roasted crisp-tender, and served over fluffy millet with cool cilantro-kefir drizzle.",
+      "image": "kefir/kefir-dinner-indian-kefir-marinated-cauliflower-tikka-millet-bowl.webp",
+      "image_alt": "Golden roasted cauliflower and chickpeas sit on fluffy millet topped with cool kefir and fresh cilantro.",
       "ingredients": [
         "kefir",
         "cauliflower",
@@ -2518,6 +2570,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Silky golden pureed soup of sweet carrots, split red lentils, onion, fresh ginger, and turmeric in vegetable broth, cooled slightly in bowls and ribboned with tangy live kefir and fresh dill.",
+      "image": "kefir/kefir-dinner-creamy-kefir-swirled-red-lentil-carrot-ginger-soup.webp",
+      "image_alt": "Velvety carrot and lentil soup is topped with a white kefir swirl and scattered fresh dill.",
       "ingredients": [
         "kefir",
         "lentils",
@@ -2619,6 +2673,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Omega-3 rich roasted Atlantic mackerel fillets, crisp-tender asparagus spears, and warm cannellini beans lifted at the table with a cool garlic, lemon, and fresh thyme probiotic kefir sauce.",
+      "image": "kefir/kefir-dinner-sheet-pan-mackerel-asparagus-lemon-thyme-kefir.webp",
+      "image_alt": "Roasted mackerel fillets, asparagus spears, and white beans share a plate drizzled with garlic thyme kefir.",
       "ingredients": [
         "kefir",
         "mackerel",
@@ -2720,6 +2776,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Rustic Slavic dinner skillet pairing savory sauteed shiitake caps, caramelized onion, garlic, wilted baby spinach, and toasted buckwheat kasha with generous cool swirls of dill probiotic kefir.",
+      "image": "kefir/kefir-dinner-eastern-european-shiitake-buckwheat-dill-kefir-skillet.webp",
+      "image_alt": "Warm shiitake buckwheat and wilted spinach are topped with a generous spoonful of cool dill kefir.",
       "ingredients": [
         "kefir",
         "buckwheat groats",
@@ -2822,6 +2880,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Savory plant-forward grain bowl uniting golden baked tofu cubes, sweet blistered cherry tomatoes, and tender Tuscan kale over brown rice with blender-whipped basil-walnut probiotic kefir pesto.",
+      "image": "kefir/kefir-dinner-herb-baked-tofu-kale-tomato-basil-walnut-kefir-bowl.webp",
+      "image_alt": "Golden tofu and roasted cherry tomatoes sit on kale and brown rice under green basil walnut kefir.",
       "ingredients": [
         "kefir",
         "tofu",
@@ -2924,6 +2984,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Classic brain-and-gut morning shake blending chilled live-culture plain kefir with wild blueberries, frozen banana, chia seeds, Ceylon cinnamon, unsweetened oat milk, and flaxseed oil.",
+      "image": "kefir/kefir-smoothies-wild-blueberry-banana-flaxseed-probiotic-shake.webp",
+      "image_alt": "A glass of thick purple blueberry, banana, and kefir smoothie is lightly frothy at the top.",
       "ingredients": [
         "kefir",
         "blueberry",
@@ -3007,6 +3069,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous Indian lassi-style probiotic shake blending chilled plain kefir and light coconut milk with sweet frozen mango, grated ginger, golden turmeric, black pepper, cardamom, and lime.",
+      "image": "kefir/kefir-smoothies-golden-mango-turmeric-ginger-cardamom-lassi.webp",
+      "image_alt": "A clear glass holds a uniformly golden mango, ginger, and turmeric kefir lassi with a smooth surface.",
       "ingredients": [
         "kefir",
         "mango",
@@ -3097,6 +3161,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-magenta probiotic blend pairing chilled live-culture kefir with frozen strawberries, tender cooked beetroot, toasted walnuts, ripe banana, and bright lemon juice.",
+      "image": "kefir/kefir-smoothies-strawberry-beetroot-walnut-ruby-kefir-blend.webp",
+      "image_alt": "A tall clear glass holds a bright ruby strawberry, beetroot, and walnut kefir smoothie.",
       "ingredients": [
         "kefir",
         "strawberry",
@@ -3175,6 +3241,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Emerald-green probiotic smoothie blending chilled plain kefir with baby spinach, creamy avocado, frozen pineapple, cool spearmint, shelled hemp hearts, and crisp fresh lime.",
+      "image": "kefir/kefir-smoothies-green-spinach-avocado-pineapple-mint-kefir.webp",
+      "image_alt": "A creamy green smoothie of spinach, avocado, pineapple, and kefir fills a clear glass.",
       "ingredients": [
         "kefir",
         "spinach",
@@ -3259,6 +3327,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich mocha-free cacao smoothie blending tangy live kefir and unsweetened oat milk with pitted dark cherries, unsweetened dark cacao powder, smooth almond butter, banana, and cinnamon.",
+      "image": "kefir/kefir-smoothies-dark-cherry-cacao-almond-butter-kefir-velvet.webp",
+      "image_alt": "A dark reddish brown cherry, cacao, and almond butter kefir smoothie fills a plain clear glass.",
       "ingredients": [
         "kefir",
         "cherry",
@@ -3342,6 +3412,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool hydrating garden smoothie blending chilled plain kefir with ripe sweet pear, peeled English cucumber, grated ginger, fresh parsley, bright lemon juice, and shelled hemp hearts.",
+      "image": "kefir/kefir-smoothies-pear-cucumber-ginger-hemp-garden-kefir-shake.webp",
+      "image_alt": "A clear tumbler holds pale green pear, cucumber, and ginger kefir smoothie with tiny green flecks.",
       "ingredients": [
         "kefir",
         "pear",
@@ -3428,6 +3500,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Polyphenol-packed ruby-purple smoothie uniting live-culture plain kefir and unsweetened oat milk with frozen blackberries, pomegranate arils, pepitas, and ripe frozen banana.",
+      "image": "kefir/kefir-smoothies-blackberry-pomegranate-pumpkin-seed-kefir-blend.webp",
+      "image_alt": "A smooth deep magenta blackberry, pomegranate, and kefir smoothie fills a short clear glass.",
       "ingredients": [
         "kefir",
         "blackberry",
@@ -3505,6 +3579,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety autumn-spiced probiotic shake blending chilled plain kefir, roasted sweet potato, toasted pecans, ground flaxseed, fresh ginger, Ceylon cinnamon, and a touch of pure maple syrup.",
+      "image": "kefir/kefir-smoothies-sweet-potato-cinnamon-pecan-kefir-shake.webp",
+      "image_alt": "A pale orange sweet potato, cinnamon, and pecan kefir smoothie fills a clear tumbler on warm stone.",
       "ingredients": [
         "kefir",
         "sweet potato",
@@ -3589,6 +3665,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Orchard-fresh probiotic shake blending chilled live-culture kefir and unsweetened almond milk with frozen ripe peaches, fragrant sweet basil leaves, chia seeds, banana, and fresh lemon.",
+      "image": "kefir/kefir-smoothies-peach-basil-chia-lemon-sunrise-kefir-smoothie.webp",
+      "image_alt": "A plain clear glass holds creamy pale peach and basil kefir smoothie with fine chia speckles.",
       "ingredients": [
         "kefir",
         "peach",
@@ -3672,6 +3750,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Caffeine-free calming probiotic smoothie blending chilled live kefir and red rooibos tea with plump figs, shelled pistachios, frozen banana, Ceylon cinnamon, and a touch of raw honey.",
+      "image": "kefir/kefir-smoothies-fig-pistachio-rooibos-honey-evening-kefir-shake.webp",
+      "image_alt": "A tall clear glass holds a tan fig, pistachio, and rooibos kefir shake with fine blended flecks.",
       "ingredients": [
         "kefir",
         "fig",
@@ -3756,6 +3836,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp, lightly sparkling Persian probiotic cooler thinning chilled plain kefir with ice-cold water, strained English cucumber juice, crushed spearmint, fresh lemon, and cracked black pepper.",
+      "image": "kefir/kefir-juices-persian-doogh-cucumber-spearmint-probiotic-cooler.webp",
+      "image_alt": "A tall iced tumbler holds pale cucumber doogh topped with finely snipped spearmint.",
       "ingredients": [
         "kefir",
         "cucumber",
@@ -3836,6 +3918,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Traditional Indian midday digestive cooler thinning chilled plain kefir with cold water, strained celery stalk juice, freshly pressed ginger, ground roasted cumin, fresh lime, and cilantro.",
+      "image": "kefir/kefir-juices-indian-spiced-cumin-ginger-cilantro-kefir-chaas.webp",
+      "image_alt": "Iced pale kefir chaas in a tall clear glass is topped with finely snipped cilantro.",
       "ingredients": [
         "kefir",
         "celery stalk",
@@ -3923,6 +4007,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamsicle-bright golden probiotic refresher whisking chilled plain kefir and cold water into strained fresh sweet orange juice infused with pressed ginger, turmeric, and a pinch of black pepper.",
+      "image": "kefir/kefir-juices-strained-orange-turmeric-ginger-kefir-citrus-cooler.webp",
+      "image_alt": "A clear rounded glass holds bright golden orange and turmeric kefir cooler served over ice.",
       "ingredients": [
         "kefir",
         "orange",
@@ -4001,6 +4087,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Featherlight pink probiotic cooler straining juicy watermelon, English cucumber, and fresh sweet basil leaves cleanly before whisking in chilled live kefir, cold water, and crisp lime.",
+      "image": "kefir/kefir-juices-strained-watermelon-basil-lime-kefir-summer-cooler.webp",
+      "image_alt": "A short clear glass holds pale pink watermelon and lime kefir cooler over ice.",
       "ingredients": [
         "kefir",
         "watermelon",
@@ -4079,6 +4167,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soothing caffeine-free ruby cooler pressing dark sweet cherries cleanly into chilled floral chamomile tea, a whisper of Ceylon cinnamon, fresh lemon, and thinned live-culture kefir.",
+      "image": "kefir/kefir-juices-dark-cherry-chamomile-cinnamon-kefir-evening-tonic.webp",
+      "image_alt": "A plain glass holds smooth ruby dark cherry, chamomile, and kefir tonic on pale stone.",
       "ingredients": [
         "kefir",
         "cherry",
@@ -4156,6 +4246,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Orchard-fresh probiotic refresher uniting chilled fennel-seed infusion, freshly strained crisp sweet apple and peppermint juice, bright lemon, and thinned tangy live kefir.",
+      "image": "kefir/kefir-juices-pressed-apple-fennel-peppermint-kefir-digestif.webp",
+      "image_alt": "Pale creamy apple and fennel kefir cooler is served over ice in a clear tumbler.",
       "ingredients": [
         "kefir",
         "apple",
@@ -4236,6 +4328,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Zesty tropical probiotic cooler pressing ripe pineapple, crisp celery stalk, and fresh ginger cleanly through a fine sieve before whisking in thinned live-culture kefir and fresh lime.",
+      "image": "kefir/kefir-juices-strained-pineapple-ginger-celery-kefir-refresher.webp",
+      "image_alt": "A glass of golden pineapple and ginger kefir cooler holds ice under a thin frothy rim.",
       "ingredients": [
         "kefir",
         "pineapple",
@@ -4314,6 +4408,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-red probiotic cooler blending chilled steeped hibiscus tea, gently pressed pomegranate juice, fresh lemon balm leaves, bright lemon, and thinned live-culture kefir over ice.",
+      "image": "kefir/kefir-juices-pomegranate-hibiscus-lemon-balm-kefir-ruby-elixir.webp",
+      "image_alt": "A short tumbler holds rosy pomegranate and hibiscus kefir cooler poured over clear ice.",
       "ingredients": [
         "kefir",
         "pomegranate",
@@ -4391,6 +4487,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sparkling-light violet probiotic refresher pressing wild blueberries, fresh green shiso leaves, and ginger cleanly through a fine sieve into chilled water, bright lemon, and thinned kefir.",
+      "image": "kefir/kefir-juices-strained-blueberry-shiso-lemon-kefir-spritzer.webp",
+      "image_alt": "A clear glass holds violet blueberry, shiso, and kefir cooler served over ice.",
       "ingredients": [
         "kefir",
         "blueberry",
@@ -4468,6 +4566,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky sunlit lassi cooler combining finely strained sweet carrot and fresh orange juice with aromatic green cardamom, pressed ginger, cold water, and chilled live-culture kefir.",
+      "image": "kefir/kefir-juices-pressed-carrot-orange-cardamom-kefir-sunshine.webp",
+      "image_alt": "A short clear glass holds bright orange carrot and cardamom kefir cooler over ice.",
       "ingredients": [
         "kefir",
         "carrot",

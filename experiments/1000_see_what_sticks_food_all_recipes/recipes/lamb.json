@@ -11,6 +11,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Finely crumbled lean ground lamb sautéed with tender diced sweet potato, sweet onion, fragrant rosemary, fresh thyme, and wilted baby spinach in extra-virgin olive oil.",
+      "image": "lamb/lamb-breakfast-rosemary-sweet-potato-ground-lamb-skillet.webp",
+      "image_alt": "Crumbled lamb is tossed with sweet potato cubes, soft onion, wilted spinach, and fresh rosemary.",
       "ingredients": [
         "lamb",
         "sweet potato",
@@ -103,6 +105,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Warm whole-wheat flatbread topped with finely minced tomato-and-bell-pepper simmered lean lamb, toasted cumin, tangy sumac, fresh parsley, and a bright squeeze of lemon.",
+      "image": "lamb/lamb-breakfast-turkish-lahmacun-spiced-flatbread.webp",
+      "image_alt": "Soft wedges of Turkish flatbread are topped with finely minced spiced lamb and chopped parsley.",
       "ingredients": [
         "lamb",
         "tomato",
@@ -201,6 +205,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Velvety rolled oats simmered in ginger-carrot broth with pebble-fine lean ground lamb, warming cumin, sliced scallions, cracked black pepper, and toasted sesame oil.",
+      "image": "lamb/lamb-breakfast-ginger-cumin-oat-congee-lamb.webp",
+      "image_alt": "Lamb and carrot oat congee fills a shallow bowl topped with sliced green scallions.",
       "ingredients": [
         "lamb",
         "oats",
@@ -295,6 +301,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Fragrant North African breakfast pan simmering tender ground lamb with sweet onion, crushed tomatoes, creamy chickpeas, Ceylon cinnamon, cumin, olive oil, and fresh cilantro.",
+      "image": "lamb/lamb-breakfast-moroccan-chickpea-tomato-lamb-skillet.webp",
+      "image_alt": "Ground lamb, chickpeas, and crushed tomatoes fill a warm bowl topped with chopped cilantro.",
       "ingredients": [
         "lamb",
         "chickpeas",
@@ -387,6 +395,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Warm pearl barley tossed with garlicky ground lamb, wilted baby spinach, and bright lemon juice, crowned with a cool spoonful of unsweetened yogurt and fresh dill weed.",
+      "image": "lamb/lamb-breakfast-greek-lemon-dill-lamb-barley-bowl.webp",
+      "image_alt": "Ground lamb, pearl barley, and wilted spinach are topped with a spoonful of yogurt and dill.",
       "ingredients": [
         "lamb",
         "barley",
@@ -480,6 +490,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Silky homemade chickpea-tahini hummus topped with fragrant cinnamon-cumin sautéed lean ground lamb, chopped pistachios, ruby pomegranate arils, olive oil, and warm pita.",
+      "image": "lamb/lamb-breakfast-lebanese-spiced-lamb-hummus-pita-plate.webp",
+      "image_alt": "Spiced lamb tops creamy hummus with pistachios and pomegranate arils beside warm pita.",
       "ingredients": [
         "lamb",
         "chickpeas",
@@ -582,6 +594,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Fluffy toasted buckwheat groats cooked with golden turmeric-spiced ground lamb, silky olive-oil leeks, garlic, bright lemon juice, and fresh chopped spearmint.",
+      "image": "lamb/lamb-breakfast-persian-turmeric-herb-buckwheat-lamb.webp",
+      "image_alt": "Golden turmeric buckwheat is tossed with crumbled lamb, soft sliced leeks, and chopped spearmint.",
       "ingredients": [
         "lamb",
         "buckwheat groats",
@@ -675,6 +689,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Aromatic finely minced lamb simmered with sweet onion, fresh ginger, tomato, turmeric, cumin, and ground coriander seed, spooned warm onto rye toast with fresh cilantro.",
+      "image": "lamb/lamb-breakfast-indian-keema-ginger-tomato-rye-toast.webp",
+      "image_alt": "Warm spiced lamb and tomato keema tops a slice of rye toast with chopped cilantro.",
       "ingredients": [
         "lamb",
         "tomato",
@@ -775,6 +791,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Moist egg-free ground lamb breakfast patties bound gently with rolled oats, grated onion, and fresh sage, served alongside olive-oil sautéed cubed butternut squash.",
+      "image": "lamb/lamb-breakfast-sage-butternut-tender-lamb-patties.webp",
+      "image_alt": "Browned sage lamb patties are served beside golden sautéed cubes of butternut squash.",
       "ingredients": [
         "lamb",
         "butternut squash",
@@ -869,6 +887,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Soft whole-wheat flatbread swiped with silky garlic unsweetened yogurt and topped with warm cumin-tomato ground lamb, fresh spearmint, and tart crimson sumac.",
+      "image": "lamb/lamb-breakfast-anatolian-yogurt-sumac-lamb-flatbread.webp",
+      "image_alt": "Warm flatbread is topped with garlic yogurt, spiced ground lamb, diced tomato, and fresh spearmint.",
       "ingredients": [
         "lamb",
         "yogurt",
@@ -963,6 +983,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Steaming brown rice crowned with ginger-garlic lean ground lamb, seared shiitake mushrooms, silky wilted baby kale, reduced-sodium tamari, and toasted sesame oil.",
+      "image": "lamb/lamb-breakfast-shiitake-kale-garlic-lamb-rice-bowl.webp",
+      "image_alt": "Ground lamb, seared shiitake mushrooms, and wilted kale are served over warm brown rice.",
       "ingredients": [
         "lamb",
         "brown rice",
@@ -1055,6 +1077,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Lightly toasted rye bread spread with lemon-mashed avocado and topped with warm olive-oil sumac ground lamb, cool diced cucumber, and chopped fresh spearmint.",
+      "image": "lamb/lamb-breakfast-sumac-lamb-avocado-cucumber-rye-tartine.webp",
+      "image_alt": "Rye toast with mashed avocado is topped with sumac lamb, diced cucumber, and fresh spearmint.",
       "ingredients": [
         "lamb",
         "rye bread",
@@ -1149,6 +1173,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Gentle, warming Highland-style morning broth simmering cooked pearl barley, finely grated carrot, sliced celery stalk, thyme, and ultra-tender simmered lean ground lamb.",
+      "image": "lamb/lamb-breakfast-scottish-barley-carrot-lamb-morning-broth.webp",
+      "image_alt": "A warm broth holds finely crumbled lamb, pearl barley, grated carrot, and chopped fresh parsley.",
       "ingredients": [
         "lamb",
         "barley",
@@ -1240,6 +1266,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Juicy ground lamb cooked with softened red bell pepper, sweet onion, ground coriander seed, toasted cumin, finely chopped walnuts, olive oil, and bright flat-leaf parsley.",
+      "image": "lamb/lamb-breakfast-bell-pepper-walnut-coriander-lamb-skillet.webp",
+      "image_alt": "Ground lamb is tossed with diced red bell pepper, toasted walnuts, soft onion, and parsley.",
       "ingredients": [
         "lamb",
         "bell pepper",
@@ -1332,6 +1360,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Central European-inspired morning skillet tossing sweet diced cooked beetroot and caramelized onion with caraway-scented ground lamb, garlic, fresh dill weed, and warm rye toast.",
+      "image": "lamb/lamb-breakfast-caraway-beetroot-lamb-rye-hash.webp",
+      "image_alt": "Diced beetroot and ground lamb hash is topped with fresh dill beside rye toast.",
       "ingredients": [
         "lamb",
         "beetroot",
@@ -1427,6 +1457,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Creamy savory rolled oats crowned with tender cinnamon-and-turmeric ground lamb, finely diced sweet dried apricots, chopped pistachios, olive oil, and fresh spearmint.",
+      "image": "lamb/lamb-breakfast-cinnamon-apricot-pistachio-lamb-oat-bowl.webp",
+      "image_alt": "Warm savory oats are topped with minced lamb, diced apricots, chopped pistachios, and spearmint.",
       "ingredients": [
         "lamb",
         "oats",
@@ -1521,6 +1553,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Warm oregano-and-garlic sautéed ground lamb nestled into soft whole-wheat pita with cool cucumber-dill unsweetened yogurt, juicy diced tomato, and extra-virgin olive oil.",
+      "image": "lamb/lamb-lunch-greek-tzatziki-tender-lamb-pita-wrap.webp",
+      "image_alt": "Soft whole-wheat pita holds ground lamb, diced ripe tomato, and cucumber dill yogurt.",
       "ingredients": [
         "lamb",
         "yogurt",
@@ -1622,6 +1656,8 @@
       "cook_minutes": 26,
       "servings": 4,
       "summary": "Aromatic harira-inspired midday soup simmering finely crumbled lean lamb, celery stalk, onion, chickpeas, crushed tomatoes, Ceylon cinnamon, ginger, cumin, and fresh cilantro.",
+      "image": "lamb/lamb-lunch-moroccan-harira-chickpea-lamb-soup.webp",
+      "image_alt": "A bowl of tomato harira holds chickpeas, crumbled lamb, and chopped fresh cilantro.",
       "ingredients": [
         "lamb",
         "chickpeas",
@@ -1722,6 +1758,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender buckwheat soba noodles tossed with fragrant cumin and Sichuan pepper ground lamb, crisp-tender baby bok choy, ginger, garlic, scallions, and toasted sesame oil.",
+      "image": "lamb/lamb-lunch-silk-road-cumin-lamb-soba-noodle-bowl.webp",
+      "image_alt": "Soba noodles are tossed with cumin-spiced ground lamb, baby bok choy, and sliced scallions.",
       "ingredients": [
         "lamb",
         "soba noodles",
@@ -1823,6 +1861,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Jewel-bright midday brown rice bowl combining warm cinnamon-scented ground lamb, crisp cucumber, finely chopped walnuts, fresh spearmint, pomegranate arils, lemon, and olive oil.",
+      "image": "lamb/lamb-lunch-persian-pomegranate-walnut-lamb-rice-salad.webp",
+      "image_alt": "Brown rice, crumbled lamb, and cucumber are topped with chopped walnuts and ruby pomegranate arils.",
       "ingredients": [
         "lamb",
         "brown rice",
@@ -1915,6 +1955,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Warm pearl barley tossed with tender braised or ground lamb, quartered artichoke hearts, garlicky rosemary, wilted baby spinach, fruity olive oil, and bright lemon zest.",
+      "image": "lamb/lamb-lunch-tuscan-rosemary-lamb-artichoke-barley-bowl.webp",
+      "image_alt": "Pearl barley is tossed with tender lamb, quartered artichoke hearts, wilted spinach, and lemon zest.",
       "ingredients": [
         "lamb",
         "barley",
@@ -2009,6 +2051,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist egg-free baked ground lamb kofta scented with grated onion, fresh spearmint, and cumin, nestled into crisp romaine leaves with diced tomato and lemon-tahini drizzle.",
+      "image": "lamb/lamb-lunch-levantine-kofta-romaine-boats-tahini.webp",
+      "image_alt": "Romaine leaves hold baked lamb kofta and diced tomato drizzled with lemon tahini.",
       "ingredients": [
         "lamb",
         "romaine lettuce",
@@ -2102,6 +2146,8 @@
       "cook_minutes": 30,
       "servings": 4,
       "summary": "Comforting emerald-isle soup simmering tender shredded lamb or finely diced shoulder with sweet leeks, diced carrots, celery stalk, pearl barley, fresh thyme, and bay leaf.",
+      "image": "lamb/lamb-lunch-irish-leek-carrot-barley-lamb-soup.webp",
+      "image_alt": "Shredded lamb, pearl barley, sliced leeks, and diced carrots sit in a light savory broth.",
       "ingredients": [
         "lamb",
         "leek",
@@ -2195,6 +2241,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Silky olive-oil roasted eggplant chunks layered with cumin-tomato simmered lean lamb, cool garlic-spearmint unsweetened yogurt, and sweet diced tomato.",
+      "image": "lamb/lamb-lunch-roasted-eggplant-spiced-lamb-yogurt-bowl.webp",
+      "image_alt": "Roasted eggplant and spiced lamb are topped with diced tomato, garlic yogurt, and fresh spearmint.",
       "ingredients": [
         "lamb",
         "eggplant",
@@ -2289,6 +2337,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized sweet potato cubes and tender lemon-massaged kale tossed with warm quinoa, sumac-dusted lean ground lamb, olive oil, and toasted pumpkin seeds.",
+      "image": "lamb/lamb-lunch-sweet-potato-massaged-kale-sumac-lamb-salad.webp",
+      "image_alt": "Kale, quinoa, crumbled lamb, and roasted sweet potato are topped with toasted pumpkin seeds.",
       "ingredients": [
         "lamb",
         "sweet potato",
@@ -2382,6 +2432,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Silky Caucasus-style stew of lean ground lamb simmered with sweet onion, crushed tomato, garlic, ground coriander seed, finely ground walnuts, and vibrant fresh cilantro.",
+      "image": "lamb/lamb-lunch-georgian-coriander-walnut-tomato-lamb-bowl.webp",
+      "image_alt": "A ground lamb, tomato, and walnut stew sits over brown rice with chopped cilantro.",
       "ingredients": [
         "lamb",
         "tomato",
@@ -2474,6 +2526,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Warm olive-oil stewed ratatouille-style bell pepper, soft eggplant, tomato, thyme, and tender ground lamb spooned generously onto lightly toasted whole-grain rye bread.",
+      "image": "lamb/lamb-lunch-provencal-bell-pepper-rosemary-lamb-rye-tartine.webp",
+      "image_alt": "A slice of toasted rye is piled with a warm lamb, tomato, pepper, and eggplant stew.",
       "ingredients": [
         "lamb",
         "bell pepper",
@@ -2567,6 +2621,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Golden red lentils simmered until creamy with finely crumbled lean lamb, grated ginger, garlic, turmeric, cumin, wilted baby spinach, olive oil, and fresh cilantro.",
+      "image": "lamb/lamb-lunch-spiced-red-lentil-spinach-lamb-soup.webp",
+      "image_alt": "Golden red lentil soup with crumbled lamb and wilted spinach is finished with chopped cilantro.",
       "ingredients": [
         "lamb",
         "red lentils",
@@ -2667,6 +2723,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Earthy diced beetroot, warm pearl barley, and tender herb-warmed lamb tossed over peppery baby arugula with cold-pressed walnut oil, lemon juice, fresh dill weed, and cracked pepper.",
+      "image": "lamb/lamb-lunch-ruby-beetroot-arugula-dill-lamb-barley-bowl.webp",
+      "image_alt": "Sliced lamb, diced beetroot, and pearl barley sit on baby arugula with fresh dill.",
       "ingredients": [
         "lamb",
         "beetroot",
@@ -2759,6 +2817,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Plush baked oregano-and-parsley lamb meatballs bound with hydrated oats instead of eggs, served alongside diced tomato, crisp cucumber, cool unsweetened yogurt, and warm pita.",
+      "image": "lamb/lamb-lunch-baked-herb-lamb-oat-meatballs-pita-plate.webp",
+      "image_alt": "Baked lamb meatballs are served with warm pita, diced cucumber, tomato, and olive-oil-drizzled yogurt.",
       "ingredients": [
         "lamb",
         "oats",
@@ -2859,6 +2919,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Soft whole-wheat wraps stuffed with juicy cumin-and-ginger sautéed lean ground lamb, tender braised napa cabbage, sweet shredded carrot, garlic, and bright fresh cilantro.",
+      "image": "lamb/lamb-lunch-warm-cumin-ginger-cabbage-lamb-wrap.webp",
+      "image_alt": "Two wrap halves show spiced ground lamb, braised cabbage, shredded carrot, and fresh cilantro.",
       "ingredients": [
         "lamb",
         "cabbage",
@@ -2959,6 +3021,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Nutty buckwheat groats folded with warm finely crumbled lamb, abundant fresh parsley and spearmint, ripe diced tomato, ruby pomegranate arils, lemon juice, and olive oil.",
+      "image": "lamb/lamb-lunch-turkish-buckwheat-lamb-pomegranate-tabbouleh.webp",
+      "image_alt": "Buckwheat tabbouleh with crumbled lamb is tossed with diced tomato, pomegranate arils, and chopped herbs.",
       "ingredients": [
         "lamb",
         "buckwheat groats",
@@ -3050,6 +3114,8 @@
       "cook_minutes": 70,
       "servings": 4,
       "summary": "Fork-tender cubes of boneless lamb shoulder braised slowly with sweet onion, carrots, plump chickpeas, dried apricots, Ceylon cinnamon, ginger, cumin, and fresh cilantro.",
+      "image": "lamb/lamb-dinner-moroccan-apricot-chickpea-braised-lamb-tagine.webp",
+      "image_alt": "Braised lamb, carrots, chickpeas, and soft apricots fill a tagine topped with chopped cilantro.",
       "ingredients": [
         "lamb",
         "apricot",
@@ -3159,6 +3225,8 @@
       "cook_minutes": 65,
       "servings": 4,
       "summary": "Classic Greek spring fricassee-style braise cooking tender lamb shoulder gently with sweet leeks, quartered artichokes, garlic, fruity olive oil, bright lemon, and abundant fresh dill weed.",
+      "image": "lamb/lamb-dinner-greek-lemon-artichoke-dill-braised-lamb.webp",
+      "image_alt": "Tender lamb pieces and quartered artichoke hearts sit with soft leeks and fresh dill.",
       "ingredients": [
         "lamb",
         "artichoke",
@@ -3255,6 +3323,8 @@
       "cook_minutes": 60,
       "servings": 4,
       "summary": "Velvety fesenjan-style stew simmering fork-tender lamb in a rich ground-walnut, sweet onion, golden saffron, turmeric, and tart pomegranate sauce over warm brown rice.",
+      "image": "lamb/lamb-dinner-persian-walnut-pomegranate-saffron-lamb.webp",
+      "image_alt": "Lamb in a rich pomegranate and walnut sauce tops brown rice with ruby pomegranate arils.",
       "ingredients": [
         "lamb",
         "walnut",
@@ -3358,6 +3428,8 @@
       "cook_minutes": 40,
       "servings": 4,
       "summary": "Deeply aromatic North Indian saag simmering tender ground or finely diced lamb in a lush puréed spinach, ginger, garlic, tomato, turmeric, cumin, and coriander seed sauce.",
+      "image": "lamb/lamb-dinner-indian-saag-spinach-ginger-lamb-stew.webp",
+      "image_alt": "Crumbled lamb sits in a deep green puréed spinach stew with softened tomato.",
       "ingredients": [
         "lamb",
         "spinach",
@@ -3465,6 +3537,8 @@
       "cook_minutes": 65,
       "servings": 4,
       "summary": "Southern French daube-style braise cooking small lamb shoulder pieces gently with carrots, sweet onion, garlic, crushed tomatoes, rosemary, thyme, and bay leaf over warm pearl barley.",
+      "image": "lamb/lamb-dinner-provencal-rosemary-tomato-lamb-barley-braise.webp",
+      "image_alt": "Fork-tender lamb shoulder in tomato and carrot braising sauce is served over pearl barley.",
       "ingredients": [
         "lamb",
         "tomato",
@@ -3573,6 +3647,8 @@
       "cook_minutes": 30,
       "servings": 4,
       "summary": "Karnıyarık-inspired tender roasted eggplant halves filled with juicy cinnamon-scented ground lamb, red bell pepper, onion, garlic, diced tomato, and abundant fresh parsley.",
+      "image": "lamb/lamb-dinner-turkish-roasted-eggplant-stuffed-spiced-lamb.webp",
+      "image_alt": "Roasted eggplant is stuffed with spiced ground lamb, diced tomato, red pepper, and chopped parsley.",
       "ingredients": [
         "lamb",
         "eggplant",
@@ -3674,6 +3750,8 @@
       "cook_minutes": 65,
       "servings": 4,
       "summary": "Aromatic Kashmiri-style slow-simmered lamb shoulder bathed in silky unsweetened yogurt, toasted fennel seed, ginger, cinnamon, a hint of clove, and golden saffron over brown rice.",
+      "image": "lamb/lamb-dinner-kashmiri-yogurt-fennel-saffron-braised-lamb.webp",
+      "image_alt": "Tender lamb shoulder in saffron yogurt sauce is served over warm brown rice.",
       "ingredients": [
         "lamb",
         "yogurt",
@@ -3784,6 +3862,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Golden paella-inspired skillet warming tender cooked brown rice with garlic-sautéed ground lamb, sweet red bell pepper, crushed tomato, fragrant saffron, olive oil, and parsley.",
+      "image": "lamb/lamb-dinner-spanish-saffron-bell-pepper-lamb-rice-skillet.webp",
+      "image_alt": "A shallow plate holds golden saffron rice with ground lamb, red peppers, and chopped parsley.",
       "ingredients": [
         "lamb",
         "brown rice",
@@ -3884,6 +3964,8 @@
       "cook_minutes": 35,
       "servings": 4,
       "summary": "Rich Abruzzo-inspired tomato ragù simmering finely crumbled lean ground lamb with sweet grated carrot, celery stalk, onion, garlic, and rosemary over tender whole-wheat rigatoni.",
+      "image": "lamb/lamb-dinner-italian-rosemary-carrot-ground-lamb-ragu-pasta.webp",
+      "image_alt": "Whole-wheat rigatoni is tossed with rich tomato ragù made with finely crumbled lamb.",
       "ingredients": [
         "lamb",
         "whole wheat pasta",
@@ -3984,6 +4066,8 @@
       "cook_minutes": 60,
       "servings": 4,
       "summary": "Beloved Middle Eastern stew simmering fork-tender cubes of lamb shoulder with baby okra, crushed tomatoes, abundant sautéed garlic, coriander seed, fresh cilantro, and lemon.",
+      "image": "lamb/lamb-dinner-levantine-bamia-okra-tomato-lamb-stew.webp",
+      "image_alt": "Lamb shoulder pieces and green baby okra fill a savory tomato stew with fresh cilantro.",
       "ingredients": [
         "lamb",
         "okra",
@@ -4078,6 +4162,8 @@
       "cook_minutes": 26,
       "servings": 3,
       "summary": "Caramelized butternut squash and halved Brussels sprouts roasted with garlic and rosemary, finished on the same tray with tender quick-seared lamb tenderloin medallions and bright lemon.",
+      "image": "lamb/lamb-dinner-sheet-pan-rosemary-lamb-butternut-brussels.webp",
+      "image_alt": "Rosemary lamb medallions share a plate with roasted butternut squash, Brussels sprouts, and lemon zest.",
       "ingredients": [
         "lamb",
         "butternut squash",
@@ -4172,6 +4258,8 @@
       "cook_minutes": 50,
       "servings": 4,
       "summary": "Central Asian pilaf layering sweet braised yellow carrots, onion, cumin, whole garlic cloves, and fork-tender lamb shoulder beneath fragrant steamed brown rice and cilantro.",
+      "image": "lamb/lamb-dinner-silk-road-cumin-carrot-lamb-brown-rice-pilaf.webp",
+      "image_alt": "A brown rice pilaf holds tender lamb shoulder, carrot strips, softened garlic, and chopped cilantro.",
       "ingredients": [
         "lamb",
         "brown rice",
@@ -4267,6 +4355,8 @@
       "cook_minutes": 60,
       "servings": 4,
       "summary": "Hünkar beğendi-inspired silky purée of roasted eggplant whipped with olive oil and unsweetened yogurt, topped with slow-braised tomato, onion, garlic, and thyme lamb shoulder.",
+      "image": "lamb/lamb-dinner-anatolian-smoky-eggplant-puree-braised-lamb.webp",
+      "image_alt": "Braised lamb in tomato and thyme sauce sits over a creamy roasted eggplant purée.",
       "ingredients": [
         "lamb",
         "eggplant",
@@ -4363,6 +4453,8 @@
       "cook_minutes": 70,
       "servings": 4,
       "summary": "Deeply comforting one-pot stew simmering tender lamb shoulder cubes with sweet potato, sliced carrots, onion, pearl barley, fresh thyme, bay leaf, and velvety wilted kale.",
+      "image": "lamb/lamb-dinner-irish-sweet-potato-kale-barley-lamb-stew.webp",
+      "image_alt": "A warm stew holds tender lamb, pearl barley, sweet potato, carrot slices, and wilted kale.",
       "ingredients": [
         "lamb",
         "sweet potato",
@@ -4465,6 +4557,8 @@
       "cook_minutes": 32,
       "servings": 4,
       "summary": "Sweet halved bell peppers baked until fork-tender around a juicy filling of cinnamon-cumin lean ground lamb, cooked brown rice, diced tomato, onion, olive oil, and fresh spearmint.",
+      "image": "lamb/lamb-dinner-lebanese-spiced-lamb-rice-stuffed-bell-peppers.webp",
+      "image_alt": "Baked red and yellow pepper halves are filled with brown rice, ground lamb, and diced tomato.",
       "ingredients": [
         "lamb",
         "bell pepper",
@@ -4565,6 +4659,8 @@
       "cook_minutes": 26,
       "servings": 3,
       "summary": "Sautéed button mushrooms, sweet leeks, fragrant fresh sage, and finely crumbled ground lamb simmered into a savory garlic pan gravy served over fluffy toasted buckwheat groats.",
+      "image": "lamb/lamb-dinner-mushroom-sage-braised-lamb-buckwheat-skillet.webp",
+      "image_alt": "Ground lamb with sliced mushrooms and soft leeks in pan gravy tops toasted buckwheat groats.",
       "ingredients": [
         "lamb",
         "button mushroom",
@@ -4659,6 +4755,8 @@
       "cook_minutes": 60,
       "servings": 4,
       "summary": "Golden, non-spicy East African braise cooking small cubes of lamb shoulder gently with caramelized onion, fresh ginger, garlic, turmeric, sweet carrots, and velvety braised cabbage.",
+      "image": "lamb/lamb-dinner-ethiopian-alicha-turmeric-cabbage-lamb-stew.webp",
+      "image_alt": "Braised lamb, cabbage, and sliced carrots sit in a golden turmeric stew.",
       "ingredients": [
         "lamb",
         "cabbage",
@@ -4759,6 +4857,8 @@
       "cook_minutes": 26,
       "servings": 4,
       "summary": "Plush Persian-inspired koofteh meatballs bound softly with oats, fresh dill weed, and parsley, simmered gently in aromatic saffron-turmeric tomato broth and finished with pistachios.",
+      "image": "lamb/lamb-dinner-persian-dill-pistachio-lamb-meatball-saffron-stew.webp",
+      "image_alt": "Lamb meatballs simmered in saffron tomato broth are topped with finely chopped pistachios.",
       "ingredients": [
         "lamb",
         "oats",

@@ -11,6 +11,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky plain yogurt briskly whipped with emerald cold-pressed hempseed oil, crowned with fresh blueberries, Ceylon cinnamon, chopped walnuts, and sliced banana.",
+      "image": "hempseed-oil/hempseed-oil-breakfast-whipped-yogurt-blueberry-hempseed-oil-bowl.webp",
+      "image_alt": "Pale green whipped yogurt is topped with banana slices, blueberries, chopped walnuts, and a dusting of cinnamon.",
       "ingredients": [
         "hempseed oil",
         "yogurt",
@@ -89,6 +91,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Plush rolled oats simmered with finely diced sweet apple, chia seeds, and cinnamon, removed from the burner and swirled with cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-breakfast-warm-cinnamon-apple-oats-hempseed-oil.webp",
+      "image_alt": "A bowl of cinnamon apple and chia oats is topped with crumbled toasted almonds and a light sheen.",
       "ingredients": [
         "hempseed oil",
         "oats",
@@ -175,6 +179,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Warm toasted whole-grain rye piled with lemony smashed avocado, halved sweet cherry tomatoes, fresh basil, cracked black pepper, and a bright emerald hempseed oil drizzle.",
+      "image": "hempseed-oil/hempseed-oil-breakfast-lemon-avocado-tomato-hempseed-oil-rye.webp",
+      "image_alt": "Smashed avocado, cherry tomato halves, and basil top toasted rye with a glossy green hempseed oil drizzle.",
       "ingredients": [
         "hempseed oil",
         "rye bread",
@@ -261,6 +267,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Toasty buckwheat groats simmered plush in almond milk with mashed banana, Medjool date, and ginger, finished off-heat with toasted pecans and cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-breakfast-buckwheat-porridge-banana-pecan-hemp-oil.webp",
+      "image_alt": "Creamy buckwheat porridge with banana and dates is topped with crushed pecans and a light oil drizzle.",
       "ingredients": [
         "hempseed oil",
         "buckwheat groats",
@@ -349,6 +357,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Chilled plain kefir whisked smooth with cold-pressed hempseed oil and vanilla, layered with juicy strawberries, Medjool date, oats, and chopped pumpkin seeds.",
+      "image": "hempseed-oil/hempseed-oil-breakfast-kefir-strawberry-date-hempseed-oil-parfait.webp",
+      "image_alt": "A chilled glass shows layers of creamy kefir, diced strawberries, and a topping of chopped pumpkin seeds.",
       "ingredients": [
         "hempseed oil",
         "kefir",
@@ -435,6 +445,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Coarsely mashed chickpeas brightened with fresh lemon, snipped dill weed, finely diced celery, and cold-pressed hempseed oil piled onto crisp toasted rye slices.",
+      "image": "hempseed-oil/hempseed-oil-breakfast-savory-chickpea-herb-mash-hempseed-oil-toast.webp",
+      "image_alt": "Coarsely mashed chickpeas with diced celery and snipped dill are heaped onto a slice of toasted rye.",
       "ingredients": [
         "hempseed oil",
         "chickpeas",
@@ -521,6 +533,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Velvety warm mashed sweet potato flavored with grated ginger and Ceylon cinnamon, swirled off the heat with cold-pressed hempseed oil, soft apricots, and almonds.",
+      "image": "hempseed-oil/hempseed-oil-breakfast-roasted-sweet-potato-ginger-hempseed-oil-bowl.webp",
+      "image_alt": "A warm bowl holds mashed sweet potato and softened apricots topped with finely chopped toasted almonds.",
       "ingredients": [
         "hempseed oil",
         "sweet potato",
@@ -606,6 +620,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool overnight rolled oats and grated sweet apple soaked with plain yogurt, crushed raspberries, and lemon, finished at serving with cold-pressed hempseed oil and walnuts.",
+      "image": "hempseed-oil/hempseed-oil-breakfast-overnight-raspberry-oat-hempseed-oil-bircher.webp",
+      "image_alt": "An open jar of raspberry and grated apple oats is topped with raspberries and chopped walnuts.",
       "ingredients": [
         "hempseed oil",
         "oats",
@@ -698,6 +714,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Cozy warm pearl barley simmered in oat milk with juicy diced plums, vanilla, and cinnamon, plated and finished with emerald cold-pressed hempseed oil and pistachios.",
+      "image": "hempseed-oil/hempseed-oil-breakfast-barley-plum-cinnamon-hempseed-oil-porridge.webp",
+      "image_alt": "Stewed plum pieces and chopped pistachios top a bowl of warm barley porridge with hempseed oil.",
       "ingredients": [
         "hempseed oil",
         "barley",
@@ -784,6 +802,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Mediterranean-inspired savory morning bowl layering thick plain yogurt, crisp diced cucumber, creamy avocado, fresh sweet basil, toasted pumpkin seeds, and cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-breakfast-savory-avocado-cucumber-kefir-hemp-oil-bowl.webp",
+      "image_alt": "Thick yogurt is topped with diced cucumber, avocado, sweet basil, pumpkin seeds, and pools of green oil.",
       "ingredients": [
         "hempseed oil",
         "yogurt",
@@ -876,6 +896,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Luminous unheated pesto blending sweet basil, walnuts, garlic, lemon, and emerald cold-pressed hempseed oil, tossed gently over warm brown rice, chickpeas, and cherry tomatoes.",
+      "image": "hempseed-oil/hempseed-oil-lunch-emerald-basil-walnut-hempseed-oil-pesto-rice.webp",
+      "image_alt": "Brown rice, chickpeas, and cherry tomato halves are coated with green basil and walnut pesto.",
       "ingredients": [
         "hempseed oil",
         "basil",
@@ -967,6 +989,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-red pre-cooked beetroot wedges, sweet orange segments, baby arugula, and toasted pumpkin seeds dressed in a bright unheated lemon, garlic, and hempseed oil vinaigrette.",
+      "image": "hempseed-oil/hempseed-oil-lunch-roasted-beetroot-orange-hempseed-oil-vinaigrette.webp",
+      "image_alt": "Roasted beetroot wedges, orange segments, and pumpkin seeds top arugula in a lemon and hempseed oil vinaigrette.",
       "ingredients": [
         "hempseed oil",
         "beetroot",
@@ -1060,6 +1084,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Luminous ginger-carrot and sweet potato soup sautéed in olive oil and blended velvety smooth, crowned right in the bowl with emerald unheated cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-lunch-velvety-carrot-ginger-soup-hempseed-oil-finish.webp",
+      "image_alt": "Smooth orange carrot and sweet potato soup is finished with a ribbon of green oil and chopped cilantro.",
       "ingredients": [
         "hempseed oil",
         "carrot",
@@ -1159,6 +1185,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Mediterranean chopped salad of cucumbers, ripe tomatoes, chickpeas, fresh dill weed, and spearmint tossed in tangy lemon, sumac, and cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-lunch-mediterranean-chickpea-cucumber-hempseed-oil-salad.webp",
+      "image_alt": "Diced cucumbers, tomatoes, and chickpeas are tossed with chopped dill in a glossy sumac dressing.",
       "ingredients": [
         "hempseed oil",
         "chickpeas",
@@ -1250,6 +1278,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cloud-smooth whipped artichoke and chickpea hummus emulsified with cold-pressed hempseed oil, cumin, garlic, and lemon, served beside crisp cucumber, bell pepper, and rye toast.",
+      "image": "hempseed-oil/hempseed-oil-lunch-whipped-artichoke-garlic-hempseed-oil-dip-bowl.webp",
+      "image_alt": "Artichoke and chickpea hummus holds a pool of oil beside cucumber, sliced bell pepper, and rye toast.",
       "ingredients": [
         "hempseed oil",
         "artichoke",
@@ -1352,6 +1382,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp romaine, tender poached chicken, diced avocado, and shaved celery tossed in a French-inspired fresh tarragon, lemon, and cold-pressed hempseed oil vinaigrette.",
+      "image": "hempseed-oil/hempseed-oil-lunch-poached-chicken-romaine-avocado-hemp-oil-salad.webp",
+      "image_alt": "Poached chicken, crisp romaine, shaved celery, and cubed avocado are tossed in a green tarragon dressing.",
       "ingredients": [
         "hempseed oil",
         "chicken",
@@ -1445,6 +1477,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Caramelized olive-oil-roasted butternut squash, warm pearl barley, baby arugula, and toasted walnuts tossed off-heat with lemon and cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-lunch-warm-butternut-barley-sage-hempseed-oil-bowl.webp",
+      "image_alt": "Roasted butternut squash, toasted walnuts, and arugula top warm pearl barley with a sheen of green oil.",
       "ingredients": [
         "hempseed oil",
         "butternut squash",
@@ -1539,6 +1573,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mediterranean no-cook plate layering flaky light tuna, crisp sweet bell pepper, juicy tomatoes, chickpeas, cilantro, and a zesty unheated orange-lemon hempseed oil dressing.",
+      "image": "hempseed-oil/hempseed-oil-lunch-lemon-herb-tuna-bell-pepper-hempseed-oil-plate.webp",
+      "image_alt": "Flaked tuna and citrus dressing top chopped yellow bell pepper, cherry tomatoes, chickpeas, and cilantro.",
       "ingredients": [
         "hempseed oil",
         "tuna",
@@ -1631,6 +1667,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Savory shiitake mushrooms and baby broccoli sautéed in sesame oil over warm buckwheat groats, crowned off-heat with whisked ginger, lemon, and cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-lunch-shiitake-buckwheat-ginger-hempseed-oil-bowl.webp",
+      "image_alt": "Sautéed shiitake mushrooms and baby broccoli top buckwheat groats with cilantro and ginger dressing.",
       "ingredients": [
         "hempseed oil",
         "shiitake mushroom",
@@ -1723,6 +1761,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Vibrant green steamed broccoli and asparagus spears tossed warm with chickpeas, toasted almonds, bright lemon zest, fresh thyme, and cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-lunch-broccoli-asparagus-lemon-hempseed-oil-gremolata.webp",
+      "image_alt": "Steamed broccoli and asparagus are tossed with chickpeas and topped with toasted sliced almonds.",
       "ingredients": [
         "hempseed oil",
         "broccoli",
@@ -1815,6 +1855,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky gentle-baked wild salmon plated beside tender steamed asparagus and finished off the stove with a bright unheated dill weed, lemon zest, and emerald hempseed oil sauce.",
+      "image": "hempseed-oil/hempseed-oil-dinner-baked-salmon-dill-lemon-hempseed-oil-drizzle.webp",
+      "image_alt": "Baked salmon and steamed asparagus share a plate beneath a glossy dill, lemon, and hempseed oil sauce.",
       "ingredients": [
         "hempseed oil",
         "salmon",
@@ -1911,6 +1953,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Golden olive-oil-roasted rosemary chicken thighs and tender sweet carrots served off-heat with a bright, unheated cilantro, lemon, garlic, and cold-pressed hempseed oil salsa verde.",
+      "image": "hempseed-oil/hempseed-oil-dinner-rosemary-chicken-roasted-carrots-hemp-oil-herb.webp",
+      "image_alt": "Sliced rosemary chicken and roasted carrots are served with a bright cilantro and hempseed oil salsa verde.",
       "ingredients": [
         "hempseed oil",
         "chicken",
@@ -2012,6 +2056,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Cloud-soft steamed sweet potato whipped off the heat with emerald cold-pressed hempseed oil and fresh thyme, crowned with gentle-poached salmon and lemon.",
+      "image": "hempseed-oil/hempseed-oil-dinner-velvety-sweet-potato-mash-hempseed-oil-salmon.webp",
+      "image_alt": "Flaked poached salmon rests on whipped sweet potato with thyme and a thread of green hempseed oil.",
       "ingredients": [
         "hempseed oil",
         "sweet potato",
@@ -2097,6 +2143,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Quick-seared tender sirloin beef strips and bright steamed broccoli crowned with a vibrant unheated sweet basil, cilantro, garlic, lemon, and cold-pressed hempseed oil chimichurri.",
+      "image": "hempseed-oil/hempseed-oil-dinner-herb-seared-beef-broccoli-hempseed-oil-chimichurri.webp",
+      "image_alt": "Seared beef strips and steamed broccoli share a plate beneath a bright basil and cilantro chimichurri.",
       "ingredients": [
         "hempseed oil",
         "beef",
@@ -2199,6 +2247,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Rustic Italian-style stew simmering sweet leeks, chickpeas, crushed tomatoes, garlic, and rosemary in olive oil, finished right in each bowl with nutty emerald hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-dinner-tuscan-chickpea-tomato-rosemary-hemp-oil-stew.webp",
+      "image_alt": "Chickpeas, soft leeks, and crushed tomatoes fill a rustic stew bowl with a slice of toasted rye.",
       "ingredients": [
         "hempseed oil",
         "chickpeas",
@@ -2302,6 +2352,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Sweet littleneck clams steamed open in garlicky tomato-thyme broth over soft pearl barley, finished right at the table with lemon zest and cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-dinner-steamed-clams-garlic-barley-hempseed-oil-broth.webp",
+      "image_alt": "Opened littleneck clams sit over warm pearl barley in garlicky tomato broth with a glossy oil finish.",
       "ingredients": [
         "hempseed oil",
         "clams",
@@ -2403,6 +2455,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized olive-oil-roasted Brussels sprouts, sweet butternut squash, chickpeas, and toasted walnuts tossed off the pan with bright lemon, thyme, and emerald hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-dinner-roasted-brussels-butternut-walnut-hemp-oil.webp",
+      "image_alt": "Roasted Brussels sprouts, squash cubes, and chickpeas are tossed with toasted walnuts and fresh thyme.",
       "ingredients": [
         "hempseed oil",
         "brussels sprouts",
@@ -2504,6 +2558,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender olive-oil-sautéed turmeric and cumin chicken served over warm brown rice beside cool grated cucumber, fresh spearmint yogurt swirled with emerald cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-dinner-turmeric-chicken-brown-rice-hemp-oil-raita.webp",
+      "image_alt": "Golden turmeric chicken is served on brown rice beside cool cucumber and mint yogurt with green oil.",
       "ingredients": [
         "hempseed oil",
         "chicken",
@@ -2611,6 +2667,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Golden olive-oil-sautéed shiitake and button mushrooms with sweet garlic and thyme spooned over warm buckwheat groats and finished off-heat with emerald cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-dinner-shiitake-button-mushroom-buckwheat-hemp-oil.webp",
+      "image_alt": "Sautéed shiitake and button mushrooms top warm buckwheat groats with thyme and toasted pumpkin seeds.",
       "ingredients": [
         "hempseed oil",
         "shiitake mushroom",
@@ -2711,6 +2769,8 @@
       "cook_minutes": 26,
       "servings": 4,
       "summary": "Sweet roasted bell pepper halves brimming with tomato-simmered chickpeas, brown rice, garlic, and sweet basil, plated and finished off-heat with cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-dinner-stuffed-bell-peppers-chickpea-rice-hemp-oil.webp",
+      "image_alt": "Baked red and orange pepper halves are filled with herbed chickpeas and rice, finished with glossy oil.",
       "ingredients": [
         "hempseed oil",
         "bell pepper",
@@ -2813,6 +2873,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety violet morning smoothie blending frozen wild blueberries, ripe banana, Ceylon cinnamon, and oat milk, pulsed at the finish with cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-smoothies-wild-blueberry-banana-cinnamon-hemp-oil.webp",
+      "image_alt": "A short clear glass holds a smooth purple wild blueberry and banana oat smoothie with fine flecks.",
       "ingredients": [
         "hempseed oil",
         "blueberry",
@@ -2889,6 +2951,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous sunrise smoothie blending sweet peeled orange, chilled steamed carrot, yogurt, golden turmeric, ginger, and black pepper, emulsified with cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-smoothies-golden-orange-carrot-turmeric-hemp-oil.webp",
+      "image_alt": "A clear glass holds a vivid golden orange and carrot yogurt smoothie with a silky surface.",
       "ingredients": [
         "hempseed oil",
         "orange",
@@ -2973,6 +3037,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush mocha-berry shake combining frozen dark cherries, shaved 70% dark chocolate, fresh ginger, almond milk, and a glossy pulse of cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-smoothies-dark-cherry-cacao-ginger-hempseed-oil.webp",
+      "image_alt": "A tall clear glass holds a thick burgundy-brown cherry and dark chocolate shake with a smooth surface.",
       "ingredients": [
         "hempseed oil",
         "cherry",
@@ -3051,6 +3117,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Garden-bright rose smoothie blending frozen strawberries, tangy plain kefir, aromatic sweet basil leaves, ripe banana, and silky cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-smoothies-strawberry-kefir-basil-hempseed-oil.webp",
+      "image_alt": "A tall clear glass holds a pink strawberry and kefir smoothie with fine surface bubbles.",
       "ingredients": [
         "hempseed oil",
         "strawberry",
@@ -3127,6 +3195,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hydrating emerald smoothie uniting frozen green grapes, peeled celery stalk, sweet peeled apple, fresh ginger, and cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-smoothies-emerald-grape-celery-apple-hempseed-oil.webp",
+      "image_alt": "A tall clear glass holds a bright green grape, celery, and apple smoothie with a smooth surface.",
       "ingredients": [
         "hempseed oil",
         "grape",
@@ -3204,6 +3274,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Soothing ruby-pink smoothie blending frozen raspberries, fresh spearmint, chilled soft pearl barley, oat milk, and cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-smoothies-raspberry-spearmint-barley-hempseed-oil.webp",
+      "image_alt": "A short clear tumbler holds a creamy rosy raspberry and barley smoothie with a smooth top.",
       "ingredients": [
         "hempseed oil",
         "raspberry",
@@ -3282,6 +3354,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Peach-gold summer smoothie blending ripe chilled cantaloupe, soft apricots, plain yogurt, calming lemon balm, and cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-smoothies-cantaloupe-apricot-yogurt-hempseed-oil.webp",
+      "image_alt": "A clear tumbler holds a peach-orange cantaloupe and apricot yogurt smoothie with a little surface froth.",
       "ingredients": [
         "hempseed oil",
         "cantaloupe",
@@ -3358,6 +3432,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-amethyst smoothie blending chilled cooked beetroot, frozen blackberries, fresh orange juice, grated ginger, oat milk, and cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-smoothies-beetroot-blackberry-ginger-hempseed-oil.webp",
+      "image_alt": "A clear glass holds a smooth deep ruby beetroot and blackberry smoothie with a clean rim.",
       "ingredients": [
         "hempseed oil",
         "beetroot",
@@ -3436,6 +3512,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Thick velvety spice shake combining chilled roasted sweet potato, pitted Medjool date, Ceylon cinnamon, clove, oat milk, and cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-smoothies-sweet-potato-date-cinnamon-hempseed-oil.webp",
+      "image_alt": "A short glass holds a smooth amber sweet potato and date shake with fine spice flecks.",
       "ingredients": [
         "hempseed oil",
         "sweet potato",
@@ -3520,6 +3598,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Satin-rose orchard blend uniting ripe sweet plum, juicy pomegranate arils, frozen banana, almond milk, cinnamon, and a smooth pulse of cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-smoothies-pomegranate-plum-almond-hempseed-oil.webp",
+      "image_alt": "A clear tumbler holds a satin pink plum and pomegranate smoothie with a smooth, even surface.",
       "ingredients": [
         "hempseed oil",
         "plum",
@@ -3598,6 +3678,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous carotenoid tonic combining cold-pressed carrot juice, fresh sweet orange, grated ginger, golden turmeric, black pepper, and briskly shaken cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-juices-cold-pressed-carrot-orange-turmeric-hemp-oil.webp",
+      "image_alt": "A short clear glass holds vivid orange carrot and citrus juice with a lightly frothy ring.",
       "ingredients": [
         "hempseed oil",
         "carrot",
@@ -3675,6 +3757,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-crimson pressed juice blending chilled cooked beetroot, crisp sweet apple, fresh ginger, and bright lemon, strained clean and whisked with cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-juices-ruby-beetroot-apple-ginger-hempseed-oil-tonic.webp",
+      "image_alt": "A clear tumbler holds crimson beetroot and apple juice poured over ice with fine surface bubbles.",
       "ingredients": [
         "hempseed oil",
         "beetroot",
@@ -3754,6 +3838,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cooling amber-gold summer press uniting ripe beta-carotene-rich cantaloupe, crisp celery stalk, and fresh spearmint, strained silky and shaken with cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-juices-cantaloupe-celery-spearmint-hempseed-oil-cooler.webp",
+      "image_alt": "A short glass holds golden cantaloupe and celery juice with a smooth surface and fine froth.",
       "ingredients": [
         "hempseed oil",
         "cantaloupe",
@@ -3831,6 +3917,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep amethyst juice pressing fresh blueberries, sweet seedless purple grapes, and calming lemon balm, strained skinless and finished with a silky whisk of cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-juices-blueberry-purple-grape-lemon-balm-hemp-oil.webp",
+      "image_alt": "A clear glass holds deep purple blueberry and grape juice with a thin ring of foam.",
       "ingredients": [
         "hempseed oil",
         "blueberry",
@@ -3901,6 +3989,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Zesty sunset-ruby press combining freshly squeezed sweet orange, strained pomegranate arils, fresh ginger, and cold-pressed hempseed oil shaken briskly over ice.",
+      "image": "hempseed-oil/hempseed-oil-juices-sweet-orange-pomegranate-ginger-hemp-oil-press.webp",
+      "image_alt": "A clear short tumbler holds ruby-red orange and pomegranate juice with a thin ring of bubbles.",
       "ingredients": [
         "hempseed oil",
         "orange",
@@ -3971,6 +4061,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp garden-emerald tonic pressing peeled cucumber, sweet apple, aromatic sweet basil, and fresh lemon, finished with a glossy whisk of cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-juices-cucumber-apple-basil-lemon-hempseed-oil-press.webp",
+      "image_alt": "A clear tumbler holds bright green cucumber, apple, and basil juice with ice and a foamy rim.",
       "ingredients": [
         "hempseed oil",
         "cucumber",
@@ -4049,6 +4141,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Satin-ruby iced tea blending pitted dark sweet cherries and aromatic shiso leaves with chilled mild black tea and sweet orange, finished with whisked cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-juices-dark-cherry-shiso-black-tea-hempseed-oil-cooler.webp",
+      "image_alt": "A clear tumbler holds dark cherry and black tea cooler over ice with a clean rim.",
       "ingredients": [
         "hempseed oil",
         "cherry",
@@ -4119,6 +4213,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety sunlit nectar blending ripe pitted apricots with cold-pressed carrot juice, Ceylon cinnamon, and lemon, strained clean and shaken with cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-juices-apricot-carrot-cinnamon-hempseed-oil-nectar.webp",
+      "image_alt": "A clear glass holds a vivid orange apricot and carrot nectar with a fine frothy surface.",
       "ingredients": [
         "hempseed oil",
         "apricot",
@@ -4196,6 +4292,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Coral-pink velvety cooler blending fresh raspberries and sweet orange juice into chilled strained barley water, whisked smooth with cold-pressed hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-juices-raspberry-barley-water-orange-hempseed-oil.webp",
+      "image_alt": "A rounded clear glass holds smooth coral-pink raspberry and orange barley water with a thin foamy rim.",
       "ingredients": [
         "hempseed oil",
         "raspberry",
@@ -4266,6 +4364,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp Andalusian-inspired savory juice pressing vine-ripened tomato, cucumber, celery stalk, sweet basil, lemon, and black pepper, shaken briskly with emerald hempseed oil.",
+      "image": "hempseed-oil/hempseed-oil-juices-tomato-celery-basil-black-pepper-hemp-oil.webp",
+      "image_alt": "A short clear glass holds red-orange tomato, cucumber, and celery tonic with a smooth surface.",
       "ingredients": [
         "hempseed oil",
         "tomato",

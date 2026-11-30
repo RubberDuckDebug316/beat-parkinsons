@@ -11,6 +11,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky vanilla-lime coconut chia pudding layered with bright diced green kiwi fruit, hemp hearts, and finely chopped green pistachios.",
+      "image": "kiwi-fruit/kiwi-fruit-breakfast-emerald-kiwi-chia-coconut-parfait.webp",
+      "image_alt": "Diced green kiwi is layered with coconut chia pudding and topped with hemp hearts and chopped pistachios.",
       "ingredients": [
         "kiwi fruit",
         "chia seed",
@@ -97,6 +99,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Egg-free lacy buckwheat crepes drizzled with warm smooth almond butter and folded around ripe sliced kiwi fruit and fresh spearmint.",
+      "image": "kiwi-fruit/kiwi-fruit-breakfast-buckwheat-crepe-kiwi-almond-spearmint.webp",
+      "image_alt": "Buckwheat crepes are folded around kiwi slices, almond butter, and mint beneath a drizzle of maple syrup.",
       "ingredients": [
         "kiwi fruit",
         "buckwheat groats",
@@ -185,6 +189,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool tangy kefir topped at the table with ruby strawberries, bright green kiwi fruit, toasted rolled oats, ground flaxseed, and pumpkin seeds.",
+      "image": "kiwi-fruit/kiwi-fruit-breakfast-kefir-kiwi-strawberry-flax-bowl.webp",
+      "image_alt": "A bowl of kefir holds diced kiwi and strawberries topped with toasted oats and pumpkin seeds.",
       "ingredients": [
         "kiwi fruit",
         "kefir",
@@ -271,6 +277,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Plush cinnamon-vanilla oatmeal simmered in oat milk and crowned off the heat with vibrant kiwi fruit slices, toasted walnuts, and flaxseed oil.",
+      "image": "kiwi-fruit/kiwi-fruit-breakfast-warm-vanilla-oats-kiwi-walnut.webp",
+      "image_alt": "Warm vanilla oatmeal is topped with thin green kiwi slices, chopped walnuts, and flaxseed oil.",
       "ingredients": [
         "kiwi fruit",
         "oats",
@@ -357,6 +365,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead green tea overnight oats steeped in almond milk with chia seeds, crowned at breakfast with sweet-tart kiwi fruit and hemp hearts.",
+      "image": "kiwi-fruit/kiwi-fruit-breakfast-green-tea-matcha-overnight-oats-kiwi.webp",
+      "image_alt": "A jar of green matcha overnight oats is topped with diced kiwi and shelled hemp hearts.",
       "ingredients": [
         "kiwi fruit",
         "oats",
@@ -443,6 +453,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Savory-bright whole-grain rye layered with creamy lime-smashed avocado, paper-thin green kiwi fruit rounds, cilantro, sesame seeds, and black pepper.",
+      "image": "kiwi-fruit/kiwi-fruit-breakfast-rye-avocado-kiwi-lime-sesame-toast.webp",
+      "image_alt": "Thin kiwi rounds top rye toast spread with mashed avocado, sesame seeds, and fresh cilantro.",
       "ingredients": [
         "kiwi fruit",
         "rye bread",
@@ -536,6 +548,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy plain Greek yogurt topped with honey-sweet gold kiwi fruit, deep blue berries, toasted pecans, oats, and fragrant lemon balm leaves.",
+      "image": "kiwi-fruit/kiwi-fruit-breakfast-gold-kiwi-blueberry-yogurt-lemon-balm.webp",
+      "image_alt": "Golden kiwi, blueberries, and crunchy toasted oats top Greek yogurt with pecans and torn lemon balm.",
       "ingredients": [
         "kiwi fruit",
         "yogurt",
@@ -623,6 +637,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Fluffy quinoa simmered gently in light coconut milk with fresh ginger and lime zest, topped with bright diced kiwi fruit and crushed cashews.",
+      "image": "kiwi-fruit/kiwi-fruit-breakfast-coconut-ginger-quinoa-kiwi-cashew.webp",
+      "image_alt": "A warm coconut and ginger quinoa bowl is topped with diced kiwi and chopped toasted cashews.",
       "ingredients": [
         "kiwi fruit",
         "quinoa",
@@ -711,6 +727,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Naturally sweet mashed banana and chickpea flour mini pancakes topped with juicy diced kiwi fruit, fresh spearmint, walnuts, and maple.",
+      "image": "kiwi-fruit/kiwi-fruit-breakfast-chickpea-banana-kiwi-griddle-cakes.webp",
+      "image_alt": "Golden chickpea and banana pancakes are topped with diced kiwi, chopped spearmint, walnuts, and maple syrup.",
       "ingredients": [
         "kiwi fruit",
         "chickpeas",
@@ -806,6 +824,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Nutty pearl barley cooked soft in almond milk with orange zest and aromatic green cardamom, finished with fresh kiwi fruit and slivered almonds.",
+      "image": "kiwi-fruit/kiwi-fruit-breakfast-barley-citrus-kiwi-cardamom-bowl.webp",
+      "image_alt": "Sliced fresh kiwi and toasted slivered almonds top a bowl of creamy cardamom pearl barley.",
       "ingredients": [
         "kiwi fruit",
         "barley",
@@ -893,6 +913,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy avocado, tender chickpeas, crisp cucumber, and sweet-tart kiwi fruit tossed in fresh lime juice, extra-virgin olive oil, cilantro, and pepitas.",
+      "image": "kiwi-fruit/kiwi-fruit-lunch-kiwi-avocado-chickpea-cilantro-lime-salad.webp",
+      "image_alt": "Diced green kiwi and avocado are tossed with chickpeas, cucumber, and toasted pumpkin seeds.",
       "ingredients": [
         "kiwi fruit",
         "chickpeas",
@@ -989,6 +1011,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant green lunch salad pairing peppery baby arugula, crisp shaved fennel, emerald kiwi fruit, jewel-like pomegranate arils, walnuts, and walnut oil.",
+      "image": "kiwi-fruit/kiwi-fruit-lunch-arugula-kiwi-fennel-walnut-oil-salad.webp",
+      "image_alt": "Arugula and shaved fennel are topped with sliced fresh kiwi, toasted walnuts, and pomegranate arils.",
       "ingredients": [
         "kiwi fruit",
         "arugula",
@@ -1083,6 +1107,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Warm sesame-seared salmon plated over nutty brown rice with cool cucumber coins and a lively finely diced kiwi, ginger, scallion, and lime relish.",
+      "image": "kiwi-fruit/kiwi-fruit-lunch-seared-salmon-kiwi-cucumber-brown-rice-bowl.webp",
+      "image_alt": "Seared salmon and cucumber slices sit on brown rice beneath finely diced kiwi and ginger salsa.",
       "ingredients": [
         "kiwi fruit",
         "salmon",
@@ -1178,6 +1204,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender shredded chicken folded into lime-spearmint yogurt with crisp celery, toasted almonds, and bright diced kiwi fruit, nestled in romaine boats.",
+      "image": "kiwi-fruit/kiwi-fruit-lunch-herb-chicken-kiwi-celery-mint-romaine-wraps.webp",
+      "image_alt": "Two romaine boats hold creamy shredded chicken, finely diced kiwi, celery, and toasted sliced almonds.",
       "ingredients": [
         "kiwi fruit",
         "chicken",
@@ -1273,6 +1301,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Silky 100% buckwheat soba noodles tossed with sweet shredded carrot, shelled edamame, fresh cilantro, cashews, and a zippy pureed kiwi-sesame-lime dressing.",
+      "image": "kiwi-fruit/kiwi-fruit-lunch-kiwi-carrot-edamame-buckwheat-noodle-bowl.webp",
+      "image_alt": "Chilled soba noodles with carrot and edamame are topped with diced kiwi and chopped cashews.",
       "ingredients": [
         "kiwi fruit",
         "buckwheat groats",
@@ -1376,6 +1406,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Caramelized sweet potato cubes and warm seasoned black beans crowned with a lively salsa of diced kiwi fruit, ripe tomato, red onion, cilantro, and lime.",
+      "image": "kiwi-fruit/kiwi-fruit-lunch-sweet-potato-black-bean-kiwi-salsa-bowl.webp",
+      "image_alt": "Roasted sweet potato and black beans are topped with fresh diced kiwi and tomato salsa.",
       "ingredients": [
         "kiwi fruit",
         "sweet potato",
@@ -1473,6 +1505,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Pacific-inspired bowl pairing lightly seared wild tuna, creamy avocado, sweet-tart kiwi fruit, crisp cucumber, fragrant shiso leaf, and sesame brown rice.",
+      "image": "kiwi-fruit/kiwi-fruit-lunch-tuna-kiwi-avocado-shiso-rice-bowl.webp",
+      "image_alt": "Diced seared tuna, fresh kiwi, avocado, and cucumber sit on brown rice with shiso and sesame.",
       "ingredients": [
         "kiwi fruit",
         "tuna",
@@ -1576,6 +1610,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing no-cook green gazpacho blending crisp cucumber, creamy white beans, ripe kiwi fruit, spearmint, garlic, lemon, and fruity olive oil.",
+      "image": "kiwi-fruit/kiwi-fruit-lunch-emerald-cucumber-white-bean-kiwi-gazpacho.webp",
+      "image_alt": "Smooth green cucumber and kiwi gazpacho is topped with finely diced kiwi, toasted pumpkin seeds, and olive oil.",
       "ingredients": [
         "kiwi fruit",
         "cucumber",
@@ -1670,6 +1706,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Warm nutty barley and crisp-tender steamed asparagus tossed with fresh tarragon, lemon-olive oil, baby arugula, pistachios, and emerald kiwi fruit.",
+      "image": "kiwi-fruit/kiwi-fruit-lunch-barley-asparagus-kiwi-tarragon-salad.webp",
+      "image_alt": "Sliced green kiwi and chopped pistachios top pearl barley tossed with asparagus and tender arugula.",
       "ingredients": [
         "kiwi fruit",
         "barley",
@@ -1765,6 +1803,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Pan-seared tofu cubes and crisp red bell pepper piled over chopped romaine with diced kiwi fruit, ginger-lime sesame dressing, cilantro, and cashews.",
+      "image": "kiwi-fruit/kiwi-fruit-lunch-crispy-sesame-tofu-kiwi-bell-pepper-bowl.webp",
+      "image_alt": "Golden sesame tofu and red bell pepper sit over romaine with diced kiwi, cashews, and cilantro.",
       "ingredients": [
         "kiwi fruit",
         "tofu",
@@ -1868,6 +1908,8 @@
       "cook_minutes": 12,
       "servings": 4,
       "summary": "Quick-marinated lean beef naturally tenderized with grated kiwi fruit, seared with savory shiitake mushrooms, garlic, ginger, and scallions over brown rice.",
+      "image": "kiwi-fruit/kiwi-fruit-dinner-korean-kiwi-tenderized-beef-shiitake-rice.webp",
+      "image_alt": "Glossy sliced beef, shiitake mushrooms, and scallions top brown rice scattered with toasted sesame seeds.",
       "ingredients": [
         "kiwi fruit",
         "beef",
@@ -1972,6 +2014,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender garlic-olive oil baked salmon and roasted asparagus finished with a cool, bright relish of diced green kiwi fruit, creamy avocado, lime, and cilantro.",
+      "image": "kiwi-fruit/kiwi-fruit-dinner-baked-salmon-kiwi-avocado-cilantro-relish.webp",
+      "image_alt": "Baked salmon and roasted asparagus are served with fresh diced kiwi, avocado, and cilantro relish.",
       "ingredients": [
         "kiwi fruit",
         "salmon",
@@ -2069,6 +2113,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Golden chicken cutlets finished in a light pan glaze of pureed kiwi fruit, ginger, garlic, and lime, served with steamed broccoli and fluffy quinoa.",
+      "image": "kiwi-fruit/kiwi-fruit-dinner-kiwi-lime-glazed-chicken-broccoli-quinoa.webp",
+      "image_alt": "Kiwi and lime glazed chicken is served over warm quinoa with steamed broccoli and chopped cilantro.",
       "ingredients": [
         "kiwi fruit",
         "chicken",
@@ -2170,6 +2216,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Warm cumin-turmeric chickpeas and wilted baby spinach served over brown rice alongside a refreshing probiotic yogurt raita studded with diced kiwi fruit and spearmint.",
+      "image": "kiwi-fruit/kiwi-fruit-dinner-turmeric-chickpea-spinach-kiwi-mint-raita.webp",
+      "image_alt": "Turmeric chickpeas and wilted spinach are served with brown rice and a spoonful of kiwi mint raita.",
       "ingredients": [
         "kiwi fruit",
         "chickpeas",
@@ -2271,6 +2319,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Seared wild tuna plated over warm sauteed artichoke hearts and sweet fennel, drizzled with bright minced kiwi-fruit, lemon, oregano, and olive oil.",
+      "image": "kiwi-fruit/kiwi-fruit-dinner-seared-tuna-artichoke-fennel-kiwi-plate.webp",
+      "image_alt": "Sliced seared tuna lies over tender artichoke and fennel with minced kiwi dressing and toasted walnuts.",
       "ingredients": [
         "kiwi fruit",
         "tuna",
@@ -2367,6 +2417,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Golden seared tofu and crisp-tender baby bok choy tossed in a bright ginger-kiwi sesame glaze over fluffy toasted buckwheat groats with cashews.",
+      "image": "kiwi-fruit/kiwi-fruit-dinner-kiwi-ginger-tofu-bok-choy-buckwheat.webp",
+      "image_alt": "Glazed tofu and baby bok choy sit on toasted buckwheat with fresh kiwi slices and cashews.",
       "ingredients": [
         "kiwi fruit",
         "tofu",
@@ -2465,6 +2517,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Warm roasted cumin sweet potatoes and tender French lentils topped with a fresh no-cook green chutney of kiwi fruit, cilantro, ginger, lime, and pepitas.",
+      "image": "kiwi-fruit/kiwi-fruit-dinner-sweet-potato-lentil-kiwi-chutney-skillet.webp",
+      "image_alt": "Roasted sweet potato and green lentils are topped with chunky kiwi cilantro chutney and toasted pumpkin seeds.",
       "ingredients": [
         "kiwi fruit",
         "sweet potato",
@@ -2566,6 +2620,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Juicy thyme-seared chicken thighs and tender sweet yellow bell pepper simmered over creamy pearl barley and finished with fresh diced kiwi fruit and lemon.",
+      "image": "kiwi-fruit/kiwi-fruit-dinner-skillet-chicken-bell-pepper-kiwi-thyme-barley.webp",
+      "image_alt": "Creamy pearl barley with chicken and yellow bell peppers is finished with freshly diced kiwi.",
       "ingredients": [
         "kiwi fruit",
         "chicken",
@@ -2662,6 +2718,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Sweet littleneck clams steamed open in a fragrant garlic, tomato, and lemon-olive oil broth brightened off the heat with diced kiwi fruit and sweet basil, served with rye toast.",
+      "image": "kiwi-fruit/kiwi-fruit-dinner-steamed-clams-kiwi-garlic-basil-broth.webp",
+      "image_alt": "Open clams sit in garlic and tomato broth with diced kiwi, torn basil, and toasted rye.",
       "ingredients": [
         "kiwi fruit",
         "clams",
@@ -2759,6 +2817,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized rosemary Brussels sprouts and creamy cannellini beans brightened with sliced green kiwi fruit, toasted pepitas, and emerald pumpkin seed oil.",
+      "image": "kiwi-fruit/kiwi-fruit-dinner-roasted-brussels-white-beans-kiwi-pepita-oil.webp",
+      "image_alt": "Roasted Brussels sprouts and warm white beans are topped with quartered kiwi and toasted pumpkin seeds.",
       "ingredients": [
         "kiwi fruit",
         "brussels sprouts",
@@ -2863,6 +2923,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant silky green smoothie blending ripe kiwi fruit, baby spinach, frozen banana, cool spearmint, lime, oat milk, and cold-pressed flaxseed oil.",
+      "image": "kiwi-fruit/kiwi-fruit-smoothies-emerald-kiwi-spinach-banana-flax.webp",
+      "image_alt": "A clear glass holds a smooth bright green kiwi, spinach, and banana smoothie.",
       "ingredients": [
         "kiwi fruit",
         "spinach",
@@ -2947,6 +3009,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic strawberry-kiwi flavor elevated with live-culture plain kefir, ripe banana, omega-3 chia seeds, vanilla, and a touch of honey.",
+      "image": "kiwi-fruit/kiwi-fruit-smoothies-kiwi-strawberry-kefir-chia.webp",
+      "image_alt": "A clear glass holds a thick pink kiwi, strawberry, and kefir smoothie with fine berry flecks.",
       "ingredients": [
         "kiwi fruit",
         "strawberry",
@@ -3031,6 +3095,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ultra-creamy dairy-free green blend uniting ripe kiwi fruit, buttery avocado, crisp cucumber, coconut water, hemp hearts, lime, and sweet basil.",
+      "image": "kiwi-fruit/kiwi-fruit-smoothies-creamy-kiwi-avocado-cucumber-hemp.webp",
+      "image_alt": "A short clear glass holds a creamy bright green kiwi, avocado, and cucumber smoothie.",
       "ingredients": [
         "kiwi fruit",
         "avocado",
@@ -3115,6 +3181,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sustaining breakfast smoothie pairing sweet gold kiwi fruit, wild blueberries, thick yogurt, rolled oats, chia seeds, lemon balm, and almond milk.",
+      "image": "kiwi-fruit/kiwi-fruit-smoothies-gold-kiwi-blueberry-yogurt-oats.webp",
+      "image_alt": "A clear glass holds a frothy purple gold kiwi, blueberry, and yogurt oat smoothie.",
       "ingredients": [
         "kiwi fruit",
         "blueberry",
@@ -3199,6 +3267,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing catechin-rich smoothie blending chilled brewed green tea, sweet ripe pear, bright kiwi fruit, baby spinach, fresh ginger, and ground flaxseed.",
+      "image": "kiwi-fruit/kiwi-fruit-smoothies-kiwi-pear-ginger-green-tea.webp",
+      "image_alt": "A frothy emerald kiwi, pear, and ginger smoothie fills a plain clear glass.",
       "ingredients": [
         "kiwi fruit",
         "pear",
@@ -3285,6 +3355,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating warm-weather blend of fragrant cantaloupe cubes, ripe kiwi fruit, frozen banana, cool spearmint, hemp hearts, lime, and coconut water.",
+      "image": "kiwi-fruit/kiwi-fruit-smoothies-kiwi-cantaloupe-spearmint-coconut.webp",
+      "image_alt": "A short clear glass holds a frothy yellow-green kiwi, cantaloupe, and coconut water smoothie.",
       "ingredients": [
         "kiwi fruit",
         "cantaloupe",
@@ -3369,6 +3441,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp orchard-and-garden smoothie uniting green kiwi fruit, tart apple, hydrating celery, omega-3 walnuts, fresh ginger, lemon, and oat milk.",
+      "image": "kiwi-fruit/kiwi-fruit-smoothies-kiwi-apple-celery-walnut-vitality.webp",
+      "image_alt": "A pale green kiwi, apple, celery, and walnut smoothie fills a clear glass with light foam.",
       "ingredients": [
         "kiwi fruit",
         "apple",
@@ -3455,6 +3529,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Antioxidant-dense smoothie pairing sweet-tart kiwi fruit, frozen raspberries, pomegranate arils, creamy almond butter, chia seeds, vanilla, and almond milk.",
+      "image": "kiwi-fruit/kiwi-fruit-smoothies-kiwi-raspberry-pomegranate-almond.webp",
+      "image_alt": "A deep raspberry-colored kiwi, pomegranate, and almond butter smoothie fills a plain clear glass.",
       "ingredients": [
         "kiwi fruit",
         "raspberry",
@@ -3539,6 +3615,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunshiny anti-inflammatory smoothie blending gold kiwi fruit, juicy pineapple, light coconut milk, fresh ginger, ground flaxseed, turmeric, and black pepper.",
+      "image": "kiwi-fruit/kiwi-fruit-smoothies-gold-kiwi-pineapple-turmeric-pepper.webp",
+      "image_alt": "A golden pineapple, gold kiwi, and turmeric smoothie fills a plain clear glass.",
       "ingredients": [
         "kiwi fruit",
         "pineapple",
@@ -3623,6 +3701,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Caffeine-free red rooibos tea blended with sweet-tart kiwi fruit, dark blackberries, banana, unsalted pistachios, Ceylon cinnamon, and oat milk.",
+      "image": "kiwi-fruit/kiwi-fruit-smoothies-kiwi-blackberry-rooibos-pistachio.webp",
+      "image_alt": "A deep purple blackberry, kiwi, and rooibos smoothie fills a short clear glass.",
       "ingredients": [
         "kiwi fruit",
         "blackberry",
@@ -3708,6 +3788,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp bright-green morning press combining hydrating cucumber, celery stalks, sweet apple, ripe kiwi fruit, fresh lemon, and cool spearmint.",
+      "image": "kiwi-fruit/kiwi-fruit-juices-classic-emerald-kiwi-cucumber-celery-mint.webp",
+      "image_alt": "A clear glass holds bright green kiwi, cucumber, and celery juice with a light foam rim.",
       "ingredients": [
         "kiwi fruit",
         "cucumber",
@@ -3788,6 +3870,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lively emerald tonic pressed from ripe kiwi fruit, tart apple, tender baby spinach, cucumber, fiery fresh ginger, and bright lime juice.",
+      "image": "kiwi-fruit/kiwi-fruit-juices-kiwi-green-apple-ginger-lime-zing.webp",
+      "image_alt": "A clear tumbler holds emerald green kiwi, apple, spinach, and lime juice with light foam.",
       "ingredients": [
         "kiwi fruit",
         "apple",
@@ -3868,6 +3952,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Golden-amber wellness juice marrying sweet carrots, juicy navel orange, bright kiwi fruit, fresh turmeric, ginger, and a pinch of black pepper.",
+      "image": "kiwi-fruit/kiwi-fruit-juices-kiwi-orange-carrot-turmeric-glow.webp",
+      "image_alt": "Bright orange carrot, kiwi, and turmeric juice fills a clear glass with a fine foam rim.",
       "ingredients": [
         "kiwi fruit",
         "carrot",
@@ -3950,6 +4036,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tropical-light strained juice uniting sweet pineapple, ripe kiwi fruit, crisp cucumber, fresh basil, lime, and chilled coconut water.",
+      "image": "kiwi-fruit/kiwi-fruit-juices-kiwi-pineapple-basil-coconut-refresher.webp",
+      "image_alt": "A clear tumbler holds light green pineapple, kiwi, and coconut water refresher over ice.",
       "ingredients": [
         "kiwi fruit",
         "pineapple",
@@ -4029,6 +4117,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mild, aromatic orchard press pairing sweet pear, soothing fennel bulb, ripe kiwi fruit, fresh lemon balm, ginger, and bright lemon.",
+      "image": "kiwi-fruit/kiwi-fruit-juices-kiwi-pear-fennel-lemon-balm-press.webp",
+      "image_alt": "A short clear glass holds pale green pear, fennel, and kiwi juice with light foam.",
       "ingredients": [
         "kiwi fruit",
         "pear",
@@ -4110,6 +4200,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant berry-fruit cooler combining juicy strawberries, ripe kiwi fruit, pomegranate arils, sweet apple, cool peppermint, and lime.",
+      "image": "kiwi-fruit/kiwi-fruit-juices-kiwi-strawberry-pomegranate-peppermint.webp",
+      "image_alt": "Bright ruby strawberry, kiwi, and pomegranate juice fills a clear glass with a thin frothy rim.",
       "ingredients": [
         "kiwi fruit",
         "strawberry",
@@ -4189,6 +4281,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-green botanical juice pressing seedless green grapes, ripe kiwi fruit, crisp cucumber, tender celery leaves, aromatic shiso, and lime.",
+      "image": "kiwi-fruit/kiwi-fruit-juices-green-grape-kiwi-celery-leaf-shiso-tonic.webp",
+      "image_alt": "A clear glass holds vivid green grape, kiwi, and celery-leaf juice with fine foam.",
       "ingredients": [
         "kiwi fruit",
         "grape",
@@ -4268,6 +4362,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Striking ruby-colored juice balancing earthy raw beetroot and sweet carrot with bright kiwi fruit, crisp apple, fresh ginger, and lemon.",
+      "image": "kiwi-fruit/kiwi-fruit-juices-kiwi-beetroot-apple-ginger-elixir.webp",
+      "image_alt": "Deep ruby kiwi, beetroot, and apple juice fills a clear glass with a lightly frothy surface.",
       "ingredients": [
         "kiwi fruit",
         "beetroot",
@@ -4350,6 +4446,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Calming caffeine-free infusion uniting brewed chamomile tea, juicy cantaloupe, ripe kiwi fruit, spearmint, lime, and a drop of floral honey.",
+      "image": "kiwi-fruit/kiwi-fruit-juices-kiwi-cantaloupe-chamomile-honey-cooler.webp",
+      "image_alt": "A clear glass holds yellow-green kiwi, cantaloupe, and chamomile cooler with a thin foam rim.",
       "ingredients": [
         "kiwi fruit",
         "cantaloupe",
@@ -4429,6 +4527,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp tea-house cooler blending chilled brewed black tea with juicy blueberries, ripe kiwi fruit, sweet apple, fresh basil, and bright lemon.",
+      "image": "kiwi-fruit/kiwi-fruit-juices-iced-black-tea-kiwi-blueberry-lemon-spritz.webp",
+      "image_alt": "A tall clear glass holds deep ruby blueberry and kiwi black tea spritz over ice.",
       "ingredients": [
         "kiwi fruit",
         "black tea",
