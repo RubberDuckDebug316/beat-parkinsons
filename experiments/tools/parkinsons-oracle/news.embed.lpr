@@ -41,7 +41,7 @@ function BuildCloudflareSnippet: String;
 begin
   Result :=
     '  <script>' + #10 +
-    '    if (location.protocol === ''https:'' && location.hostname.endsWith(''.github.io'')) {' + #10 +
+    '    if (location.protocol === ''https:'' && (location.hostname === ''parkinsonscookbook.com'' || location.hostname === ''www.parkinsonscookbook.com'')) {' + #10 +
     '      const beacon = document.createElement(''script'');' + #10 +
     '      beacon.type = ''module'';' + #10 +
     '      beacon.src = ''https://static.cloudflareinsights.com/beacon.min.js'';' + #10 +
