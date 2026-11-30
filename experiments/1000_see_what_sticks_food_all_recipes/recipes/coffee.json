@@ -11,6 +11,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead creamy rolled oats soaked in cooled brewed coffee, milk, chia seeds, and cinnamon, topped with sliced ripe banana.",
+      "image": "coffee/coffee-breakfast-overnight-oats.webp",
+      "image_alt": "A glass jar of creamy coffee overnight oats topped with a layer of sliced banana.",
       "ingredients": [
         "coffee",
         "oats",
@@ -95,6 +97,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Cozy stovetop rolled oats cooked right in freshly brewed coffee and milk, finished with dark chocolate shavings and chopped walnuts.",
+      "image": "coffee/coffee-breakfast-mocha-porridge.webp",
+      "image_alt": "A bowl of creamy mocha oatmeal topped with melting dark chocolate and chopped walnuts.",
       "ingredients": [
         "coffee",
         "oats",
@@ -172,6 +176,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Crisp whole-grain toast layered with creamy ricotta, thin pear slices, and a warm 2-minute brewed coffee-honey syrup.",
+      "image": "coffee/coffee-breakfast-ricotta-toast.webp",
+      "image_alt": "Whole grain toast spread with ricotta and layered with pear slices, glossy coffee-honey glaze, and cinnamon.",
       "ingredients": [
         "coffee",
         "whole grain bread",
@@ -250,6 +256,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook espresso-like chia pudding made with cooled brewed coffee, oat milk, vanilla, and sweet berries.",
+      "image": "coffee/coffee-breakfast-chia-pudding.webp",
+      "image_alt": "Chilled coffee chia pudding in a ceramic bowl topped with a handful of fresh blueberries.",
       "ingredients": [
         "coffee",
         "chia seed",
@@ -327,6 +335,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender blender oat pancakes infused with cooled brewed coffee and warm cinnamon, served with yogurt and sliced banana.",
+      "image": "coffee/coffee-breakfast-oat-pancakes.webp",
+      "image_alt": "A stack of warm golden coffee and oat pancakes on a simple stoneware plate.",
       "ingredients": [
         "coffee",
         "oats",
@@ -412,6 +422,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Deep, earthy black bean soup simmered with brewed coffee, onion, garlic, cumin, and vegetable broth for rich smoky body.",
+      "image": "coffee/coffee-lunch-black-bean-soup.webp",
+      "image_alt": "A bowl of thick dark black bean soup with whole softened beans in a velvety broth.",
       "ingredients": [
         "coffee",
         "black beans",
@@ -498,6 +510,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender cooked beets, baby spinach, toasted walnuts, and tangy goat cheese dressed in a silky brewed coffee balsamic vinaigrette.",
+      "image": "coffee/coffee-lunch-balsamic-beet-salad.webp",
+      "image_alt": "Baby spinach salad with cubed roasted beets, toasted walnuts, crumbled goat cheese, and a glossy dressing.",
       "ingredients": [
         "coffee",
         "beet",
@@ -582,6 +596,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Sweet carrots roasted in a glossy brewed coffee and maple glaze, piled over warm green lentils and baby greens.",
+      "image": "coffee/coffee-lunch-glazed-carrot-lentil-bowl.webp",
+      "image_alt": "Glazed roasted carrot slices piled over warm green lentils and baby spinach in a bowl.",
       "ingredients": [
         "coffee",
         "carrot",
@@ -667,6 +683,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Savory cremini mushrooms deglazed with brewed coffee, garlic, and rosemary over tender cooked farro and wilted greens.",
+      "image": "coffee/coffee-lunch-farro-mushroom-bowl.webp",
+      "image_alt": "A grain bowl of tender farro, sautéed cremini mushrooms, and wilted baby spinach.",
       "ingredients": [
         "coffee",
         "mushroom",
@@ -752,6 +770,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Warm cumin chickpeas glazed in a splash of brewed coffee and served over fluffy quinoa, roasted sweet potato, and crisp greens.",
+      "image": "coffee/coffee-lunch-chickpea-quinoa-bowl.webp",
+      "image_alt": "A bowl of warm quinoa and orange sweet potato cubes topped with glossy cumin chickpeas.",
       "ingredients": [
         "coffee",
         "chickpea",
@@ -836,6 +856,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Tender boneless chicken thighs simmered in a glossy pan sauce of brewed coffee, balsamic vinegar, garlic, and rosemary.",
+      "image": "coffee/coffee-dinner-balsamic-chicken.webp",
+      "image_alt": "Cooked chicken thighs coated with a dark, glossy coffee balsamic glaze on a ceramic plate.",
       "ingredients": [
         "coffee",
         "chicken",
@@ -919,6 +941,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Seared pork tenderloin medallions finished in a traditional lightened Southern red-eye pan gravy made with freshly brewed coffee and broth.",
+      "image": "coffee/coffee-dinner-red-eye-gravy-pork.webp",
+      "image_alt": "Seared pork medallions spooned with shiny brown coffee gravy and tender sliced onion.",
       "ingredients": [
         "coffee",
         "pork tenderloin",
@@ -1004,6 +1028,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Hearty, gently spiced lean turkey and kidney bean chili enriched with brewed coffee and crushed tomatoes for slow-cooked depth in 30 minutes.",
+      "image": "coffee/coffee-dinner-beef-bean-chili.webp",
+      "image_alt": "Thick red turkey chili with crumbled turkey and whole kidney beans in a warm bowl.",
       "ingredients": [
         "coffee",
         "ground turkey",
@@ -1089,6 +1115,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky baked salmon fillets brushed with a savory-sweet glaze of brewed coffee, soy sauce, and maple syrup alongside tender green beans.",
+      "image": "coffee/coffee-dinner-glazed-salmon.webp",
+      "image_alt": "Glossy coffee maple salmon served on a stoneware plate beside tender baked green beans.",
       "ingredients": [
         "coffee",
         "salmon",
@@ -1175,6 +1203,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Comforting creamy cornmeal polenta crowned with velvety mushrooms simmered in brewed coffee, garlic, vegetable broth, and rosemary.",
+      "image": "coffee/coffee-dinner-mushroom-polenta.webp",
+      "image_alt": "A bowl of creamy golden polenta topped with sliced mushrooms coated in dark rosemary gravy.",
       "ingredients": [
         "coffee",
         "mushroom",
@@ -1260,6 +1290,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Thick, energizing cafe-style smoothie blending chilled brewed coffee, frozen banana, creamy peanut butter, milk, and cinnamon.",
+      "image": "coffee/coffee-smoothie-banana-peanut-butter.webp",
+      "image_alt": "A clear glass of creamy tan coffee and banana smoothie with a frothy surface.",
       "ingredients": [
         "coffee",
         "banana",
@@ -1329,6 +1361,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sustaining morning latte smoothie made with chilled brewed coffee, rolled oats, Greek yogurt, vanilla, and sweet dates.",
+      "image": "coffee/coffee-smoothie-oats-cinnamon.webp",
+      "image_alt": "A glass of silky cold coffee and oat smoothie with a softly frothy tan surface.",
       "ingredients": [
         "coffee",
         "oats",
@@ -1411,6 +1445,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich antioxidant-packed smoothie combining chilled brewed coffee, frozen dark sweet cherries, dark chocolate, and almond milk.",
+      "image": "coffee/coffee-smoothie-cherry-mocha.webp",
+      "image_alt": "A clear glass of thick purple-brown coffee and cherry smoothie with a creamy surface.",
       "ingredients": [
         "coffee",
         "cherry",
@@ -1487,6 +1523,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Aromatic Middle Eastern-inspired iced coffee smoothie with creamy almond butter, Medjool date, oat milk, and cardamom.",
+      "image": "coffee/coffee-smoothie-almond-date.webp",
+      "image_alt": "A glass of frothy tan coffee and almond butter smoothie with a light cardamom dusting.",
       "ingredients": [
         "coffee",
         "almond butter",
@@ -1562,6 +1600,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Wholesome, lightly spiced pumpkin-coffee smoothie blended with real pumpkin puree, milk, banana, cinnamon, and ginger.",
+      "image": "coffee/coffee-smoothie-pumpkin-spice.webp",
+      "image_alt": "A clear glass of thick pumpkin and coffee smoothie with a frothy warm orange surface.",
       "ingredients": [
         "coffee",
         "pumpkin",
@@ -1644,6 +1684,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp cafe favorite layering freshly squeezed orange juice, chilled strong brewed coffee, and sparkling water over ice.",
+      "image": "coffee/coffee-juice-orange-espresso-tonic.webp",
+      "image_alt": "An iced spritz with a dark coffee layer above bright orange juice in a clear glass.",
       "ingredients": [
         "coffee",
         "orange",
@@ -1706,6 +1748,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Traditional refreshing iced coffee-lemonade combining chilled brewed coffee, freshly squeezed lemon juice, honey, and mint.",
+      "image": "coffee/coffee-juice-mazagran-lemon.webp",
+      "image_alt": "A tall glass of dark amber lemon coffee cooler over ice with fresh spearmint leaves.",
       "ingredients": [
         "coffee",
         "lemon",
@@ -1776,6 +1820,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Tropical cafe press pairing sweet golden pineapple juice with chilled brewed coffee and a crisp squeeze of lime.",
+      "image": "coffee/coffee-juice-pineapple-cooler.webp",
+      "image_alt": "A tall glass of iced pineapple and coffee cooler with a lightly frothy amber surface.",
       "ingredients": [
         "coffee",
         "pineapple",
@@ -1837,6 +1883,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ruby-toned sparkling coffee mocktail pairing chilled brewed coffee, unsweetened tart cherry juice, grated ginger, and fizz.",
+      "image": "coffee/coffee-juice-tart-cherry-spritz.webp",
+      "image_alt": "A clear glass of sparkling cherry and coffee tonic with clear ice and rich ruby color.",
       "ingredients": [
         "coffee",
         "cherry",
@@ -1906,6 +1954,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Orchard-fresh chilled drink mixing pure pressed apple cider, strong brewed coffee, cinnamon, and a bright drop of lemon.",
+      "image": "coffee/coffee-juice-spiced-apple-cooler.webp",
+      "image_alt": "A glass of iced amber apple cider and coffee with a softly speckled cinnamon finish.",
       "ingredients": [
         "coffee",
         "apple",
@@ -1974,6 +2024,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Creamy stovetop rolled oats simmered with brewed coffee, mashed banana, cinnamon, melted 70% dark chocolate, and cold-pressed walnut oil.",
+      "image": "coffee/coffee-syn-breakfast-coffee-banana-dark-choc-cinnamon-oats.webp",
+      "image_alt": "A bowl of thick chocolate coffee oatmeal with a glossy swirl of walnut oil.",
       "ingredients": [
         "coffee",
         "banana",
@@ -2059,6 +2111,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Nutty quick-cooking pearl barley gently simmered with a splash of coffee and grated ginger, crowned with sweet blueberries and flaxseed oil.",
+      "image": "coffee/coffee-syn-breakfast-coffee-blueberry-barley-ginger-porridge.webp",
+      "image_alt": "A bowl of creamy coffee barley porridge topped with fresh blueberries and a sheen of flaxseed oil.",
       "ingredients": [
         "coffee",
         "barley",
@@ -2142,6 +2196,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cloud-soft ricotta swirled with a spoonful of cooled espresso, orange zest, a tiny pinch of clove, quartered cherries, and fruity olive oil.",
+      "image": "coffee/coffee-syn-breakfast-coffee-orange-clove-ricotta-bowl.webp",
+      "image_alt": "A bowl of fluffy espresso ricotta topped with cut dark cherries and a drizzle of olive oil.",
       "ingredients": [
         "coffee",
         "orange",
@@ -2219,6 +2275,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Tender banana-oat griddle cakes scented with brewed coffee, cinnamon, and ground anise seed, cooked gently in sunflower oil and served with raspberries.",
+      "image": "coffee/coffee-syn-breakfast-coffee-anise-cinnamon-banana-griddle-cakes.webp",
+      "image_alt": "Golden banana oat griddle cakes topped with softly crushed raspberries and their ruby juices.",
       "ingredients": [
         "coffee",
         "banana",
@@ -2310,6 +2368,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Make-ahead creamy overnight oats uniting chilled coffee, golden turmeric, a tiny pinch of black pepper, cinnamon, dark chocolate, and pumpkin seed oil.",
+      "image": "coffee/coffee-syn-breakfast-coffee-turmeric-black-pepper-golden-mocha-oats.webp",
+      "image_alt": "A jar of creamy golden overnight oats topped with dark chocolate shavings and pumpkin seed oil.",
       "ingredients": [
         "coffee",
         "turmeric",
@@ -2400,6 +2460,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender pan-simmered diced chicken gently seasoned with finely ground coffee, cumin, cinnamon, orange juice, cilantro, and olive oil over pearl barley.",
+      "image": "coffee/coffee-syn-lunch-coffee-rubbed-chicken-orange-cilantro-barley.webp",
+      "image_alt": "Coffee-spiced chicken pieces over warm pearl barley with glossy glaze and chopped cilantro.",
       "ingredients": [
         "coffee",
         "chicken",
@@ -2489,6 +2551,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Tender shredded chicken salad tossed with a warm-reduced coffee-cherry drizzle, finely diced celery stalk, fresh tarragon, black pepper, and walnut oil.",
+      "image": "coffee/coffee-syn-lunch-coffee-cherry-walnut-oil-chicken-salad.webp",
+      "image_alt": "Shredded chicken and diced celery tossed with dark glossy cherry pieces and chopped tarragon.",
       "ingredients": [
         "coffee",
         "cherry",
@@ -2573,6 +2637,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Silky smoky-rich black bean soup enhanced with brewed coffee, diced celery stalk, cumin, a touch of dark chocolate, cilantro, and olive oil.",
+      "image": "coffee/coffee-syn-lunch-coffee-cumin-dark-choc-black-bean-soup.webp",
+      "image_alt": "A bowl of smooth dark black bean soup topped with a small scattering of fresh cilantro.",
       "ingredients": [
         "coffee",
         "celery stalk",
@@ -2671,6 +2737,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Flaky baked salmon lightly dusted with finely ground coffee, crushed fennel seed, and black pepper, served alongside sweet orange and celery stalk salad.",
+      "image": "coffee/coffee-syn-lunch-coffee-salmon-fennel-orange-olive-plate.webp",
+      "image_alt": "Baked salmon with a dark coffee and fennel crust beside a salad of orange segments and celery.",
       "ingredients": [
         "coffee",
         "salmon",
@@ -2755,6 +2823,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Warm comforting lunch tossing tender sweet potato cubes and pearl barley with a subtle coffee-cinnamon glaze, minced sage, thyme, and walnut oil.",
+      "image": "coffee/coffee-syn-lunch-coffee-sage-roasted-sweet-potato-barley.webp",
+      "image_alt": "A warm bowl of glossy diced sweet potato, pearl barley, finely minced sage, and thyme.",
       "ingredients": [
         "coffee",
         "barley",
@@ -2838,6 +2908,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Gentle homestyle mole-inspired turkey simmered with brewed coffee, 70% dark chocolate, cumin, cinnamon, a mild pinch of cayenne, and sunflower oil.",
+      "image": "coffee/coffee-syn-dinner-coffee-dark-choc-turkey-cumin-mole-bowl.webp",
+      "image_alt": "Crumbled turkey in a smooth dark mole sauce spooned over a bed of tender grains.",
       "ingredients": [
         "coffee",
         "dark chocolate",
@@ -2928,6 +3000,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender diced chicken braised in a velvety splash of brewed coffee and broth with halved red grapes, minced rosemary, celery stalk, black pepper, and olive oil.",
+      "image": "coffee/coffee-syn-dinner-coffee-braised-chicken-rosemary-grape-skillet.webp",
+      "image_alt": "Coffee-braised chicken with halved red grapes and diced celery over a bowl of cooked barley.",
       "ingredients": [
         "coffee",
         "chicken",
@@ -3019,6 +3093,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Moist baked salmon glazed with a delicate reduction of brewed coffee, fresh orange juice, grated ginger, a floral whisper of Sichuan pepper, and rice bran oil.",
+      "image": "coffee/coffee-syn-dinner-coffee-ginger-sichuan-rice-bran-salmon.webp",
+      "image_alt": "Coffee and ginger glazed salmon with ribbons of fresh shiso on a ceramic plate.",
       "ingredients": [
         "coffee",
         "salmon",
@@ -3102,6 +3178,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Hearty vegetarian stew simmering tender lentils with diced celery stalk, brewed coffee, fresh thyme, sage, black pepper, and cold-pressed walnut oil.",
+      "image": "coffee/coffee-syn-dinner-coffee-lentil-thyme-sage-shepherd-bowl.webp",
+      "image_alt": "A bowl of hearty braised lentils and diced celery with a sheen of walnut oil.",
       "ingredients": [
         "coffee",
         "celery stalk",
@@ -3201,6 +3279,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Velvety pan-braised butternut squash and dark cherries glazed with brewed coffee, tangy sumac, and cinnamon over warm barley with pumpkin seed oil.",
+      "image": "coffee/coffee-syn-dinner-coffee-sumac-cherry-roasted-squash-barley.webp",
+      "image_alt": "Warm pearl barley with glossy butternut squash cubes, dark cherry halves, and a dusting of sumac.",
       "ingredients": [
         "coffee",
         "barley",
@@ -3284,6 +3364,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Smooth morning pick-me-up blending chilled brewed coffee, frozen banana, wild blueberries, ground cinnamon, and cold-pressed flaxseed oil.",
+      "image": "coffee/coffee-syn-smoothie-coffee-banana-blueberry-flax-smoothie.webp",
+      "image_alt": "A glass of thick mauve coffee and blueberry smoothie with a lightly speckled, frothy surface.",
       "ingredients": [
         "coffee",
         "banana",
@@ -3359,6 +3441,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety cafe-style shake uniting chilled coffee, frozen dark cherries, finely chopped 70% dark chocolate, grated ginger, and walnut oil.",
+      "image": "coffee/coffee-syn-smoothie-coffee-dark-choc-cherry-walnut-smoothie.webp",
+      "image_alt": "A clear glass of thick cherry, coffee, and chocolate smoothie with a frothy cocoa-brown surface.",
       "ingredients": [
         "coffee",
         "cherry",
@@ -3435,6 +3519,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy Mediterranean cafe blend pairing chilled coffee, peeled sweet orange, frozen banana, cinnamon, and a silky teaspoon of mild olive oil.",
+      "image": "coffee/coffee-syn-smoothie-coffee-orange-cinnamon-olive-oil-smoothie.webp",
+      "image_alt": "A glass of creamy orange and coffee smoothie with a light, tan foam on top.",
       "ingredients": [
         "coffee",
         "orange",
@@ -3510,6 +3596,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sustaining golden latte shake blending chilled coffee, soft cooked barley, frozen banana, turmeric, grated ginger, black pepper, and sunflower oil.",
+      "image": "coffee/coffee-syn-smoothie-coffee-turmeric-ginger-pepper-barley-smoothie.webp",
+      "image_alt": "A glass of thick turmeric and coffee barley smoothie with a soft golden color.",
       "ingredients": [
         "coffee",
         "barley",
@@ -3599,6 +3687,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp berry-coffee refresher blending chilled coffee, frozen raspberries, fresh spearmint, 70% dark chocolate, and roasted pumpkin seed oil.",
+      "image": "coffee/coffee-syn-smoothie-coffee-raspberry-spearmint-pumpkin-oil-smoothie.webp",
+      "image_alt": "A clear glass of thick raspberry and coffee smoothie with a deep reddish-brown surface.",
       "ingredients": [
         "coffee",
         "raspberry",
@@ -3676,6 +3766,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp European cafe favorite layering chilled brewed coffee with fresh-squeezed orange juice, grated ginger, and a light dusting of cinnamon.",
+      "image": "coffee/coffee-syn-juice-coffee-orange-cinnamon-ginger-tonic.webp",
+      "image_alt": "A clear glass of orange and ginger cafe tonic with a dark layer of coffee floating on top.",
       "ingredients": [
         "coffee",
         "orange",
@@ -3738,6 +3830,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hong Kong yuenyeung-inspired chilled press blending mild black tea, smooth coffee, strained dark cherry nectar, and a warm pinch of clove.",
+      "image": "coffee/coffee-syn-juice-coffee-cherry-clove-black-tea-cooler.webp",
+      "image_alt": "A clear glass of cool dark cherry, tea, and coffee press with a deep mahogany color.",
       "ingredients": [
         "coffee",
         "black tea",
@@ -3807,6 +3901,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Surprisingly delicate chilled tonic uniting mild cold coffee with strained sweet cantaloupe nectar, a hint of anise seed, and spearmint.",
+      "image": "coffee/coffee-syn-juice-coffee-cantaloupe-anise-spearmint-cooler.webp",
+      "image_alt": "A clear glass of smooth amber cantaloupe and coffee cooler with a translucent finish.",
       "ingredients": [
         "coffee",
         "cantaloupe",
@@ -3869,6 +3965,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-dark cold-brew style refresher mixing mild chilled coffee with strained blueberry, red grape, and fragrant lemon balm juice.",
+      "image": "coffee/coffee-syn-juice-coffee-blueberry-lemon-balm-grape-press.webp",
+      "image_alt": "A glass of deep burgundy pressed blueberry, grape, and coffee with a clear surface.",
       "ingredients": [
         "coffee",
         "blueberry",
@@ -3931,6 +4029,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Smooth chilled tonic inspired by Italian caffe d'orzo, blending chilled coffee, strained barley water, cinnamon, golden turmeric, and a tiny pinch of black pepper.",
+      "image": "coffee/coffee-syn-juice-coffee-barley-water-cinnamon-turmeric-press.webp",
+      "image_alt": "A clear glass of silky coffee and barley water tonic with an even golden-brown color.",
       "ingredients": [
         "coffee",
         "barley",

@@ -11,6 +11,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soothing coastal morning congee simmering cooked brown rice in savory clam-juice broth with grated ginger, sweet carrot, tender minced baby clams, celery leaf, and toasted sesame oil.",
+      "image": "clams/clams-breakfast-ginger-scallion-congee.webp",
+      "image_alt": "A warm bowl of brown rice congee holds minced clams and grated carrot, topped with scallions and celery leaves.",
       "ingredients": [
         "clams",
         "brown rice",
@@ -111,6 +113,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Cloud-soft morning scrambled eggs gently folded with tender minced baby clams, sweet diced bell pepper, wilted baby arugula, fragrant tarragon, thyme, and olive oil.",
+      "image": "clams/clams-breakfast-tarragon-soft-egg-scramble.webp",
+      "image_alt": "Soft scrambled eggs are folded with minced clams, wilted arugula, yellow pepper, and ribbons of fresh tarragon.",
       "ingredients": [
         "clams",
         "egg",
@@ -203,6 +207,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Creamy coastal savory oats simmered with finely minced celery stalk, crushed fennel seed, fresh thyme, tender chopped baby clams, bright celery leaf, and extra-virgin olive oil.",
+      "image": "clams/clams-breakfast-savory-oat-fennel-porridge.webp",
+      "image_alt": "A bowl of creamy savory oats holds chopped baby clams and celery with cracked pepper and fresh celery leaves.",
       "ingredients": [
         "clams",
         "oats",
@@ -302,6 +308,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender diced sweet potatoes, carrot, and sweet red bell pepper warmed with golden turmeric, thyme, and olive oil, finished with plump chopped baby clams and fresh cilantro.",
+      "image": "clams/clams-breakfast-turmeric-potato-clam-hash.webp",
+      "image_alt": "A plate of turmeric sweet potato hash holds chopped baby clams, diced carrot, red pepper, and fresh cilantro.",
       "ingredients": [
         "clams",
         "sweet potato",
@@ -399,6 +407,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Soft French-style savory buckwheat pancakes folded around sautéed button mushrooms, fresh thyme, baby arugula, and delicately warmed minced baby clams.",
+      "image": "clams/clams-breakfast-buckwheat-arugula-clam-crepes.webp",
+      "image_alt": "Two folded buckwheat crepes show a filling of sautéed mushrooms, minced clams, and wilted green arugula.",
       "ingredients": [
         "clams",
         "buckwheat groats",
@@ -498,6 +508,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Mediterranean breakfast skillet poaching soft eggs in a fragrant saffron, fennel seed, red bell pepper, and crushed tomato sauce dotted with tender baby clams and fresh basil.",
+      "image": "clams/clams-breakfast-saffron-tomato-baked-eggs.webp",
+      "image_alt": "Two soft-set eggs sit in thick saffron-tomato sauce dotted with chopped baby clams and torn basil.",
       "ingredients": [
         "clams",
         "egg",
@@ -596,6 +608,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "No-stove morning tartine spreading warm whole-grain toast with lemon-avocado mash, tender chilled minced baby clams, cool diced cucumber, fresh cilantro, celery leaf, and ruby sumac.",
+      "image": "clams/clams-breakfast-avocado-sumac-clam-toast.webp",
+      "image_alt": "Whole-grain toast is thickly spread with mashed avocado, minced baby clams, diced cucumber, and a dusting of sumac.",
       "ingredients": [
         "clams",
         "avocado",
@@ -702,6 +716,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Light, custardy spring frittata studded with tender steamed asparagus tips, diced red bell pepper, fresh sweet basil, thyme, and delicate minced baby clams.",
+      "image": "clams/clams-breakfast-asparagus-basil-clam-frittata.webp",
+      "image_alt": "Two golden frittata wedges show asparagus tips, diced red pepper, minced baby clams, and torn green basil.",
       "ingredients": [
         "clams",
         "egg",
@@ -795,6 +811,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Traditional Japanese-inspired breakfast chazuke pouring warm ginger-miso clam broth over fluffy brown rice with shredded carrot, tender baby clams, toasted sesame oil, and fragrant green shiso.",
+      "image": "clams/clams-breakfast-japanese-shiso-clam-miso-rice.webp",
+      "image_alt": "Brown rice with chopped baby clams and thinly shredded carrot sits in ginger-miso broth topped with shiso ribbons.",
       "ingredients": [
         "clams",
         "brown rice",
@@ -888,6 +906,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Velvety cubes of sweet butternut squash and finely diced celery sautéed in olive oil with fresh sage and thyme, finished with juicy chopped baby clams.",
+      "image": "clams/clams-breakfast-butternut-sage-clam-skillet.webp",
+      "image_alt": "Orange butternut squash cubes, chopped baby clams, and diced celery are tossed with fresh sage and thyme.",
       "ingredients": [
         "clams",
         "butternut squash",
@@ -980,6 +1000,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Tender French-style rolled omelet filled with finely chopped steamed broccoli, sweet dill seed, fresh tarragon, wilted baby arugula, and delicately warmed minced baby clams.",
+      "image": "clams/clams-breakfast-broccoli-dill-clam-omelet.webp",
+      "image_alt": "A folded golden omelet reveals a filling of finely chopped broccoli, wilted arugula, minced clams, and fresh tarragon.",
       "ingredients": [
         "clams",
         "egg",
@@ -1070,6 +1092,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Plump cooked pearl barley gently simmered with grated carrot, finely diced celery, aromatic bay leaf, savory clam juice, tender baby clams, olive oil, and bright celery leaves.",
+      "image": "clams/clams-breakfast-barley-celery-clam-porridge.webp",
+      "image_alt": "Plump pearl barley and chopped baby clams fill a bowl with grated carrot, diced celery, and fresh celery leaves.",
       "ingredients": [
         "clams",
         "barley",
@@ -1168,6 +1192,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Iberian coastal breakfast skillet warming lightly smashed chickpeas, diced red bell pepper, sweet paprika, and ground cumin in olive oil before folding in tender baby clams and cilantro.",
+      "image": "clams/clams-breakfast-smoked-paprika-chickpea-clam-hash.webp",
+      "image_alt": "Lightly smashed chickpeas, chopped baby clams, and red pepper are mixed in a paprika hash topped with cilantro.",
       "ingredients": [
         "clams",
         "chickpeas",
@@ -1267,6 +1293,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Lowcountry-inspired morning bowl of velvety cashew-enriched cornmeal polenta topped with sautéed button mushrooms, fresh thyme, celery leaf, and tender chopped baby clams.",
+      "image": "clams/clams-breakfast-cashew-cream-clam-grits.webp",
+      "image_alt": "Chopped baby clams and sautéed button mushrooms sit over creamy yellow grits with a scattering of fresh celery leaves.",
       "ingredients": [
         "clams",
         "cashew",
@@ -1367,6 +1395,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Light golden breakfast fritters combining finely minced baby clams, squeezed grated zucchini, sweet carrot, crushed fennel seed, fresh spearmint, and cilantro seared in olive oil.",
+      "image": "clams/clams-breakfast-zucchini-spearmint-clam-patties.webp",
+      "image_alt": "Golden zucchini and minced clam fritters flecked with carrot and herbs sit on a plate with a lemon wedge.",
       "ingredients": [
         "clams",
         "carrot",
@@ -1473,6 +1503,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Mediterranean breakfast bowls pairing sautéed water-packed artichoke hearts, sweet red bell pepper, fresh rosemary, baby arugula, and minced baby clams crowned with soft poached eggs.",
+      "image": "clams/clams-breakfast-rosemary-artichoke-clam-eggs.webp",
+      "image_alt": "A soft poached egg tops a bowl of chopped baby clams, tender artichoke hearts, red pepper, and wilted arugula.",
       "ingredients": [
         "clams",
         "egg",
@@ -1564,6 +1596,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Classic creamy New England chowder reimagined completely dairy-free with silky blended cashew cream, diced potatoes, sweet carrot, celery stalk, fresh thyme, bay leaf, and tender baby clams.",
+      "image": "clams/clams-lunch-dairy-free-cashew-clam-chowder.webp",
+      "image_alt": "Creamy cashew chowder holds diced potatoes, chopped baby clams, carrot, and celery with delicate flecks of thyme.",
       "ingredients": [
         "clams",
         "cashew",
@@ -1672,6 +1706,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Zesty clear tomato-broth Manhattan clam soup brimming with diced sweet carrots, celery stalk, red bell pepper, crushed fennel seed, bay leaf, fresh basil, and plump chopped baby clams.",
+      "image": "clams/clams-lunch-manhattan-tomato-fennel-clam-soup.webp",
+      "image_alt": "Chopped baby clams, diced carrots, celery, and red pepper sit in a bright tomato broth with torn basil.",
       "ingredients": [
         "clams",
         "carrot",
@@ -1786,6 +1822,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing coastal grain salad tossing tender chilled baby clams and cooked pearl barley with diced cucumber, red bell pepper, fresh spearmint, cilantro, ground sumac, and olive oil.",
+      "image": "clams/clams-lunch-mediterranean-barley-clam-salad.webp",
+      "image_alt": "Pearl barley and chopped baby clams are tossed with diced cucumber, red pepper, and fresh herbs.",
       "ingredients": [
         "clams",
         "barley",
@@ -1891,6 +1929,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Steaming Asian-inspired coastal noodle bowl simmering sweet carrot, tender broccoli florets, and grated ginger in savory clam broth poured over soft rice noodles with baby clams and cilantro.",
+      "image": "clams/clams-lunch-ginger-sesame-clam-rice-noodle-bowl.webp",
+      "image_alt": "Rice noodles, broccoli, shredded carrot, and chopped clams sit in a bowl of ginger broth topped with cilantro.",
       "ingredients": [
         "clams",
         "carrot",
@@ -1991,6 +2031,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Golden coastal corn-and-clam chowder gently thickened with unsweetened oat milk, sweet red bell pepper, celery stalk, turmeric, fresh thyme, bay leaf, and tender baby clams.",
+      "image": "clams/clams-lunch-oat-cream-corn-clam-chowder.webp",
+      "image_alt": "Creamy golden corn chowder holds chopped baby clams, sweet yellow kernels, diced red pepper, celery, and thyme.",
       "ingredients": [
         "clams",
         "bell pepper",
@@ -2106,6 +2148,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Mediterranean bistro lunch tossing peppery baby arugula and sweet orange segments in roasted walnut oil, crowned with warm fennel-scented baby clams and toasted sliced almonds.",
+      "image": "clams/clams-lunch-warm-arugula-orange-clam-salad.webp",
+      "image_alt": "Peppery arugula and orange segments are topped with warm chopped baby clams and slices of toasted almond.",
       "ingredients": [
         "clams",
         "arugula",
@@ -2197,6 +2241,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Coastal Lisbon-style lunch bowl simmering drained chickpeas, sweet red bell pepper, ground cumin, bay leaf, and olive oil in savory clam broth finished with tender baby clams and cilantro.",
+      "image": "clams/clams-lunch-portuguese-chickpea-clam-stew.webp",
+      "image_alt": "Chickpeas, diced red pepper, and chopped baby clams fill a shallow bowl of golden stew with chopped cilantro.",
       "ingredients": [
         "clams",
         "chickpeas",
@@ -2296,6 +2342,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Bright, hydrating golden broth simmering finely grated carrot, minced celery stalk, fresh ginger, ground turmeric, cracked black pepper, and olive oil with tender minced baby clams and celery leaf.",
+      "image": "clams/clams-lunch-turmeric-carrot-clam-broth.webp",
+      "image_alt": "A bowl of golden ginger-turmeric broth holds finely grated carrot, diced celery, and minced baby clams.",
       "ingredients": [
         "clams",
         "carrot",
@@ -2396,6 +2444,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool coastal salad wraps tossing minced baby clams with mashed ripe avocado, peeled diced cucumber, finely minced celery stalk, shredded carrot, fresh tarragon, and olive oil.",
+      "image": "clams/clams-lunch-avocado-cucumber-clam-lettuce-wraps.webp",
+      "image_alt": "Three butter lettuce cups hold a creamy avocado and minced clam filling with diced cucumber and grated carrot.",
       "ingredients": [
         "clams",
         "cucumber",
@@ -2501,6 +2551,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Earthy coastal grain pilaf sautéing sliced button mushrooms, fresh thyme, and rosemary in olive oil, folded with warm buckwheat groats, tender chopped baby clams, and celery leaves.",
+      "image": "clams/clams-lunch-buckwheat-mushroom-clam-pilaf.webp",
+      "image_alt": "A bowl of buckwheat pilaf holds sliced button mushrooms and chopped baby clams topped with bright celery leaves.",
       "ingredients": [
         "clams",
         "buckwheat groats",
@@ -2591,6 +2643,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Korean miyeok-guk inspired restorative soup simmering tender rehydrated wakame seaweed, grated ginger, sweet carrot, toasted sesame oil, and soft baby clams alongside warm brown rice.",
+      "image": "clams/clams-lunch-korean-seaweed-ginger-clam-soup.webp",
+      "image_alt": "Dark wakame, brown rice, grated carrots, and chopped clams sit in a warm ginger broth with chopped cilantro.",
       "ingredients": [
         "clams",
         "brown rice",
@@ -2690,6 +2744,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Spoonable warm whole-wheat orzo tossed in lemony olive oil with chopped artichoke hearts, diced red bell pepper, cool cucumber, fresh basil, spearmint, and tender baby clams.",
+      "image": "clams/clams-lunch-greek-orzo-spearmint-clam-bowl.webp",
+      "image_alt": "Warm orzo is tossed with chopped baby clams, artichoke hearts, diced pepper and cucumber, and fresh herbs.",
       "ingredients": [
         "clams",
         "artichoke",
@@ -2798,6 +2854,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-toned lunch salad combining pre-cooked ruby beetroot, finely diced sweet apple, baby arugula, tender chilled baby clams, fresh tarragon, olive oil, and roasted walnut oil.",
+      "image": "clams/clams-lunch-beetroot-apple-clam-citrus-salad.webp",
+      "image_alt": "Diced ruby beetroot, pale apple cubes, and chopped baby clams sit over fresh arugula with chopped tarragon.",
       "ingredients": [
         "clams",
         "beetroot",
@@ -2894,6 +2952,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Silky coastal Kerala-inspired soup blooming aromatic curry leaves, fresh ginger, golden turmeric, and coriander seed with light coconut milk, grated carrot, tender baby clams, and cilantro.",
+      "image": "clams/clams-lunch-curry-leaf-coconut-clam-soup.webp",
+      "image_alt": "Golden coconut broth with chopped baby clams and grated carrot is finished with fresh cilantro in a stoneware bowl.",
       "ingredients": [
         "clams",
         "curry leaf",
@@ -3006,6 +3066,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Luxurious golden bisque blending tender butternut squash, soaked cashews, celery stalk, thyme, and precious saffron threads in savory clam broth, garnished with gently warmed baby clams.",
+      "image": "clams/clams-lunch-saffron-butternut-clam-bisque.webp",
+      "image_alt": "A bowl of silky orange butternut bisque holds a mound of minced baby clams with saffron and black pepper.",
       "ingredients": [
         "clams",
         "butternut squash",
@@ -3107,6 +3169,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Toasted whole-grain sourdough brushed with fruity olive oil and topped with tender sautéed asparagus tips, fresh basil, tarragon, warm minced baby clams, and toasted sliced almonds.",
+      "image": "clams/clams-lunch-roasted-asparagus-almond-clam-toast.webp",
+      "image_alt": "Thick whole-grain sourdough toast holds chopped baby clams, tender asparagus tips, torn herbs, and slices of toasted almond.",
       "ingredients": [
         "clams",
         "asparagus",
@@ -3209,6 +3273,8 @@
       "cook_minutes": 14,
       "servings": 4,
       "summary": "Italian vongole-inspired dinner tossing tender whole-wheat pasta with juicy baby clams, finely chopped broccoli, baby arugula, olive oil, thyme, a hint of cayenne, and sweet fresh basil.",
+      "image": "clams/clams-dinner-classic-olive-oil-herb-linguine.webp",
+      "image_alt": "Whole-wheat linguine is tossed with chopped baby clams, bright broccoli, wilted arugula, and torn fresh basil.",
       "ingredients": [
         "clams",
         "broccoli",
@@ -3316,6 +3382,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Festive golden dinner skillet simmering pre-cooked brown rice in saffron-infused clam broth with sweet red bell pepper, diced carrot, bay leaf, tender baby clams, and fresh cilantro.",
+      "image": "clams/clams-dinner-spanish-saffron-brown-rice-paella.webp",
+      "image_alt": "Golden saffron brown rice with chopped clams, bell peppers, and carrot is served on a plate scattered with cilantro.",
       "ingredients": [
         "clams",
         "brown rice",
@@ -3422,6 +3490,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant coastal pot steaming scrubbed littleneck clams (or easy canned baby clams) in crushed tomato, minced celery, fennel seed, rosemary, olive oil, a whisper of cayenne, and sweet basil.",
+      "image": "clams/clams-dinner-italian-steamed-littlenecks-fennel.webp",
+      "image_alt": "Opened littleneck clam shells nestle in a bowl of chunky red tomato and fennel broth with torn basil.",
       "ingredients": [
         "clams",
         "celery stalk",
@@ -3527,6 +3597,8 @@
       "cook_minutes": 16,
       "servings": 4,
       "summary": "Warm Algarve-style evening skillet uniting creamy chickpeas, sweet diced bell peppers, ground coriander seed, bay leaf, olive oil, and tender baby clams showered with fresh cilantro.",
+      "image": "clams/clams-dinner-portuguese-cataplana-chickpeas-clams.webp",
+      "image_alt": "A shallow bowl holds warm chickpeas, chopped baby clams, diced sweet peppers, and tomatoes topped with fresh cilantro.",
       "ingredients": [
         "clams",
         "chickpeas",
@@ -3633,6 +3705,8 @@
       "cook_minutes": 30,
       "servings": 4,
       "summary": "No-constant-stirring pearl barley risotto enriched with velvety dairy-free cashew cream, sautéed button mushrooms, fresh thyme, bright celery leaf, olive oil, and plump baby clams.",
+      "image": "clams/clams-dinner-creamy-cashew-mushroom-clam-risotto.webp",
+      "image_alt": "Creamy pearl barley risotto holds sautéed button mushrooms and chopped baby clams beneath a scattering of celery leaves.",
       "ingredients": [
         "clams",
         "barley",
@@ -3735,6 +3809,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Aromatic coastal Asian supper simmering tender broccoli, carrot ribbons, and grated ginger in savory sesame clam broth folded with soft baby clams and fresh green shiso over brown rice.",
+      "image": "clams/clams-dinner-asian-ginger-shiso-steamed-clams.webp",
+      "image_alt": "A bowl of brown rice is topped with chopped baby clams, broccoli, carrot shreds, and ribbons of fresh shiso.",
       "ingredients": [
         "clams",
         "brown rice",
@@ -3835,6 +3911,8 @@
       "cook_minutes": 16,
       "servings": 4,
       "summary": "Coastal Brittany-inspired dinner stew softly braising diced carrots, tender leeks, celery stalk, bay leaf, and golden saffron in olive-oil clam broth, finished with chopped baby clams and fresh tarragon.",
+      "image": "clams/clams-dinner-french-tarragon-leek-clam-stew.webp",
+      "image_alt": "Diced carrot, sliced leek, and chopped baby clams sit in a bowl of golden saffron broth with fresh tarragon.",
       "ingredients": [
         "clams",
         "carrot",
@@ -3942,6 +4020,8 @@
       "cook_minutes": 14,
       "servings": 4,
       "summary": "Creamy cannellini beans simmered in olive oil with sweet carrot, celery stalk, aromatic rosemary and sage, folded with peppery baby arugula and gently warmed baby clams.",
+      "image": "clams/clams-dinner-tuscan-white-bean-sage-clam-skillet.webp",
+      "image_alt": "Cannellini beans, chopped baby clams, carrot, and wilted arugula sit in a shallow bowl of herb-flecked broth.",
       "ingredients": [
         "clams",
         "carrot",
@@ -4049,6 +4129,8 @@
       "cook_minutes": 14,
       "servings": 4,
       "summary": "Lively Southeast Asian-inspired dinner curry simmering diced red bell pepper, carrot, fresh ginger, and golden turmeric in light coconut milk, finished with tender baby clams and sweet basil over brown rice.",
+      "image": "clams/clams-dinner-thai-inspired-basil-ginger-clam-curry.webp",
+      "image_alt": "Golden coconut curry with chopped baby clams, red pepper, and carrot is spooned over brown rice with torn basil.",
       "ingredients": [
         "clams",
         "bell pepper",
@@ -4155,6 +4237,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Sunny Greek-style oven skillet baking tender artichoke hearts, diced red bell pepper, aromatic dill seed, and thyme in lemony olive oil, crowned with warm baby clams and baby arugula.",
+      "image": "clams/clams-dinner-greek-artichoke-dill-clam-bake.webp",
+      "image_alt": "Artichoke hearts, yellow pepper, arugula, and chopped baby clams sit beside a small mound of rice.",
       "ingredients": [
         "clams",
         "artichoke",
@@ -4255,6 +4339,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Aromatic dinner noodles tossing warm soba buckwheat noodles with steamed broccoli florets, shredded carrot, fresh ginger, mild toasted Sichuan pepper, sesame oil, cilantro, and tender baby clams.",
+      "image": "clams/clams-dinner-sichuan-pepper-broccoli-clam-noodles.webp",
+      "image_alt": "Buckwheat soba is tossed with chopped baby clams, broccoli florets, and shredded carrot, then scattered with fresh cilantro.",
       "ingredients": [
         "clams",
         "broccoli",
@@ -4355,6 +4441,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Cozy autumn coastal pasta coating tender whole-wheat rigatoni in silky mashed butternut squash, fresh sage, thyme, olive oil, tender baby clams, and a finishing drizzle of roasted walnut oil.",
+      "image": "clams/clams-dinner-butternut-walnut-clam-pasta.webp",
+      "image_alt": "Rigatoni is coated in a velvety orange butternut sauce with chopped clams and flecks of sage.",
       "ingredients": [
         "clams",
         "butternut squash",
@@ -4449,6 +4537,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "San Francisco fisherman's-style dinner stew simmering crushed tomatoes, sweet bell pepper, celery stalk, crushed fennel seed, thyme, bay leaf, olive oil, fresh basil, and plenty of tender clams.",
+      "image": "clams/clams-dinner-coastal-cioppino-herb-clam-stew.webp",
+      "image_alt": "Chopped baby clams, red pepper, and celery sit in a deep bowl of thick tomato stew with torn basil.",
       "ingredients": [
         "clams",
         "bell pepper",
@@ -4563,6 +4653,8 @@
       "cook_minutes": 16,
       "servings": 4,
       "summary": "North African coastal dinner gently braising sweet carrot rounds with cumin, coriander seed, a hint of cinnamon, fresh orange juice, olive oil, fresh cilantro, and plump baby clams.",
+      "image": "clams/clams-dinner-moroccan-cumin-carrot-clam-tagine.webp",
+      "image_alt": "Carrot coins and chopped baby clams rest on warm couscous beneath strands of orange zest and chopped cilantro.",
       "ingredients": [
         "clams",
         "carrot",
@@ -4669,6 +4761,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Savory autumn skillet softening shaved Brussels sprouts and golden button mushrooms with fresh thyme, rosemary, olive oil, and clam broth before folding in tender chopped baby clams.",
+      "image": "clams/clams-dinner-roasted-brussels-mushroom-clam-skillet.webp",
+      "image_alt": "Shaved Brussels sprouts, sautéed mushrooms, and chopped baby clams share a ceramic plate with creamy mashed potatoes.",
       "ingredients": [
         "clams",
         "brussels sprouts",
@@ -4760,6 +4854,8 @@
       "cook_minutes": 40,
       "servings": 2,
       "summary": "Tender roasted butternut squash halves mounded with savory clam-broth pearl barley, finely diced celery, fresh thyme, bright celery leaves, olive oil, and plump baby clams.",
+      "image": "clams/clams-dinner-stuffed-squash-barley-clam-bake.webp",
+      "image_alt": "A roasted squash half is filled with pearl barley, chopped baby clams, diced celery, and fresh celery leaves.",
       "ingredients": [
         "clams",
         "butternut squash",
@@ -4854,6 +4950,8 @@
       "cook_minutes": 14,
       "servings": 4,
       "summary": "Luxuriously creamy yet completely dairy-free pasta tossing tender whole-wheat noodles, crisp-tender asparagus tips, blended cashew-clam sauce, fresh tarragon, sweet basil, and juicy baby clams.",
+      "image": "clams/clams-dinner-asparagus-cashew-clam-fettuccine.webp",
+      "image_alt": "Creamy whole-wheat fettuccine is tossed with chopped baby clams, asparagus tips, and torn basil in a shallow bowl.",
       "ingredients": [
         "clams",
         "asparagus",
@@ -4956,6 +5054,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Middle Eastern-inspired coastal dinner bowl pairing golden olive-oil roasted cauliflower and carrots dusted with ruby sumac over warm brown rice with tender baby clams, cilantro, and sliced almonds.",
+      "image": "clams/clams-dinner-sumac-roasted-cauliflower-clam-bowl.webp",
+      "image_alt": "Brown rice is topped with chopped baby clams, sumac-roasted cauliflower and carrots, fresh cilantro, and toasted sliced almonds.",
       "ingredients": [
         "clams",
         "carrot",

@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Fragrant caffeine-free spiced rolled oats gently warmed with cinnamon, ginger, a subtle pinch of ground clove, milk, and sliced ripe banana.",
+      "image": "clove/clove-breakfast-spiced-chai-oats.webp",
+      "image_alt": "A bowl of creamy chai-spiced rolled oats is topped with a row of sliced bananas.",
       "ingredients": [
         "clove",
         "oats",
@@ -87,6 +89,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Spoon-soft diced pears gently simmered with sweet orange juice, honey, cinnamon, and fragrant ground clove, served warm over cool Greek yogurt.",
+      "image": "clove/clove-breakfast-spiced-poached-pears-yogurt.webp",
+      "image_alt": "Warm stewed pear pieces and glossy orange-clove syrup are spooned over thick white yogurt.",
       "ingredients": [
         "clove",
         "pear",
@@ -164,6 +168,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fluffy whole-grain oat and real pumpkin pancakes perfumed with cinnamon and ground clove, served warm with yogurt or maple drizzle.",
+      "image": "clove/clove-breakfast-pumpkin-spice-pancakes.webp",
+      "image_alt": "A small stack of golden pumpkin and oat pancakes sits on a matte ceramic plate.",
       "ingredients": [
         "clove",
         "pumpkin",
@@ -247,6 +253,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead creamy oats scented like warm gingerbread with oat milk, chia seeds, maple syrup, ginger, cinnamon, and a gentle pinch of ground clove.",
+      "image": "clove/clove-breakfast-gingerbread-overnight-oats.webp",
+      "image_alt": "A short clear jar holds creamy gingerbread overnight oats with evenly mixed chia seeds and spices.",
       "ingredients": [
         "clove",
         "oats",
@@ -329,6 +337,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Whole-grain toast spread with cool part-skim ricotta and piled with tender diced apples gently softened in olive oil, cinnamon, and a pinch of ground clove.",
+      "image": "clove/clove-breakfast-apple-clove-ricotta-toast.webp",
+      "image_alt": "Two slices of ricotta toast are piled with diced skillet apples coated in a glossy spiced syrup.",
       "ingredients": [
         "clove",
         "apple",
@@ -407,6 +417,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Rich dairy-free autumn soup simmering butternut squash, protein-rich red lentils, sweet onion, ginger, and a warming pinch of ground clove.",
+      "image": "clove/clove-lunch-spiced-squash-red-lentil-soup.webp",
+      "image_alt": "A stoneware bowl holds smooth, bright orange butternut squash and red lentil soup with a puréed swirl.",
       "ingredients": [
         "clove",
         "butternut squash",
@@ -492,6 +504,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant mild Indian-style skillet simmering chickpeas, diced tomato, baby spinach, cumin, cinnamon, and ground clove over fluffy basmati rice.",
+      "image": "clove/clove-lunch-indian-spiced-carrot-chickpea-bowl.webp",
+      "image_alt": "A spiced tomato, chickpea, and wilted spinach mixture is spooned over warm rice.",
       "ingredients": [
         "clove",
         "chickpea",
@@ -575,6 +589,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Inspired by French oignon pique (clove-studded onion): sweet caramelized onions simmered with creamy white beans, thyme, vegetable broth, and a pinch of ground clove.",
+      "image": "clove/clove-lunch-french-onion-white-bean-soup.webp",
+      "image_alt": "A bowl of golden onion broth holds tender white beans and ribbons of softly cooked onion.",
       "ingredients": [
         "clove",
         "onion",
@@ -653,6 +669,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-red steamed beets, sweet orange segments, fluffy quinoa, and baby spinach tossed in balsamic olive oil dressing scented gently with ground clove.",
+      "image": "clove/clove-lunch-spiced-beet-orange-quinoa-salad.webp",
+      "image_alt": "Ruby beet cubes, orange segments, quinoa, and baby greens are tossed in a shallow stoneware bowl.",
       "ingredients": [
         "clove",
         "beet",
@@ -736,6 +754,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Restorative pho-style clear broth infused with fresh ginger, cinnamon, and ground clove, brimming with soft rice noodles, spinach, and tender poached chicken.",
+      "image": "clove/clove-lunch-aromatic-chicken-barley-broth.webp",
+      "image_alt": "Fine rice noodles, shredded poached chicken, and wilted baby spinach fill a bowl of golden broth.",
       "ingredients": [
         "clove",
         "chicken",
@@ -818,6 +838,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist oven-baked salmon brushed with a bright sweet-spiced glaze of orange juice, maple syrup, olive oil, and ground clove beside roasted carrots.",
+      "image": "clove/clove-dinner-orange-clove-glazed-salmon.webp",
+      "image_alt": "A glossy orange and maple glazed salmon fillet sits beside roasted carrot coins on a ceramic plate.",
       "ingredients": [
         "clove",
         "salmon",
@@ -896,6 +918,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Juicy sheet-pan chicken thighs and cubed sweet potatoes roasted with olive oil, cumin, cinnamon, black pepper, and aromatic ground clove.",
+      "image": "clove/clove-dinner-warm-spiced-chicken-sweet-potato.webp",
+      "image_alt": "Two golden baharat-spiced chicken thighs are served on a plate with roasted sweet potato cubes.",
       "ingredients": [
         "clove",
         "chicken",
@@ -980,6 +1004,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Lean pork tenderloin medallions pan-cooked with thinly sliced apples, pure apple cider, thyme, and a cozy pinch of ground clove.",
+      "image": "clove/clove-dinner-cider-clove-pork-medallions.webp",
+      "image_alt": "Golden pork medallions and tender apple wedges are coated with a glossy cider pan sauce.",
       "ingredients": [
         "clove",
         "pork tenderloin",
@@ -1057,6 +1083,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Traditional Greek sweet-onion and tomato stew made plant-based with hearty brown lentils, balsamic vinegar, cinnamon, olive oil, and fragrant ground clove.",
+      "image": "clove/clove-dinner-greek-stifado-lentil-onion-stew.webp",
+      "image_alt": "Glossy lentil and tomato stew with softened onion pieces is ladled over white rice in a shallow bowl.",
       "ingredients": [
         "clove",
         "lentils",
@@ -1140,6 +1168,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Velvety mild Indian korma simmering tender cauliflower, sweet peas, and chickpeas in light coconut milk scented with ginger, cumin, and ground clove.",
+      "image": "clove/clove-dinner-mild-coconut-clove-vegetable-korma.webp",
+      "image_alt": "Cauliflower florets and green peas in a creamy coconut korma sit over fluffy basmati rice.",
       "ingredients": [
         "clove",
         "cauliflower",
@@ -1223,6 +1253,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Caffeine-free creamy masala-chai smoothie blending frozen banana, rolled oats, oat milk, cinnamon, ginger, and a warming pinch of ground clove.",
+      "image": "clove/clove-smoothie-chai-banana-clove-oat.webp",
+      "image_alt": "A tall clear glass holds a tan banana and oat chai smoothie with a lightly frothy top.",
       "ingredients": [
         "clove",
         "banana",
@@ -1299,6 +1331,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety orange autumn shake blending pure pumpkin puree, Greek yogurt, milk, frozen banana, cinnamon, and a fragrant pinch of ground clove.",
+      "image": "clove/clove-smoothie-pumpkin-clove-yogurt.webp",
+      "image_alt": "A clear tumbler holds a thick orange pumpkin and yogurt smoothie with a smooth surface.",
       "ingredients": [
         "clove",
         "pumpkin",
@@ -1374,6 +1408,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich dairy-free gingerbread-inspired smoothie pairing Medjool dates, almond butter, frozen banana, almond milk, ginger, and ground clove.",
+      "image": "clove/clove-smoothie-gingerbread-date-almond.webp",
+      "image_alt": "A clear highball glass holds a light brown date and almond smoothie with fine bubbles.",
       "ingredients": [
         "clove",
         "date",
@@ -1449,6 +1485,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky winter orchard smoothie blending peeled ripe pear, Greek yogurt, milk, vanilla, cinnamon, and a gentle pinch of ground clove.",
+      "image": "clove/clove-smoothie-pear-cinnamon-clove-silk.webp",
+      "image_alt": "A plain tumbler holds a pale, creamy pear and vanilla smoothie with a lightly foamy surface.",
       "ingredients": [
         "clove",
         "pear",
@@ -1525,6 +1563,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Antioxidant-rich European spiced chocolate smoothie uniting frozen dark cherries, cocoa powder, banana, oat milk, and a whisper of ground clove.",
+      "image": "clove/clove-smoothie-cherry-cocoa-clove.webp",
+      "image_alt": "A clear glass holds a thick, dark burgundy cherry and cocoa smoothie on pale stone.",
       "ingredients": [
         "clove",
         "cherry",
@@ -1600,6 +1640,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Classic mulled unfiltered apple cider steeped gently with ground clove, cinnamon, and orange peel, strained spotless and poured over ice or warm.",
+      "image": "clove/clove-juice-mulled-apple-cider-iced.webp",
+      "image_alt": "A plain clear tumbler holds golden spiced apple cider served over large ice cubes.",
       "ingredients": [
         "clove",
         "apple",
@@ -1669,6 +1711,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Festive alcohol-free harvest press uniting freshly squeezed orange juice, pure cranberry juice, a strained clove infusion, and sparkling water.",
+      "image": "clove/clove-juice-cranberry-orange-clove-spritz.webp",
+      "image_alt": "A ruby cranberry and orange spritz bubbles around ice cubes in a clear tumbler.",
       "ingredients": [
         "clove",
         "orange",
@@ -1745,6 +1789,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Beloved Caribbean chilled ruby hibiscus punch steeped with fresh ginger, orange peel, honey, and aromatic ground clove.",
+      "image": "clove/clove-juice-hibiscus-sorrel-caribbean-press.webp",
+      "image_alt": "A tall clear glass holds deep ruby hibiscus and ginger sorrel poured over ice.",
       "ingredients": [
         "clove",
         "hibiscus",
@@ -1821,6 +1867,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Soothing amber herbal citrus press pouring freshly steeped strained ground clove infusion over ice with sweet orange, lemon, and honey.",
+      "image": "clove/clove-juice-orange-lemon-clove-tea-cooler.webp",
+      "image_alt": "An amber-orange chilled citrus and honey tonic is served over ice in a clear glass.",
       "ingredients": [
         "clove",
         "orange",
@@ -1897,6 +1945,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Delicate pure pear juice layered with a clear steeped clove-ginger infusion and fresh lemon juice over ice.",
+      "image": "clove/clove-juice-pear-ginger-clove-orchard-press.webp",
+      "image_alt": "A clear tumbler holds pale golden pear and ginger orchard press over ice cubes.",
       "ingredients": [
         "clove",
         "pear",
@@ -1973,6 +2023,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Aromatic spiced rolled oats cooked with mashed ripe banana, cinnamon, a warm pinch of ground clove, wild blueberries, and cold-pressed flaxseed oil.",
+      "image": "clove/clove-syn-breakfast-clove-banana-cinnamon-blueberry-oats.webp",
+      "image_alt": "Warm spiced rolled oats are dotted with blueberries and topped with a cluster of fresh berries.",
       "ingredients": [
         "clove",
         "banana",
@@ -2057,6 +2109,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant quick pearl barley simmered in mild black tea and milk with grated ginger, ground clove, cinnamon, orange zest, and cold-pressed walnut oil.",
+      "image": "clove/clove-syn-breakfast-clove-black-tea-barley-orange-chai-porridge.webp",
+      "image_alt": "A warm bowl of chai-spiced pearl barley porridge is flecked with bright orange zest.",
       "ingredients": [
         "clove",
         "barley",
@@ -2146,6 +2200,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Sweet dark cherries softly simmered with orange juice, cinnamon, and a warm pinch of clove over whipped ricotta with shaved 70% dark chocolate and olive oil.",
+      "image": "clove/clove-syn-breakfast-clove-cherry-dark-choc-ricotta-compote.webp",
+      "image_alt": "Glossy warm cherries and dark chocolate shavings are layered over ricotta with a light olive oil drizzle.",
       "ingredients": [
         "clove",
         "cherry",
@@ -2230,6 +2286,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Tender gingerbread-mocha oat griddle cakes scented with ground clove, anise seed, brewed coffee, mashed banana, and sunflower oil.",
+      "image": "clove/clove-syn-breakfast-clove-coffee-anise-banana-griddle-cakes.webp",
+      "image_alt": "Golden-brown spiced banana griddle cakes are plated with banana slices and a spoonful of plain yogurt.",
       "ingredients": [
         "clove",
         "banana",
@@ -2321,6 +2379,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Make-ahead creamy overnight oats scented with golden saffron and a subtle pinch of clove, topped with sweet cantaloupe, raspberries, and pumpkin seed oil.",
+      "image": "clove/clove-syn-breakfast-clove-saffron-cantaloupe-pumpkin-oil-oats.webp",
+      "image_alt": "Golden saffron overnight oats are topped with cantaloupe cubes and raspberries and swirled with pumpkin seed oil.",
       "ingredients": [
         "clove",
         "saffron",
@@ -2404,6 +2464,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Silky Indian-inspired red lentil puree gently bloomed with ground clove, turmeric, cumin, grated ginger, black pepper, celery stalk, and olive oil.",
+      "image": "clove/clove-syn-lunch-clove-turmeric-cumin-red-lentil-celery-soup.webp",
+      "image_alt": "A shallow bowl holds silky golden red lentil soup with a swirl of fine pepper flecks.",
       "ingredients": [
         "clove",
         "turmeric",
@@ -2502,6 +2564,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Warm Levantine grain bowl tossing cooked pearl barley, shredded chicken, halved red grapes, finely diced celery stalk, clove, cinnamon, and olive oil.",
+      "image": "clove/clove-syn-lunch-clove-cinnamon-chicken-grape-barley-pilaf.webp",
+      "image_alt": "Tender shredded chicken, halved red grapes, and warm pearl barley fill a shallow stoneware bowl.",
       "ingredients": [
         "clove",
         "chicken",
@@ -2593,6 +2657,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Smooth autumn-gold squash soup gently spiced with a pinch of clove, grated fresh ginger, cinnamon, sweet orange juice, and roasted pumpkin seed oil.",
+      "image": "clove/clove-syn-lunch-clove-orange-butternut-ginger-veloute.webp",
+      "image_alt": "A bowl of smooth orange butternut squash soup is finished with a swirl of pumpkin seed oil.",
       "ingredients": [
         "clove",
         "orange",
@@ -2682,6 +2748,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Moist salmon fillets gently poached in mild black tea scented with whole cloves and orange peel, flaked cool over thinly sliced celery stalk and barley.",
+      "image": "clove/clove-syn-lunch-clove-black-tea-poached-salmon-orange-plate.webp",
+      "image_alt": "Flakes of poached salmon sit over pearl barley with orange segments and thinly sliced celery.",
       "ingredients": [
         "clove",
         "salmon",
@@ -2767,6 +2835,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Savory-sweet Mediterranean chickpeas warmed with a subtle pinch of clove, cumin, halved dark cherries, tangy ruby sumac, and cold-pressed walnut oil.",
+      "image": "clove/clove-syn-lunch-clove-sumac-cherry-chickpea-walnut-bowl.webp",
+      "image_alt": "Warm chickpeas and dark cherry halves fill a shallow bowl with a dusting of ruby sumac.",
       "ingredients": [
         "clove",
         "cherry",
@@ -2850,6 +2920,8 @@
       "cook_minutes": 17,
       "servings": 2,
       "summary": "Mild home-style aromatic chicken simmered with ground clove, cinnamon, cumin, golden saffron, celery stalk, cilantro, and rice bran oil over soft rice.",
+      "image": "clove/clove-syn-dinner-clove-cinnamon-chicken-saffron-rice-pot.webp",
+      "image_alt": "Golden saffron chicken is spooned over warm rice and finished with a scattering of fresh cilantro.",
       "ingredients": [
         "clove",
         "chicken",
@@ -2955,6 +3027,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Rich mild mole-inspired ground turkey gently simmered with halved dark cherries, cinnamon, a pinch of clove, 70% dark chocolate, and sunflower oil.",
+      "image": "clove/clove-syn-dinner-clove-dark-choc-turkey-cherry-mole-skillet.webp",
+      "image_alt": "Dark chocolate turkey crumbles and glossy cherries are served over tender pearl barley in a stoneware bowl.",
       "ingredients": [
         "clove",
         "dark chocolate",
@@ -3046,6 +3120,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Flaky baked salmon glazed with fresh orange juice, grated ginger, finely crushed fennel seed, a tiny pinch of clove, and olive oil.",
+      "image": "clove/clove-syn-dinner-clove-salmon-orange-fennel-ginger-bake.webp",
+      "image_alt": "A baked salmon fillet flecked with orange zest and spices rests over cooked pearl barley.",
       "ingredients": [
         "clove",
         "salmon",
@@ -3121,6 +3197,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Comforting golden plant-forward stew simmering small-diced sweet potato and soft chickpeas with turmeric, ground clove, cumin, nigella seed, and olive oil.",
+      "image": "clove/clove-syn-dinner-clove-nigella-turmeric-sweet-potato-chickpeas.webp",
+      "image_alt": "Golden sweet potato and chickpea stew is topped with a scattering of black nigella seeds.",
       "ingredients": [
         "clove",
         "turmeric",
@@ -3217,6 +3295,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Cozy vegetarian skillet simmering creamy cannellini beans, cooked pearl barley, minced sage, halved red grapes, a whisper of clove, and walnut oil.",
+      "image": "clove/clove-syn-dinner-clove-sage-grape-white-bean-barley-pot.webp",
+      "image_alt": "A shallow bowl holds soft pearl barley and white beans tossed with red grape halves and chopped sage.",
       "ingredients": [
         "clove",
         "barley",
@@ -3315,6 +3395,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy spiced smoothie uniting frozen banana, cinnamon, grated fresh ginger, a warm pinch of clove, chilled mild black tea, and flaxseed oil.",
+      "image": "clove/clove-syn-smoothie-clove-banana-cinnamon-ginger-chai-smoothie.webp",
+      "image_alt": "A plain clear glass holds a creamy tan clove and banana chai smoothie with fine bubbles.",
       "ingredients": [
         "clove",
         "banana",
@@ -3397,6 +3479,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich dark-berry cacao blend pairing frozen dark cherries, finely chopped 70% dark chocolate, cinnamon, a pinch of clove, and cold-pressed walnut oil.",
+      "image": "clove/clove-syn-smoothie-clove-cherry-dark-choc-walnut-smoothie.webp",
+      "image_alt": "A clear tumbler holds a thick, dark burgundy cherry and cacao smoothie with fine froth.",
       "ingredients": [
         "clove",
         "cherry",
@@ -3473,6 +3557,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Glowing golden smoothie uniting peeled sweet orange, chilled cantaloupe, turmeric, a pinch of clove, black pepper, yogurt, and sunflower oil.",
+      "image": "clove/clove-syn-smoothie-clove-orange-cantaloupe-turmeric-smoothie.webp",
+      "image_alt": "A short clear glass holds a bright, golden-orange cantaloupe and turmeric smoothie on matte stone.",
       "ingredients": [
         "clove",
         "orange",
@@ -3555,6 +3641,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety spiced coffee shake blending chilled coffee, soft cooked barley, frozen banana, ground anise seed, a pinch of clove, and pumpkin seed oil.",
+      "image": "clove/clove-syn-smoothie-clove-coffee-barley-anise-smoothie.webp",
+      "image_alt": "A plain tumbler holds a creamy light brown coffee and barley smoothie with small bubbles.",
       "ingredients": [
         "clove",
         "coffee",
@@ -3637,6 +3725,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep violet smoothie uniting wild blueberries, frozen purple grapes, cinnamon, a pinch of clove, yogurt, and fruity extra-virgin olive oil.",
+      "image": "clove/clove-syn-smoothie-clove-blueberry-grape-olive-smoothie.webp",
+      "image_alt": "A clear glass holds a vibrant purple blueberry and grape smoothie with a foamy surface.",
       "ingredients": [
         "clove",
         "blueberry",
@@ -3719,6 +3809,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Fragrant chilled citrus tonic infusing whole cloves and cinnamon in a splash of hot water, blended into fresh-squeezed orange juice and grated ginger.",
+      "image": "clove/clove-syn-juice-clove-orange-cinnamon-ginger-pomander-press.webp",
+      "image_alt": "Bright orange clove and ginger tonic fills a plain clear tumbler with a light ring of foam.",
       "ingredients": [
         "clove",
         "orange",
@@ -3782,6 +3874,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Ruby alcohol-free chilled mulled press combining mild black tea steeped with clove and anise seed with fresh strained red grape juice.",
+      "image": "clove/clove-syn-juice-clove-grape-black-tea-anise-mulled-cooler.webp",
+      "image_alt": "A short clear glass holds a deep red grape and black tea cooler on pale stone.",
       "ingredients": [
         "clove",
         "grape",
@@ -3846,6 +3940,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Jewel-dark pressed berry tonic blending chilled clove tea with fresh dark cherries, raspberries, and calming lemon balm leaves.",
+      "image": "clove/clove-syn-juice-clove-cherry-raspberry-lemon-balm-press.webp",
+      "image_alt": "A short clear glass holds deep ruby cherry and raspberry press with a light ripple of foam.",
       "ingredients": [
         "clove",
         "cherry",
@@ -3909,6 +4005,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Refreshing golden melon press combining chilled clove infusion, sweet cantaloupe, cooling spearmint, turmeric, and a tiny crack of black pepper.",
+      "image": "clove/clove-syn-juice-clove-cantaloupe-spearmint-turmeric-press.webp",
+      "image_alt": "A bright golden-orange cantaloupe and turmeric cooler fills a clear tumbler on pale matte stone.",
       "ingredients": [
         "clove",
         "cantaloupe",
@@ -3979,6 +4077,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Silky purple botanical tonic uniting chilled strained barley water, mild clove tea, pressed blueberries, and fragrant shiso.",
+      "image": "clove/clove-syn-juice-clove-barley-water-blueberry-shiso-press.webp",
+      "image_alt": "A clear glass holds a deep purple blueberry and barley water press with a fine ring of bubbles.",
       "ingredients": [
         "clove",
         "barley",

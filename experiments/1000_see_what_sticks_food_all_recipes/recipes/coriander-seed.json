@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Creamy morning oats infused with warm toasted ground coriander seed, sweet orange zest, Ceylon cinnamon, soft diced pear, sliced almonds, and a finishing ribbon of walnut oil.",
+      "image": "coriander-seed/coriander-seed-breakfast-spiced-pear-orange-coriander-oats.webp",
+      "image_alt": "Creamy oats with pieces of poached pear are topped with orange segments and sliced almonds.",
       "ingredients": [
         "coriander seed",
         "orange",
@@ -105,6 +107,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Fragrant morning skillet poaching four eggs in crushed tomatoes, tender chickpeas, and diced red bell pepper scented with toasted ground coriander seed, cumin, and olive oil.",
+      "image": "coriander-seed/coriander-seed-breakfast-moroccan-coriander-chickpea-shakshuka.webp",
+      "image_alt": "Four poached eggs nestle in tomato, chickpea, and red pepper shakshuka topped with chopped cilantro.",
       "ingredients": [
         "coriander seed",
         "cumin",
@@ -205,6 +209,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Savory toasted buckwheat breakfast pilaf tempered in sesame oil with ground coriander seed, fragrant curry leaves, fresh ginger, turmeric, shredded carrots, and toasted cashews.",
+      "image": "coriander-seed/coriander-seed-breakfast-indian-coriander-curry-leaf-buckwheat-upma.webp",
+      "image_alt": "Golden buckwheat upma is flecked with shredded carrots, curry leaves, and pieces of toasted cashew.",
       "ingredients": [
         "coriander seed",
         "curry leaf",
@@ -304,6 +310,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Bakery-tender warm baked oatmeal perfumed with sweet orange zest, ground coriander seed, cinnamon, juicy blueberries, sliced almonds, and cold-pressed flaxseed oil.",
+      "image": "coriander-seed/coriander-seed-breakfast-belgian-orange-coriander-blueberry-baked-oats.webp",
+      "image_alt": "Blueberries and sliced almonds dot the golden surface of baked oats scented with orange zest.",
       "ingredients": [
         "coriander seed",
         "orange",
@@ -396,6 +404,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant Persian-inspired warm grain bowl simmering cooked pearl barley in saffron-steeped oat milk with ground coriander seed, sweet snipped apricots, Medjool dates, and almond oil.",
+      "image": "coriander-seed/coriander-seed-breakfast-saffron-coriander-apricot-barley-bowl.webp",
+      "image_alt": "Golden saffron barley porridge holds tender pieces of apricot and date beneath slivered almonds.",
       "ingredients": [
         "coriander seed",
         "saffron",
@@ -490,6 +500,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Crunchy-creamy savory toast layering smashed avocado, quick toasted ground coriander-cumin-almond dukkah, sweet shredded carrot, baby arugula, and fruity olive oil.",
+      "image": "coriander-seed/coriander-seed-breakfast-dukkah-coriander-carrot-avocado-toast.webp",
+      "image_alt": "Mashed avocado, shredded carrot, and arugula top rye toast sprinkled with toasted almond dukkah.",
       "ingredients": [
         "coriander seed",
         "cumin",
@@ -582,6 +594,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Spoon-soft almond-milk chia pudding whisked with sweet date and ground coriander seed, topped with tender warm skillet apples glossed in cinnamon and walnut oil.",
+      "image": "coriander-seed/coriander-seed-breakfast-coriander-apple-cinnamon-chia-bowl.webp",
+      "image_alt": "Warm cinnamon-glazed apple pieces sit on chilled chia pudding in a shallow stoneware bowl.",
       "ingredients": [
         "coriander seed",
         "apple",
@@ -674,6 +688,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Plush slow-folded eggs scrambled in extra-virgin olive oil over golden sliced button mushrooms, diced bell pepper, baby arugula, turmeric, black pepper, and ground coriander seed.",
+      "image": "coriander-seed/coriander-seed-breakfast-coriander-mushroom-pepper-egg-scramble.webp",
+      "image_alt": "Soft scrambled eggs are folded with sliced button mushrooms, diced bell pepper, and wilted arugula.",
       "ingredients": [
         "coriander seed",
         "button mushroom",
@@ -766,6 +782,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender gluten-free griddle cakes blending ripe banana, buckwheat flour, oat milk, cinnamon, ground coriander seed, and finely chopped dark chocolate cooked in sweet almond oil.",
+      "image": "coriander-seed/coriander-seed-breakfast-banana-coriander-cacao-buckwheat-cakes.webp",
+      "image_alt": "Golden buckwheat griddle cakes are stacked on a plate with dark chocolate pieces peeking through.",
       "ingredients": [
         "coriander seed",
         "banana",
@@ -866,6 +884,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook chilled breakfast combining rolled oats, oat milk, smooth cashew butter, sweet orange zest, ground coriander seed, cinnamon, ground chia, and bright mashed raspberries.",
+      "image": "coriander-seed/coriander-seed-breakfast-raspberry-cashew-coriander-overnight-oats.webp",
+      "image_alt": "A clear jar holds creamy overnight oats swirled with mashed raspberry and orange zest.",
       "ingredients": [
         "coriander seed",
         "raspberry",
@@ -957,6 +977,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Luminous spiced carrot soup simmering tender carrots, chickpeas, fresh ginger, cumin, turmeric, and generous toasted ground coriander seed, finished with sweet orange and olive oil.",
+      "image": "coriander-seed/coriander-seed-lunch-moroccan-coriander-carrot-chickpea-soup.webp",
+      "image_alt": "Chopped cilantro and fine orange zest top a bowl of smooth carrot and chickpea soup.",
       "ingredients": [
         "coriander seed",
         "carrot",
@@ -1065,6 +1087,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Aromatic, soothing Tamil-inspired tomato and red lentil broth perfumed with ground coriander seed, cumin, black pepper, turmeric, fresh ginger, curry leaves, and sesame oil.",
+      "image": "coriander-seed/coriander-seed-lunch-south-indian-coriander-curry-leaf-rasam.webp",
+      "image_alt": "A warm bowl of red lentil and tomato rasam is topped with chopped fresh cilantro.",
       "ingredients": [
         "coriander seed",
         "curry leaf",
@@ -1179,6 +1203,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Warm nutty brown rice layered with oven-roasted butternut squash and chickpeas tossed in olive oil, ground coriander seed, and tangy sumac over peppery arugula and almonds.",
+      "image": "coriander-seed/coriander-seed-lunch-roasted-squash-coriander-sumac-rice-bowl.webp",
+      "image_alt": "Roasted butternut squash and chickpeas sit over brown rice and arugula with sumac and sliced almonds.",
       "ingredients": [
         "coriander seed",
         "butternut squash",
@@ -1278,6 +1304,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-bright no-cook salad combining sweet cooked beetroot wedges, juicy orange segments, baby arugula, toasted cashews, and a ground coriander, cumin, and walnut oil dressing.",
+      "image": "coriander-seed/coriander-seed-lunch-dukkah-coriander-beetroot-orange-salad.webp",
+      "image_alt": "Beetroot wedges, orange segments, arugula, and chopped cashews are dressed together on a shallow plate.",
       "ingredients": [
         "coriander seed",
         "beetroot",
@@ -1373,6 +1401,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Golden restorative chicken soup infusing shredded chicken, pearl barley, sweet carrots, and celery in olive oil bloomed with ground coriander seed, ginger, turmeric, and black pepper.",
+      "image": "coriander-seed/coriander-seed-lunch-coriander-ginger-chicken-barley-soup.webp",
+      "image_alt": "Golden broth holds shredded chicken, tender pearl barley, carrot rounds, and green celery pieces.",
       "ingredients": [
         "coriander seed",
         "chicken",
@@ -1479,6 +1509,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Vibrant 20-minute stovetop bowl tossing tender broccoli florets, red bell pepper, chickpeas, and cooked brown rice in olive oil bloomed with ground coriander seed, cumin, and turmeric.",
+      "image": "coriander-seed/coriander-seed-lunch-coriander-broccoli-pepper-chickpea-skillet.webp",
+      "image_alt": "Brown rice is tossed with broccoli florets, diced red pepper, chickpeas, and chopped cilantro.",
       "ingredients": [
         "coriander seed",
         "broccoli",
@@ -1585,6 +1617,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright coastal grain bowl pairing cooked buckwheat groats, quartered jarred artichoke hearts, crisp cucumber, sweet orange, fresh basil, and a ground coriander and fennel seed vinaigrette.",
+      "image": "coriander-seed/coriander-seed-lunch-mediterranean-coriander-fennel-artichoke-salad.webp",
+      "image_alt": "Quartered artichoke hearts, diced cucumber, and chopped basil are tossed with cooked buckwheat in a ceramic bowl.",
       "ingredients": [
         "coriander seed",
         "fennel seed",
@@ -1686,6 +1720,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Silky Anglo-Indian comfort soup simmering split red lentils, sweet apple, carrots, fresh ginger, ground coriander seed, cumin, and turmeric, enriched with creamy oat milk.",
+      "image": "coriander-seed/coriander-seed-lunch-dairy-free-coriander-apple-mulligatawny.webp",
+      "image_alt": "A pale swirl of oat milk finishes smooth golden apple, carrot, and red lentil soup.",
       "ingredients": [
         "coriander seed",
         "apple",
@@ -1799,6 +1835,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Flaky salmon dusted with fragrant ground coriander seed and black pepper, served over warm brown rice with crisp cucumber coins, creamy avocado, sweet orange, and sesame oil.",
+      "image": "coriander-seed/coriander-seed-lunch-citrus-coriander-salmon-cucumber-rice-bowl.webp",
+      "image_alt": "Seared salmon sits over brown rice with cucumber rounds, orange segments, and sliced avocado.",
       "ingredients": [
         "coriander seed",
         "salmon",
@@ -1900,6 +1938,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Rich North African skillet stew simmering pre-sliced button mushrooms, chickpeas, and sweet bell pepper in crushed tomato and olive oil seasoned with ground coriander seed and caraway.",
+      "image": "coriander-seed/coriander-seed-lunch-tunisian-coriander-caraway-mushroom-chickpeas.webp",
+      "image_alt": "Sliced mushrooms, chickpeas, and diced red pepper simmer together in a thick tomato stew.",
       "ingredients": [
         "coriander seed",
         "caraway",
@@ -1998,6 +2038,8 @@
       "cook_minutes": 30,
       "servings": 4,
       "summary": "Tender chicken thighs brushed in saffron-infused olive oil with ground coriander seed and cinnamon, roasted on one sheet beside sweet carrots, plump apricots, and toasted almonds.",
+      "image": "coriander-seed/coriander-seed-dinner-moroccan-coriander-saffron-apricot-chicken.webp",
+      "image_alt": "Saffron-roasted chicken thighs are plated with tender carrots, halved apricots, and toasted sliced almonds.",
       "ingredients": [
         "coriander seed",
         "chicken",
@@ -2098,6 +2140,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Juicy oven-baked salmon brushed with citrusy ground coriander seed, ground fennel seed, sweet orange zest, and olive oil alongside tender roasted asparagus and broccoli florets.",
+      "image": "coriander-seed/coriander-seed-dinner-coriander-orange-fennel-baked-salmon.webp",
+      "image_alt": "A baked salmon fillet with orange zest is plated alongside roasted asparagus and broccoli.",
       "ingredients": [
         "coriander seed",
         "fennel seed",
@@ -2190,6 +2234,8 @@
       "cook_minutes": 42,
       "servings": 4,
       "summary": "Fork-tender small beef cubes simmered gently with chickpeas, carrots, sweet red bell pepper, crushed tomatoes, cinnamon, cumin, and generous fragrant ground coriander seed.",
+      "image": "coriander-seed/coriander-seed-dinner-moroccan-coriander-beef-chickpea-tagine.webp",
+      "image_alt": "Tender beef cubes, carrots, red pepper, and chickpeas sit in a thick red tagine sauce.",
       "ingredients": [
         "coriander seed",
         "beef",
@@ -2296,6 +2342,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Velvety dairy-free skillet curry braising tender bite-size chicken in light coconut milk bloomed with ground coriander seed, curry leaves, fresh ginger, turmeric, and sesame oil.",
+      "image": "coriander-seed/coriander-seed-dinner-south-indian-coriander-curry-leaf-chicken-rice.webp",
+      "image_alt": "Pieces of chicken in golden coconut and curry leaf sauce are served over warm brown rice.",
       "ingredients": [
         "coriander seed",
         "chicken",
@@ -2401,6 +2449,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Caramelized plant-based harvest tray roasting halved Brussels sprouts, sweet butternut squash, and chickpeas with olive oil, ground coriander seed, cumin, tart sumac, and cashews.",
+      "image": "coriander-seed/coriander-seed-dinner-sheet-pan-coriander-sumac-brussels-squash.webp",
+      "image_alt": "A plate of roasted Brussels sprouts, squash, and chickpeas is finished with toasted cashews and sumac.",
       "ingredients": [
         "coriander seed",
         "brussels sprouts",
@@ -2493,6 +2543,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Savory Middle Eastern-style grain skillet browning sliced button mushrooms and sweet carrots with olive oil, ground coriander seed, cinnamon, thyme, pearl barley, and almonds.",
+      "image": "coriander-seed/coriander-seed-dinner-coriander-mushroom-barley-almond-pilaf.webp",
+      "image_alt": "Pearl barley pilaf is tossed with sliced mushrooms, diced carrots, and toasted slivered almonds.",
       "ingredients": [
         "coriander seed",
         "button mushroom",
@@ -2597,6 +2649,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Coastal Portuguese-inspired bowl simmering tender chopped clams in garlic-tomato broth infused with olive oil, ground coriander seed, black pepper, and basil over brown rice and arugula.",
+      "image": "coriander-seed/coriander-seed-dinner-mediterranean-coriander-clams-tomato-rice.webp",
+      "image_alt": "Chopped clams in tomato broth sit over warm brown rice and arugula with fresh basil.",
       "ingredients": [
         "coriander seed",
         "clams",
@@ -2697,6 +2751,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky salmon dusted with warm toasted ground coriander seed and cracked black pepper, plated over oven-warmed beetroot slices, sweet orange segments, baby arugula, and walnut oil.",
+      "image": "coriander-seed/coriander-seed-dinner-coriander-crusted-salmon-beet-orange-greens.webp",
+      "image_alt": "Coriander-crusted salmon rests on arugula with slices of beetroot and sweet orange segments.",
       "ingredients": [
         "coriander seed",
         "salmon",
@@ -2783,6 +2839,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Velvety golden red lentil dal simmering tiny broccoli florets and grated carrot in broth tempered with sesame oil, ground coriander seed, cumin, turmeric, ginger, and curry leaves.",
+      "image": "coriander-seed/coriander-seed-dinner-indian-coriander-ginger-broccoli-dal.webp",
+      "image_alt": "Tiny green broccoli florets and grated carrot are stirred through golden red lentil dal.",
       "ingredients": [
         "coriander seed",
         "broccoli",
@@ -2889,6 +2947,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Sweet halved bell peppers baked until fork-tender around a fragrant filling of buckwheat groats, chickpeas, snipped apricots, crushed tomato, cinnamon, olive oil, and coriander seed.",
+      "image": "coriander-seed/coriander-seed-dinner-coriander-buckwheat-chickpea-stuffed-peppers.webp",
+      "image_alt": "Roasted red pepper halves hold buckwheat, chickpeas, and apricots topped with toasted sliced almonds.",
       "ingredients": [
         "coriander seed",
         "bell pepper",
@@ -2990,6 +3050,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Lush Indian-inspired dairy-free lassi blending chilled steeped coriander-seed tea, sweet mango, peeled orange, smooth cashew butter, ginger, turmeric, and creamy coconut yogurt.",
+      "image": "coriander-seed/coriander-seed-smoothie-golden-mango-orange-cashew-lassi.webp",
+      "image_alt": "A clear glass holds a thick golden mango and orange lassi with a smooth finish.",
       "ingredients": [
         "coriander seed",
         "orange",
@@ -3075,6 +3137,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Velvet-purple morning shake uniting chilled steeped coriander-seed infusion, frozen wild blueberries, ripe banana, sweet cinnamon, almond milk, and cold-pressed flaxseed oil.",
+      "image": "coriander-seed/coriander-seed-smoothie-blueberry-banana-coriander-flax-blend.webp",
+      "image_alt": "A clear tumbler holds a creamy violet blueberry and banana smoothie with a smooth surface.",
       "ingredients": [
         "coriander seed",
         "blueberry",
@@ -3160,6 +3224,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Aromatic amber lassi steeping whole coriander seeds and delicate saffron threads together before blending with juicy apricots, sweet orange, cashew butter, coconut yogurt, and almond oil.",
+      "image": "coriander-seed/coriander-seed-smoothie-apricot-orange-saffron-coriander-lassi.webp",
+      "image_alt": "A plain glass holds a smooth amber-orange apricot and saffron lassi with a level surface.",
       "ingredients": [
         "coriander seed",
         "saffron",
@@ -3246,6 +3312,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Creamy orchard-spice shake pairing chilled steeped coriander-seed tea with ripe peeled pear, crisp apple, fresh ginger, cinnamon, cold-pressed walnut oil, and oat yogurt.",
+      "image": "coriander-seed/coriander-seed-smoothie-spiced-pear-apple-coriander-oat-shake.webp",
+      "image_alt": "A chilled pear and apple oat shake has a creamy beige color in a clear glass.",
       "ingredients": [
         "coriander seed",
         "apple",
@@ -3331,6 +3399,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Hydrating spa-style smoothie uniting chilled steeped coriander-seed tea with ripe cantaloupe, peeled cucumber, fresh spearmint, ground chia, lime, and plain coconut water.",
+      "image": "coriander-seed/coriander-seed-smoothie-cantaloupe-cucumber-mint-coriander-cooler.webp",
+      "image_alt": "A pale orange cantaloupe and cucumber smoothie with fine green flecks is served over ice.",
       "ingredients": [
         "coriander seed",
         "cantaloupe",
@@ -3416,6 +3486,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Radiant golden smoothie blending chilled steeped coriander-seed tea with steamed tender carrots, sweet orange, fresh ginger, turmeric, smooth cashew butter, and almond milk.",
+      "image": "coriander-seed/coriander-seed-smoothie-velvet-carrot-orange-ginger-coriander.webp",
+      "image_alt": "A plain clear glass holds a smooth, vivid orange carrot and ginger smoothie.",
       "ingredients": [
         "coriander seed",
         "carrot",
@@ -3503,6 +3575,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Plush purple berry shake blending chilled steeped coriander-seed infusion with frozen blackberries, soft Medjool date, ripe banana, almond butter, flaxseed oil, and almond milk.",
+      "image": "coriander-seed/coriander-seed-smoothie-blackberry-date-coriander-almond-shake.webp",
+      "image_alt": "A smooth purple blackberry and date shake fills a plain clear glass on pale stone.",
       "ingredients": [
         "coriander seed",
         "blackberry",
@@ -3588,6 +3662,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Indulgent chocolate-orange smoothie combining chilled steeped coriander-seed tea, dark sweet cherries, peeled orange, unsweetened dark chocolate, banana, oat milk, and walnut oil.",
+      "image": "coriander-seed/coriander-seed-smoothie-cherry-dark-chocolate-orange-coriander.webp",
+      "image_alt": "A thick dark reddish-brown cherry and chocolate smoothie fills a low clear tumbler.",
       "ingredients": [
         "coriander seed",
         "cherry",
@@ -3673,6 +3749,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Soothing caffeine-free pink smoothie steeping coriander seed and chamomile blossoms together before blending with raspberries, banana, ground chia, sweet almond oil, and almond milk.",
+      "image": "coriander-seed/coriander-seed-smoothie-raspberry-chamomile-coriander-calming.webp",
+      "image_alt": "A tall clear glass is filled with a smooth pink raspberry and chamomile smoothie.",
       "ingredients": [
         "coriander seed",
         "chamomile",
@@ -3759,6 +3837,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Tart-sweet ruby lassi combining chilled steeped coriander-seed tea, frozen cranberries, juicy sweet orange, soft Medjool dates, smooth cashew butter, cinnamon, and tangy oat yogurt.",
+      "image": "coriander-seed/coriander-seed-smoothie-cranberry-orange-coriander-cashew-lassi.webp",
+      "image_alt": "A bright ruby cranberry and orange lassi fills a clear glass with a smooth pink surface.",
       "ingredients": [
         "coriander seed",
         "cranberry",
@@ -3845,6 +3925,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Classic cooling Indian steeped coriander-seed water (*dhania pani*) infused with fresh ginger and spearmint, crystal-strained and brightened with pressed apple, cucumber, and fresh lime.",
+      "image": "coriander-seed/coriander-seed-juice-traditional-indian-dhania-pani-cooler.webp",
+      "image_alt": "A short glass holds pale green coriander seed, apple, and cucumber cooler over clear ice.",
       "ingredients": [
         "coriander seed",
         "spearmint",
@@ -3931,6 +4013,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Luminous amber tonic pairing chilled steeped coriander-seed, ginger, and turmeric infusion with fresh sweet orange juice, pressed apple, and a tiny whisper of black pepper.",
+      "image": "coriander-seed/coriander-seed-juice-steeped-coriander-orange-ginger-elixir.webp",
+      "image_alt": "A clear glass holds iced golden orange and apple juice with tiny black pepper flecks.",
       "ingredients": [
         "coriander seed",
         "orange",
@@ -4016,6 +4100,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Spa-bright pale-green refresher blending strained steeped coriander-seed, lemon balm, and spearmint tea with cold-pressed English cucumber, sweet green apple, and lime.",
+      "image": "coriander-seed/coriander-seed-juice-cucumber-apple-lemon-balm-coriander-cooler.webp",
+      "image_alt": "Pale lime-green cucumber and apple cooler is served over ice in a clear tumbler.",
       "ingredients": [
         "coriander seed",
         "cucumber",
@@ -4103,6 +4189,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Bright golden vegetable-citrus press combining chilled steeped coriander-and-fennel seed tea with sweet carrot juice, fresh orange juice, ginger, and turmeric.",
+      "image": "coriander-seed/coriander-seed-juice-sunlit-carrot-orange-fennel-coriander-press.webp",
+      "image_alt": "A short clear glass is filled with vivid orange carrot and citrus juice.",
       "ingredients": [
         "coriander seed",
         "fennel seed",
@@ -4188,6 +4276,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Deep crimson tonic steeping whole coriander seeds, Ceylon cinnamon stick, and ginger, chilled and blended with pure beetroot juice, crisp apple juice, and sweet orange.",
+      "image": "coriander-seed/coriander-seed-juice-ruby-beetroot-apple-cinnamon-coriander-press.webp",
+      "image_alt": "A clear glass holds deep crimson beetroot, apple, and orange juice over ice.",
       "ingredients": [
         "coriander seed",
         "beetroot",
@@ -4272,6 +4362,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Silky coral-gold summer juice blending strained steeped coriander-seed, spearmint, and ginger tea with pressed sweet cantaloupe, crisp cucumber, and fresh lime.",
+      "image": "coriander-seed/coriander-seed-juice-cantaloupe-coriander-spearmint-cooler.webp",
+      "image_alt": "A short clear glass holds smooth coral-orange cantaloupe and cucumber cooler on a stone tabletop.",
       "ingredients": [
         "coriander seed",
         "cantaloupe",
@@ -4356,6 +4448,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Festive ruby cooler steeping whole coriander seeds with a single clove and cinnamon stick, chilled and poured with pure cranberry juice, sweet orange juice, and sparkling water.",
+      "image": "coriander-seed/coriander-seed-juice-spiced-cranberry-orange-coriander-clove-spritzer.webp",
+      "image_alt": "A short clear glass holds ruby cranberry and orange spritzer with fine carbonation bubbles.",
       "ingredients": [
         "coriander seed",
         "cranberry",
@@ -4440,6 +4534,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Restorative deep-red evening tonic pairing chilled steeped coriander-seed, chamomile, and ginger tea with pure tart cherry juice and crisp pressed apple.",
+      "image": "coriander-seed/coriander-seed-juice-tart-cherry-chamomile-coriander-tonic.webp",
+      "image_alt": "A short clear glass holds deep red tart cherry and apple juice over ice.",
       "ingredients": [
         "coriander seed",
         "cherry",
@@ -4517,6 +4613,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Indian *jaljeera*-inspired jewel-purple cooler steeping whole coriander seeds, a tiny pinch of cumin, and ginger, chilled and blended with pure dark grape juice, blackberries, and lime.",
+      "image": "coriander-seed/coriander-seed-juice-concord-grape-blackberry-coriander-cooler.webp",
+      "image_alt": "A dark purple Concord grape and blackberry cooler is served over ice in a clear glass.",
       "ingredients": [
         "coriander seed",
         "grape",
@@ -4602,6 +4700,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Crisp amber iced tea steeping smooth black tea alongside whole coriander seeds, Ceylon cinnamon, and fresh ginger, chilled and lifted with sweet orange and apple juice.",
+      "image": "coriander-seed/coriander-seed-juice-spiced-black-tea-coriander-orange-iced-brew.webp",
+      "image_alt": "A tall clear glass holds amber spiced black tea with orange and apple juice over ice.",
       "ingredients": [
         "coriander seed",
         "black tea",
