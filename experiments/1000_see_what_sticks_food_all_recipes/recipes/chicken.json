@@ -11,6 +11,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soothing morning rice porridge gently simmered in savory broth with tender shredded poached chicken, fresh ginger, scallions, and sesame oil.",
+      "image": "chicken/chicken-breakfast-ginger-congee.webp",
+      "image_alt": "A warm bowl of soft rice congee holds shredded poached chicken and chopped scallions over drops of sesame oil.",
       "ingredients": ["chicken", "rice", "chicken broth", "ginger", "scallion", "sesame oil"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1, "unit": "cup", "item": "finely shredded poached chicken" },
@@ -42,6 +44,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Fluffy low-heat scrambled eggs folded with finely shredded poached chicken, tender baby spinach, olive oil, and snipped chives.",
+      "image": "chicken/chicken-breakfast-spinach-egg-scramble.webp",
+      "image_alt": "Soft yellow scrambled eggs are folded with shredded chicken and wilted spinach, then speckled with chives and black pepper.",
       "ingredients": ["chicken", "egg", "spinach", "olive oil", "chives", "black pepper"],
       "ingredient_details": [
         { "key": "chicken", "amount": 0.5, "unit": "cup", "item": "finely shredded poached chicken" },
@@ -73,6 +77,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Whole-grain toast spread with lemon-mashed avocado, tender shredded poached chicken, olive oil, and fresh parsley.",
+      "image": "chicken/chicken-breakfast-avocado-herb-toast.webp",
+      "image_alt": "A thick slice of whole-grain toast is topped with smashed avocado, shredded poached chicken, and chopped parsley.",
       "ingredients": ["chicken", "avocado", "whole grain bread", "lemon", "olive oil", "parsley"],
       "ingredient_details": [
         { "key": "chicken", "amount": 0.5, "unit": "cup", "item": "finely shredded poached chicken" },
@@ -104,6 +110,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Comforting warm rolled oats simmered in chicken broth with thyme, finely shredded poached chicken, and a drizzle of olive oil.",
+      "image": "chicken/chicken-breakfast-savory-broth-oats.webp",
+      "image_alt": "A bowl of savory rolled oats holds finely shredded poached chicken, grated carrot, and a dusting of cracked black pepper.",
       "ingredients": ["chicken", "oats", "chicken broth", "thyme", "olive oil", "carrot", "black pepper"],
       "ingredient_details": [
         { "key": "chicken", "amount": 0.5, "unit": "cup", "item": "finely shredded poached chicken" },
@@ -136,6 +144,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender diced sweet potatoes warmed with rosemary, wilted baby spinach or kale, olive oil, and shredded poached chicken.",
+      "image": "chicken/chicken-breakfast-sweet-potato-skillet.webp",
+      "image_alt": "A shallow plate of sweet potato hash holds orange cubes, wilted greens, and tender strands of poached chicken.",
       "ingredients": ["chicken", "sweet potato", "spinach", "onion", "rosemary", "olive oil"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1, "unit": "cup", "item": "shredded poached chicken" },
@@ -167,6 +177,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Make-ahead oven frittata combining eggs, milk, sautéed zucchini, shredded poached chicken, and parsley into soft sliceable wedges.",
+      "image": "chicken/chicken-breakfast-zucchini-frittata.webp",
+      "image_alt": "Two golden frittata wedges show tender zucchini and shredded chicken set in softly baked eggs with fresh herbs.",
       "ingredients": ["chicken", "egg", "zucchini", "milk", "parsley", "olive oil", "parmesan"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1, "unit": "cup", "item": "finely diced poached chicken" },
@@ -199,6 +211,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Warm whole-wheat tortillas tucked with soft scrambled eggs, tender shredded poached chicken, mild black beans, and avocado.",
+      "image": "chicken/chicken-breakfast-warm-tortilla-wrap.webp",
+      "image_alt": "A warm whole-wheat tortilla wraps scrambled eggs, tender shredded chicken, black beans, and slices of avocado.",
       "ingredients": ["chicken", "egg", "tortilla", "black beans", "avocado", "cumin", "olive oil"],
       "ingredient_details": [
         { "key": "chicken", "amount": 0.75, "unit": "cup", "item": "shredded poached chicken" },
@@ -231,6 +245,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Warm butter-free cornmeal polenta topped with broth-warmed shredded poached chicken, cherry tomatoes, olive oil, and basil.",
+      "image": "chicken/chicken-breakfast-polenta-poached-egg.webp",
+      "image_alt": "Shredded poached chicken, juicy cherry tomatoes, and fresh basil rest on creamy golden polenta in a shallow bowl.",
       "ingredients": ["chicken", "cornmeal", "chicken broth", "tomato", "olive oil", "basil"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1, "unit": "cup", "item": "shredded poached chicken" },
@@ -262,6 +278,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Juicy home-poached chicken gently shredded and tossed with creamy Greek yogurt, crisp diced celery, lemon, dill, and olive oil.",
+      "image": "chicken/chicken-lunch-classic-poached-yogurt-salad.webp",
+      "image_alt": "Creamy poached chicken salad with celery and dill fills a soft roll above a layer of butter lettuce.",
       "ingredients": ["chicken", "greek yogurt", "celery stalk", "lemon", "dill", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1, "unit": "lb", "item": "boneless skinless chicken breasts", "note": "gently poached and diced" },
@@ -294,6 +312,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Clear, restorative homemade chicken soup poaching chicken right in aromatic ginger, carrot, celery, and broth with soft short noodles.",
+      "image": "chicken/chicken-lunch-ginger-noodle-soup.webp",
+      "image_alt": "Soft noodles, shredded chicken, carrot coins, and celery sit in clear golden broth with chopped parsley.",
       "ingredients": ["chicken", "chicken broth", "carrot", "celery stalk", "ginger", "pasta", "parsley"],
       "ingredient_details": [
         { "key": "chicken", "amount": 12, "unit": "oz", "item": "boneless skinless chicken thighs or breasts" },
@@ -326,6 +346,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Balanced colorful midday bowl layering fluffy quinoa, tender poached chicken, black beans, sweet tomatoes, avocado, and olive oil-lime dressing.",
+      "image": "chicken/chicken-lunch-avocado-lime-quinoa-bowl.webp",
+      "image_alt": "Shredded poached chicken fills the center of a quinoa bowl ringed with black beans, diced tomatoes, and cubed avocado.",
       "ingredients": ["chicken", "quinoa", "avocado", "black beans", "tomato", "lime", "olive oil"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1.5, "unit": "cups", "item": "shredded poached chicken" },
@@ -358,6 +380,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soft whole-wheat wrap layered with creamy hummus, tender poached chicken, diced cucumber, roasted red pepper, and baby spinach.",
+      "image": "chicken/chicken-lunch-mediterranean-hummus-wrap.webp",
+      "image_alt": "Two diagonal halves of a whole-wheat wrap show poached chicken, hummus, roasted red pepper, cucumber, and spinach.",
       "ingredients": ["chicken", "hummus", "cucumber", "bell pepper", "spinach", "tortilla", "lemon"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1.25, "unit": "cups", "item": "shredded poached chicken" },
@@ -390,6 +414,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Asian-style chilled rice bowl pairing tender shredded poached chicken, crisp cucumber, shredded carrot, edamame, and sesame-ginger dressing.",
+      "image": "chicken/chicken-lunch-asian-sesame-cucumber-bowl.webp",
+      "image_alt": "Shredded chicken, cucumber slices, carrot shreds, and bright green edamame are tossed with rice and sesame dressing.",
       "ingredients": ["chicken", "rice", "cucumber", "edamame", "sesame oil", "soy sauce", "rice vinegar"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1.5, "unit": "cups", "item": "shredded poached chicken" },
@@ -422,6 +448,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Hearty Tuscan-style lunch soup simmering cannellini beans, rosemary, spinach, and tender poached chicken in rich savory broth.",
+      "image": "chicken/chicken-lunch-white-bean-rosemary-soup.webp",
+      "image_alt": "Cannellini beans, shredded poached chicken, and wilted spinach fill a creamy golden broth in a shallow ceramic bowl.",
       "ingredients": ["chicken", "cannellini beans", "chicken broth", "spinach", "garlic", "rosemary", "olive oil"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1.5, "unit": "cups", "item": "shredded poached chicken" },
@@ -454,6 +482,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety curried chicken salad lightly spiced with mild turmeric and cinnamon, sweet diced apple, Greek yogurt, and butter lettuce cups.",
+      "image": "chicken/chicken-lunch-curry-apple-lettuce-cups.webp",
+      "image_alt": "Three butter lettuce cups hold glossy turmeric-yellow poached chicken salad with small pieces of red-skinned apple.",
       "ingredients": ["chicken", "greek yogurt", "apple", "turmeric", "cinnamon", "lemon", "lettuce"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1.5, "unit": "cups", "item": "finely diced poached chicken" },
@@ -486,6 +516,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Nutty cooked pearl barley tossed with shredded poached chicken, bright basil pesto, sweet cherry tomatoes, and tender spinach.",
+      "image": "chicken/chicken-lunch-pesto-barley-tomato-bowl.webp",
+      "image_alt": "Pearl barley coated in basil pesto is tossed with shredded poached chicken, halved cherry tomatoes, and tender spinach.",
       "ingredients": ["chicken", "barley", "basil", "olive oil", "tomato", "spinach", "lemon"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1.5, "unit": "cups", "item": "shredded poached chicken" },
@@ -518,6 +550,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Signature ultra-tender chicken breasts gently poached in lemon, garlic, and thyme broth, served sliced over velvety olive-oil mashed potatoes.",
+      "image": "chicken/chicken-dinner-lemon-herb-poached-chicken.webp",
+      "image_alt": "Slices of poached chicken sit over mashed potatoes with fragrant broth, thyme leaves, and two lemon slices.",
       "ingredients": ["chicken", "chicken broth", "lemon", "garlic", "thyme", "potato", "olive oil"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1, "unit": "lb", "item": "boneless skinless chicken breasts" },
@@ -550,6 +584,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Beloved Singaporean comfort supper of silky ginger-scallion poached chicken thighs served with fragrant broth-cooked rice and mild ginger-scallion oil.",
+      "image": "chicken/chicken-dinner-hainanese-style-ginger-rice.webp",
+      "image_alt": "Ginger-scallion sauce tops sliced poached chicken beside a mound of fragrant rice and a neat fan of cucumber slices.",
       "ingredients": ["chicken", "rice", "ginger", "scallion", "garlic", "sesame oil", "cucumber"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1.25, "unit": "lb", "item": "boneless skinless chicken thighs" },
@@ -582,6 +618,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Tender chicken thighs gently poached in fragrant light coconut milk, ginger, garlic, and lime broth with wilted baby spinach over rice.",
+      "image": "chicken/chicken-dinner-coconut-lime-poached-chicken.webp",
+      "image_alt": "Tender chicken thighs and wilted spinach sit in creamy coconut broth over a mound of softly cooked rice.",
       "ingredients": ["chicken", "coconut milk", "chicken broth", "ginger", "lime", "spinach", "garlic"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1, "unit": "lb", "item": "boneless skinless chicken thighs", "note": "cut in half" },
@@ -614,6 +652,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Juicy chicken breasts gently poached right inside a bright crushed tomato, garlic, olive oil, and fresh basil sauce.",
+      "image": "chicken/chicken-dinner-tomato-basil-poached-chicken.webp",
+      "image_alt": "Poached chicken rests over creamy golden polenta in a chunky tomato sauce with a scattering of torn basil.",
       "ingredients": ["chicken", "tomato", "garlic", "olive oil", "basil", "oregano", "cornmeal"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1, "unit": "lb", "item": "boneless skinless chicken cutlets" },
@@ -646,6 +686,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Lightened weeknight French classic poaching chicken gently with sweet carrots, baby potatoes, celery, leeks, and parsley in clear golden broth.",
+      "image": "chicken/chicken-dinner-poached-chicken-vegetable-pot-stew.webp",
+      "image_alt": "Poached chicken, baby potatoes, carrots, leeks, and celery sit in a wide bowl of clear golden broth.",
       "ingredients": ["chicken", "potato", "carrot", "celery stalk", "chicken broth", "thyme", "parsley"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1.25, "unit": "lb", "item": "boneless skinless chicken thighs" },
@@ -678,6 +720,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Silky, dairy-free Greek classic combining shredded poached chicken and soft rice in a sunny lemon-and-egg-thickened golden broth.",
+      "image": "chicken/chicken-dinner-avgolemono-lemon-rice-soup.webp",
+      "image_alt": "Shredded chicken and rice sit in silky yellow lemon-egg soup with fine dill fronds across the surface.",
       "ingredients": ["chicken", "chicken broth", "rice", "egg", "lemon", "dill"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1, "unit": "lb", "item": "boneless skinless chicken breasts", "note": "poached in the broth and shredded" },
@@ -709,6 +753,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Fragrant Mediterranean chicken gently poached in golden saffron, sweet sliced fennel bulb, and chicken broth, spooned over fluffy couscous.",
+      "image": "chicken/chicken-dinner-saffron-fennel-poached-chicken.webp",
+      "image_alt": "Saffron-tinted slices of poached chicken and tender fennel sit over fluffy couscous with fresh parsley and lemon.",
       "ingredients": ["chicken", "chicken broth", "saffron", "fennel", "couscous", "lemon", "parsley"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1, "unit": "lb", "item": "boneless skinless chicken thighs" },
@@ -741,6 +787,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Comforting Mexican-inspired mild pozole poaching tender chicken with plump hominy, cumin, garlic, oregano, lime, and creamy avocado.",
+      "image": "chicken/chicken-dinner-green-chile-hominy-posole.webp",
+      "image_alt": "Shredded chicken and plump white hominy sit in golden broth beneath a mound of diced avocado.",
       "ingredients": ["chicken", "chicken broth", "hominy", "garlic", "cumin", "lime", "avocado"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1, "unit": "lb", "item": "boneless skinless chicken breasts" },
@@ -773,6 +821,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Soft Japanese udon noodles and shiitake mushrooms bathed in mild white miso broth topped with tender shredded poached chicken and bok choy.",
+      "image": "chicken/chicken-dinner-miso-mushroom-poached-chicken.webp",
+      "image_alt": "A bowl of udon in pale miso broth holds shredded chicken, sliced shiitake mushrooms, bok choy, and scallions.",
       "ingredients": ["chicken", "udon noodles", "miso", "mushroom", "bok choy", "chicken broth", "scallion"],
       "ingredient_details": [
         { "key": "chicken", "amount": 10, "unit": "oz", "item": "boneless skinless chicken breast", "note": "thinly sliced for quick gentle poaching" },
@@ -805,6 +855,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Warm, spoon-soft pearl barley simmered with finely diced celery stalk, golden turmeric, cracked black pepper, tender shredded poached chicken, and a silky drizzle of olive oil.",
+      "image": "chicken/chicken-syn-breakfast-turmeric-barley-porridge.webp",
+      "image_alt": "A bowl of golden turmeric barley holds finely shredded chicken and diced celery with specks of cracked black pepper.",
       "ingredients": ["chicken", "barley", "celery stalk", "chicken broth", "turmeric", "black pepper", "olive oil"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1, "unit": "cup", "item": "finely shredded poached chicken" },
@@ -837,6 +889,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Custard-soft low-heat eggs folded with tender shredded poached chicken, fragrant fresh sage, thyme leaves, cracked black pepper, and a nutty finishing drizzle of cold-pressed walnut oil.",
+      "image": "chicken/chicken-syn-breakfast-sage-walnut-oil-eggs.webp",
+      "image_alt": "Soft scrambled eggs and shredded poached chicken are folded together with thyme and sage on a ceramic plate.",
       "ingredients": ["chicken", "egg", "sage", "thyme", "walnut oil", "black pepper", "milk"],
       "ingredient_details": [
         { "key": "chicken", "amount": 0.5, "unit": "cup", "item": "finely shredded poached chicken" },
@@ -869,6 +923,8 @@
       "cook_minutes": 10,
       "servings": 1,
       "summary": "Warm Japanese-inspired morning rice bowl featuring tender steamed chicken warmed in rice bran oil with grated ginger, bright torn shiso leaves, and aromatic toasted sesame oil.",
+      "image": "chicken/chicken-syn-breakfast-shiso-sesame-rice-bowl.webp",
+      "image_alt": "A mound of poached chicken over warm white rice is finished with a tangle of fresh green shiso ribbons.",
       "ingredients": ["chicken", "rice", "shiso", "ginger", "sesame oil", "rice bran oil", "chicken broth"],
       "ingredient_details": [
         { "key": "chicken", "amount": 4, "unit": "oz", "item": "boneless skinless chicken breast", "note": "thinly sliced into bite-sized ribbons" },
@@ -901,6 +957,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Warm whole-grain toast spread with cool ricotta, tender shredded poached chicken, halved sweet red grapes, delicate fresh tarragon, olive oil, and cracked black pepper.",
+      "image": "chicken/chicken-syn-breakfast-tarragon-ricotta-toast.webp",
+      "image_alt": "Whole-grain toast is spread with whipped ricotta and piled with shredded chicken, halved red grapes, and fresh tarragon.",
       "ingredients": ["chicken", "whole grain bread", "ricotta", "tarragon", "grape", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "chicken", "amount": 0.5, "unit": "cup", "item": "finely shredded poached chicken" },
@@ -933,6 +991,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender oven-baked egg cups brimming with finely diced poached chicken, fragrant cilantro, warm ground cumin, golden turmeric, and extra-virgin olive oil.",
+      "image": "chicken/chicken-syn-breakfast-cumin-cilantro-egg-cups.webp",
+      "image_alt": "Four golden baked egg cups sit on a ceramic plate, flecked with cilantro and studded with diced poached chicken.",
       "ingredients": ["chicken", "egg", "cilantro", "cumin", "turmeric", "olive oil", "greek yogurt"],
       "ingredient_details": [
         { "key": "chicken", "amount": 0.75, "unit": "cup", "item": "finely minced poached chicken" },
@@ -965,6 +1025,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Velvety warm cornmeal polenta gently infused with minced rosemary, aromatic summer savory, cracked black pepper, tender shredded poached chicken, and fruity olive oil.",
+      "image": "chicken/chicken-syn-breakfast-rosemary-savory-polenta.webp",
+      "image_alt": "A bowl of creamy yellow grits holds finely shredded chicken with specks of chopped herbs and cracked pepper.",
       "ingredients": ["chicken", "polenta", "chicken broth", "rosemary", "summer savory", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1, "unit": "cup", "item": "finely shredded poached chicken" },
@@ -997,6 +1059,8 @@
       "cook_minutes": 9,
       "servings": 1,
       "summary": "Soothing savory rolled oats cooked in chicken broth steeped with lemon balm, tender diced celery stalk, fresh thyme, shredded poached chicken, and a finish of walnut oil.",
+      "image": "chicken/chicken-syn-breakfast-lemon-balm-oats-celery.webp",
+      "image_alt": "Creamy savory oats with finely diced celery are topped with shredded poached chicken and small pieces of lemon balm.",
       "ingredients": ["chicken", "oats", "chicken broth", "lemon balm", "celery stalk", "thyme", "walnut oil"],
       "ingredient_details": [
         { "key": "chicken", "amount": 0.5, "unit": "cup", "item": "finely shredded poached chicken" },
@@ -1029,6 +1093,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Chilled high-protein cottage cheese bowl layered with tender shredded poached chicken, juicy navel orange segments, torn sweet basil, fruity olive oil, and cracked black pepper.",
+      "image": "chicken/chicken-syn-breakfast-basil-orange-cottage-bowl.webp",
+      "image_alt": "A bowl of cottage cheese holds shredded poached chicken, navel orange segments, and ribbons of fresh basil.",
       "ingredients": ["chicken", "cottage cheese", "orange", "basil", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "chicken", "amount": 0.5, "unit": "cup", "item": "chilled finely shredded poached chicken" },
@@ -1060,6 +1126,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Luminous golden soup simmering tender poached chicken with plump pearl barley, sweet celery stalk, fragrant saffron threads, thyme, and extra-virgin olive oil.",
+      "image": "chicken/chicken-syn-lunch-saffron-barley-celery-soup.webp",
+      "image_alt": "Golden saffron broth surrounds chicken cubes, pearl barley, and slices of celery in a shallow stoneware bowl.",
       "ingredients": ["chicken", "barley", "celery stalk", "saffron", "thyme", "olive oil", "chicken broth"],
       "ingredient_details": [
         { "key": "chicken", "amount": 8, "unit": "oz", "item": "boneless skinless chicken breast", "note": "cut into small tender cubes" },
@@ -1092,6 +1160,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool Mediterranean-style poached chicken salad bound with Greek yogurt and olive oil, brightened by ruby tart sumac, fresh chopped cilantro, and juicy quartered grapes.",
+      "image": "chicken/chicken-syn-lunch-sumac-cilantro-yogurt-salad.webp",
+      "image_alt": "Creamy chicken and quartered red grapes sit on butter lettuce with chopped cilantro and a fine dusting of sumac.",
       "ingredients": ["chicken", "greek yogurt", "sumac", "cilantro", "grape", "olive oil"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1.5, "unit": "cups", "item": "finely shredded chilled poached chicken" },
@@ -1123,6 +1193,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Nourishing warm-or-chilled lunch bowl combining tender poached chicken, soft cooked farro, diced celery stalk, halved sweet cherries, fresh tarragon, and nutty walnut oil.",
+      "image": "chicken/chicken-syn-lunch-cherry-walnut-oil-tarragon-bowl.webp",
+      "image_alt": "Warm farro and shredded chicken are tossed with celery, halved sweet cherries, and tarragon in a shallow bowl.",
       "ingredients": ["chicken", "farro", "cherry", "tarragon", "walnut oil", "celery stalk", "lemon"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1.5, "unit": "cups", "item": "shredded poached chicken" },
@@ -1155,6 +1227,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Warm Tuscan-inspired lunch bowl pairing velvety cannellini beans and shredded poached chicken with olive oil gently infused with crushed fennel seed, rosemary, and sweet orange.",
+      "image": "chicken/chicken-syn-lunch-fennel-orange-rosemary-salad.webp",
+      "image_alt": "Cannellini beans and shredded poached chicken sit in a shallow bowl topped with bright orange segments and herbs.",
       "ingredients": ["chicken", "cannellini beans", "orange", "fennel seed", "rosemary", "olive oil"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1.25, "unit": "cups", "item": "shredded poached chicken" },
@@ -1186,6 +1260,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Soft rice vermicelli tossed with shredded poached chicken, grated fresh ginger, aromatic toasted sesame oil, fragrant fresh shiso ribbons, and chopped cilantro.",
+      "image": "chicken/chicken-syn-lunch-sesame-shiso-ginger-noodles.webp",
+      "image_alt": "Soft rice vermicelli and shredded chicken are tossed with green shiso ribbons and chopped cilantro in a stoneware bowl.",
       "ingredients": ["chicken", "rice noodles", "shiso", "ginger", "sesame oil", "cilantro", "lime"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1.5, "unit": "cups", "item": "shredded poached chicken" },
@@ -1218,6 +1294,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Velvety split red lentil soup cooked in rice bran oil with fresh ginger, ground cumin, golden turmeric, black pepper, and finely shredded poached chicken.",
+      "image": "chicken/chicken-syn-lunch-turmeric-cumin-lentil-stew.webp",
+      "image_alt": "A warm bowl of golden red lentil soup holds finely shredded poached chicken and specks of black pepper.",
       "ingredients": ["chicken", "red lentils", "turmeric", "cumin", "black pepper", "ginger", "rice bran oil", "chicken broth"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1, "unit": "cup", "item": "finely shredded poached chicken" },
@@ -1251,6 +1329,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Silky pureed butternut squash soup simmered with fragrant sage and cracked black pepper, swirled with shredded poached chicken, torn fresh basil, and rich emerald pumpkin seed oil.",
+      "image": "chicken/chicken-syn-lunch-basil-sage-pumpkin-oil-soup.webp",
+      "image_alt": "Smooth orange butternut soup with shredded poached chicken is swirled with dark green pumpkin seed oil and torn basil.",
       "ingredients": ["chicken", "butternut squash", "sage", "basil", "pumpkin seed oil", "black pepper", "chicken broth"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1, "unit": "cup", "item": "finely shredded poached chicken" },
@@ -1283,6 +1363,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing garden grain bowl tossing tender poached chicken and pearl barley with crisp diced celery stalk, fresh lemon balm, cool spearmint leaves, and extra-virgin olive oil.",
+      "image": "chicken/chicken-syn-lunch-lemon-balm-spearmint-barley-bowl.webp",
+      "image_alt": "Pearl barley, poached chicken, and diced celery fill a shallow bowl with torn mint and lemon balm leaves.",
       "ingredients": ["chicken", "barley", "celery stalk", "lemon balm", "spearmint", "olive oil", "lemon"],
       "ingredient_details": [
         { "key": "chicken", "amount": 1.5, "unit": "cups", "item": "diced chilled poached chicken" },
@@ -1315,6 +1397,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Moist skillet-braised chicken thighs simmered in sweet orange juice, golden saffron, lightly crushed fennel seed, and olive oil, spooned over soft warm pearl barley.",
+      "image": "chicken/chicken-syn-dinner-saffron-orange-fennel-braise.webp",
+      "image_alt": "Golden braised chicken thighs sit over pearl barley with glossy saffron-orange juices pooled in the bowl.",
       "ingredients": ["chicken", "orange", "saffron", "fennel seed", "barley", "olive oil", "chicken broth"],
       "ingredient_details": [
         { "key": "chicken", "amount": 12, "unit": "oz", "item": "boneless skinless chicken thighs", "note": "trimmed and cut into tender strips" },
@@ -1347,6 +1431,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Tender chicken breast medallions gently simmered in olive oil and savory broth with plump dark sweet cherries, fragrant sage, finely minced rosemary, and cracked black pepper.",
+      "image": "chicken/chicken-syn-dinner-sage-rosemary-cherry-skillet.webp",
+      "image_alt": "Poached chicken breast medallions sit in a glossy red pan sauce with dark sweet cherries and flecks of herbs.",
       "ingredients": ["chicken", "cherry", "sage", "rosemary", "olive oil", "black pepper", "chicken broth"],
       "ingredient_details": [
         { "key": "chicken", "amount": 12, "unit": "oz", "item": "boneless skinless chicken breasts", "note": "sliced into thin medallions" },
@@ -1379,6 +1465,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Classic bistro-inspired gentle chicken stew simmered with olive oil, sweet celery stalks, fresh thyme, fragrant tarragon, cracked black pepper, and a silky spoon of Greek yogurt.",
+      "image": "chicken/chicken-syn-dinner-tarragon-thyme-celery-stew.webp",
+      "image_alt": "Chicken pieces and soft celery sit in a shallow bowl of creamy yogurt stew flecked with tarragon and thyme.",
       "ingredients": ["chicken", "celery stalk", "tarragon", "thyme", "olive oil", "black pepper", "chicken broth", "greek yogurt"],
       "ingredient_details": [
         { "key": "chicken", "amount": 12, "unit": "oz", "item": "boneless skinless chicken thighs", "note": "cut into bite-sized pieces" },
@@ -1412,6 +1500,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Silky steamed chicken strips and tender baby bok choy bathed in a gentle citrus-floral ginger and ground Sichuan pepper infusion finished with toasted sesame oil and fresh cilantro.",
+      "image": "chicken/chicken-syn-dinner-ginger-sichuan-sesame-steamed.webp",
+      "image_alt": "Steamed chicken strips and tender baby bok choy sit in ginger broth with fresh cilantro and julienned ginger.",
       "ingredients": ["chicken", "bok choy", "ginger", "sichuan pepper", "sesame oil", "cilantro", "chicken broth"],
       "ingredient_details": [
         { "key": "chicken", "amount": 12, "unit": "oz", "item": "boneless skinless chicken breast", "note": "thinly sliced across the grain" },
@@ -1444,6 +1534,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Comforting one-pot pilaf simmering tender chicken cubes and soft basmati rice in rice bran oil bloomed with golden turmeric, warm cumin, toasted nigella seed, and fresh cilantro.",
+      "image": "chicken/chicken-syn-dinner-turmeric-nigella-cumin-pot.webp",
+      "image_alt": "A bowl of golden basmati rice holds tender chicken pieces, tiny black nigella seeds, and chopped cilantro.",
       "ingredients": ["chicken", "rice", "turmeric", "nigella seed", "cumin", "rice bran oil", "cilantro", "chicken broth"],
       "ingredient_details": [
         { "key": "chicken", "amount": 12, "unit": "oz", "item": "boneless skinless chicken thighs", "note": "cut into tender small pieces" },
@@ -1477,6 +1569,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Juicy covered-dish baked chicken thighs nestled with jammy seedless red grapes, olive oil, lemony ground sumac, fresh thyme, and generous torn sweet basil.",
+      "image": "chicken/chicken-syn-dinner-sumac-basil-grape-bake.webp",
+      "image_alt": "Baked chicken thighs rest among glossy roasted red grapes with torn fresh basil and a dusting of sumac.",
       "ingredients": ["chicken", "grape", "sumac", "basil", "olive oil", "thyme"],
       "ingredient_details": [
         { "key": "chicken", "amount": 12, "unit": "oz", "item": "boneless skinless chicken thighs" },
@@ -1508,6 +1602,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Hearty yet gentle one-pot supper pairing tender poached chicken cubes with pearl barley, soft sliced celery stalk, sweet carrots, summer savory, black pepper, and olive oil.",
+      "image": "chicken/chicken-syn-dinner-summer-savory-barley-pot.webp",
+      "image_alt": "A deep bowl holds tender chicken, pearl barley, diced carrots, and sliced celery in golden broth.",
       "ingredients": ["chicken", "barley", "celery stalk", "carrot", "summer savory", "olive oil", "black pepper", "chicken broth"],
       "ingredient_details": [
         { "key": "chicken", "amount": 12, "unit": "oz", "item": "boneless skinless chicken breast", "note": "diced small" },
@@ -1541,6 +1637,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Fragrant North African-style chicken stew softly simmered with olive oil, sweet orange juice, ground cinnamon, a hint of clove, earthy cumin, carrots, and fresh cilantro.",
+      "image": "chicken/chicken-syn-dinner-cinnamon-clove-orange-tagine.webp",
+      "image_alt": "Tender chicken and orange carrots in a warm spiced sauce are served over couscous with chopped cilantro.",
       "ingredients": ["chicken", "orange", "cinnamon", "clove", "cumin", "olive oil", "cilantro", "carrot", "chicken broth"],
       "ingredient_details": [
         { "key": "chicken", "amount": 12, "unit": "oz", "item": "boneless skinless chicken thighs", "note": "cut into tender bite-sized chunks" },
@@ -1575,6 +1673,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Serene evening broth bowl poaching tender chicken ribbons and finely diced celery stalk in light ginger broth finished with rice bran oil, fresh shiso, and calming lemon balm leaves.",
+      "image": "chicken/chicken-syn-dinner-shiso-lemon-balm-rice-bran-broth.webp",
+      "image_alt": "Tender chicken ribbons and celery sit over white rice in golden ginger broth with fresh shiso and lemon balm.",
       "ingredients": ["chicken", "shiso", "lemon balm", "ginger", "rice bran oil", "celery stalk", "chicken broth", "rice"],
       "ingredient_details": [
         { "key": "chicken", "amount": 10, "unit": "oz", "item": "boneless skinless chicken breast", "note": "thinly sliced into ribbons" },

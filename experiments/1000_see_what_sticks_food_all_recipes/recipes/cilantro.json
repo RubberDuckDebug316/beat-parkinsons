@@ -11,6 +11,8 @@
       "cook_minutes": 6,
       "servings": 1,
       "summary": "Cozy Southwestern morning bowl pairing warm black beans seasoned with dried cilantro and cumin, soft scrambled eggs, avocado, and lime.",
+      "image": "cilantro/cilantro-breakfast-black-bean-huevos-bowl.webp",
+      "image_alt": "A breakfast bowl with soft scrambled eggs, seasoned black beans, and thin slices of avocado.",
       "ingredients": ["cilantro", "black beans", "egg", "avocado", "cumin", "lime", "olive oil"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 1, "unit": "tsp", "item": "dried cilantro leaves (or 2 tbsp fresh chopped)" },
@@ -43,6 +45,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Whole-grain toast spread with bright smashed avocado, fragrant dried or fresh cilantro, fresh lime juice, diced tomato, and pumpkin seeds.",
+      "image": "cilantro/cilantro-breakfast-avocado-lime-toast.webp",
+      "image_alt": "Whole grain toast spread with mashed avocado and topped with diced tomato and toasted pumpkin seeds.",
       "ingredients": ["cilantro", "avocado", "whole grain bread", "lime", "tomato", "pumpkin seed"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 1, "unit": "tsp", "item": "dried cilantro leaves (or 2 tbsp fresh)" },
@@ -74,6 +78,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Warm vegetable-broth rolled oats infused with dried cilantro, baby spinach, lime juice, olive oil, and a soft-cooked egg.",
+      "image": "cilantro/cilantro-breakfast-savory-lime-oats.webp",
+      "image_alt": "A bowl of creamy savory oatmeal with wilted spinach and a soft-cooked egg on top.",
       "ingredients": ["cilantro", "oats", "vegetable broth", "spinach", "lime", "olive oil", "egg"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 1, "unit": "tsp", "item": "dried cilantro leaves" },
@@ -106,6 +112,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender diced sweet potatoes warmed in olive oil with sweet corn, black beans, mild dried cilantro, garlic, and bright lime.",
+      "image": "cilantro/cilantro-breakfast-sweet-potato-corn-hash.webp",
+      "image_alt": "A bowl of golden sweet potato cubes, black beans, and sweet corn tossed into a warm hash.",
       "ingredients": ["cilantro", "sweet potato", "black beans", "corn", "garlic", "lime", "olive oil"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 1.5, "unit": "tsp", "item": "dried cilantro leaves (or 3 tbsp fresh)" },
@@ -138,6 +146,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Warm whole-wheat tortillas spread with cool cilantro-lime Greek yogurt and rolled around fluffy scrambled eggs and melted mild cheese.",
+      "image": "cilantro/cilantro-breakfast-yogurt-cottage-herb-dip-wrap.webp",
+      "image_alt": "A soft whole wheat wrap filled with fluffy scrambled eggs, melted cheddar, and creamy cilantro yogurt.",
       "ingredients": ["cilantro", "egg", "greek yogurt", "tortilla", "cheddar", "lime", "olive oil"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 1, "unit": "tsp", "item": "dried cilantro leaves (or 2 tbsp fresh)" },
@@ -170,6 +180,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright restaurant-style bowl tossing fluffy quinoa with olive oil, fresh lime juice, fragrant cilantro, black beans, sweet corn, and tomato.",
+      "image": "cilantro/cilantro-lunch-lime-black-bean-quinoa-bowl.webp",
+      "image_alt": "A grain bowl of quinoa tossed with black beans, sweet corn, diced tomato, and cilantro.",
       "ingredients": ["cilantro", "quinoa", "black beans", "corn", "tomato", "lime", "olive oil"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 2, "unit": "tsp", "item": "dried cilantro leaves (or 0.25 cup fresh chopped)" },
@@ -202,6 +214,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Classic smooth carrot-ginger soup perfumed warmly with dried cilantro, onion, lime, and silky coconut milk.",
+      "image": "cilantro/cilantro-lunch-ginger-carrot-cilantro-soup.webp",
+      "image_alt": "A shallow ceramic bowl of silky orange carrot and ginger soup with a smooth surface.",
       "ingredients": ["cilantro", "carrot", "ginger", "onion", "vegetable broth", "coconut milk", "lime"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 2, "unit": "tsp", "item": "dried cilantro leaves (plus fresh for garnish if desired)" },
@@ -234,6 +248,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy plant-based lunch wrap mashing chickpeas and ripe avocado together with cilantro, fresh lime, finely diced celery, and baby spinach.",
+      "image": "cilantro/cilantro-lunch-avocado-chickpea-salad-wrap.webp",
+      "image_alt": "A sliced whole wheat wrap showing creamy smashed chickpeas, avocado, and baby spinach inside.",
       "ingredients": ["cilantro", "chickpea", "avocado", "celery stalk", "lime", "spinach", "tortilla"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 1.5, "unit": "tsp", "item": "dried cilantro leaves (or 3 tbsp fresh)" },
@@ -266,6 +282,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Light, bright Mexican-inspired lime broth brimming with tender shredded poached chicken, soft cooked rice, tomatoes, avocado, and cilantro.",
+      "image": "cilantro/cilantro-lunch-poached-chicken-tortilla-broth.webp",
+      "image_alt": "A bowl of light chicken broth with shredded chicken, rice, diced tomatoes, and avocado.",
       "ingredients": ["cilantro", "chicken", "chicken broth", "rice", "tomato", "lime", "avocado"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 2, "unit": "tsp", "item": "dried cilantro leaves (or 0.25 cup fresh)" },
@@ -298,6 +316,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing colorful midday salad pairing juicy diced mango, cucumber, protein-rich edamame, lime juice, olive oil, and fragrant cilantro.",
+      "image": "cilantro/cilantro-lunch-cucumber-mango-edamame-salad.webp",
+      "image_alt": "Baby spinach tossed with diced mango, cucumber, and shelled edamame in a bright salad bowl.",
       "ingredients": ["cilantro", "mango", "cucumber", "edamame", "lime", "olive oil", "spinach"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 1.5, "unit": "tsp", "item": "dried cilantro leaves (or 3 tbsp fresh)" },
@@ -330,6 +350,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist, flaky baked white fish brushed with garlic, olive oil, lime, and aromatic cilantro, served over tender mild coconut-cilantro rice.",
+      "image": "cilantro/cilantro-dinner-lime-baked-cod-rice.webp",
+      "image_alt": "Flaky baked cod brushed with cilantro and lime, served on tender coconut rice.",
       "ingredients": ["cilantro", "cod", "lime", "garlic", "olive oil", "rice", "coconut milk"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 2, "unit": "tsp", "item": "dried cilantro leaves (divided)" },
@@ -362,6 +384,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Tender chicken thighs simmered in savory broth with garlic, cumin, dried cilantro, lime juice, and soft zucchini slices.",
+      "image": "cilantro/cilantro-dinner-skillet-cilantro-lime-chicken.webp",
+      "image_alt": "Braised chicken thighs with tender zucchini slices and glossy pan juices over a bed of rice.",
       "ingredients": ["cilantro", "chicken", "zucchini", "garlic", "cumin", "chicken broth", "lime"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 2, "unit": "tsp", "item": "dried cilantro leaves (plus fresh garnish if desired)" },
@@ -394,6 +418,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Velvety, comforting red lentil dal gently spiced with ginger, cumin, turmeric, and generous aromatic cilantro over warm basmati rice.",
+      "image": "cilantro/cilantro-dinner-yellow-dal-red-lentils.webp",
+      "image_alt": "Warm basmati rice topped with golden red lentil dal flecked with chopped cilantro.",
       "ingredients": ["cilantro", "red lentils", "onion", "garlic", "ginger", "turmeric", "vegetable broth"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 2.5, "unit": "tsp", "item": "dried cilantro leaves (or 0.33 cup fresh)" },
@@ -426,6 +452,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender baked salmon fillets served with a silky blended avocado, Greek yogurt, lime, and cilantro sauce alongside warm black beans.",
+      "image": "cilantro/cilantro-dinner-salmon-avocado-cilantro-crema.webp",
+      "image_alt": "Baked salmon with pale green cilantro avocado crema and a side of warm black beans.",
       "ingredients": ["cilantro", "salmon", "avocado", "greek yogurt", "lime", "black beans", "olive oil"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 2, "unit": "tsp", "item": "dried cilantro leaves (or 0.25 cup fresh)" },
@@ -458,6 +486,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Caramelized sweet potato cubes and warm cumin black beans tucked into soft warm tortillas with bright cilantro-lime cabbage slaw.",
+      "image": "cilantro/cilantro-dinner-roasted-sweet-potato-black-bean-tacos.webp",
+      "image_alt": "Soft tacos filled with golden roasted sweet potato, black beans, and shredded cilantro cabbage slaw.",
       "ingredients": ["cilantro", "sweet potato", "black beans", "cabbage", "lime", "olive oil", "tortilla"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 2, "unit": "tsp", "item": "dried cilantro leaves (or 0.33 cup fresh)" },
@@ -490,6 +520,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Zesty green smoothie blending frozen pineapple, baby spinach, bright cilantro, banana, lime juice, and coconut water.",
+      "image": "cilantro/cilantro-smoothie-pineapple-lime-green.webp",
+      "image_alt": "A clear glass of frothy bright green pineapple and spinach smoothie with a smooth surface.",
       "ingredients": ["cilantro", "pineapple", "spinach", "banana", "lime", "coconut water"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 1, "unit": "tsp", "item": "dried cilantro leaves (or 2 tbsp fresh leaves)" },
@@ -521,6 +553,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush pastel-green tropical smoothie uniting frozen mango, creamy ripe avocado, oat milk, fresh lime, and delicate cilantro.",
+      "image": "cilantro/cilantro-smoothie-mango-avocado-silk.webp",
+      "image_alt": "A plain glass of thick pastel green mango and avocado smoothie with a light foam.",
       "ingredients": ["cilantro", "mango", "avocado", "oat milk", "lime"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.75, "unit": "tsp", "item": "dried cilantro leaves (or 2 tbsp fresh)" },
@@ -551,6 +585,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Light, ultra-refreshing garden smoothie blending ripe sweet pear, cool cucumber, fresh ginger, cilantro, lemon, and cold water.",
+      "image": "cilantro/cilantro-smoothie-cucumber-pear-green.webp",
+      "image_alt": "A clear glass of pale green cucumber and pear smoothie with a light frosty surface.",
       "ingredients": ["cilantro", "pear", "cucumber", "ginger", "lemon", "water"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.75, "unit": "tsp", "item": "dried cilantro leaves (or 2 tbsp fresh)" },
@@ -582,6 +618,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Polyphenol-rich purple smoothie blending frozen blueberries, orange juice, baby spinach, cilantro, Greek yogurt, and banana.",
+      "image": "cilantro/cilantro-smoothie-blueberry-spinach-citrus.webp",
+      "image_alt": "A plain glass of rich violet blueberry and spinach smoothie with a creamy surface.",
       "ingredients": ["cilantro", "blueberry", "orange", "spinach", "greek yogurt", "banana"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.75, "unit": "tsp", "item": "dried cilantro leaves (or 2 tbsp fresh)" },
@@ -613,6 +651,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny peach-toned smoothie combining sweet ripe cantaloupe, plain yogurt, lime juice, honey, ice, and a refreshing whisper of cilantro.",
+      "image": "cilantro/cilantro-smoothie-cantaloupe-lime-mint.webp",
+      "image_alt": "A clear glass of smooth peach-colored cantaloupe and yogurt smoothie with a little foam.",
       "ingredients": ["cilantro", "cantaloupe", "greek yogurt", "lime", "honey", "ice"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.5, "unit": "tsp", "item": "dried cilantro leaves (or 1.5 tbsp fresh)" },
@@ -644,6 +684,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Traditional Mexican-style chilled cucumber-lime juice infused with cilantro and lightly sweetened with honey, strained crystal clear.",
+      "image": "cilantro/cilantro-juice-cucumber-lime-agua-fresca.webp",
+      "image_alt": "A clear tumbler of translucent pale green cucumber and lime agua fresca over ice.",
       "ingredients": ["cilantro", "cucumber", "lime", "water", "honey", "ice"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 1, "unit": "tsp", "item": "dried cilantro leaves (or 3 tbsp fresh)" },
@@ -675,6 +717,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Zesty green juice blending crisp celery, sweet pineapple juice, fresh lime, and bright cilantro, strained clean over ice.",
+      "image": "cilantro/cilantro-juice-pineapple-apple-celery.webp",
+      "image_alt": "A glass of golden-green pineapple and celery juice with ice and a clear finish.",
       "ingredients": ["cilantro", "pineapple", "celery stalk", "lime", "water"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.75, "unit": "tsp", "item": "dried cilantro leaves (or 2 tbsp fresh)" },
@@ -705,6 +749,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant ruby watermelon juice infused cleanly with lime juice and cilantro, strained silky smooth over ice.",
+      "image": "cilantro/cilantro-juice-watermelon-lime-cilantro.webp",
+      "image_alt": "A clear glass of bright red watermelon and lime juice served with clear ice cubes.",
       "ingredients": ["cilantro", "watermelon", "lime", "water", "ice"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 1, "unit": "tsp", "item": "dried cilantro leaves (or 2 tbsp fresh)" },
@@ -735,6 +781,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Golden carrot and freshly squeezed orange juice briefly pulsed with ginger and cilantro and strained clean into a bright morning glass.",
+      "image": "cilantro/cilantro-juice-orange-carrot-ginger.webp",
+      "image_alt": "A clear glass of golden orange and carrot juice with ice floating at the top.",
       "ingredients": ["cilantro", "orange", "carrot", "ginger", "lime"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.5, "unit": "tsp", "item": "dried cilantro leaves (or 1.5 tbsp fresh)" },
@@ -765,6 +813,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp chilled salsa-inspired sipping tomato juice blended bright with fresh lime, celery, cumin, and fragrant cilantro, strained silky.",
+      "image": "cilantro/cilantro-juice-savory-tomato-lime-cooler.webp",
+      "image_alt": "A clear glass of chilled red tomato juice over ice with a lime wedge on the rim.",
       "ingredients": ["cilantro", "tomato", "lime", "cumin", "black pepper"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.75, "unit": "tsp", "item": "dried cilantro leaves (or 2 tbsp fresh)" },
@@ -795,6 +845,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Warm savory pearl barley simmered with finely diced celery stalk, golden turmeric, earthy cumin, cracked black pepper, olive oil, and generous bright fresh cilantro.",
+      "image": "cilantro/cilantro-syn-breakfast-turmeric-barley-celery-porridge.webp",
+      "image_alt": "A bowl of creamy golden pearl barley with diced celery and chopped cilantro folded throughout.",
       "ingredients": ["cilantro", "barley", "celery stalk", "turmeric", "cumin", "black pepper", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.33, "unit": "cup", "item": "chopped fresh cilantro leaves and tender stems" },
@@ -828,6 +880,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Soothing morning rice porridge cooked with grated fresh ginger and rice bran oil, topped with tender flaked poached salmon, fragrant fresh cilantro, and toasted sesame oil.",
+      "image": "cilantro/cilantro-syn-breakfast-salmon-ginger-sesame-congee.webp",
+      "image_alt": "Silky rice congee with pink flakes of poached salmon, chopped cilantro, and a sheen of sesame oil.",
       "ingredients": ["cilantro", "salmon", "rice", "ginger", "sesame oil", "rice bran oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.33, "unit": "cup", "item": "chopped fresh cilantro" },
@@ -860,6 +914,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Fluffy low-heat scrambled eggs infused in olive oil with toasted nigella seed, warm cumin, cracked black pepper, shredded poached chicken, and abundant fresh cilantro.",
+      "image": "cilantro/cilantro-syn-breakfast-chicken-nigella-egg-scramble.webp",
+      "image_alt": "Soft yellow scrambled eggs folded with shredded chicken, chopped cilantro, and tiny black nigella seeds.",
       "ingredients": ["cilantro", "chicken", "egg", "nigella seed", "cumin", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 3, "unit": "tbsp", "item": "finely chopped fresh cilantro" },
@@ -892,6 +948,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Whole-grain toast layered with whipped ricotta and mashed avocado, crowned with sweet orange segments, fresh chopped cilantro, ruby ground sumac, olive oil, and black pepper.",
+      "image": "cilantro/cilantro-syn-breakfast-orange-sumac-ricotta-toast.webp",
+      "image_alt": "Whole grain toast with green avocado ricotta spread, diced orange, chopped cilantro, and red sumac.",
       "ingredients": ["cilantro", "whole grain bread", "ricotta", "avocado", "orange", "sumac", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 3, "unit": "tbsp", "item": "finely chopped fresh cilantro" },
@@ -925,6 +983,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool morning bowl combining plain Greek yogurt and flaxseed oil with ripe diced cantaloupe, finely snipped fresh cilantro, cool spearmint leaves, and grated ginger.",
+      "image": "cilantro/cilantro-syn-breakfast-cantaloupe-spearmint-yogurt-bowl.webp",
+      "image_alt": "Greek yogurt topped with soft cantaloupe cubes and finely snipped cilantro and spearmint.",
       "ingredients": ["cilantro", "greek yogurt", "cantaloupe", "spearmint", "ginger", "flaxseed oil"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 2, "unit": "tbsp", "item": "finely snipped fresh cilantro leaves" },
@@ -956,6 +1016,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fragrant Asian-inspired grain bowl tossing tender pearl barley and shredded poached chicken with abundant fresh cilantro, crisp shiso ribbons, grated ginger, and toasted sesame oil.",
+      "image": "cilantro/cilantro-syn-lunch-chicken-shiso-sesame-barley-bowl.webp",
+      "image_alt": "A bowl of glossy pearl barley and shredded poached chicken tossed with cilantro and shiso.",
       "ingredients": ["cilantro", "chicken", "barley", "shiso", "ginger", "sesame oil", "lime"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.5, "unit": "cup", "item": "chopped fresh cilantro" },
@@ -988,6 +1050,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright omega-3 lunch bowl combining flaky poached salmon and fluffy quinoa with sweet orange, finely diced celery stalk, ground cumin, cold-pressed walnut oil, and abundant cilantro.",
+      "image": "cilantro/cilantro-syn-lunch-salmon-orange-celery-quinoa.webp",
+      "image_alt": "A quinoa salad topped with sweet orange segments and flaky poached salmon, with chopped celery and cilantro.",
       "ingredients": ["cilantro", "salmon", "quinoa", "orange", "celery stalk", "walnut oil", "cumin"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.5, "unit": "cup", "item": "chopped fresh cilantro" },
@@ -1020,6 +1084,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Velvety golden sweet potato soup simmered with fresh ginger, turmeric, lightly crushed fennel seed, and black pepper, finished with fresh cilantro and roasted pumpkin seed oil.",
+      "image": "cilantro/cilantro-syn-lunch-turmeric-fennel-pumpkin-oil-soup.webp",
+      "image_alt": "Smooth golden sweet potato soup finished with chopped cilantro and a dark swirl of pumpkin seed oil.",
       "ingredients": ["cilantro", "sweet potato", "turmeric", "fennel seed", "ginger", "black pepper", "pumpkin seed oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.33, "unit": "cup", "item": "chopped fresh cilantro" },
@@ -1053,6 +1119,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lush no-cook herb garden white bean bowl pairing creamy cannellini beans and quartered red grapes with olive oil, abundant fresh cilantro, torn sweet basil, and delicate tarragon.",
+      "image": "cilantro/cilantro-syn-lunch-grape-tarragon-basil-white-bean.webp",
+      "image_alt": "A creamy white bean bowl tossed with cut red grapes, chopped cilantro, basil, and tarragon.",
       "ingredients": ["cilantro", "cannellini beans", "basil", "tarragon", "grape", "olive oil", "lime"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.33, "unit": "cup", "item": "chopped fresh cilantro" },
@@ -1085,6 +1153,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Fluffy golden couscous steamed in saffron-infused broth with tender chickpeas, finely diced celery stalk, warm cumin, olive oil, ruby sumac, and heaps of fresh cilantro.",
+      "image": "cilantro/cilantro-syn-lunch-saffron-sumac-chickpea-couscous.webp",
+      "image_alt": "Fluffy golden couscous with chickpeas, finely diced celery, and flecks of chopped cilantro and sumac.",
       "ingredients": ["cilantro", "couscous", "chickpeas", "saffron", "sumac", "cumin", "celery stalk", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.5, "unit": "cup", "item": "chopped fresh cilantro" },
@@ -1119,6 +1189,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender chicken ribbons gently poached in broth perfumed with fresh ginger, rice bran oil, and mild ground Sichuan pepper, finished over jasmine rice with sesame oil and copious cilantro.",
+      "image": "cilantro/cilantro-syn-dinner-ginger-sichuan-chicken-rice.webp",
+      "image_alt": "Poached chicken strips in ginger broth over jasmine rice with a scattering of chopped cilantro.",
       "ingredients": ["cilantro", "chicken", "rice", "ginger", "sichuan pepper", "sesame oil", "rice bran oil", "chicken broth"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.5, "unit": "cup", "item": "fresh cilantro leaves and tender stems", "note": "coarsely chopped" },
@@ -1152,6 +1224,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist skillet-steamed salmon fillets bathed in golden saffron and sweet orange broth scented with lightly crushed fennel seed and olive oil, finished with fresh cilantro.",
+      "image": "cilantro/cilantro-syn-dinner-saffron-orange-salmon-steamed.webp",
+      "image_alt": "Steamed salmon over basmati rice in golden saffron broth, topped with chopped fresh cilantro.",
       "ingredients": ["cilantro", "salmon", "saffron", "orange", "fennel seed", "olive oil", "vegetable broth", "rice"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.5, "unit": "cup", "item": "chopped fresh cilantro" },
@@ -1185,6 +1259,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Cozy plant-based stew simmering split red lentils and tender chickpeas in olive oil spiced warmly with ground cinnamon, clove, cumin, and turmeric, finished with abundant cilantro.",
+      "image": "cilantro/cilantro-syn-dinner-cinnamon-clove-cumin-lentils.webp",
+      "image_alt": "A bowl of thick golden lentil and chickpea stew with chopped cilantro folded through.",
       "ingredients": ["cilantro", "red lentils", "chickpeas", "cinnamon", "clove", "cumin", "turmeric", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.5, "unit": "cup", "item": "chopped fresh cilantro" },
@@ -1219,6 +1295,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Spoon-soft cauliflower florets and split red lentils cooked in rice bran oil with toasted nigella seed, thyme, golden turmeric, and black pepper, topped generously with cilantro.",
+      "image": "cilantro/cilantro-syn-dinner-nigella-thyme-cauliflower-mash.webp",
+      "image_alt": "Creamy cauliflower and lentil dal with tiny black nigella seeds and chopped green cilantro.",
       "ingredients": ["cilantro", "cauliflower", "red lentils", "nigella seed", "thyme", "turmeric", "black pepper", "rice bran oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.5, "unit": "cup", "item": "chopped fresh cilantro" },
@@ -1253,6 +1331,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Calming evening broth bowl warming delicate cubes of silken tofu and soft sliced celery stalk in ginger broth finished with toasted sesame oil, lemon balm, shiso, and cilantro.",
+      "image": "cilantro/cilantro-syn-dinner-lemon-balm-shiso-tofu-broth.webp",
+      "image_alt": "A shallow bowl of rice, silken tofu cubes, and celery in ginger broth with visible fresh herbs.",
       "ingredients": ["cilantro", "tofu", "celery stalk", "lemon balm", "shiso", "ginger", "sesame oil", "vegetable broth", "rice"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.33, "unit": "cup", "item": "fresh cilantro leaves" },
@@ -1287,6 +1367,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy hydrating smoothie blending bright fresh cilantro with chilled sweet cantaloupe, ripe banana, zesty fresh ginger, oat milk, and cold-pressed flaxseed oil.",
+      "image": "cilantro/cilantro-syn-smoothies-cantaloupe-banana-flaxseed.webp",
+      "image_alt": "A clear glass of thick pale golden-green cantaloupe and banana smoothie with a smooth surface.",
       "ingredients": ["cilantro", "cantaloupe", "banana", "ginger", "flaxseed oil", "oat milk"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.25, "unit": "cup", "item": "fresh cilantro leaves and tender stems" },
@@ -1318,6 +1400,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant berry-herb smoothie blending fresh cilantro and cool spearmint leaves with wild blueberries, juicy peeled navel orange, almond milk, and flaxseed oil.",
+      "image": "cilantro/cilantro-syn-smoothies-blueberry-orange-spearmint.webp",
+      "image_alt": "A clear glass of deep purple blueberry and orange smoothie with a smooth creamy surface.",
       "ingredients": ["cilantro", "blueberry", "orange", "spearmint", "flaxseed oil", "almond milk"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.25, "unit": "cup", "item": "fresh cilantro leaves" },
@@ -1349,6 +1433,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Smooth ruby-tinted yogurt smoothie blending fresh cilantro and calming lemon balm leaves with dark sweet cherries, banana, fresh ginger, and plain Greek yogurt.",
+      "image": "cilantro/cilantro-syn-smoothies-cherry-banana-lemon-balm.webp",
+      "image_alt": "A plain glass of thick rosy cherry and banana yogurt smoothie with a frosty surface.",
       "ingredients": ["cilantro", "cherry", "banana", "lemon balm", "ginger", "greek yogurt", "water"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 3, "unit": "tbsp", "item": "fresh cilantro leaves" },
@@ -1381,6 +1467,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright probiotic kefir smoothie pairing fresh cilantro and aromatic green shiso with juicy seedless grapes, tart raspberries, and a silky teaspoon of walnut oil.",
+      "image": "cilantro/cilantro-syn-smoothies-grape-raspberry-shiso-kefir.webp",
+      "image_alt": "A clear glass of raspberry and grape kefir smoothie with a creamy blush-pink color.",
       "ingredients": ["cilantro", "grape", "raspberry", "shiso", "walnut oil", "kefir"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 3, "unit": "tbsp", "item": "fresh cilantro leaves" },
@@ -1412,6 +1500,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Energizing golden-green smoothie blending fresh cilantro with sweet navel orange, creamy banana, ground turmeric, grated fresh ginger, a pinch of black pepper, and oat milk.",
+      "image": "cilantro/cilantro-syn-smoothies-banana-turmeric-ginger-oat.webp",
+      "image_alt": "A plain glass of smooth golden-green banana and turmeric oat smoothie with a lightly frothy surface.",
       "ingredients": ["cilantro", "banana", "orange", "turmeric", "ginger", "black pepper", "oat milk"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.25, "unit": "cup", "item": "fresh cilantro leaves" },
@@ -1444,6 +1534,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp revitalizing juice pressing fresh cilantro and hydrating celery stalks with sweet navel orange, zesty fresh ginger, golden turmeric, and a whisper of black pepper.",
+      "image": "cilantro/cilantro-syn-juices-celery-orange-turmeric-press.webp",
+      "image_alt": "A clear glass of yellow-green celery and orange juice with visible ice at the top.",
       "ingredients": ["cilantro", "celery stalk", "orange", "ginger", "turmeric", "black pepper"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.33, "unit": "cup", "item": "fresh cilantro leaves and tender stems" },
@@ -1475,6 +1567,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool, clean melon-herb press blending fresh cilantro, spearmint, and lemon balm leaves with sweet cantaloupe and seedless green grapes, strained silky smooth.",
+      "image": "cilantro/cilantro-syn-juices-cantaloupe-grape-spearmint-cooler.webp",
+      "image_alt": "A clear glass of yellow-green cantaloupe and grape juice poured over clear ice.",
       "ingredients": ["cilantro", "cantaloupe", "grape", "spearmint", "lemon balm"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.25, "unit": "cup", "item": "fresh cilantro leaves" },
@@ -1505,6 +1599,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp ruby garden press combining fresh cilantro and sweet basil with hydrating celery stalks, 100% cherry juice, and a touch of bright grated fresh ginger.",
+      "image": "cilantro/cilantro-syn-juices-celery-cherry-basil-press.webp",
+      "image_alt": "A tall clear glass of pressed ruby cherry and celery juice over ice.",
       "ingredients": ["cilantro", "celery stalk", "cherry", "basil", "ginger"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.25, "unit": "cup", "item": "fresh cilantro leaves" },
@@ -1535,6 +1631,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Antioxidant-rich pressed cooler pulsing fresh cilantro and aromatic shiso with blueberries, raspberries, tart ruby sumac, and cold water, strained silky smooth.",
+      "image": "cilantro/cilantro-syn-juices-blueberry-raspberry-shiso-press.webp",
+      "image_alt": "A glass of deep ruby blueberry and raspberry juice served over clear ice.",
       "ingredients": ["cilantro", "blueberry", "raspberry", "shiso", "sumac", "water"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.25, "unit": "cup", "item": "fresh cilantro leaves" },
@@ -1566,6 +1664,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp Southwestern-inspired savory press blending abundant fresh cilantro and celery stalk with low-sodium tomato juice, earthy cumin, olive oil, black pepper, and a gentle pinch of cayenne.",
+      "image": "cilantro/cilantro-syn-juices-celery-cayenne-cumin-tomato-press.webp",
+      "image_alt": "A clear glass of red celery and tomato juice with two ice cubes.",
       "ingredients": ["cilantro", "celery stalk", "tomato", "cumin", "black pepper", "cayenne pepper", "olive oil"],
       "ingredient_details": [
         { "key": "cilantro", "amount": 0.33, "unit": "cup", "item": "fresh cilantro leaves" },

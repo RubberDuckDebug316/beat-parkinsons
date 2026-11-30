@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Classic cozy rolled oats simmered with finely diced sweet apple, fragrant ground cinnamon, milk, and chopped walnuts.",
+      "image": "cinnamon/cinnamon-breakfast-stovetop-apple-oats.webp",
+      "image_alt": "A bowl of warm rolled oats holds soft diced apple, chopped walnuts, and a light maple drizzle.",
       "ingredients": ["cinnamon", "oats", "apple", "milk", "walnut", "maple syrup"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.75, "unit": "tsp", "item": "ground Ceylon or Saigon cinnamon" },
@@ -42,6 +44,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Warm toasted whole-grain bread spread thick with creamy ricotta, thin ripe pear slices, generous ground cinnamon, and honey.",
+      "image": "cinnamon/cinnamon-breakfast-pear-ricotta-toast.webp",
+      "image_alt": "Thin pear slices and a dusting of cinnamon top two thick slices of ricotta toast.",
       "ingredients": ["cinnamon", "whole grain bread", "ricotta", "pear", "honey"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -72,6 +76,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Soft, golden whole-grain French toast soaked in milk, egg, vanilla, and fragrant ground cinnamon, cooked lightly in olive oil.",
+      "image": "cinnamon/cinnamon-breakfast-french-toast-skillet.webp",
+      "image_alt": "Golden slices of whole-grain French toast are topped with blueberries and a spoonful of Greek yogurt.",
       "ingredients": ["cinnamon", "whole grain bread", "egg", "milk", "vanilla", "olive oil", "blueberry"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.75, "unit": "tsp", "item": "ground cinnamon" },
@@ -104,6 +110,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky make-ahead chia breakfast whisked with milk, plain Greek yogurt, warm ground cinnamon, vanilla, and sweet raspberries.",
+      "image": "cinnamon/cinnamon-breakfast-overnight-chia-berry-bowl.webp",
+      "image_alt": "Fresh raspberries top a pale yogurt bowl speckled with chia seeds and cinnamon.",
       "ingredients": ["cinnamon", "chia seed", "milk", "greek yogurt", "vanilla", "raspberry"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.75, "unit": "tsp", "item": "ground cinnamon" },
@@ -135,6 +143,8 @@
       "cook_minutes": 6,
       "servings": 1,
       "summary": "Cozy grain-free morning bowl mashing warm steamed sweet potato with fragrant ground cinnamon, plain yogurt, banana, and sliced almonds.",
+      "image": "cinnamon/cinnamon-breakfast-sweet-potato-cinnamon-bowl.webp",
+      "image_alt": "Mashed sweet potato is topped with Greek yogurt, sliced banana, and slivered almonds.",
       "ingredients": ["cinnamon", "sweet potato", "greek yogurt", "banana", "almond", "maple syrup"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -166,6 +176,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Beloved North African harira-inspired red lentil soup warmed with ground cinnamon, cumin, crushed tomatoes, onion, and bright lemon.",
+      "image": "cinnamon/cinnamon-lunch-moroccan-spiced-lentil-soup.webp",
+      "image_alt": "A shallow bowl holds red lentil soup with crushed tomatoes and finely diced onion.",
       "ingredients": ["cinnamon", "red lentils", "tomato", "onion", "cumin", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.75, "unit": "tsp", "item": "ground cinnamon" },
@@ -198,6 +210,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Smooth, soothing autumn soup simmering cubed butternut squash, ripe pear, sweet onion, vegetable broth, and fragrant ground cinnamon.",
+      "image": "cinnamon/cinnamon-lunch-butternut-squash-cinnamon-soup.webp",
+      "image_alt": "A plain stoneware bowl holds silky orange squash and pear soup with fine cinnamon flecks.",
       "ingredients": ["cinnamon", "butternut squash", "pear", "onion", "vegetable broth", "olive oil"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.75, "unit": "tsp", "item": "ground cinnamon" },
@@ -229,6 +243,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized sweet carrots and chickpeas tossed with ground cinnamon, olive oil, and cumin, served over fluffy quinoa, spinach, and yogurt.",
+      "image": "cinnamon/cinnamon-lunch-warm-cinnamon-carrot-chickpea-bowl.webp",
+      "image_alt": "Roasted carrots and chickpeas sit over quinoa and spinach with a spoonful of white yogurt.",
       "ingredients": ["cinnamon", "carrot", "chickpea", "quinoa", "olive oil", "spinach", "greek yogurt"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.75, "unit": "tsp", "item": "ground cinnamon" },
@@ -261,6 +277,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mayo-free harvest chicken salad folding tender poached chicken, diced sweet apple, dried cherries, walnuts, and plain yogurt accented with cinnamon.",
+      "image": "cinnamon/cinnamon-lunch-apple-walnut-chicken-salad.webp",
+      "image_alt": "Creamy poached chicken salad with apple, dried cherries, and walnuts tops a slice of whole-grain toast.",
       "ingredients": ["cinnamon", "chicken", "apple", "cherry", "greek yogurt", "lemon", "walnut"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.35, "unit": "tsp", "item": "ground cinnamon" },
@@ -293,6 +311,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Hearty cooked farro and soft sweet potato cubes warmed with olive oil, apple cider vinegar, ground cinnamon, baby spinach, and pumpkin seeds.",
+      "image": "cinnamon/cinnamon-lunch-warm-farro-sweet-potato-cranberry.webp",
+      "image_alt": "Tender farro, roasted sweet potato cubes, wilted spinach, and pumpkin seeds fill a shallow stoneware bowl.",
       "ingredients": ["cinnamon", "farro", "sweet potato", "spinach", "olive oil", "apple cider vinegar", "pumpkin seed"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -325,6 +345,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Beloved Greek Sunday classic made weeknight-fast: tender chicken thighs gently simmered in sweet crushed tomatoes, garlic, olive oil, and ground cinnamon.",
+      "image": "cinnamon/cinnamon-dinner-greek-kokkinisto-tomato-chicken.webp",
+      "image_alt": "Tomato-braised chicken thighs and thick cinnamon-spiced tomato sauce sit on a bed of orzo.",
       "ingredients": ["cinnamon", "chicken", "tomato", "onion", "garlic", "olive oil", "orzo"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.75, "unit": "tsp", "item": "ground cinnamon" },
@@ -357,6 +379,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Aromatic plant-based one-pot stew simmering cubed butternut squash, chickpeas, diced tomatoes, ginger, and fragrant ground cinnamon over couscous.",
+      "image": "cinnamon/cinnamon-dinner-moroccan-chickpea-squash-tagine.webp",
+      "image_alt": "Chickpeas, tomato, and chunks of butternut squash sit over couscous with chopped parsley.",
       "ingredients": ["cinnamon", "butternut squash", "chickpea", "tomato", "ginger", "olive oil", "couscous"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.75, "unit": "tsp", "item": "ground cinnamon" },
@@ -389,6 +413,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Classic Levantine one-skillet supper combining lean ground turkey, warm rice, sweet onion, peas, and cozy ground cinnamon with cool yogurt on the side.",
+      "image": "cinnamon/cinnamon-dinner-lebanese-turkey-rice-skillet.webp",
+      "image_alt": "Ground turkey, rice, and green peas fill a shallow plate beside a spoonful of Greek yogurt.",
       "ingredients": ["cinnamon", "ground turkey", "rice", "onion", "peas", "olive oil", "greek yogurt"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.75, "unit": "tsp", "item": "ground cinnamon" },
@@ -421,6 +447,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist baked salmon fillets brushed with sweet orange juice, pure maple syrup, olive oil, and warm ground cinnamon beside roasted sweet potatoes.",
+      "image": "cinnamon/cinnamon-dinner-maple-cinnamon-glazed-salmon.webp",
+      "image_alt": "A glazed salmon fillet shares a ceramic plate with caramelized cubes of cinnamon sweet potato.",
       "ingredients": ["cinnamon", "salmon", "sweet potato", "orange", "maple syrup", "olive oil"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon", "note": "divided" },
@@ -452,6 +480,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Rich plant-based weeknight Bolognese simmering brown lentils, finely diced carrots, onion, crushed tomatoes, olive oil, and a savory secret pinch of cinnamon.",
+      "image": "cinnamon/cinnamon-dinner-bolognese-lentil-cinnamon-pasta.webp",
+      "image_alt": "Short ridged pasta is tossed with thick tomato and lentil sauce in a shallow bowl.",
       "ingredients": ["cinnamon", "lentils", "pasta", "tomato", "carrot", "onion", "olive oil"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -484,6 +514,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy bakery-style breakfast glass blending frozen banana, rolled oats, almond butter, oat milk, vanilla, and fragrant ground cinnamon.",
+      "image": "cinnamon/cinnamon-smoothie-snickerdoodle-banana-oat.webp",
+      "image_alt": "A creamy banana and oat smoothie fills a clear glass topped with a light cinnamon dusting.",
       "ingredients": ["cinnamon", "banana", "oats", "almond butter", "oat milk", "vanilla"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.75, "unit": "tsp", "item": "ground cinnamon" },
@@ -515,6 +547,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp apple-pie smoothie combining peeled sweet apple, plain Greek yogurt, milk, pitted date, and generous ground cinnamon.",
+      "image": "cinnamon/cinnamon-smoothie-apple-pie-yogurt.webp",
+      "image_alt": "A clear glass holds a pale apple and Greek yogurt smoothie with a softly foamy surface.",
       "ingredients": ["cinnamon", "apple", "greek yogurt", "milk", "date", "ice"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.75, "unit": "tsp", "item": "ground cinnamon" },
@@ -546,6 +580,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cozy harvest smoothie blending pure pumpkin puree, frozen banana, milk, plain yogurt, maple syrup, and warm ground cinnamon.",
+      "image": "cinnamon/cinnamon-smoothie-pumpkin-pie-velvet.webp",
+      "image_alt": "A bright golden pumpkin and banana smoothie fills a clear glass with a smooth surface.",
       "ingredients": ["cinnamon", "pumpkin", "banana", "milk", "greek yogurt", "maple syrup"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.75, "unit": "tsp", "item": "ground cinnamon" },
@@ -577,6 +613,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Antioxidant purple smoothie uniting wild frozen blueberries, rolled oats, almond milk, Greek yogurt, vanilla, and fragrant ground cinnamon.",
+      "image": "cinnamon/cinnamon-smoothie-blueberry-cinnamon-muffin.webp",
+      "image_alt": "A smooth violet blueberry and oat smoothie fills a glass with fine berry flecks.",
       "ingredients": ["cinnamon", "blueberry", "oats", "almond milk", "greek yogurt", "vanilla"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -608,6 +646,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety ruby smoothie blending frozen dark cherries, frozen banana, almond milk, flaxseed, and sweet warming ground cinnamon.",
+      "image": "cinnamon/cinnamon-smoothie-cherry-almond-cinnamon.webp",
+      "image_alt": "A short glass is filled with a thick, deep ruby cherry and almond milk smoothie.",
       "ingredients": ["cinnamon", "cherry", "banana", "almond milk", "flaxseed"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -638,6 +678,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Orchard-sweet unfiltered apple cider briefly steeped with ground cinnamon and fresh lemon juice, strained crystal clear over ice.",
+      "image": "cinnamon/cinnamon-juice-spiced-apple-cider-press.webp",
+      "image_alt": "Golden apple cider is served over ice in a clear glass on a pale tabletop.",
       "ingredients": ["cinnamon", "apple", "lemon", "ginger", "ice"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -668,6 +710,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Inspired by classic Moroccan orange-cinnamon salads: freshly squeezed orange juice shaken cold with a whisper of cinnamon and chilled water.",
+      "image": "cinnamon/cinnamon-juice-moroccan-orange-cinnamon-press.webp",
+      "image_alt": "Fresh orange juice with fine cinnamon specks and a little froth is served over ice.",
       "ingredients": ["cinnamon", "orange", "water", "ice"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.25, "unit": "tsp", "item": "ground Ceylon cinnamon" },
@@ -697,6 +741,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Jewel-crimson caffeine-free refresher steeping dried hibiscus petals with fragrant ground cinnamon, fresh lime juice, and a touch of honey.",
+      "image": "cinnamon/cinnamon-juice-hibiscus-cinnamon-agua-fresca.webp",
+      "image_alt": "Crimson hibiscus and lime agua fresca is served over ice in a tall clear glass.",
       "ingredients": ["cinnamon", "hibiscus", "lime", "honey", "water", "ice"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -728,6 +774,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp antioxidant cooler shaking pure tart cherry juice with a warm pinch of cinnamon and topping with sparkling water over ice.",
+      "image": "cinnamon/cinnamon-juice-tart-cherry-cinnamon-spritz.webp",
+      "image_alt": "A glass of deep red tart cherry spritzer holds ice cubes and fine bubbles.",
       "ingredients": ["cinnamon", "cherry", "sparkling water", "orange", "ice"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.125, "unit": "tsp", "item": "ground cinnamon" },
@@ -758,6 +806,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Mellow pure pear juice shaken frosty with bright fresh lemon juice, cold water, and fragrant ground cinnamon.",
+      "image": "cinnamon/cinnamon-juice-pear-cinnamon-autumn-press.webp",
+      "image_alt": "An iced pear and lemon drink has a light froth flecked with ground cinnamon.",
       "ingredients": ["cinnamon", "pear", "lemon", "water", "ice"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.25, "unit": "tsp", "item": "ground cinnamon" },
@@ -788,6 +838,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Plush quick-cooking barley simmered with ground cinnamon, a pinch of clove, and mashed banana, crowned with blueberries and cold-pressed walnut oil.",
+      "image": "cinnamon/cinnamon-syn-breakfast-barley-blueberry-walnut.webp",
+      "image_alt": "Creamy barley porridge is topped with ripe banana slices, blueberries, and a light sheen of walnut oil.",
       "ingredients": ["cinnamon", "barley", "blueberry", "banana", "walnut oil", "clove", "milk"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.75, "unit": "tsp", "item": "ground Ceylon cinnamon" },
@@ -820,6 +872,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Cafe-fragrant rolled oats cooked in brewed coffee and milk with ground cinnamon and mashed banana, finished with melted dark chocolate and cold-pressed flaxseed oil.",
+      "image": "cinnamon/cinnamon-syn-breakfast-coffee-dark-choc-banana.webp",
+      "image_alt": "A row of banana slices tops a bowl of dark chocolate and coffee rolled oats.",
       "ingredients": ["cinnamon", "coffee", "dark chocolate", "banana", "flaxseed oil", "oats", "milk"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -852,6 +906,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Sweet dark cherries stewed gently with orange juice, saffron threads, grated ginger, and ground cinnamon, piled warm over Greek yogurt with cold-pressed walnut oil.",
+      "image": "cinnamon/cinnamon-syn-breakfast-saffron-cherry-orange-yogurt.webp",
+      "image_alt": "Spoon-soft cherries and fine orange zest sit on creamy Greek yogurt with a glossy drizzle.",
       "ingredients": ["cinnamon", "saffron", "cherry", "orange", "ginger", "walnut oil", "greek yogurt"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -884,6 +940,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mediterranean no-cook whipped ricotta scented with ground cinnamon, orange zest, and extra-virgin olive oil, crowned with sweet cantaloupe, tender raspberries, and fresh spearmint.",
+      "image": "cinnamon/cinnamon-syn-breakfast-cantaloupe-raspberry-spearmint.webp",
+      "image_alt": "Whipped ricotta is topped with cantaloupe cubes, raspberries, chopped spearmint, and a drizzle of olive oil.",
       "ingredients": ["cinnamon", "cantaloupe", "raspberry", "spearmint", "orange", "olive oil", "ricotta"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -916,6 +974,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Aromatic chai-inspired rolled oats simmered directly in brewed black tea and milk with ground cinnamon, anise seed, clove, fresh ginger, and ripe banana.",
+      "image": "cinnamon/cinnamon-syn-breakfast-black-tea-anise-banana-oats.webp",
+      "image_alt": "A stoneware bowl of creamy spiced oats is topped with overlapping slices of ripe banana.",
       "ingredients": ["cinnamon", "black tea", "anise seed", "clove", "ginger", "banana", "oats", "milk"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -949,6 +1009,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Aromatic Moroccan-spiced soup simmering shredded chicken, tender barley, and celery stalk in olive oil with ground cinnamon, turmeric, cumin, and grated fresh ginger.",
+      "image": "cinnamon/cinnamon-syn-lunch-moroccan-chicken-barley-celery.webp",
+      "image_alt": "Shredded chicken, tender barley, and sliced celery fill a bowl of warm golden broth.",
       "ingredients": ["cinnamon", "chicken", "barley", "celery stalk", "olive oil", "turmeric", "ginger", "cumin", "chicken broth"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -983,6 +1045,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Autumn-gold pureed squash and celery soup warmly scented with ground cinnamon, clove, turmeric, ginger, and cracked black pepper, swirled with cold-pressed pumpkin seed oil.",
+      "image": "cinnamon/cinnamon-syn-lunch-pumpkin-oil-turmeric-squash-soup.webp",
+      "image_alt": "Smooth orange squash soup is finished with a dark green swirl of pumpkin seed oil.",
       "ingredients": ["cinnamon", "turmeric", "ginger", "clove", "black pepper", "celery stalk", "pumpkin seed oil", "butternut squash", "vegetable broth"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -1017,6 +1081,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool chicken salad marrying finely diced poached chicken, juicy halved grapes, crisp celery stalk, fresh thyme, Greek yogurt, walnut oil, and a delicate whisper of ground cinnamon.",
+      "image": "cinnamon/cinnamon-syn-lunch-grape-walnut-chicken-celery-salad.webp",
+      "image_alt": "Creamy chicken, grape, celery, and walnut salad is served on a bed of tender greens.",
       "ingredients": ["cinnamon", "chicken", "grape", "celery stalk", "thyme", "walnut oil", "greek yogurt"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.25, "unit": "tsp", "item": "ground cinnamon" },
@@ -1049,6 +1115,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Middle Eastern grain bowl pairing warm quick barley and chickpeas with ground cinnamon, cumin, tangy sumac, crisp celery stalk, fresh spearmint, and extra-virgin olive oil.",
+      "image": "cinnamon/cinnamon-syn-lunch-sumac-cumin-barley-chickpea.webp",
+      "image_alt": "Warm barley, chickpeas, and sliced celery fill a bowl with chopped spearmint and spiced oil.",
       "ingredients": ["cinnamon", "cumin", "sumac", "spearmint", "olive oil", "barley", "celery stalk", "chickpeas"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.35, "unit": "tsp", "item": "ground cinnamon" },
@@ -1082,6 +1150,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Warm Sicilian-inspired barley salad uniting flaky salmon, sweet orange segments, diced celery stalk, crushed fennel seed, extra-virgin olive oil, and fragrant ground cinnamon.",
+      "image": "cinnamon/cinnamon-syn-lunch-orange-fennel-salmon-barley.webp",
+      "image_alt": "Warm barley salad contains flaked salmon, juicy orange segments, and chopped pieces of celery.",
       "ingredients": ["cinnamon", "salmon", "orange", "fennel seed", "olive oil", "barley", "celery stalk"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.25, "unit": "tsp", "item": "ground cinnamon" },
@@ -1114,6 +1184,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Classic Greek kokkinisto-inspired one-pan dinner simmering chicken cubes and quick barley with crushed tomatoes, celery stalk, olive oil, rosemary, thyme, cracked black pepper, and ground cinnamon.",
+      "image": "cinnamon/cinnamon-syn-dinner-greek-chicken-barley-olive.webp",
+      "image_alt": "Tender chicken, creamy barley, and crushed tomatoes are served together in a shallow stoneware bowl.",
       "ingredients": ["cinnamon", "chicken", "rosemary", "thyme", "olive oil", "barley", "black pepper", "celery stalk", "crushed tomatoes", "chicken broth"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -1149,6 +1221,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Moist oven-baked salmon bathed in saffron-steeped orange juice, extra-virgin olive oil, grated ginger, ground clove, and fragrant ground cinnamon.",
+      "image": "cinnamon/cinnamon-syn-dinner-saffron-orange-clove-salmon.webp",
+      "image_alt": "A baked salmon fillet rests in a glossy saffron-orange glaze on a plain ceramic plate.",
       "ingredients": ["cinnamon", "salmon", "saffron", "clove", "orange", "olive oil", "ginger"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.35, "unit": "tsp", "item": "ground cinnamon" },
@@ -1181,6 +1255,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Fragrant Asian-inspired skillet braising thinly sliced chicken and tender celery stalk with ground cinnamon, anise seed, clove, grated fresh ginger, and toasted sesame oil.",
+      "image": "cinnamon/cinnamon-syn-dinner-ginger-anise-sesame-chicken.webp",
+      "image_alt": "Thin strips of braised chicken and sliced celery are served over a bed of white rice.",
       "ingredients": ["cinnamon", "chicken", "anise seed", "clove", "ginger", "sesame oil", "celery stalk", "rice"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.35, "unit": "tsp", "item": "ground cinnamon" },
@@ -1214,6 +1290,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Hearty plant-based Moroccan stew simmering split red lentils and quick pearl barley in olive oil with ground cinnamon, cumin, turmeric, cracked black pepper, and fresh cilantro.",
+      "image": "cinnamon/cinnamon-syn-dinner-moroccan-cumin-turmeric-lentils.webp",
+      "image_alt": "Chopped cilantro tops a bowl of golden spiced red lentils and pearl barley.",
       "ingredients": ["cinnamon", "cumin", "turmeric", "black pepper", "olive oil", "barley", "cilantro", "red lentils", "vegetable broth"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -1248,6 +1326,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Baked salmon rubbed with extra-virgin olive oil and a fragrant Levantine spice mix of ground cinnamon, cumin, tangy sumac, and crushed nigella seed, finished with fresh cilantro.",
+      "image": "cinnamon/cinnamon-syn-dinner-sumac-nigella-olive-salmon.webp",
+      "image_alt": "A baked salmon fillet has a dark spice crust and a scattering of chopped cilantro.",
       "ingredients": ["cinnamon", "salmon", "sumac", "nigella seed", "cumin", "olive oil", "cilantro"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.25, "unit": "tsp", "item": "ground cinnamon" },
@@ -1280,6 +1360,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bakery-warm berry smoothie blending frozen blueberries, ripe banana, rolled oats, ground cinnamon, clove, grated ginger, oat milk, and cold-pressed flaxseed oil.",
+      "image": "cinnamon/cinnamon-syn-smoothie-blueberry-banana-flax-oats.webp",
+      "image_alt": "A tall clear glass holds a thick purple blueberry, banana, and oat smoothie.",
       "ingredients": ["cinnamon", "blueberry", "banana", "ginger", "clove", "flaxseed oil", "oats", "oat milk"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -1313,6 +1395,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich mocha-cherry smoothie blending pitted sweet cherries, chilled coffee, 70% dark chocolate, ripe banana, milk, and warm ground cinnamon.",
+      "image": "cinnamon/cinnamon-syn-smoothie-dark-choc-cherry-coffee.webp",
+      "image_alt": "A tall clear glass is filled with a mocha-colored smoothie of cherry, coffee, and chocolate.",
       "ingredients": ["cinnamon", "dark chocolate", "cherry", "coffee", "banana", "milk"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -1344,6 +1428,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Creamy golden-chai smoothie combining chilled brewed black tea, frozen banana, milk, ground cinnamon, turmeric, fresh ginger, and a bioavailable pinch of cracked black pepper.",
+      "image": "cinnamon/cinnamon-syn-smoothie-black-tea-turmeric-pepper.webp",
+      "image_alt": "A clear glass holds a smooth golden banana chai smoothie tinted with turmeric.",
       "ingredients": ["cinnamon", "black tea", "turmeric", "black pepper", "banana", "ginger", "milk"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -1376,6 +1462,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rosy high-protein smoothie blending raspberries, peeled sweet orange, ripe banana, Greek yogurt, warm ground cinnamon, and cold-pressed walnut oil.",
+      "image": "cinnamon/cinnamon-syn-smoothie-raspberry-orange-walnut.webp",
+      "image_alt": "A creamy raspberry and orange yogurt smoothie fills a plain glass with a lightly bubbled surface.",
       "ingredients": ["cinnamon", "raspberry", "orange", "banana", "walnut oil", "greek yogurt"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
@@ -1407,6 +1495,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Soothing probiotic smoothie blending ripe cantaloupe, fresh orange juice, grated ginger, fresh lemon balm, ground anise seed, plain kefir, and warm ground cinnamon.",
+      "image": "cinnamon/cinnamon-syn-smoothie-cantaloupe-anise-lemon-balm.webp",
+      "image_alt": "A peach-colored cantaloupe and kefir smoothie fills a plain glass with fine green flecks.",
       "ingredients": ["cinnamon", "cantaloupe", "anise seed", "lemon balm", "orange", "ginger", "kefir"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.35, "unit": "tsp", "item": "ground cinnamon" },
@@ -1439,6 +1529,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Bright spiced iced refresher steeping black tea with ground cinnamon, clove, and fresh sliced ginger, poured sparkling clear over sweet orange juice.",
+      "image": "cinnamon/cinnamon-syn-juice-black-tea-orange-clove-ginger.webp",
+      "image_alt": "An amber black tea and orange refresher is served over ice in a clear glass.",
       "ingredients": ["cinnamon", "black tea", "orange", "clove", "ginger", "ice"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.35, "unit": "tsp", "item": "ground cinnamon" },
@@ -1470,6 +1562,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Ruby evening cooler pairing 100% tart cherry juice and sweet orange juice with a cleanly filtered infusion of ground cinnamon, anise seed, and calming fresh lemon balm.",
+      "image": "cinnamon/cinnamon-syn-juice-cherry-anise-lemon-balm-press.webp",
+      "image_alt": "A short clear glass holds ruby tart cherry and orange juice with ice.",
       "ingredients": ["cinnamon", "cherry", "anise seed", "lemon balm", "orange", "water", "ice"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.35, "unit": "tsp", "item": "ground cinnamon" },
@@ -1502,6 +1596,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Alcohol-free mulled grape press steeping ground cinnamon, clove, ginger, and fresh spearmint, filtered clean and poured over chilled 100% Concord grape juice.",
+      "image": "cinnamon/cinnamon-syn-juice-grape-clove-spearmint-cooler.webp",
+      "image_alt": "Iced Concord grape juice fills a tall glass with deep purple liquid and clear ice cubes.",
       "ingredients": ["cinnamon", "grape", "clove", "spearmint", "ginger", "water", "ice"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.35, "unit": "tsp", "item": "ground cinnamon" },
@@ -1534,6 +1630,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Vibrant double-berry juice blending blueberries and raspberries with a strained infusion of ground cinnamon, grated ginger, and fresh lemon balm.",
+      "image": "cinnamon/cinnamon-syn-juice-blueberry-raspberry-ginger.webp",
+      "image_alt": "Deep crimson blueberry and raspberry juice sits over ice in a short clear glass.",
       "ingredients": ["cinnamon", "blueberry", "raspberry", "ginger", "lemon balm", "water", "ice"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.25, "unit": "tsp", "item": "ground cinnamon" },
@@ -1566,6 +1664,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Warm-spiced golden wellness juice blending sweet orange juice, fresh celery stalk, grated ginger, turmeric, ground cinnamon, and a pinch of finely cracked black pepper, strained clear.",
+      "image": "cinnamon/cinnamon-syn-juice-turmeric-orange-celery-pepper.webp",
+      "image_alt": "A short glass holds golden orange, celery, and turmeric juice poured over clear ice cubes.",
       "ingredients": ["cinnamon", "turmeric", "orange", "celery stalk", "black pepper", "ginger", "ice"],
       "ingredient_details": [
         { "key": "cinnamon", "amount": 0.25, "unit": "tsp", "item": "ground cinnamon" },

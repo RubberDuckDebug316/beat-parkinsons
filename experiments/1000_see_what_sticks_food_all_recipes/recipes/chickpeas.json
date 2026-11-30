@@ -11,6 +11,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Toasted whole-grain sourdough piled with warm olive-oil smashed chickpeas seasoned with golden turmeric, cumin, cracked black pepper, lemon juice, baby arugula, and fresh cilantro.",
+      "image": "chickpeas/chickpeas-breakfast-warm-turmeric-smashed-toast.webp",
+      "image_alt": "Thick whole-grain toast is piled with golden smashed chickpeas and cilantro over a layer of baby arugula.",
       "ingredients": [
         "chickpeas",
         "turmeric",
@@ -111,6 +113,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Cozy North African breakfast skillet poaching soft eggs in crushed tomatoes, sweet red bell pepper, creamy canned chickpeas, cumin, coriander seed, a hint of cayenne, and cilantro.",
+      "image": "chickpeas/chickpeas-breakfast-spiced-shakshuka-bell-pepper.webp",
+      "image_alt": "Two soft eggs sit in a shallow bowl of tomato, bell pepper, and chickpea shakshuka scattered with cilantro.",
       "ingredients": [
         "chickpeas",
         "egg",
@@ -215,6 +219,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Comforting breakfast skillet warming sweet diced apples, chopped Medjool dates, fresh ginger, cinnamon, and tender rinsed chickpeas finished with sliced almonds and roasted walnut oil.",
+      "image": "chickpeas/chickpeas-breakfast-cinnamon-apple-chickpea-skillet.webp",
+      "image_alt": "Glazed chickpeas, diced apples, and chopped dates fill a warm breakfast bowl topped with sliced almonds.",
       "ingredients": [
         "chickpeas",
         "apple",
@@ -300,6 +306,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Autumn-gold breakfast hash softening pre-diced butternut squash and sweet bell pepper in olive oil with lightly smashed chickpeas, aromatic fresh sage, rosemary, and cracked black pepper.",
+      "image": "chickpeas/chickpeas-breakfast-savory-butternut-sage-hash.webp",
+      "image_alt": "Golden butternut squash, red bell pepper, and smashed chickpeas fill a shallow bowl scattered with fresh sage.",
       "ingredients": [
         "chickpeas",
         "butternut squash",
@@ -392,6 +400,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Hydrating morning rice porridge simmering cooked brown rice in savory broth with finely grated carrot, fresh ginger, lightly mashed chickpeas, bright celery leaves, and toasted sesame oil.",
+      "image": "chickpeas/chickpeas-breakfast-ginger-carrot-breakfast-congee.webp",
+      "image_alt": "A bowl of thick brown rice congee holds carrot and mashed chickpeas beneath green celery leaves.",
       "ingredients": [
         "chickpeas",
         "brown rice",
@@ -484,6 +494,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Moist golden scrambled eggs folded with finely minced steamed broccoli, diced red bell pepper, crushed fennel seed, fresh thyme, and creamy smashed chickpeas.",
+      "image": "chickpeas/chickpeas-breakfast-broccoli-fennel-egg-scramble.webp",
+      "image_alt": "Soft golden scrambled eggs are folded with finely chopped broccoli, red bell pepper, and smashed chickpeas.",
       "ingredients": [
         "chickpeas",
         "egg",
@@ -575,6 +587,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Extra-creamy morning rolled oats simmered in oat milk with mashed ripe banana, velvety fork-mashed chickpeas, chia seeds, warm cinnamon, clove, sliced almonds, and roasted walnut oil.",
+      "image": "chickpeas/chickpeas-breakfast-banana-cinnamon-chickpea-oats.webp",
+      "image_alt": "A bowl of creamy chickpea oats is topped with banana rounds, sliced almonds, and a dusting of cinnamon.",
       "ingredients": [
         "chickpeas",
         "oats",
@@ -675,6 +689,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Vibrant savory morning bowl combining warm toasted buckwheat groats, pre-cooked ruby beetroot, chickpeas warmed with caraway and fresh thyme in olive oil, and tender baby arugula.",
+      "image": "chickpeas/chickpeas-breakfast-beetroot-caraway-breakfast-bowl.webp",
+      "image_alt": "Glossy beet cubes and warm chickpeas are spooned over buckwheat groats and baby arugula.",
       "ingredients": [
         "chickpeas",
         "beetroot",
@@ -767,6 +783,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Velvety 2-minute homemade fresh basil and lemon chickpea hummus spread thickly onto toasted whole-grain bread with cool peeled cucumber, peppery arugula, olive oil, and sumac.",
+      "image": "chickpeas/chickpeas-breakfast-mediterranean-basil-hummus-toast.webp",
+      "image_alt": "Whole-grain toast spread with green basil hummus is topped with cucumber rounds, baby arugula, and ruby sumac.",
       "ingredients": [
         "chickpeas",
         "basil",
@@ -867,6 +885,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Cozy Middle Eastern morning porridge simmering cooked pearl barley and lightly mashed chickpeas in oat milk with plumped dried apricots, ginger, cinnamon, sliced almonds, and almond oil.",
+      "image": "chickpeas/chickpeas-breakfast-apricot-almond-spiced-porridge.webp",
+      "image_alt": "A bowl of creamy pearl barley and chickpea porridge is studded with chopped apricots and topped with sliced almonds.",
       "ingredients": [
         "chickpeas",
         "barley",
@@ -958,6 +978,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Fragrant morning skillet blooming curry leaves, golden turmeric, fresh ginger, and cracked black pepper in olive oil with small-diced potatoes, sweet carrots, tender chickpeas, and cilantro.",
+      "image": "chickpeas/chickpeas-breakfast-curry-leaf-potato-chana-skillet.webp",
+      "image_alt": "Golden potato cubes, diced carrots, and chickpeas are tossed together in a bowl with chopped cilantro.",
       "ingredients": [
         "chickpeas",
         "carrot",
@@ -1055,6 +1077,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Light sliceable spring frittata baking tender asparagus tips, sweet red bell pepper, creamy canned chickpeas, fresh tarragon, and torn basil in golden eggs.",
+      "image": "chickpeas/chickpeas-breakfast-asparagus-tarragon-chickpea-frittata.webp",
+      "image_alt": "A baked frittata wedge shows green asparagus tips, red bell pepper, and whole chickpeas in golden eggs.",
       "ingredients": [
         "chickpeas",
         "egg",
@@ -1149,6 +1173,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky dairy-free yogurt-style breakfast bowl blending rinsed chickpeas with soaked cashews, warm cinnamon, and maple, topped with juicy blueberries, chia seeds, sliced almonds, and flaxseed oil.",
+      "image": "chickpeas/chickpeas-breakfast-blueberry-cashew-chickpea-parfait.webp",
+      "image_alt": "A creamy whipped cashew and chickpea bowl is topped with blueberries, chia seeds, and sliced almonds.",
       "ingredients": [
         "chickpeas",
         "cashew",
@@ -1249,6 +1275,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Earthy, comforting savory morning oats simmered in vegetable broth with golden sautéed button mushrooms, finely minced celery stalk, fresh thyme, creamy chickpeas, celery leaf, and olive oil.",
+      "image": "chickpeas/chickpeas-breakfast-mushroom-thyme-savory-oats.webp",
+      "image_alt": "A bowl of savory oats holds sliced mushrooms and tender chickpeas beneath a scattering of green celery leaves.",
       "ingredients": [
         "chickpeas",
         "oats",
@@ -1348,6 +1376,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Soft warmed whole-wheat pita pockets stuffed with lemon-olive oil smashed chickpeas, finely diced red bell pepper, cool peeled cucumber, bright spearmint, cilantro, and tangy ruby sumac.",
+      "image": "chickpeas/chickpeas-breakfast-sumac-spearmint-chickpea-pita.webp",
+      "image_alt": "Two warm pita pockets hold smashed chickpeas, diced red pepper, cucumber, and spearmint dusted with sumac.",
       "ingredients": [
         "chickpeas",
         "bell pepper",
@@ -1454,6 +1484,8 @@
       "cook_minutes": 0,
       "servings": 4,
       "summary": "Fudgy grab-and-go morning energy bites blending well-rinsed chickpeas, soft Medjool dates, rolled oats, almond butter, chia seeds, warm cinnamon, almond oil, and finely chopped dark chocolate.",
+      "image": "chickpeas/chickpeas-breakfast-date-dark-chocolate-chickpea-bites.webp",
+      "image_alt": "A ceramic plate holds round dark chocolate and date chickpea bites with visible flecks of oats.",
       "ingredients": [
         "chickpeas",
         "date",
@@ -1547,6 +1579,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp, juicy no-cook lunch salad tossing rinsed chickpeas with peeled diced cucumber, sweet red bell pepper, fresh spearmint, cilantro, lemony ruby sumac, and extra-virgin olive oil.",
+      "image": "chickpeas/chickpeas-lunch-mediterranean-cucumber-sumac-salad.webp",
+      "image_alt": "A bowl of chickpea salad holds diced cucumber, red bell pepper, and fresh herbs with a dusting of sumac.",
       "ingredients": [
         "chickpeas",
         "cucumber",
@@ -1645,6 +1679,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Sunshine-bright pureed soup simmering sweet carrots, celery stalk, fresh ginger, golden turmeric, cumin, and canned chickpeas in savory broth until cloud-smooth and deeply soothing.",
+      "image": "chickpeas/chickpeas-lunch-golden-turmeric-carrot-soup.webp",
+      "image_alt": "A ceramic bowl holds velvety golden carrot and chickpea soup flecked with cracked black pepper.",
       "ingredients": [
         "chickpeas",
         "carrot",
@@ -1745,6 +1781,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Wholesome Mediterranean lunch bowl swirling silky homemade rosemary-olive oil chickpea hummus beneath warm brown rice and tender roasted broccoli, carrot coins, and sweet red bell pepper.",
+      "image": "chickpeas/chickpeas-lunch-classic-olive-oil-rosemary-hummus-bowl.webp",
+      "image_alt": "Creamy rosemary hummus is swirled beneath brown rice, roasted broccoli, carrot coins, and red bell pepper.",
       "ingredients": [
         "chickpeas",
         "brown rice",
@@ -1845,6 +1883,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic bistro salad reimagined plant-based: creamy fork-smashed chickpeas tossed with olive oil, roasted walnut oil, finely minced celery stalk, celery leaf, peeled sweet apple, and fresh tarragon inside soft wraps.",
+      "image": "chickpeas/chickpeas-lunch-smashed-celery-tarragon-salad-wrap.webp",
+      "image_alt": "Two whole-grain wrap halves show a creamy smashed chickpea filling with diced celery, apple, and fresh tarragon.",
       "ingredients": [
         "chickpeas",
         "celery stalk",
@@ -1951,6 +1991,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-colored Moroccan salad pairing tender pre-cooked beetroot, sweet orange segments, drained chickpeas, peppery baby arugula, cumin-olive oil dressing, fresh cilantro, and sliced almonds.",
+      "image": "chickpeas/chickpeas-lunch-moroccan-orange-beetroot-chickpea-salad.webp",
+      "image_alt": "A bowl of baby arugula holds ruby beet cubes, orange segments, chickpeas, and toasted almond slices.",
       "ingredients": [
         "chickpeas",
         "beetroot",
@@ -2050,6 +2092,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Rustic Italian farmhouse soup simmering tender canned chickpeas, plump pearl barley, sweet carrots, celery stalk, fresh sage, rosemary, bay leaf, and fruity olive oil.",
+      "image": "chickpeas/chickpeas-lunch-tuscan-barley-sage-chickpea-soup.webp",
+      "image_alt": "A stoneware bowl holds a golden broth with chickpeas, pearl barley, diced carrots, and chopped herbs.",
       "ingredients": [
         "chickpeas",
         "barley",
@@ -2158,6 +2202,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fast one-pan Asian-inspired bowl tossing drained chickpeas, crisp-tender broccoli florets, and shredded carrot in fresh ginger, toasted sesame oil, and fresh cilantro over warm brown rice.",
+      "image": "chickpeas/chickpeas-lunch-sesame-ginger-broccoli-chickpea-bowl.webp",
+      "image_alt": "A bowl of brown rice is topped with sesame chickpeas, broccoli florets, carrot shreds, and fresh cilantro.",
       "ingredients": [
         "chickpeas",
         "broccoli",
@@ -2257,6 +2303,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Satisfying no-cook grain bowl combining warm or chilled buckwheat groats, canned chickpeas, tender quartered artichoke hearts, diced red bell pepper, peeled cucumber, fresh basil, and lemon olive oil.",
+      "image": "chickpeas/chickpeas-lunch-greek-artichoke-basil-chickpea-bowl.webp",
+      "image_alt": "Quartered artichoke hearts, chickpeas, diced peppers, cucumber, and torn basil are mixed with buckwheat groats.",
       "ingredients": [
         "chickpeas",
         "buckwheat groats",
@@ -2356,6 +2404,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Cozy bistro salad layering warm thyme-scented olive-oil chickpeas and plump chopped dried cranberries over peppery baby arugula with roasted walnut oil and toasted sliced almonds.",
+      "image": "chickpeas/chickpeas-lunch-cranberry-almond-chickpea-arugula-salad.webp",
+      "image_alt": "Warm chickpeas and dried cranberries top baby arugula with a scattering of toasted sliced almonds.",
       "ingredients": [
         "chickpeas",
         "arugula",
@@ -2447,6 +2497,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Silky, dairy-free spiced tomato bisque enriched with creamy pureed chickpeas, sweet carrot, celery stalk, toasted coriander seed, crushed fennel seed, olive oil, and torn sweet basil.",
+      "image": "chickpeas/chickpeas-lunch-spiced-coriander-tomato-chickpea-soup.webp",
+      "image_alt": "Torn basil leaves float on a smooth orange-red tomato and chickpea bisque in a stoneware bowl.",
       "ingredients": [
         "chickpeas",
         "carrot",
@@ -2554,6 +2606,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Zesty street-style soft tacos layering cumin-warmed smashed chickpeas, sweet diced bell pepper, grated carrot, a pinch of cayenne, creamy sliced avocado, and bright fresh cilantro.",
+      "image": "chickpeas/chickpeas-lunch-avocado-cilantro-chickpea-tacos.webp",
+      "image_alt": "Two soft corn tacos hold warm cumin chickpeas and red bell pepper beneath avocado slices and cilantro.",
       "ingredients": [
         "chickpeas",
         "bell pepper",
@@ -2661,6 +2715,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Creamy dairy-free midday curry simmering tender pre-diced butternut squash and rinsed chickpeas with golden turmeric, grated ginger, silky soaked cashews, and fresh cilantro over brown rice.",
+      "image": "chickpeas/chickpeas-lunch-butternut-cashew-chickpea-curry-bowl.webp",
+      "image_alt": "Golden butternut squash and chickpea curry is spooned over brown rice and finished with cilantro.",
       "ingredients": [
         "chickpeas",
         "butternut squash",
@@ -2769,6 +2825,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Golden Andalusian potage simmering drained chickpeas with sweet carrot, celery stalk, crushed fennel seed, saffron threads, bay leaf, olive oil, and wilted tender baby spinach.",
+      "image": "chickpeas/chickpeas-lunch-saffron-fennel-chickpea-broth.webp",
+      "image_alt": "A bowl of golden saffron broth holds chickpeas, orange carrot pieces, and tender wilted spinach.",
       "ingredients": [
         "chickpeas",
         "carrot",
@@ -2875,6 +2933,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Crisp-tender sautéed shaved Brussels sprouts and diced sweet apple tossed with cinnamon-warmed chickpeas over baby arugula and finished with roasted walnut oil.",
+      "image": "chickpeas/chickpeas-lunch-roasted-brussels-apple-chickpea-salad.webp",
+      "image_alt": "Warm chickpeas and diced apple are tossed with shaved Brussels sprouts and fresh baby arugula.",
       "ingredients": [
         "chickpeas",
         "brussels sprouts",
@@ -2966,6 +3026,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Central European-inspired lunch skillet browning sliced button mushrooms and minced celery with fragrant caraway, dill seed, fresh thyme, olive oil, and simmered creamy chickpeas.",
+      "image": "chickpeas/chickpeas-lunch-mushroom-caraway-chickpea-stew.webp",
+      "image_alt": "Browned button mushroom slices and chickpeas sit in a glossy sauce with chopped celery and thyme.",
       "ingredients": [
         "chickpeas",
         "button mushroom",
@@ -3065,6 +3127,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Cool, invigorating Asian noodle salad tossing tender buckwheat soba noodles with lightly crushed chickpeas, peeled diced cucumber, shredded carrot, grated ginger, toasted sesame oil, cilantro, and fresh shiso.",
+      "image": "chickpeas/chickpeas-lunch-black-pepper-shiso-cucumber-noodles.webp",
+      "image_alt": "Chilled soba noodles are tossed with crushed chickpeas, diced cucumber, shredded carrot, and fresh shiso ribbons.",
       "ingredients": [
         "chickpeas",
         "cucumber",
@@ -3173,6 +3237,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Beloved North Indian dinner simmering tender canned chickpeas in crushed tomatoes with fresh ginger, turmeric, cumin, coriander seed, ground clove, olive oil, and cilantro over warm brown rice.",
+      "image": "chickpeas/chickpeas-dinner-cozy-chana-masala-ginger-turmeric.webp",
+      "image_alt": "Tomato-rich chana masala is spooned over brown rice and scattered with chopped fresh cilantro.",
       "ingredients": [
         "chickpeas",
         "brown rice",
@@ -3292,6 +3358,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Aromatic Moroccan dinner pot simmering sweet butternut squash, tender canned chickpeas, plumped dried apricots, cinnamon, cumin, coriander seed, olive oil, cilantro, and sliced almonds.",
+      "image": "chickpeas/chickpeas-dinner-moroccan-apricot-butternut-tagine.webp",
+      "image_alt": "Butternut squash, chickpeas, and softened apricots fill a tagine bowl topped with cilantro and toasted sliced almonds.",
       "ingredients": [
         "chickpeas",
         "butternut squash",
@@ -3404,6 +3472,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Effortless sheet-pan dinner roasting drained chickpeas, tender broccoli florets, carrot coins, and sweet red bell pepper in olive oil, golden turmeric, minced rosemary, and cracked black pepper.",
+      "image": "chickpeas/chickpeas-dinner-sheet-pan-broccoli-carrot-chickpeas.webp",
+      "image_alt": "Roasted broccoli, carrot coins, red and yellow bell pepper, and chickpeas fill a shallow bowl.",
       "ingredients": [
         "chickpeas",
         "broccoli",
@@ -3503,6 +3573,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Luxuriously creamy yet completely dairy-free Indian korma blending soaked cashews, golden saffron, grated ginger, cinnamon, and coriander seed with tender chickpeas over brown rice.",
+      "image": "chickpeas/chickpeas-dinner-creamy-cashew-coconut-chickpea-korma.webp",
+      "image_alt": "Chickpeas in creamy gold saffron korma sauce sit over brown rice beneath a scattering of cilantro.",
       "ingredients": [
         "chickpeas",
         "cashew",
@@ -3617,6 +3689,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Classic Italian cecina-inspired supper simmering tender canned chickpeas in crushed tomato, diced carrot, celery stalk, fresh rosemary, bay leaf, and sweet basil spooned over creamy soft polenta.",
+      "image": "chickpeas/chickpeas-dinner-tuscan-rosemary-tomato-braise.webp",
+      "image_alt": "A tomato and chickpea braise with diced vegetables and fresh basil is spooned over soft yellow polenta.",
       "ingredients": [
         "chickpeas",
         "carrot",
@@ -3732,6 +3806,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Tapas-inspired one-pan supper simmering canned chickpeas, tender quartered artichoke hearts, sweet red bell pepper, golden saffron, bay leaf, thyme, and sweet smoked paprika in olive oil.",
+      "image": "chickpeas/chickpeas-dinner-spanish-paprika-artichoke-chickpeas.webp",
+      "image_alt": "Chickpeas, red bell pepper, and tender artichoke quarters are simmered in a glossy paprika sauce.",
       "ingredients": [
         "chickpeas",
         "artichoke",
@@ -3838,6 +3914,8 @@
       "cook_minutes": 35,
       "servings": 4,
       "summary": "Sweet halved bell peppers baked until fork-tender around a savory Mediterranean filling of pearl barley, lightly smashed chickpeas, finely diced carrot, fresh sage, olive oil, and walnut oil.",
+      "image": "chickpeas/chickpeas-dinner-stuffed-bell-peppers-barley-chickpeas.webp",
+      "image_alt": "Two roasted red pepper halves are stuffed with pearl barley, chickpeas, diced carrot, and sage.",
       "ingredients": [
         "chickpeas",
         "bell pepper",
@@ -3938,6 +4016,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Coastal South Indian kadala-style curry blooming aromatic curry leaves, crushed fennel seed, turmeric, and fresh ginger in light coconut milk with sweet carrots, canned chickpeas, and cilantro over brown rice.",
+      "image": "chickpeas/chickpeas-dinner-south-indian-curry-leaf-chickpea-stew.webp",
+      "image_alt": "A golden coconut chickpea curry with carrot rounds and cilantro is spooned over brown rice.",
       "ingredients": [
         "chickpeas",
         "carrot",
@@ -4050,6 +4130,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Savory meatless Bolognese-style sauce simmering finely chopped button mushrooms, grated carrot, crushed fennel seed, fresh thyme, and coarsely smashed chickpeas in tomato and basil over tender short pasta.",
+      "image": "chickpeas/chickpeas-dinner-italian-fennel-mushroom-ragu-pasta.webp",
+      "image_alt": "Short pasta shells are coated in a chunky tomato ragu with mushrooms, smashed chickpeas, and torn basil.",
       "ingredients": [
         "chickpeas",
         "button mushroom",
@@ -4157,6 +4239,8 @@
       "cook_minutes": 14,
       "servings": 4,
       "summary": "Jewel-bright Persian herb rice skillet tossing warm brown rice and tender chickpeas with golden turmeric, ruby sumac, fresh spearmint, cilantro, olive oil, and toasted sliced almonds.",
+      "image": "chickpeas/chickpeas-dinner-persian-sumac-herb-chickpea-pilaf.webp",
+      "image_alt": "Golden brown rice and chickpea pilaf is topped with sliced almonds, fresh mint, and ruby sumac.",
       "ingredients": [
         "chickpeas",
         "brown rice",
@@ -4262,6 +4346,8 @@
       "cook_minutes": 40,
       "servings": 2,
       "summary": "Caramelized roasted butternut squash halves filled with warm sage-and-cinnamon glazed chickpeas, sweet chopped Medjool dates, olive oil, and toasted sliced almonds.",
+      "image": "chickpeas/chickpeas-dinner-roasted-squash-date-almond-chickpeas.webp",
+      "image_alt": "A roasted butternut squash half is filled with cinnamon chickpeas, glossy chopped dates, and sliced toasted almonds.",
       "ingredients": [
         "chickpeas",
         "butternut squash",
@@ -4356,6 +4442,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Lively weeknight stir-fry glazing canned chickpeas, steamed-tender broccoli florets, and sweet red bell pepper in grated ginger, mild toasted Sichuan pepper, and sesame oil over brown rice.",
+      "image": "chickpeas/chickpeas-dinner-sichuan-pepper-sesame-chickpea-broccoli.webp",
+      "image_alt": "Glazed chickpeas, green broccoli florets, and diced red bell pepper sit over a serving of brown rice.",
       "ingredients": [
         "chickpeas",
         "broccoli",
@@ -4454,6 +4542,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Bistro-style oven bake tucking canned chickpeas, tender asparagus pieces, and finely diced carrot into silky dairy-free cashew sauce perfumed with fresh tarragon, thyme, and olive oil.",
+      "image": "chickpeas/chickpeas-dinner-french-tarragon-asparagus-chickpea-bake.webp",
+      "image_alt": "Tender asparagus pieces and chickpeas sit in a creamy cashew gratin scattered with fresh tarragon.",
       "ingredients": [
         "chickpeas",
         "cashew",
@@ -4555,6 +4645,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Deep ruby Hungarian-inspired supper simmering canned chickpeas, pre-cooked beetroot, sweet red bell pepper, sweet paprika, caraway seeds, thyme, and bay leaf in savory broth.",
+      "image": "chickpeas/chickpeas-dinner-hungarian-caraway-beetroot-chickpea-goulash.webp",
+      "image_alt": "Ruby beetroot and chickpea goulash with red bell pepper is ladled over cooked buckwheat groats.",
       "ingredients": [
         "chickpeas",
         "beetroot",
@@ -4660,6 +4752,8 @@
       "cook_minutes": 30,
       "servings": 4,
       "summary": "Aegean island-style revithada baking canned chickpeas slowly in lemon juice, fruity extra-virgin olive oil, finely diced carrot, celery stalk, bay leaf, thyme, and fresh celery leaves until meltingly creamy.",
+      "image": "chickpeas/chickpeas-dinner-greek-lemon-olive-oil-baked-chickpeas.webp",
+      "image_alt": "Creamy lemon-baked chickpeas with diced carrot and fresh celery leaves are served with a torn piece of bread.",
       "ingredients": [
         "chickpeas",
         "carrot",
@@ -4766,6 +4860,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Harvest sheet-pan dinner roasting shaved Brussels sprouts, small butternut squash cubes, drained chickpeas, and thyme in olive oil, finished warm with chopped dried cranberries and walnut oil.",
+      "image": "chickpeas/chickpeas-dinner-sheet-pan-brussels-cranberry-chickpeas.webp",
+      "image_alt": "Roasted shaved Brussels sprouts, butternut squash, chickpeas, and softened cranberries fill a shallow stoneware bowl.",
       "ingredients": [
         "chickpeas",
         "brussels sprouts",
@@ -4858,6 +4954,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Aromatic Bengali-inspired dinner curry blooming nutty toasted nigella seeds, cumin, coriander seed, ginger, and golden turmeric with tender cauliflower florets, canned chickpeas, tomato, and cilantro.",
+      "image": "chickpeas/chickpeas-dinner-nigella-seed-cauliflower-chickpea-curry.webp",
+      "image_alt": "Golden cauliflower and chickpea curry flecked with toasted nigella seeds and cilantro is served over brown rice.",
       "ingredients": [
         "chickpeas",
         "nigella seed",
@@ -4970,6 +5068,8 @@
       "cook_minutes": 12,
       "servings": 4,
       "summary": "Moist, fork-soft Mediterranean dinner patties binding mashed chickpeas, cooked buckwheat groats, finely grated carrot, minced celery, rosemary, olive oil, and roasted walnut oil.",
+      "image": "chickpeas/chickpeas-dinner-buckwheat-walnut-herb-chickpea-cakes.webp",
+      "image_alt": "Three lightly browned chickpea and buckwheat patties with flecks of carrot and rosemary sit on a ceramic plate.",
       "ingredients": [
         "chickpeas",
         "buckwheat groats",
