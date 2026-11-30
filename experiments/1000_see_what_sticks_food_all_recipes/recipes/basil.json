@@ -11,6 +11,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Gentle fluffy scrambled eggs folded with sweet cherry tomatoes, pearls of fresh mozzarella, olive oil, and torn fragrant basil leaves.",
+      "image": "basil/basil-breakfast-caprese-soft-eggs.webp",
+      "image_alt": "Scrambled eggs with halved cherry tomatoes, mozzarella pearls, cracked pepper, and torn basil fill a ceramic plate.",
       "ingredients": ["basil", "egg", "tomato", "mozzarella", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.25, "unit": "cup", "item": "fresh basil leaves", "note": "torn" },
@@ -42,6 +44,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Whole-grain toast spread with cool creamy ricotta, sweet sliced strawberries, torn fresh basil ribbons, and a whisper of honey.",
+      "image": "basil/basil-breakfast-strawberry-ricotta-toast.webp",
+      "image_alt": "Sliced strawberries and thin basil ribbons top two pieces of ricotta toast lightly drizzled with honey.",
       "ingredients": ["basil", "whole grain bread", "ricotta", "strawberry", "honey", "olive oil"],
       "ingredient_details": [
         { "key": "basil", "amount": 6, "unit": "leaves", "item": "fresh basil leaves", "note": "thinly snipped" },
@@ -73,6 +77,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Soft poached egg and sliced ripe avocado served over warm baby spinach tossed with a quick 1-minute fresh basil and olive oil drizzle.",
+      "image": "basil/basil-breakfast-avocado-pesto-eggs.webp",
+      "image_alt": "A soft poached egg and avocado slices rest on spinach with a drizzle of basil pesto.",
       "ingredients": ["basil", "egg", "avocado", "spinach", "olive oil", "lemon"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.33, "unit": "cup", "item": "fresh basil leaves", "note": "finely snipped" },
@@ -104,6 +110,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool plain Greek yogurt layered with juicy diced peaches, toasted oats, honey, and delicate ribbons of fresh garden basil.",
+      "image": "basil/basil-breakfast-peach-yogurt-bowl.webp",
+      "image_alt": "Peach slices, toasted oats, and strips of fresh basil top a bowl of thick Greek yogurt.",
       "ingredients": ["basil", "greek yogurt", "peach", "oats", "honey", "lemon"],
       "ingredient_details": [
         { "key": "basil", "amount": 6, "unit": "leaves", "item": "fresh basil leaves", "note": "thinly snipped" },
@@ -135,6 +143,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Creamy broth-simmered rolled oats finished with sweet blistered cherry tomatoes, Parmesan, olive oil, and generous torn fresh basil.",
+      "image": "basil/basil-breakfast-savory-tomato-oats.webp",
+      "image_alt": "Tomatoes, torn basil, and finely grated Parmesan sit on a bowl of creamy savory oatmeal.",
       "ingredients": ["basil", "oats", "vegetable broth", "tomato", "olive oil", "parmesan"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.25, "unit": "cup", "item": "fresh basil leaves", "note": "torn" },
@@ -166,6 +176,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook Italian lunch combining creamy cannellini beans, ripe tomatoes, fresh mozzarella, olive oil, balsamic glaze, and loads of fresh basil.",
+      "image": "basil/basil-lunch-classic-pesto-white-bean-salad.webp",
+      "image_alt": "Cannellini beans, halved cherry tomatoes, and mozzarella pearls are tossed with torn basil and cracked pepper.",
       "ingredients": ["basil", "cannellini beans", "tomato", "mozzarella", "olive oil", "balsamic vinegar"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.5, "unit": "cup", "item": "packed fresh basil leaves", "note": "torn" },
@@ -197,6 +209,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Silky, dairy-free tomato soup blended bright with a whole generous cup of fresh sweet basil leaves, olive oil, and garlic.",
+      "image": "basil/basil-lunch-velvet-tomato-basil-soup.webp",
+      "image_alt": "Smooth red fire-roasted tomato and basil bisque fills a ceramic bowl with a faint ladle swirl.",
       "ingredients": ["basil", "tomato", "onion", "garlic", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "basil", "amount": 1, "unit": "cup", "item": "packed fresh basil leaves" },
@@ -228,6 +242,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Refreshing Asian-inspired noodle bowl tossed with cool rice noodles, crisp cucumber, shredded carrot, light lime-peanut sauce, and generous fresh basil.",
+      "image": "basil/basil-lunch-thai-basil-cucumber-noodle-bowl.webp",
+      "image_alt": "Rice noodles, cucumber slices, shredded carrots, and torn basil fill a bowl with creamy peanut dressing.",
       "ingredients": ["basil", "rice noodles", "cucumber", "carrot", "peanut butter", "lime", "soy sauce"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.75, "unit": "cup", "item": "fresh sweet or Thai basil leaves", "note": "torn" },
@@ -260,6 +276,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant 5-ingredient fresh basil pesto tossed with fluffy quinoa, tender shredded chicken, baby spinach, and sweet cherry tomatoes.",
+      "image": "basil/basil-lunch-chicken-pesto-quinoa-bowl.webp",
+      "image_alt": "Pesto-coated chicken, halved cherry tomatoes, and leafy greens top a bowl of cooked quinoa.",
       "ingredients": ["basil", "quinoa", "chicken", "olive oil", "walnut", "lemon", "tomato"],
       "ingredient_details": [
         { "key": "basil", "amount": 1, "unit": "cup", "item": "packed fresh basil leaves" },
@@ -292,6 +310,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp, ultra-hydrating summer salad tossing sweet seedless watermelon cubes, cool cucumber, creamy feta, lime, olive oil, and torn fresh basil.",
+      "image": "basil/basil-lunch-watermelon-feta-basil-salad.webp",
+      "image_alt": "Watermelon cubes, chopped cucumber, crumbled feta, and torn basil fill a shallow ceramic bowl.",
       "ingredients": ["basil", "watermelon", "cucumber", "feta", "olive oil", "lime"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.5, "unit": "cup", "item": "fresh basil leaves", "note": "torn" },
@@ -323,6 +343,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky oven-baked salmon fillets blanketed in homemade fresh basil-olive oil herb paste alongside sweet roasted cherry tomatoes and green beans.",
+      "image": "basil/basil-dinner-basil-pesto-salmon-green-beans.webp",
+      "image_alt": "A salmon fillet with a green basil crust sits beside green beans and roasted cherry tomatoes.",
       "ingredients": ["basil", "salmon", "green beans", "tomato", "olive oil", "garlic", "lemon"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.75, "unit": "cup", "item": "fresh basil leaves", "note": "finely chopped" },
@@ -355,6 +377,8 @@
       "cook_minutes": 10,
       "servings": 3,
       "summary": "Fast savory skillet supper of lean ground turkey, diced bell pepper, garlic, soy-lime glaze, and two overflowing cups of fragrant fresh basil.",
+      "image": "basil/basil-dinner-skillet-turkey-basil-stir-fry.webp",
+      "image_alt": "Ground turkey, red pepper pieces, and glossy wilted basil sit over a bowl of white rice.",
       "ingredients": ["basil", "ground turkey", "bell pepper", "garlic", "soy sauce", "lime", "rice"],
       "ingredient_details": [
         { "key": "basil", "amount": 2, "unit": "cups", "item": "packed fresh sweet or Thai basil leaves" },
@@ -387,6 +411,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender short pasta coated in jammy burst cherry tomatoes, garlic, extra-virgin olive oil, Parmesan, and heaps of torn fresh sweet basil.",
+      "image": "basil/basil-dinner-pasta-pomodoro-fresh-basil.webp",
+      "image_alt": "Rigatoni with halved cherry tomatoes, grated Parmesan, and torn basil fills a shallow ceramic bowl.",
       "ingredients": ["basil", "pasta", "tomato", "garlic", "olive oil", "parmesan"],
       "ingredient_details": [
         { "key": "basil", "amount": 1, "unit": "cup", "item": "packed fresh basil leaves", "note": "torn" },
@@ -418,6 +444,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Moist chicken thighs braised lightly in lemon-garlic broth with tender zucchini coins and abundant ribbons of fresh sweet basil.",
+      "image": "basil/basil-dinner-basil-braised-chicken-zucchini.webp",
+      "image_alt": "Browned chicken pieces and zucchini half-moons sit in a shallow bowl with torn fresh basil.",
       "ingredients": ["basil", "chicken", "zucchini", "garlic", "chicken broth", "lemon", "olive oil"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.75, "unit": "cup", "item": "packed fresh basil leaves", "note": "torn" },
@@ -450,6 +478,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Velvety Mediterranean vegetable stew simmering peeled diced eggplant, chickpeas, garlic, and crushed tomatoes, finished with fresh basil and olive oil.",
+      "image": "basil/basil-dinner-eggplant-chickpea-basil-stew.webp",
+      "image_alt": "Chickpeas and tender eggplant chunks sit in a thick red tomato stew with basil scattered on top.",
       "ingredients": ["basil", "eggplant", "chickpea", "tomato", "garlic", "olive oil", "onion"],
       "ingredient_details": [
         { "key": "basil", "amount": 1, "unit": "cup", "item": "packed fresh basil leaves", "note": "torn" },
@@ -482,6 +512,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright Italian-summer smoothie blending frozen strawberries, fragrant fresh basil leaves, Greek yogurt, milk, and honey.",
+      "image": "basil/basil-smoothie-strawberry-yogurt.webp",
+      "image_alt": "A tall tumbler holds a creamy pink strawberry and basil smoothie with fine speckles and bubbles.",
       "ingredients": ["basil", "strawberry", "greek yogurt", "milk", "honey"],
       "ingredient_details": [
         { "key": "basil", "amount": 8, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -512,6 +544,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunlit golden smoothie uniting frozen peaches, mango, fresh sweet basil leaves, oat milk, and a bright squeeze of lime.",
+      "image": "basil/basil-smoothie-peach-mango-sunshine.webp",
+      "image_alt": "A pale yellow peach and mango smoothie fills a short clear glass with an even surface.",
       "ingredients": ["basil", "peach", "mango", "oat milk", "lime"],
       "ingredient_details": [
         { "key": "basil", "amount": 8, "unit": "leaves", "item": "fresh basil leaves" },
@@ -542,6 +576,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant purple smoothie pairing frozen blueberries, ripe banana, fresh basil, lemon juice, and creamy almond milk.",
+      "image": "basil/basil-smoothie-blueberry-lemon-herb.webp",
+      "image_alt": "A deep purple blueberry and basil smoothie fills a tumbler with a faint ring of foam.",
       "ingredients": ["basil", "blueberry", "banana", "almond milk", "lemon"],
       "ingredient_details": [
         { "key": "basil", "amount": 6, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -572,6 +608,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Zesty green refresher blending baby spinach, sweet frozen pineapple, fresh basil leaves, coconut water, and banana.",
+      "image": "basil/basil-smoothie-pineapple-spinach-green.webp",
+      "image_alt": "Fine bubbles cover the top of a vivid green pineapple, spinach, and basil smoothie.",
       "ingredients": ["basil", "pineapple", "spinach", "banana", "coconut water", "lime"],
       "ingredient_details": [
         { "key": "basil", "amount": 8, "unit": "leaves", "item": "fresh basil leaves" },
@@ -603,6 +641,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Tangy ruby smoothie combining plain kefir, frozen raspberries, sweet fresh basil leaves, banana, and pure vanilla.",
+      "image": "basil/basil-smoothie-raspberry-vanilla-kefir.webp",
+      "image_alt": "A raspberry-pink kefir and basil smoothie fills a clear glass with small bubbles across the top.",
       "ingredients": ["basil", "raspberry", "kefir", "banana", "vanilla"],
       "ingredient_details": [
         { "key": "basil", "amount": 6, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -633,6 +673,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Thirst-quenching ruby summer juice blending sweet watermelon, fresh sweet basil leaves, cold water, and lime, strained crystal smooth.",
+      "image": "basil/basil-juice-watermelon-lime-cooler.webp",
+      "image_alt": "A green basil leaf and ice cubes top a bright red watermelon fresca in a short glass.",
       "ingredients": ["basil", "watermelon", "lime", "water", "ice"],
       "ingredient_details": [
         { "key": "basil", "amount": 10, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -663,6 +705,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light, bright strawberry-basil lemonade made fresh in a blender with ripe berries, fresh lemon juice, sweet basil, honey, and chilled water.",
+      "image": "basil/basil-juice-strawberry-lemonade-press.webp",
+      "image_alt": "A clear tumbler holds a vivid red strawberry, lemon, and basil press with ice at the surface.",
       "ingredients": ["basil", "strawberry", "lemon", "water", "honey", "ice"],
       "ingredient_details": [
         { "key": "basil", "amount": 10, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -694,6 +738,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean emerald garden press blending cool cucumber, crisp apple, lemon juice, and fresh basil leaves, strained light and silky.",
+      "image": "basil/basil-juice-cucumber-green-apple-spa.webp",
+      "image_alt": "Ice cubes float in bright green cucumber, green apple, and basil juice in a clear tumbler.",
       "ingredients": ["basil", "cucumber", "apple", "lemon", "water"],
       "ingredient_details": [
         { "key": "basil", "amount": 8, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -724,6 +770,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Uplifting citrus-tropical mocktail gently muddling fresh basil leaves with freshly squeezed orange juice, pineapple juice, and bubbly water.",
+      "image": "basil/basil-juice-orange-pineapple-basil-spritz.webp",
+      "image_alt": "Basil leaves and ice cubes sit in a tall glass of golden orange and pineapple sparkling juice.",
       "ingredients": ["basil", "orange", "pineapple", "sparkling water", "ice"],
       "ingredient_details": [
         { "key": "basil", "amount": 6, "unit": "leaves", "item": "fresh basil leaves" },
@@ -754,6 +802,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp savory vegetable juice blending low-sodium tomato juice, a handful of fresh basil leaves, fresh lemon, and cracked black pepper.",
+      "image": "basil/basil-juice-savory-tomato-basil-cooler.webp",
+      "image_alt": "Two ice cubes float in a short glass of red tomato, lemon, and basil juice.",
       "ingredients": ["basil", "tomato", "lemon", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "basil", "amount": 8, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -784,6 +834,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Warm rolled oats naturally sweetened with mashed banana and ground cinnamon, topped with plump blueberries, snipped fresh basil ribbons, and a nutty drizzle of walnut oil.",
+      "image": "basil/basil-syn-breakfast-blueberry-walnut-oil-ricotta-oats.webp",
+      "image_alt": "Blueberries and thin ribbons of basil top thick cinnamon oats with a sheen of walnut oil.",
       "ingredients": ["basil", "oats", "banana", "blueberry", "cinnamon", "walnut oil", "milk"],
       "ingredient_details": [
         { "key": "basil", "amount": 6, "unit": "leaves", "item": "fresh sweet basil leaves", "note": "finely snipped" },
@@ -816,6 +868,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Comforting warm pearl barley simmered with finely diced celery stalk, golden turmeric, cracked black pepper, and fruity olive oil, folded generously with torn sweet basil.",
+      "image": "basil/basil-syn-breakfast-turmeric-celery-barley-bowl.webp",
+      "image_alt": "A bowl of golden turmeric barley holds diced celery, fresh basil leaves, and specks of black pepper.",
       "ingredients": ["basil", "barley", "celery stalk", "turmeric", "black pepper", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.33, "unit": "cup", "item": "fresh sweet basil leaves", "note": "torn by hand" },
@@ -848,6 +902,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool creamy Greek yogurt layered with juicy diced cantaloupe, sweet orange zest, snipped fresh basil, crisp spearmint leaves, and a smooth swirl of cold-pressed flaxseed oil.",
+      "image": "basil/basil-syn-breakfast-cantaloupe-spearmint-yogurt.webp",
+      "image_alt": "Cantaloupe chunks, thin herb ribbons, and orange zest sit on thick yogurt with a drizzle of flaxseed oil.",
       "ingredients": ["basil", "greek yogurt", "cantaloupe", "orange", "spearmint", "flaxseed oil"],
       "ingredient_details": [
         { "key": "basil", "amount": 6, "unit": "leaves", "item": "fresh sweet basil leaves", "note": "finely snipped" },
@@ -879,6 +935,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Tender olive-oil folded eggs scented with fresh thyme and cracked black pepper, gently filled with moist flaked poached salmon and a fragrant ribbon of torn fresh basil.",
+      "image": "basil/basil-syn-breakfast-thyme-salmon-soft-omelet.webp",
+      "image_alt": "Flaked salmon and wilted basil peek from a folded omelet sprinkled with thyme and black pepper.",
       "ingredients": ["basil", "egg", "salmon", "thyme", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.25, "unit": "cup", "item": "fresh sweet basil leaves", "note": "torn" },
@@ -910,6 +968,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead silky chia pudding layered with shaved dark chocolate, juicy sweet cherries, bright navel orange zest, warm cinnamon, and delicately snipped sweet basil.",
+      "image": "basil/basil-syn-breakfast-cherry-dark-chocolate-chia.webp",
+      "image_alt": "Chopped cherries, dark chocolate shavings, and torn basil top creamy chia pudding in a low glass.",
       "ingredients": ["basil", "chia seed", "oat milk", "dark chocolate", "cherry", "orange", "cinnamon"],
       "ingredient_details": [
         { "key": "basil", "amount": 8, "unit": "leaves", "item": "fresh sweet basil leaves", "note": "very finely snipped" },
@@ -942,6 +1002,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant no-cook Mediterranean lunch bowl tossing generous torn fresh basil with tender poached chicken, pearl barley, quartered red grapes, celery stalk, and olive oil.",
+      "image": "basil/basil-syn-lunch-chicken-grape-celery-barley-salad.webp",
+      "image_alt": "Pearl barley, shredded poached chicken, quartered grapes, chopped celery, and torn basil fill a shallow bowl.",
       "ingredients": ["basil", "chicken", "barley", "grape", "celery stalk", "olive oil", "lemon"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.5, "unit": "cup", "item": "fresh sweet basil leaves", "note": "torn" },
@@ -974,6 +1036,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Velvety mashed cannellini beans folded with finely snipped sweet basil, fresh tarragon, minced celery stalk, cracked black pepper, and walnut oil over warm whole-grain bread.",
+      "image": "basil/basil-syn-lunch-tarragon-walnut-oil-white-bean-mash.webp",
+      "image_alt": "A thick slice of whole-grain toast is heaped with mashed white beans, chopped celery, and herbs.",
       "ingredients": ["basil", "cannellini beans", "tarragon", "celery stalk", "walnut oil", "black pepper", "whole grain bread"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.33, "unit": "cup", "item": "fresh sweet basil leaves", "note": "finely snipped" },
@@ -1006,6 +1070,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Luminous Mediterranean tomato-red lentil bisque infused with steeped saffron, toasted fennel seed, olive oil, and black pepper, finished with generous torn fresh basil.",
+      "image": "basil/basil-syn-lunch-saffron-fennel-tomato-bisque.webp",
+      "image_alt": "Torn basil and thin saffron strands sit on a bowl of smooth orange-red tomato and lentil soup.",
       "ingredients": ["basil", "tomato", "red lentils", "saffron", "fennel seed", "olive oil", "black pepper", "vegetable broth"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.5, "unit": "cup", "item": "fresh sweet basil leaves", "note": "torn, divided" },
@@ -1039,6 +1105,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Cool silky rice noodles and soft diced tofu tossed in toasted sesame oil and grated fresh ginger with lush ribbons of fresh sweet basil, aromatic shiso, and cilantro.",
+      "image": "basil/basil-syn-lunch-shiso-sesame-ginger-tofu-noodles.webp",
+      "image_alt": "Soft tofu cubes, shiso, and basil are tossed through chilled rice noodles in a shallow bowl.",
       "ingredients": ["basil", "rice noodles", "tofu", "shiso", "ginger", "sesame oil", "cilantro", "lime"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.5, "unit": "cup", "item": "fresh sweet basil leaves", "note": "snipped into ribbons" },
@@ -1072,6 +1140,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Mediterranean chickpea bowl tossed with sweet navel orange segments, finely diced celery stalk, ruby sumac, generous fresh basil ribbons, and roasted pumpkin seed oil.",
+      "image": "basil/basil-syn-lunch-sumac-orange-chickpea-bowl.webp",
+      "image_alt": "Orange pieces, chickpeas, and torn fresh basil fill a shallow bowl with a dusting of sumac.",
       "ingredients": ["basil", "chickpeas", "orange", "sumac", "pumpkin seed oil", "celery stalk"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.5, "unit": "cup", "item": "fresh sweet basil leaves", "note": "torn" },
@@ -1103,6 +1173,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Cozy Tuscan-style supper simmering tender chicken cubes and soft pearl barley with olive oil, minced rosemary, and fresh sage, finished off-heat with a bright cloud of fresh basil.",
+      "image": "basil/basil-syn-dinner-rosemary-sage-chicken-barley-pot.webp",
+      "image_alt": "Chicken pieces and torn basil sit in a bowl of soft barley flecked with rosemary and sage.",
       "ingredients": ["basil", "chicken", "barley", "rosemary", "sage", "olive oil", "chicken broth"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.5, "unit": "cup", "item": "fresh sweet basil leaves", "note": "torn" },
@@ -1135,6 +1207,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Silky salmon fillets poached gently in sweet orange juice and olive oil scented with steeped saffron and fennel seed, crowned generously with torn fresh sweet basil.",
+      "image": "basil/basil-syn-dinner-saffron-orange-salmon-poach.webp",
+      "image_alt": "Poached salmon pieces sit in a golden saffron and orange broth with torn fresh basil.",
       "ingredients": ["basil", "salmon", "saffron", "orange", "fennel seed", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.5, "unit": "cup", "item": "fresh sweet basil leaves", "note": "torn" },
@@ -1167,6 +1241,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soothing golden red lentil and tender zucchini stew bloomed in rice bran oil with fresh ginger, turmeric, cumin, and black pepper, finished with sweet torn fresh basil.",
+      "image": "basil/basil-syn-dinner-turmeric-cumin-zucchini-lentils.webp",
+      "image_alt": "A thick golden zucchini dal with torn basil sits over a bed of cooked white rice.",
       "ingredients": ["basil", "red lentils", "zucchini", "turmeric", "cumin", "black pepper", "ginger", "rice bran oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.5, "unit": "cup", "item": "fresh sweet basil leaves", "note": "torn" },
@@ -1201,6 +1277,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Creamy Italian white-bean ragout gently braised in olive oil with sweet celery stalks, summer savory, fresh thyme, cracked black pepper, and ribbons of fresh sweet basil.",
+      "image": "basil/basil-syn-dinner-summer-savory-thyme-bean-ragout.webp",
+      "image_alt": "White beans, celery pieces, and soft tomatoes sit in a thick broth with torn sweet basil.",
       "ingredients": ["basil", "cannellini beans", "celery stalk", "tomato", "summer savory", "thyme", "olive oil", "black pepper", "vegetable broth"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.5, "unit": "cup", "item": "fresh sweet basil leaves", "note": "torn" },
@@ -1235,6 +1313,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Melt-in-your-mouth braised eggplant cubes cooked in rice bran oil and broth with grated ginger, finished off-heat with toasted sesame oil, fresh cilantro, and abundant sweet basil.",
+      "image": "basil/basil-syn-dinner-cilantro-ginger-sesame-eggplant.webp",
+      "image_alt": "Silky braised eggplant and wilted basil leaves sit over white rice in a shallow bowl.",
       "ingredients": ["basil", "eggplant", "cilantro", "ginger", "sesame oil", "rice bran oil", "vegetable broth", "rice"],
       "ingredient_details": [
         { "key": "basil", "amount": 0.5, "unit": "cup", "item": "fresh sweet basil leaves", "note": "torn" },
@@ -1268,6 +1348,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety purple morning smoothie blending fresh sweet basil with antioxidant-rich blueberries, creamy banana, zesty fresh ginger, oat milk, and cold-pressed flaxseed oil.",
+      "image": "basil/basil-syn-smoothies-blueberry-banana-flaxseed.webp",
+      "image_alt": "A frothy purple blueberry and banana smoothie fills a clear glass with tiny bubbles at the rim.",
       "ingredients": ["basil", "blueberry", "banana", "ginger", "flaxseed oil", "oat milk"],
       "ingredient_details": [
         { "key": "basil", "amount": 8, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -1299,6 +1381,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing coral-orange smoothie blending fresh sweet basil and cool spearmint with sweet cantaloupe, juicy navel orange, bright ginger, and creamy Greek yogurt.",
+      "image": "basil/basil-syn-smoothies-cantaloupe-orange-spearmint.webp",
+      "image_alt": "A tall tumbler holds a pale orange cantaloupe and basil smoothie with a light layer of foam.",
       "ingredients": ["basil", "cantaloupe", "orange", "spearmint", "ginger", "greek yogurt"],
       "ingredient_details": [
         { "key": "basil", "amount": 8, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -1330,6 +1414,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ruby herbal berry smoothie blending fresh sweet basil and calming lemon balm leaves with tart raspberries, dark sweet cherries, almond milk, and flaxseed oil.",
+      "image": "basil/basil-syn-smoothies-raspberry-cherry-lemon-balm.webp",
+      "image_alt": "A smooth deep red raspberry and cherry smoothie fills a clear glass near the rim.",
       "ingredients": ["basil", "raspberry", "cherry", "lemon balm", "flaxseed oil", "almond milk"],
       "ingredient_details": [
         { "key": "basil", "amount": 8, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -1361,6 +1447,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky purple probiotic smoothie pairing fresh sweet basil and fragrant green shiso with juicy red grapes, ripe banana, plain kefir, and a drop of cold-pressed walnut oil.",
+      "image": "basil/basil-syn-smoothies-grape-banana-shiso-yogurt.webp",
+      "image_alt": "A creamy lavender grape, banana, and shiso smoothie fills a clear tumbler on a pale tabletop.",
       "ingredients": ["basil", "grape", "banana", "shiso", "walnut oil", "kefir"],
       "ingredient_details": [
         { "key": "basil", "amount": 6, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -1392,6 +1480,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Dessert-worthy antioxidant smoothie blending fresh sweet basil with dark chocolate cocoa, frozen dark sweet cherries, ripe banana, warming ground cinnamon, and oat milk.",
+      "image": "basil/basil-syn-smoothies-cherry-cocoa-cinnamon-milk.webp",
+      "image_alt": "A burgundy cherry and dark chocolate smoothie fills a clear glass with a faint swirl on top.",
       "ingredients": ["basil", "dark chocolate", "cherry", "cinnamon", "banana", "oat milk"],
       "ingredient_details": [
         { "key": "basil", "amount": 6, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -1423,6 +1513,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp golden-green garden juice pressing fresh sweet basil leaves with hydrating celery stalks, sweet navel orange, zesty fresh ginger, and bright ground turmeric.",
+      "image": "basil/basil-syn-juices-celery-orange-ginger-press.webp",
+      "image_alt": "Two ice cubes sit in a short glass of green celery, orange, and basil juice.",
       "ingredients": ["basil", "celery stalk", "orange", "ginger", "turmeric"],
       "ingredient_details": [
         { "key": "basil", "amount": 10, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -1453,6 +1545,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Dewy summer juice blending fresh sweet basil and cool spearmint with sweet cantaloupe, crisp seedless grapes, and fragrant fresh lemon balm leaves, strained silky clear.",
+      "image": "basil/basil-syn-juices-cantaloupe-spearmint-grape-cooler.webp",
+      "image_alt": "A clear tumbler holds yellow-green cantaloupe, grape, and basil juice served over large ice cubes.",
       "ingredients": ["basil", "cantaloupe", "grape", "spearmint", "lemon balm"],
       "ingredient_details": [
         { "key": "basil", "amount": 8, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -1483,6 +1577,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-red pressed tonic combining fresh sweet basil with dark cherry juice, crushed ripe raspberries, zesty fresh ginger, and citrusy ground sumac topped with cold water.",
+      "image": "basil/basil-syn-juices-cherry-raspberry-sumac-spritz.webp",
+      "image_alt": "A tall clear glass holds a ruby cherry and raspberry tonic with ice cubes on top.",
       "ingredients": ["basil", "cherry", "raspberry", "sumac", "ginger", "water"],
       "ingredient_details": [
         { "key": "basil", "amount": 8, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -1514,6 +1610,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp chilled herbal-tea cooler blending fresh sweet basil and aromatic shiso with sweet blueberries, fresh orange juice, and freshly brewed smooth black tea.",
+      "image": "basil/basil-syn-juices-blueberry-black-tea-shiso-cooler.webp",
+      "image_alt": "A short tumbler holds red-violet blueberry and black tea cooler with ice visible at the top.",
       "ingredients": ["basil", "blueberry", "black tea", "shiso", "orange"],
       "ingredient_details": [
         { "key": "basil", "amount": 8, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -1544,6 +1642,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Invigorating savory garden vegetable press blending fresh sweet basil with crisp celery stalk, low-sodium tomato juice, golden turmeric, olive oil, black pepper, and a tiny whisper of cayenne.",
+      "image": "basil/basil-syn-juices-celery-turmeric-pepper-tomato-press.webp",
+      "image_alt": "A clear glass holds a smooth orange-red savory vegetable press with a level surface.",
       "ingredients": ["basil", "celery stalk", "tomato", "turmeric", "black pepper", "olive oil", "cayenne pepper"],
       "ingredient_details": [
         { "key": "basil", "amount": 10, "unit": "leaves", "item": "fresh sweet basil leaves" },
@@ -1576,6 +1676,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "A warm breakfast bowl of soft polenta, cherry tomatoes and dried sweet basil.",
+      "image": "basil/basil-breakfast-dried-basil-tomato-polenta.webp",
+      "image_alt": "Stewed tomatoes and dried basil sit in the center of a bowl of smooth yellow polenta.",
       "ingredients": [
         "basil",
         "cornmeal",
@@ -1656,6 +1758,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Whole-wheat pitas with lemony mashed beans, cucumber and dried basil.",
+      "image": "basil/basil-lunch-dried-basil-lemon-bean-pitas.webp",
+      "image_alt": "Two whole-grain pita halves are filled with creamy white bean mash and overlapping cucumber slices.",
       "ingredients": [
         "basil",
         "white beans",
@@ -1743,6 +1847,8 @@
       "cook_minutes": 23,
       "servings": 2,
       "summary": "Tender squash and orzo simmered with tomatoes and dried sweet basil.",
+      "image": "basil/basil-dinner-dried-basil-squash-tomato-orzo.webp",
+      "image_alt": "Short orzo, orange squash cubes, and soft tomatoes fill a ceramic bowl speckled with dried basil.",
       "ingredients": [
         "basil",
         "butternut squash",
@@ -1830,6 +1936,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "A chilled savory smoothie with plain kefir, tomato and dried sweet basil.",
+      "image": "basil/basil-smoothies-dried-basil-cucumber-tomato.webp",
+      "image_alt": "A peach-colored tomato and cucumber smoothie with tiny dried basil flecks fills a short glass.",
       "ingredients": [
         "basil",
         "tomato",
@@ -1908,6 +2016,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Pear, pineapple and lemon juice with a light dried basil infusion.",
+      "image": "basil/basil-juices-dried-basil-pear-pineapple.webp",
+      "image_alt": "A short clear glass holds cloudy yellow pear and pineapple juice with a smooth surface.",
       "ingredients": [
         "basil",
         "pear",

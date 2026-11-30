@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Comforting warm porridge simmering tender boiled barley with diced sweet apple, milk, ground cinnamon, and chopped walnuts.",
+      "image": "barley/barley-breakfast-apple-cinnamon-porridge.webp",
+      "image_alt": "Diced apple and chopped walnuts top a bowl of warm creamy barley and cinnamon porridge.",
       "ingredients": [
         "barley",
         "apple",
@@ -89,6 +91,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Warm savory breakfast bowl layering boiled barley with garlic-wilted baby spinach, a soft egg, olive oil, and black pepper.",
+      "image": "barley/barley-breakfast-savory-soft-egg-bowl.webp",
+      "image_alt": "A soft egg with a runny yolk sits over cooked barley and wilted spinach.",
       "ingredients": [
         "barley",
         "egg",
@@ -166,6 +170,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool creamy breakfast bowl pairing chilled boiled pearl barley with plain Greek yogurt, fresh blueberries, lemon zest, and honey.",
+      "image": "barley/barley-breakfast-blueberry-yogurt-bowl.webp",
+      "image_alt": "Fresh blueberries and sliced almonds top chilled barley and Greek yogurt with bright lemon zest.",
       "ingredients": [
         "barley",
         "greek yogurt",
@@ -241,6 +247,8 @@
       "cook_minutes": 6,
       "servings": 1,
       "summary": "Warm boiled barley simmered briefly with almond milk, ripe mashed banana, cinnamon, and a swirl of creamy almond butter.",
+      "image": "barley/barley-breakfast-banana-peanut-bowl.webp",
+      "image_alt": "Banana rounds and a swirl of almond butter sit on creamy cooked barley in a bowl.",
       "ingredients": [
         "barley",
         "banana",
@@ -310,6 +318,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Gentle warm boiled barley simmered with diced ripe pear, fresh grated ginger, milk, vanilla, and toasted oats.",
+      "image": "barley/barley-breakfast-pear-ginger-bowl.webp",
+      "image_alt": "Creamy pearl barley porridge is studded with tender diced pear and finished with a faint honey drizzle.",
       "ingredients": [
         "barley",
         "pear",
@@ -388,6 +398,8 @@
       "cook_minutes": 0,
       "servings": 3,
       "summary": "Bright Mediterranean grain salad tossing cooled boiled barley with crisp cucumber, diced tomato, parsley, mint, lemon, and olive oil.",
+      "image": "barley/barley-lunch-mediterranean-tabbouleh.webp",
+      "image_alt": "Cooked barley is tossed with diced cucumber, ripe tomato, herbs, and a bright lemon dressing.",
       "ingredients": [
         "barley",
         "cucumber",
@@ -483,6 +495,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Hearty broth-based soup brimming with browned mushrooms, celery stalk, carrot, onion, thyme, black pepper, and tender boiled barley.",
+      "image": "barley/barley-lunch-mushroom-barley-soup.webp",
+      "image_alt": "Sliced mushrooms, carrots, and celery fill a warm bowl of golden pearl barley soup.",
       "ingredients": [
         "barley",
         "mushroom",
@@ -591,6 +605,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Satisfying no-cook grain bowl combining boiled barley, chickpeas, crisp sweet bell pepper, red onion, olive oil, lemon, and black pepper.",
+      "image": "barley/barley-lunch-chickpea-roasted-pepper-bowl.webp",
+      "image_alt": "Pearl barley is tossed with chickpeas, diced bell peppers, and chopped herbs in a shallow bowl.",
       "ingredients": [
         "barley",
         "chickpea",
@@ -685,6 +701,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mediterranean pantry lunch folding flaky olive-oil tuna with tender boiled barley, crisp celery stalk, dill, lemon, and black pepper.",
+      "image": "barley/barley-lunch-tuna-celery-barley-salad.webp",
+      "image_alt": "Flaked tuna and diced celery are mixed with cooked barley and flecks of cracked pepper.",
       "ingredients": [
         "barley",
         "tuna",
@@ -771,6 +789,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Quick warm skillet bowl marrying tender boiled barley with creamy white beans, baby spinach, garlic, lemon, and olive oil.",
+      "image": "barley/barley-lunch-spinach-white-bean-bowl.webp",
+      "image_alt": "Creamy white beans and wilted spinach are folded through barley in a warm savory bowl.",
       "ingredients": [
         "barley",
         "white bean",
@@ -855,6 +875,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Risotto-style pearl barley simmered gently with sweet onion, garlic, sweet peas, olive oil, lemon zest, parsley, and black pepper.",
+      "image": "barley/barley-dinner-lemon-herb-barley-risotto.webp",
+      "image_alt": "A bowl of creamy lemon barley risotto contains bright green peas and fine lemon zest.",
       "ingredients": [
         "barley",
         "pea",
@@ -954,6 +976,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Comforting golden chicken soup brimming with tender shredded chicken, boiled pearl barley, carrot, celery stalk, onion, thyme, and lemon.",
+      "image": "barley/barley-dinner-chicken-barley-soup.webp",
+      "image_alt": "Shredded chicken, diced celery and carrots, and cooked barley sit in a light golden broth.",
       "ingredients": [
         "barley",
         "chicken",
@@ -1062,6 +1086,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender oven-baked salmon served over warm boiled barley tossed with sautéed onion, spinach, fresh dill, lemon, and olive oil.",
+      "image": "barley/barley-dinner-salmon-warm-barley-pilaf.webp",
+      "image_alt": "A baked salmon fillet rests over warm barley pilaf with dill and dark leafy greens.",
       "ingredients": [
         "barley",
         "salmon",
@@ -1154,6 +1180,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Thick, comforting plant-based stew simmering diced tomatoes, red lentils, boiled barley, onion, garlic, rosemary, and olive oil.",
+      "image": "barley/barley-dinner-tomato-lentil-barley-stew.webp",
+      "image_alt": "A thick red tomato and lentil stew is dotted with cooked pearl barley in a warm bowl.",
       "ingredients": [
         "barley",
         "lentil",
@@ -1252,6 +1280,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized sweet potato and broccoli roasted with garlic and olive oil, spooned over warm boiled barley with lemon-tahini drizzle.",
+      "image": "barley/barley-dinner-roasted-veggie-barley-bowl.webp",
+      "image_alt": "Roasted sweet potato cubes and broccoli florets sit over a bowl of cooked pearl barley.",
       "ingredients": [
         "barley",
         "sweet potato",
@@ -1338,6 +1368,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Inspired by Korean grain shakes, blending chilled boiled pearl barley with ripe banana, cinnamon, almond milk, and honey.",
+      "image": "barley/barley-smoothie-creamy-banana-cinnamon.webp",
+      "image_alt": "A pale beige barley, banana, and cinnamon smoothie fills a plain glass on a light stone table.",
       "ingredients": [
         "barley",
         "banana",
@@ -1406,6 +1438,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Thick, fiber-rich berry smoothie combining chilled boiled barley, blueberries, plain Greek yogurt, vanilla, and chilled milk.",
+      "image": "barley/barley-smoothie-blueberry-vanilla.webp",
+      "image_alt": "A deep purple blueberry and barley yogurt smoothie fills a clear tumbler beside warm linen.",
       "ingredients": [
         "barley",
         "blueberry",
@@ -1474,6 +1508,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich chocolate-malt style shake blending chilled boiled barley, unsweetened cocoa, peanut butter, banana, and milk.",
+      "image": "barley/barley-smoothie-chocolate-peanut-grain.webp",
+      "image_alt": "A smooth chocolate-brown barley and peanut smoothie sits in a short clear glass.",
       "ingredients": [
         "barley",
         "dark chocolate",
@@ -1542,6 +1578,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Smooth, mildly sweet green blend of chilled boiled pearl barley, ripe pear, baby spinach, fresh ginger, lemon, and chilled water.",
+      "image": "barley/barley-smoothie-apple-pear-green.webp",
+      "image_alt": "A vivid green pear, spinach, and barley smoothie fills a short glass with clear ice cubes.",
       "ingredients": [
         "barley",
         "pear",
@@ -1619,6 +1657,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Fragrant chilled grain smoothie pairing boiled barley with cinnamon, ginger, a whisper of clove, banana, and creamy oat milk.",
+      "image": "barley/barley-smoothie-chai-spiced-barley.webp",
+      "image_alt": "A pale beige barley and chai smoothie fills a clear glass with several ice cubes.",
       "ingredients": [
         "barley",
         "cinnamon",
@@ -1693,6 +1733,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Classic soothing citrus tonic made by simmering rinsed pearl barley with strips of lemon peel, straining clear, and finishing with fresh lemon juice.",
+      "image": "barley/barley-juice-classic-lemon-barley-water.webp",
+      "image_alt": "A lightly cloudy lemon barley water is served over ice in a rounded clear glass.",
       "ingredients": [
         "barley",
         "lemon",
@@ -1758,6 +1800,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Silky chilled boiled-barley tonic infused with fresh ginger slices and brightened with freshly squeezed sweet orange juice.",
+      "image": "barley/barley-juice-orange-ginger-barley-water.webp",
+      "image_alt": "Golden orange and ginger barley water fills a low clear glass with several ice cubes.",
       "ingredients": [
         "barley",
         "orange",
@@ -1824,6 +1868,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Chilled silky boiled-barley water shaken with fresh pineapple juice, zesty lime, and garden mint.",
+      "image": "barley/barley-juice-pineapple-lime-barley-cooler.webp",
+      "image_alt": "A golden pineapple and lime barley water fills a glass with clear ice and torn mint leaves.",
       "ingredients": [
         "barley",
         "pineapple",
@@ -1896,6 +1942,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Spa-fresh pressed cucumber and mint cooler blended with silky chilled barley water and a squeeze of lemon.",
+      "image": "barley/barley-juice-cucumber-mint-barley-tonic.webp",
+      "image_alt": "A pale green cucumber and mint barley tonic fills a clear glass beside pale linen.",
       "ingredients": [
         "barley",
         "cucumber",
@@ -1967,6 +2015,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Cozy orchard drink simmering pearl barley with a cinnamon stick and cored apple, strained clear and bright with lemon.",
+      "image": "barley/barley-juice-apple-cinnamon-barley-drink.webp",
+      "image_alt": "An amber apple and cinnamon barley water is served over ice in a tall clear glass.",
       "ingredients": [
         "barley",
         "apple",
@@ -2038,6 +2088,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Velvety morning quick barley simmered with mashed ripe banana and cinnamon, topped with wild blueberries and cold-pressed flaxseed oil.",
+      "image": "barley/barley-syn-breakfast-barley-banana-blueberry-cinnamon-flax-bowl.webp",
+      "image_alt": "Creamy pearl barley is topped with juicy blueberries, softened banana pieces, and a dusting of cinnamon.",
       "ingredients": [
         "barley",
         "banana",
@@ -2115,6 +2167,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Comforting morning barley gently simmered with dark sweet cherries, a splash of brewed coffee, melted 70% dark chocolate, and walnut oil.",
+      "image": "barley/barley-syn-breakfast-barley-cherry-dark-choc-walnut-porridge.webp",
+      "image_alt": "Soft dark cherries are stirred through glossy chocolate and coffee pearl barley porridge in a ceramic bowl.",
       "ingredients": [
         "barley",
         "cherry",
@@ -2192,6 +2246,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Aromatic golden quick barley infused with saffron threads, fresh orange zest, grated ginger, a pinch of anise seed, and fruity olive oil.",
+      "image": "barley/barley-syn-breakfast-barley-saffron-orange-ginger-pudding.webp",
+      "image_alt": "A bowl of golden saffron barley shows delicate saffron threads and fine orange zest.",
       "ingredients": [
         "barley",
         "saffron",
@@ -2276,6 +2332,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Cozy morning barley simmered in mild brewed black tea and milk with cinnamon and clove, crowned with raspberries and roasted pumpkin seed oil.",
+      "image": "barley/barley-syn-breakfast-barley-black-tea-clove-raspberry-bowl.webp",
+      "image_alt": "Fresh raspberries top a warm bowl of black tea and clove barley porridge.",
       "ingredients": [
         "barley",
         "black tea",
@@ -2358,6 +2416,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Nourishing savory breakfast combining soft cooked barley, finely diced celery stalk, flaky poached salmon, thyme, black pepper, and olive oil.",
+      "image": "barley/barley-syn-breakfast-barley-salmon-celery-thyme-savory-bowl.webp",
+      "image_alt": "Flaked salmon and pieces of celery are folded through creamy pearl barley with chopped thyme.",
       "ingredients": [
         "barley",
         "salmon",
@@ -2441,6 +2501,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mediterranean midday bowl uniting cooled pearl barley, flaky poached salmon, sweet orange segments, crushed fennel seed, spearmint, and olive oil.",
+      "image": "barley/barley-syn-lunch-barley-salmon-orange-fennel-olive-salad.webp",
+      "image_alt": "Salmon flakes and sweet orange segments top cooked pearl barley with a scattering of fresh herbs.",
       "ingredients": [
         "barley",
         "salmon",
@@ -2518,6 +2580,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hearty, tender lunch bowl pairing cooked pearl barley, shredded poached chicken, finely diced celery stalk, red grapes, fresh tarragon, and walnut oil.",
+      "image": "barley/barley-syn-lunch-barley-chicken-celery-tarragon-walnut-bowl.webp",
+      "image_alt": "Pearl barley is tossed with shredded chicken, diced celery, and halved red grapes.",
       "ingredients": [
         "barley",
         "chicken",
@@ -2603,6 +2667,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-bright plant-forward lunch tossing tender pearl barley with fresh blueberries, diced cantaloupe, torn sweet basil, tangy sumac, and olive oil.",
+      "image": "barley/barley-syn-lunch-barley-blueberry-sumac-basil-olive-salad.webp",
+      "image_alt": "Blueberries and diced cantaloupe are tossed into pearl barley with torn basil and ground sumac.",
       "ingredients": [
         "barley",
         "blueberry",
@@ -2685,6 +2751,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Warm velvety soup simmering tender pearl barley and finely diced celery stalk with turmeric, cumin, grated ginger, black pepper, cilantro, and olive oil.",
+      "image": "barley/barley-syn-lunch-barley-turmeric-cumin-celery-golden-soup.webp",
+      "image_alt": "Golden turmeric barley soup fills a bowl with diced celery and fresh chopped cilantro.",
       "ingredients": [
         "barley",
         "celery stalk",
@@ -2782,6 +2850,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Gentle Japanese-inspired bowl layering warm cooked barley with pan-warmed soft tofu, grated ginger, ribboned fresh shiso, orange zest, and toasted sesame oil.",
+      "image": "barley/barley-syn-lunch-barley-shiso-ginger-sesame-tofu-bowl.webp",
+      "image_alt": "Soft tofu cubes top a bowl of warm pearl barley with shiso ribbons and orange zest.",
       "ingredients": [
         "barley",
         "shiso",
@@ -2860,6 +2930,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Velvety stove-top barley simmered with celery stalk, minced rosemary, thyme, black pepper, and olive oil, crowned with tender baked salmon.",
+      "image": "barley/barley-syn-dinner-barley-salmon-rosemary-thyme-risotto.webp",
+      "image_alt": "A baked salmon fillet sits over creamy pearl barley risotto flecked with rosemary and thyme.",
       "ingredients": [
         "barley",
         "salmon",
@@ -2951,6 +3023,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Savory-sweet weeknight skillet simmering diced chicken, pearl barley, diced celery stalk, minced sage, halved dark cherries, black pepper, and walnut oil.",
+      "image": "barley/barley-syn-dinner-barley-chicken-sage-cherry-braise.webp",
+      "image_alt": "Chicken pieces, tender dark cherries, and diced celery are folded through warm pearl barley.",
       "ingredients": [
         "barley",
         "chicken",
@@ -3050,6 +3124,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Coastal golden barley simmered with saffron threads, crushed fennel seed, diced celery stalk, orange zest, and olive oil, topped with flaky poached cod.",
+      "image": "barley/barley-syn-dinner-barley-saffron-fennel-cod-pilaf.webp",
+      "image_alt": "Poached cod portions rest on golden saffron barley with tender diced celery and orange zest.",
       "ingredients": [
         "barley",
         "saffron",
@@ -3140,6 +3216,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Nourishing plant-forward dinner combining tender pearl barley, golden turmeric-cumin squash, toasted nigella seed, cilantro, and pumpkin seed oil.",
+      "image": "barley/barley-syn-dinner-barley-nigella-turmeric-roasted-squash-bowl.webp",
+      "image_alt": "Turmeric-roasted butternut squash and pearl barley are scattered with black nigella seeds and fresh cilantro.",
       "ingredients": [
         "barley",
         "turmeric",
@@ -3236,6 +3314,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Aromatic warm barley bowl topped with tender simmered chicken, grated ginger, a floral pinch of Sichuan pepper, celery stalk, shiso, and rice bran oil.",
+      "image": "barley/barley-syn-dinner-barley-sichuan-ginger-rice-bran-chicken-bowl.webp",
+      "image_alt": "Chicken and cooked celery top pearl barley beneath a mound of finely ribboned green shiso.",
       "ingredients": [
         "barley",
         "chicken",
@@ -3327,6 +3407,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sustaining velvety smoothie blending chilled soft cooked barley, frozen banana, wild blueberries, ground cinnamon, and cold-pressed flaxseed oil.",
+      "image": "barley/barley-syn-smoothie-barley-banana-blueberry-flax-smoothie.webp",
+      "image_alt": "A creamy purple blueberry, banana, and barley smoothie fills a plain clear glass.",
       "ingredients": [
         "barley",
         "banana",
@@ -3402,6 +3484,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich berry-cacao shake combining chilled soft barley, frozen dark cherries, finely chopped dark chocolate, grated ginger, and walnut oil.",
+      "image": "barley/barley-syn-smoothie-barley-cherry-dark-choc-walnut-smoothie.webp",
+      "image_alt": "A deep reddish brown dark cherry and chocolate barley smoothie fills a clear tumbler on pale stone.",
       "ingredients": [
         "barley",
         "cherry",
@@ -3478,6 +3562,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous golden smoothie uniting soft cooked barley, peeled sweet orange, cantaloupe, turmeric, a pinch of black pepper, and mild olive oil.",
+      "image": "barley/barley-syn-smoothie-barley-orange-turmeric-cantaloupe-smoothie.webp",
+      "image_alt": "A bright golden orange, cantaloupe, and barley smoothie fills a short clear glass.",
       "ingredients": [
         "barley",
         "orange",
@@ -3560,6 +3646,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Smooth morning coffee shake combining soft chilled barley, brewed coffee, frozen banana, cinnamon, and pumpkin seed oil.",
+      "image": "barley/barley-syn-smoothie-barley-coffee-banana-cinnamon-smoothie.webp",
+      "image_alt": "A tan iced coffee and banana barley smoothie fills a tumbler with fine froth.",
       "ingredients": [
         "barley",
         "coffee",
@@ -3635,6 +3723,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Calming berry-grain blend uniting chilled cooked barley, frozen raspberries, cooling spearmint, fresh lemon balm, and mild sunflower oil.",
+      "image": "barley/barley-syn-smoothie-barley-raspberry-spearmint-lemon-balm-smoothie.webp",
+      "image_alt": "A bright pink raspberry and barley smoothie fills a clear glass on a pale oak tabletop.",
       "ingredients": [
         "barley",
         "raspberry",
@@ -3711,6 +3801,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Traditional silky strained pearl barley water brightened with fresh orange juice, grated fresh ginger, and a warming cinnamon stick.",
+      "image": "barley/barley-syn-juice-barley-water-orange-ginger-cinnamon-tonic.webp",
+      "image_alt": "A smooth golden orange and ginger barley tonic fills a clear glass on pale stone.",
       "ingredients": [
         "barley",
         "orange",
@@ -3781,6 +3873,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating violet tonic combining prepared chilled barley water with strained fresh blueberry juice, lemon balm, and spearmint leaves.",
+      "image": "barley/barley-syn-juice-barley-water-blueberry-lemon-balm-cooler.webp",
+      "image_alt": "A dark purple blueberry barley water cooler fills a short clear glass beside warm linen.",
       "ingredients": [
         "barley",
         "blueberry",
@@ -3850,6 +3944,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cooling golden-green refresher pairing chilled barley water with fresh cantaloupe, celery stalk, and fragrant sweet basil.",
+      "image": "barley/barley-syn-juice-barley-water-cantaloupe-celery-basil-press.webp",
+      "image_alt": "A yellow-green cantaloupe, celery, and barley press fills a clear glass with plain ice cubes.",
       "ingredients": [
         "barley",
         "cantaloupe",
@@ -3913,6 +4009,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky chilled ruby infusion blending strained barley water, mild black tea, pressed sweet cherries, and a warm pinch of clove.",
+      "image": "barley/barley-syn-juice-barley-water-cherry-black-tea-clove-iced.webp",
+      "image_alt": "A clear tumbler holds a ruby red dark cherry, barley water, and black tea cooler.",
       "ingredients": [
         "barley",
         "cherry",
@@ -3982,6 +4080,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lively pressed botanical drink uniting chilled barley water, red grapes, golden turmeric, a tiny crack of black pepper, and fresh shiso.",
+      "image": "barley/barley-syn-juice-barley-water-turmeric-grape-shiso-tonic.webp",
+      "image_alt": "A smooth amber-red grape, turmeric, and barley water press fills a short glass on pale stone.",
       "ingredients": [
         "barley",
         "grape",

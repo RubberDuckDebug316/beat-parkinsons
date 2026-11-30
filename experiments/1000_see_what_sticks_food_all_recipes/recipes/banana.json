@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Creamy rolled oats naturally sweetened with ripe mashed banana, ground cinnamon, toasted walnuts, and a splash of milk.",
+      "image": "banana/banana-breakfast-cinnamon-oat-bowl.webp",
+      "image_alt": "A bowl of creamy cinnamon oats is topped with sliced banana and chopped walnuts.",
       "ingredients": [
         "banana",
         "oats",
@@ -89,6 +91,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Naturally sweet, soft griddle pancakes made from mashed ripe banana, eggs, quick oats, cinnamon, and olive oil.",
+      "image": "banana/banana-breakfast-two-ingredient-pancakes.webp",
+      "image_alt": "Four small golden banana and oat griddle cakes are served with a scattering of fresh blueberries.",
       "ingredients": [
         "banana",
         "egg",
@@ -169,6 +173,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Warm whole-grain toast layered with creamy almond butter, ripe banana coins, cinnamon, chia seeds, and a touch of honey.",
+      "image": "banana/banana-breakfast-almond-butter-toast.webp",
+      "image_alt": "Banana slices sit on almond butter toast with cinnamon, chia seeds, and a light honey drizzle.",
       "ingredients": [
         "banana",
         "whole-grain bread",
@@ -247,6 +253,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool creamy Greek yogurt topped with fresh raw banana slices, chopped walnuts, warm cinnamon, and golden honey.",
+      "image": "banana/banana-breakfast-yogurt-walnut-parfait.webp",
+      "image_alt": "Creamy Greek yogurt is topped with sliced banana, chopped walnuts, cinnamon, and drizzled honey.",
       "ingredients": [
         "banana",
         "greek yogurt",
@@ -324,6 +332,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Spoon-soft chilled chia pudding blended with raw ripe banana, almond milk, vanilla, cinnamon, and diced banana topping.",
+      "image": "banana/banana-breakfast-baked-chia-oats.webp",
+      "image_alt": "A glass jar holds chia pudding dotted with black seeds and topped with freshly diced banana.",
       "ingredients": [
         "banana",
         "chia seed",
@@ -400,6 +410,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Savory-sweet mashed chickpea salad folded with diced ripe banana, mild curry spices, lemon, black pepper, and tender spinach.",
+      "image": "banana/banana-lunch-curried-chickpea-wrap.webp",
+      "image_alt": "Two whole grain wrap halves reveal curried chickpeas, diced banana, and tender baby spinach.",
       "ingredients": [
         "banana",
         "chickpea",
@@ -484,6 +496,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Light midday plate pairing smooth cottage cheese with raw banana, crisp cucumber, fresh mint, lemon zest, and cracked black pepper.",
+      "image": "banana/banana-lunch-cottage-berry-plate.webp",
+      "image_alt": "Whipped cottage cheese is topped with banana slices, cucumber rounds, and torn fresh mint.",
       "ingredients": [
         "banana",
         "cottage cheese",
@@ -569,6 +583,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Silky cold noodle bowl with a ginger-lime peanut sauce naturally smoothed with mashed raw banana, cucumber, and scallion.",
+      "image": "banana/banana-lunch-peanut-noodle-bowl.webp",
+      "image_alt": "Brown soba noodles are coated in creamy banana peanut sauce and topped with curled cucumber ribbons.",
       "ingredients": [
         "banana",
         "peanut butter",
@@ -663,6 +679,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp salad greens layered with creamy avocado, firm raw banana slices, toasted pepitas, lime-olive oil dressing, and black pepper.",
+      "image": "banana/banana-lunch-avocado-lime-salad.webp",
+      "image_alt": "Firm banana slices and diced avocado are scattered over leafy greens beside a wedge of lime.",
       "ingredients": [
         "banana",
         "avocado",
@@ -749,6 +767,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Hearty plant-based lunch bowl pairing warm quinoa and black beans with lightly seared banana slices, cumin, lime, and olive oil.",
+      "image": "banana/banana-lunch-sweet-corn-quinoa-bowl.webp",
+      "image_alt": "Seared banana coins sit over cooked quinoa beside spiced black beans and a fresh lime wedge.",
       "ingredients": [
         "banana",
         "quinoa",
@@ -835,6 +855,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Velvety red lentil curry simmered with onion, garlic, ginger, turmeric, coconut milk, and diced ripe banana for mellow warmth.",
+      "image": "banana/banana-dinner-coconut-lentil-curry.webp",
+      "image_alt": "A golden creamy red lentil and coconut dal holds tender pieces of diced banana.",
       "ingredients": [
         "banana",
         "lentil",
@@ -936,6 +958,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender pan-seared chicken breasts topped with a bright raw salsa of diced banana, cucumber, red onion, cilantro, and lime.",
+      "image": "banana/banana-dinner-ginger-glazed-chicken.webp",
+      "image_alt": "Sliced ginger chicken is topped with fresh diced banana, cucumber, and onion in a lime salsa.",
       "ingredients": [
         "banana",
         "chicken",
@@ -1030,6 +1054,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Silky golden squash soup blended with sweet ripe banana, sauteed onion, fresh ginger, garlic, and cracked black pepper.",
+      "image": "banana/banana-dinner-roasted-squash-soup.webp",
+      "image_alt": "Smooth golden butternut squash and banana soup is finished with cracked black pepper.",
       "ingredients": [
         "banana",
         "squash",
@@ -1124,6 +1150,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Moist parchment-baked white fish fillets steamed gently with firm banana slices, fresh ginger, scallions, lime, and olive oil.",
+      "image": "banana/banana-dinner-coconut-fish-packets.webp",
+      "image_alt": "White fish rests on tender banana slices in opened parchment with lime rounds and fresh cilantro.",
       "ingredients": [
         "banana",
         "cod",
@@ -1210,6 +1238,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Warm skillet dinner combining golden tofu, black beans, cooked rice, sweet onion, thyme, lime, and tender pan-warmed banana.",
+      "image": "banana/banana-dinner-spiced-tofu-rice-bowl.webp",
+      "image_alt": "Golden tofu cubes and seared banana coins sit among black beans and cooked rice.",
       "ingredients": [
         "banana",
         "tofu",
@@ -1303,6 +1333,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Thick, naturally sweet purple smoothie blending raw banana, blueberries, rolled oats, cinnamon, and almond milk.",
+      "image": "banana/banana-smoothie-berry-oat.webp",
+      "image_alt": "A creamy purple banana, blueberry, and oat smoothie fills a plain glass on pale stone.",
       "ingredients": [
         "banana",
         "blueberry",
@@ -1372,6 +1404,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Mild, velvety green smoothie pairing sweet ripe banana with tender baby spinach, fresh ginger, lemon, and chilled water.",
+      "image": "banana/banana-smoothie-spinach-ginger.webp",
+      "image_alt": "A vivid green banana, spinach, and ginger smoothie fills a clear tumbler with fine foam.",
       "ingredients": [
         "banana",
         "spinach",
@@ -1442,6 +1476,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich, milkshake-smooth blend of ripe banana, creamy peanut butter, unsweetened cocoa, cinnamon, and chilled milk.",
+      "image": "banana/banana-smoothie-cocoa-peanut.webp",
+      "image_alt": "A cocoa-brown banana and peanut butter shake fills a clear tumbler with a smooth surface.",
       "ingredients": [
         "banana",
         "peanut butter",
@@ -1511,6 +1547,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny golden blend of ripe banana, sweet pineapple, ground turmeric, fresh ginger, a tiny pinch of black pepper, and coconut water.",
+      "image": "banana/banana-smoothie-turmeric-pineapple.webp",
+      "image_alt": "A bright golden banana, pineapple, and turmeric smoothie fills a plain short glass.",
       "ingredients": [
         "banana",
         "pineapple",
@@ -1586,6 +1624,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Energizing chilled morning blend of sweet ripe banana, cold-brew coffee, almond milk, rolled oats, and a dash of cinnamon.",
+      "image": "banana/banana-smoothie-coffee-almond.webp",
+      "image_alt": "A clear glass holds a frothy tan banana and cold brew coffee smoothie over ice.",
       "ingredients": [
         "banana",
         "coffee",
@@ -1655,6 +1695,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light, silky citrus nectar made by blending fresh-squeezed orange juice with ripe banana, grated ginger, and chilled water.",
+      "image": "banana/banana-juice-orange-nectar.webp",
+      "image_alt": "A golden orange banana and ginger nectar fills a clear glass with plain ice cubes.",
       "ingredients": [
         "banana",
         "orange",
@@ -1727,6 +1769,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light Mexican-style fruit refresher blending ripe banana, fresh pineapple, lime juice, mint, and plenty of cold coconut water.",
+      "image": "banana/banana-juice-pineapple-coconut-cooler.webp",
+      "image_alt": "A pale yellow banana and pineapple agua fresca is served over ice with a few surface bubbles.",
       "ingredients": [
         "banana",
         "pineapple",
@@ -1796,6 +1840,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Pressed crisp apple juice lightly blended with half a ripe banana, fresh lemon, and warm cinnamon for a mellow orchard drink.",
+      "image": "banana/banana-juice-apple-cinnamon-press.webp",
+      "image_alt": "A tan apple, banana, and cinnamon cooler fills a low glass with fine froth.",
       "ingredients": [
         "banana",
         "apple",
@@ -1865,6 +1911,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Freshly juiced sweet carrots and oranges whisked smooth with half a ripe banana and a touch of ginger.",
+      "image": "banana/banana-juice-carrot-orange-tonic.webp",
+      "image_alt": "A vivid orange carrot, banana, and orange press sits in a clear glass on warm stone.",
       "ingredients": [
         "banana",
         "carrot",
@@ -1935,6 +1983,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp cucumber-melon juice lightly softened with ripe banana, fresh lime, and cooling mint leaves.",
+      "image": "banana/banana-juice-cucumber-melon-spritz.webp",
+      "image_alt": "A yellow-green cucumber, cantaloupe, and banana cooler fills a tumbler with clear ice.",
       "ingredients": [
         "banana",
         "cucumber",
@@ -2012,6 +2062,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Creamy quick-cooking pearl barley naturally sweetened with mashed ripe banana, bursting blueberries, ground cinnamon, grated ginger, and cold-pressed flaxseed oil.",
+      "image": "banana/banana-syn-breakfast-blueberry-cinnamon-flax-barley.webp",
+      "image_alt": "Banana slices and blueberries top creamy pearl barley porridge with a sprinkling of cinnamon.",
       "ingredients": [
         "banana",
         "barley",
@@ -2096,6 +2148,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Layered creamy yogurt with sweet banana slices, chopped dark cherries, shaved 70% dark chocolate, cinnamon, and cold-pressed walnut oil.",
+      "image": "banana/banana-syn-breakfast-cherry-dark-choc-walnut-parfait.webp",
+      "image_alt": "Banana slices, dark cherries, and chocolate shavings sit over thick yogurt in a ceramic bowl.",
       "ingredients": [
         "banana",
         "cherry",
@@ -2175,6 +2229,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Fluffy tender griddle pancakes made with mashed banana, a splash of brewed coffee, fragrant ground anise seed, olive oil, and warm raspberry compote.",
+      "image": "banana/banana-syn-breakfast-coffee-raspberry-anise-pancakes.webp",
+      "image_alt": "Warm raspberry compote is spooned over a stack of browned banana and espresso pancakes.",
       "ingredients": [
         "banana",
         "coffee",
@@ -2260,6 +2316,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Softly roasted ripe banana halves glazed in saffron-steeped orange juice and a pinch of ground clove, topped with blueberries and nutty pumpkin seed oil.",
+      "image": "banana/banana-syn-breakfast-orange-saffron-clove-baked-banana.webp",
+      "image_alt": "Golden baked banana halves are topped with fresh blueberries and a glossy saffron orange syrup.",
       "ingredients": [
         "banana",
         "orange",
@@ -2338,6 +2396,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Rolled oats simmered in freshly brewed black tea with sliced banana, sweet red grapes, fresh ginger, cinnamon, and a finishing swirl of sunflower oil.",
+      "image": "banana/banana-syn-breakfast-black-tea-ginger-grape-oats.webp",
+      "image_alt": "Banana slices and halved grapes are folded through warm black tea and ginger rolled oats.",
       "ingredients": [
         "banana",
         "black tea",
@@ -2423,6 +2483,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic coronation-style soft chicken salad pairing diced ripe banana, crisp celery stalk, turmeric, black pepper, cilantro, and olive oil.",
+      "image": "banana/banana-syn-lunch-curried-chicken-banana-celery-salad.webp",
+      "image_alt": "Curried shredded chicken and diced banana are served on a bed of crisp mixed greens.",
       "ingredients": [
         "banana",
         "chicken",
@@ -2515,6 +2577,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Bright tropical-inspired lunch bowl uniting flaky poached salmon, lightly sautéed banana coins, orange segments, cilantro, ginger, and rice bran oil over warm barley.",
+      "image": "banana/banana-syn-lunch-salmon-banana-orange-cilantro-bowl.webp",
+      "image_alt": "Seared banana, flaked salmon, and orange segments top cooked barley with fresh chopped cilantro.",
       "ingredients": [
         "banana",
         "salmon",
@@ -2600,6 +2664,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Silky South-Asian inspired red lentil soup gently sweetened with banana and warmed with turmeric, cumin, ginger, black pepper, celery stalk, and olive oil.",
+      "image": "banana/banana-syn-lunch-turmeric-banana-celery-lentil-soup.webp",
+      "image_alt": "A stoneware bowl of smooth golden red lentil, banana, and turmeric bisque shows a soft ladle swirl.",
       "ingredients": [
         "banana",
         "celery stalk",
@@ -2700,6 +2766,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Light Mediterranean midday plate combining ripe banana slices, fresh blueberries, crisp celery stalk, fresh spearmint, sumac, and cold-pressed walnut oil over soft cottage cheese.",
+      "image": "banana/banana-syn-lunch-banana-blueberry-walnut-oil-cottage-plate.webp",
+      "image_alt": "Sliced banana, blueberries, and torn mint are scattered over a creamy cottage cheese plate.",
       "ingredients": [
         "banana",
         "blueberry",
@@ -2786,6 +2854,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Warm nutty barley tossed with toasted sesame oil, lightly caramelized banana slices, fresh shiso ribbons, grated ginger, and roasted chicken.",
+      "image": "banana/banana-syn-lunch-sesame-shiso-banana-barley-wrap.webp",
+      "image_alt": "Cooked pearl barley is tossed with diced chicken, golden banana coins, and ribbons of fresh shiso.",
       "ingredients": [
         "banana",
         "barley",
@@ -2864,6 +2934,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender diced chicken simmered in a mild golden broth with sweet banana chunks, cumin, turmeric, black pepper, celery stalk, and olive oil.",
+      "image": "banana/banana-syn-dinner-spiced-chicken-banana-cumin-skillet.webp",
+      "image_alt": "Tender chicken chunks, banana rounds, and diced celery sit in a golden turmeric and cumin sauce.",
       "ingredients": [
         "banana",
         "chicken",
@@ -2957,6 +3029,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Foil-or-parchment steamed salmon fillets nestled over sweet banana slices, fresh orange zest, grated ginger, cilantro, and toasted sesame oil.",
+      "image": "banana/banana-syn-dinner-salmon-banana-ginger-sesame-bake.webp",
+      "image_alt": "Baked salmon and tender banana slices are served in open parchment with chopped fresh cilantro.",
       "ingredients": [
         "banana",
         "salmon",
@@ -3035,6 +3109,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Comforting dinner pilaf blending tender cooked barley, softly sautéed banana cubes, diced celery stalk, rosemary, thyme, black pepper, and cold-pressed walnut oil.",
+      "image": "banana/banana-syn-dinner-barley-banana-rosemary-thyme-pilaf.webp",
+      "image_alt": "Roasted diced banana and sliced celery are folded through cooked pearl barley with chopped herbs.",
       "ingredients": [
         "banana",
         "barley",
@@ -3127,6 +3203,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Gentle homestyle mole simmering tender chicken with mashed banana, 70% dark chocolate, cinnamon, cumin, a pinch of clove, and sunflower oil.",
+      "image": "banana/banana-syn-dinner-mole-dark-choc-banana-chicken-stew.webp",
+      "image_alt": "Pieces of chicken sit in a thick dark chocolate and banana mole sauce in a ceramic bowl.",
       "ingredients": [
         "banana",
         "chicken",
@@ -3219,6 +3297,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Aromatic golden stew simmering sweet banana chunks, celery stalk, saffron threads, toasted fennel seed, turmeric, ginger, and rice bran oil in light broth.",
+      "image": "banana/banana-syn-dinner-saffron-banana-fennel-vegetable-curry.webp",
+      "image_alt": "Golden saffron stew holds banana slices, chickpeas, and tender pieces of celery.",
       "ingredients": [
         "banana",
         "celery stalk",
@@ -3312,6 +3392,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Classic polyphenol-rich smoothie blending frozen banana, wild blueberries, ground cinnamon, fresh ginger, and cold-pressed flaxseed oil into a velvety purple glass.",
+      "image": "banana/banana-syn-smoothie-blueberry-cinnamon-ginger-flax-smoothie.webp",
+      "image_alt": "A deep violet banana and blueberry smoothie fills a clear glass with a softly frothy surface.",
       "ingredients": [
         "banana",
         "blueberry",
@@ -3388,6 +3470,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich mocha-cherry smoothie combining frozen banana, sweet dark cherries, chilled brewed coffee, 70% dark chocolate, and cold-pressed walnut oil.",
+      "image": "banana/banana-syn-smoothie-cherry-dark-choc-coffee-walnut-smoothie.webp",
+      "image_alt": "A dark cocoa and cherry banana smoothie sits in a plain glass beside warm linen.",
       "ingredients": [
         "banana",
         "cherry",
@@ -3463,6 +3547,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright anti-inflammatory sunshine smoothie uniting frozen banana, juicy orange, turmeric, a pinch of black pepper, fresh ginger, and olive oil.",
+      "image": "banana/banana-syn-smoothie-golden-turmeric-black-pepper-orange-smoothie.webp",
+      "image_alt": "A golden banana, turmeric, and orange smoothie fills a clear tumbler with fine surface bubbles.",
       "ingredients": [
         "banana",
         "orange",
@@ -3545,6 +3631,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing garden berry smoothie pairing creamy banana, tangy raspberries, fresh spearmint, calming lemon balm leaves, and flaxseed oil.",
+      "image": "banana/banana-syn-smoothie-raspberry-spearmint-lemon-balm-smoothie.webp",
+      "image_alt": "A bright pink banana and raspberry smoothie fills a short glass on pale stone.",
       "ingredients": [
         "banana",
         "raspberry",
@@ -3628,6 +3716,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety melon-and-grain smoothie blending ripe banana, sweet cantaloupe, a spoonful of cooled barley, saffron threads, cinnamon, and pumpkin seed oil.",
+      "image": "banana/banana-syn-smoothie-cantaloupe-banana-saffron-barley-smoothie.webp",
+      "image_alt": "A pale golden banana, cantaloupe, and cooked barley smoothie fills a clear glass.",
       "ingredients": [
         "banana",
         "cantaloupe",
@@ -3712,6 +3802,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky hydrating citrus-celery juice lightly whisked with half a ripe banana, fresh ginger, turmeric, and a tiny crack of black pepper.",
+      "image": "banana/banana-syn-juice-banana-orange-celery-ginger-nectar.webp",
+      "image_alt": "A sunny yellow banana, orange, and celery nectar fills a plain glass with a smooth surface.",
       "ingredients": [
         "banana",
         "orange",
@@ -3788,6 +3880,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Antioxidant-packed purple grape and blueberry juice lightly blended with half a ripe banana, fresh lemon balm, and a pinch of cinnamon.",
+      "image": "banana/banana-syn-juice-banana-blueberry-grape-lemon-balm-press.webp",
+      "image_alt": "A purple grape, blueberry, and banana cooler is topped with a broad layer of pink foam.",
       "ingredients": [
         "banana",
         "grape",
@@ -3864,6 +3958,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light Mexican-inspired chilled melon drink blending sweet cantaloupe, fresh spearmint, ginger, orange juice, and a touch of ripe banana.",
+      "image": "banana/banana-syn-juice-banana-cantaloupe-spearmint-ginger-agua.webp",
+      "image_alt": "A peach orange cantaloupe and banana agua fresca sits in a short glass with fine froth.",
       "ingredients": [
         "banana",
         "cantaloupe",
@@ -3940,6 +4036,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Smooth iced black tea infused with a whisper of clove and cinnamon, blended lightly with cherry juice and half a ripe banana.",
+      "image": "banana/banana-syn-juice-banana-cherry-black-tea-clove-cooler.webp",
+      "image_alt": "A dusky red banana, tart cherry, and black tea nectar fills a plain clear tumbler.",
       "ingredients": [
         "banana",
         "black tea",
@@ -4009,6 +4107,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant ruby juice pressing fresh raspberries, celery stalk, aromatic shiso leaves, and orange juice, gently softened with half a ripe banana.",
+      "image": "banana/banana-syn-juice-banana-raspberry-shiso-celery-tonic.webp",
+      "image_alt": "A vivid red raspberry, banana, and shiso tonic fills a clear glass beside warm linen.",
       "ingredients": [
         "banana",
         "raspberry",
