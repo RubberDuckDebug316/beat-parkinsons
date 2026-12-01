@@ -4,10 +4,14 @@ PMID: 41439298
 DOI: 10.1039/d5fo01924a
 First public: 2025-12-24 according to the Royal Society of Chemistry. PubMed assigns the January 2026 issue date.
 Registration: IRCT20121216011763N61
-Coverage: Selected primary methods, author-abstract outcomes, and linked protocol and registry facts.
+Coverage: Published abstract outcomes and linked protocol and registry facts. Full-text fall reporting remains open.
 
 First published December 24, 2025. In the same Isfahan cohort of 92 randomized adults, adjusted AMT total difference was +0.78 (95% CI 0.16 to 1.40, p = .01) and PDQ-39 cognitive quality-of-life domain difference was −8.07 (95% CI −14.39 to −1.75, p = .01). Intervention used 100 mg daily of milled Sargol stigma powder in a tablet. These are a brief global cognitive screen and a separate patient-rated domain. No executive-function subscore is available. This note verifies separate outcomes from the same trial.
 
 The intention-to-treat trial abstract reports adjusted 12-week DASS depression difference −4.58 points (95% CI −8.34 to −0.81, p=.01) and fatigue difference −9.20 points (95% CI −13.76 to −4.65, p<.001), both favoring the whole-powder tablet over placebo. The linked protocol identifies the 16-item Parkinson Fatigue Scale and verifies the Sargol dose. Trial planning used a biomarker for sample size, and these were secondary symptoms. The original public registry included the depression domain. The first archived outcome revision naming the standalone fatigue scale follows receipt of the outcomes manuscript. The recovered September 2024 submission omits the separate scale, and the August 2025 revised submission includes it. The exact study completion date remains unavailable. The fixed tablet, supplier grade and follow-up duration leave effects at food quantities unresolved.
+
+The abstract describes 92 randomized adults with Parkinson disease and an intention-to-treat analysis. The trial used 100 mg/day of saffron powder or placebo for 12 weeks. The protocol specifies a Sargol powder tablet, a lactose placebo tablet and weekly phone calls to check side effects. The adjusted between-arm difference in the PDQ-39 self-reported mobility domain was −6.43 points (95% CI −12.32 to −0.54, p = .03), favoring saffron. The abstract also reports no observed side effects in either arm. The mobility score and general side-effect statement supply no fall-frequency estimate. See the published abstract (https://doi.org/10.1039/D5FO01924A) and the Intervention and comparator and Harms sections of the protocol (https://doi.org/10.1136/bmjopen-2024-093167).
+
+Fall counts, the number of participants who fell, and any separate falls item are unverified in the final report. The published abstract provides no fall estimate. The open verification trail identifies the final article pages for participant flow, adverse-event reporting, and mobility (https://github.com/mr-highball/beat-parkinsons/issues/6).
 
 Protocol chronology: research/2025-2029/Source-Text/2025-PMC12574437-Isfahan-Saffron-Protocol.txt
