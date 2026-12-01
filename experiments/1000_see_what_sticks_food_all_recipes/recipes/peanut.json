@@ -11,6 +11,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Plush stovetop rolled oats swirled with smooth natural unsweetened peanut butter, warm mashed banana, Ceylon cinnamon, chia seeds, and cold-pressed flaxseed oil.",
+      "image": "peanut/peanut-breakfast-creamy-peanut-butter-banana-cinnamon-oats.webp",
+      "image_alt": "Creamy peanut butter and cinnamon oats are topped with thin banana rounds and chopped roasted peanuts.",
       "ingredients": [
         "peanut",
         "oats",
@@ -97,6 +99,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook chilled rolled oats steeped overnight in oat milk with natural smooth peanut butter, lightly mashed sweet blueberries, ground flaxseed, and pure vanilla.",
+      "image": "peanut/peanut-breakfast-blueberry-jam-peanut-butter-overnight-oats.webp",
+      "image_alt": "A clear jar of creamy peanut butter overnight oats is topped with jammy mashed wild blueberries.",
       "ingredients": [
         "peanut",
         "oats",
@@ -183,6 +187,8 @@
       "cook_minutes": 35,
       "servings": 3,
       "summary": "Traditional comforting East Asian slow-simmered rice congee studded with tender boiled raw peanuts, sweet sliced dates, fresh ginger, and a fragrant drop of sesame oil.",
+      "image": "peanut/peanut-breakfast-chinese-inspired-peanut-date-ginger-rice-congee.webp",
+      "image_alt": "Soft rice congee holds tender boiled peanuts, sliced dates, and thin strips of ginger beneath sesame oil.",
       "ingredients": [
         "peanut",
         "brown rice",
@@ -264,6 +270,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Soft simmered buckwheat groats cooked in almond milk with finely diced sweet apple, Ceylon cinnamon, warm peanut butter swirls, and nutty hemp hearts.",
+      "image": "peanut/peanut-breakfast-warm-peanut-butter-apple-buckwheat-porridge.webp",
+      "image_alt": "Creamy buckwheat porridge holds soft diced apple beneath swirled peanut butter, hemp hearts, and a drizzle of honey.",
       "ingredients": [
         "peanut",
         "buckwheat groats",
@@ -350,6 +358,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Umami-rich savory rolled oats simmered in vegetable broth with grated fresh ginger, smooth peanut butter, mellow white miso, wilted baby spinach, and toasted sesame oil.",
+      "image": "peanut/peanut-breakfast-savory-ginger-peanut-miso-oats-spinach.webp",
+      "image_alt": "Savory peanut butter and miso oats hold wilted baby spinach beneath a topping of sliced scallions.",
       "ingredients": [
         "peanut",
         "oats",
@@ -441,6 +451,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool plain yogurt layered with juicy finely diced strawberries, warm-thinned natural peanut butter drizzle, chia seeds, vanilla, and finely crushed unsalted peanuts.",
+      "image": "peanut/peanut-breakfast-strawberry-peanut-yogurt-chia-parfait.webp",
+      "image_alt": "A clear glass shows layers of chia yogurt, strawberries, and peanut butter topped with crushed peanuts.",
       "ingredients": [
         "peanut",
         "yogurt",
@@ -520,6 +532,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Caramel-tender pre-baked sweet potato halves warmed and generously filled with melting natural peanut butter, soft banana slices, Ceylon cinnamon, hemp hearts, and shaved dark chocolate.",
+      "image": "peanut/peanut-breakfast-roasted-sweet-potato-peanut-butter-cacao-boats.webp",
+      "image_alt": "A warm baked sweet potato half holds melted peanut butter, banana slices, shaved chocolate, and hemp hearts.",
       "ingredients": [
         "peanut",
         "sweet potato",
@@ -600,6 +614,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender plant-based banana and ground-oat pancakes enriched with smooth peanut butter and ground flaxseed, griddled golden and topped with warm burst raspberries.",
+      "image": "peanut/peanut-breakfast-egg-free-peanut-banana-oat-skillet-pancakes.webp",
+      "image_alt": "A short stack of golden banana and oat pancakes is topped with warm crushed raspberry sauce.",
       "ingredients": [
         "peanut",
         "oats",
@@ -695,6 +711,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Plush white quinoa simmered in oat milk with juicy diced ripe pear, fragrant green cardamom, grated ginger, swirled peanut butter, and cold-pressed flaxseed oil.",
+      "image": "peanut/peanut-breakfast-spiced-peanut-quinoa-pear-cardamom-bowl.webp",
+      "image_alt": "Warm quinoa porridge with diced pear has a glossy swirl of smooth peanut butter on top.",
       "ingredients": [
         "peanut",
         "quinoa",
@@ -781,6 +799,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Thick chilled probiotic kefir-chia pudding rippled with natural smooth peanut butter, sweet sliced banana, finely shaved dark chocolate, and a sprinkle of crushed unsalted peanuts.",
+      "image": "peanut/peanut-breakfast-dark-chocolate-peanut-kefir-chia-bowl.webp",
+      "image_alt": "Chilled kefir and chia pudding is swirled with peanut butter and topped with banana, shaved chocolate, and crushed peanuts.",
       "ingredients": [
         "peanut",
         "kefir",
@@ -861,6 +881,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Beloved Andean comfort soup simmering finely blended raw peanuts with sweet carrot, onion, garlic, cumin, sweet potato, and vegetable broth, finished with fresh parsley.",
+      "image": "peanut/peanut-lunch-bolivian-inspired-creamy-peanut-carrot-soup.webp",
+      "image_alt": "A golden peanut soup holds diced carrots and sweet potato with a scattering of chopped parsley.",
       "ingredients": [
         "peanut",
         "carrot",
@@ -963,6 +985,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender brown rice vermicelli noodles layered with golden seared tofu, soft cucumber ribbons, shredded carrot, basil, cilantro, and a silky ginger-lime natural peanut dressing.",
+      "image": "peanut/peanut-lunch-vietnamese-inspired-peanut-lime-tofu-noodle-bowl.webp",
+      "image_alt": "Seared tofu, cucumber ribbons, and grated carrot top rice noodles with basil, peanut dressing, and crushed peanuts.",
       "ingredients": [
         "peanut",
         "tofu",
@@ -1072,6 +1096,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender steamed broccoli, fork-soft sweet potato, crisp-tender asparagus, and warm tofu draped in a fragrant Indonesian-inspired garlic, lime, ginger, and roasted peanut sauce.",
+      "image": "peanut/peanut-lunch-indonesian-gado-gado-warm-veggie-peanut-bowl.webp",
+      "image_alt": "Steamed broccoli, sweet potato, asparagus, and tender tofu are draped with creamy ginger-lime peanut sauce.",
       "ingredients": [
         "peanut",
         "broccoli",
@@ -1173,6 +1199,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Cool nutty buckwheat soba noodles tossed in a silky roasted-sesame and natural peanut sauce with tender peeled cucumber matchsticks, sweet red bell pepper, and cilantro.",
+      "image": "peanut/peanut-lunch-cold-sesame-peanut-cucumber-buckwheat-noodles.webp",
+      "image_alt": "Chilled buckwheat noodles are tossed with cucumber matchsticks, diced red pepper, cilantro, and creamy sesame-peanut sauce.",
       "ingredients": [
         "peanut",
         "buckwheat groats",
@@ -1275,6 +1303,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Deeply comforting Ghanaian-inspired groundnut soup simmering crushed tomatoes, grated ginger, garlic, tender chickpeas, natural peanut butter, and wilted baby spinach.",
+      "image": "peanut/peanut-lunch-west-african-groundnut-tomato-chickpea-soup.webp",
+      "image_alt": "Chickpeas and wilted baby spinach are visible in a thick roasted tomato and peanut butter soup.",
       "ingredients": [
         "peanut",
         "tomato",
@@ -1375,6 +1405,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Finely shredded cooked chicken breast, sweet grated carrot, red bell pepper, fresh cilantro, and spearmint tossed in a zesty citrus-ginger natural peanut dressing.",
+      "image": "peanut/peanut-lunch-ginger-orange-peanut-poached-chicken-carrot-salad.webp",
+      "image_alt": "Shredded poached chicken, grated carrot, and red pepper are tossed in peanut dressing under chopped peanuts.",
       "ingredients": [
         "peanut",
         "chicken",
@@ -1479,6 +1511,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Steaming warm brown rice topped with tender oven-roasted broccoli florets and sweet shelled edamame drizzled generously with savory ginger-miso natural peanut sauce.",
+      "image": "peanut/peanut-lunch-warm-peanut-miso-roasted-broccoli-edamame-rice-bowl.webp",
+      "image_alt": "Roasted broccoli and shelled edamame top warm brown rice beneath a drizzle of creamy miso-peanut sauce.",
       "ingredients": [
         "peanut",
         "broccoli",
@@ -1570,6 +1604,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Luminous autumn soup simmering cubed butternut squash, sweet onion, grated ginger, golden turmeric, and cracked black pepper before puréeing creamy with natural peanut butter.",
+      "image": "peanut/peanut-lunch-spiced-peanut-butternut-ginger-velvet-bisque.webp",
+      "image_alt": "A plain ceramic bowl holds velvety orange butternut squash and peanut butter bisque with a subtle swirl.",
       "ingredients": [
         "peanut",
         "butternut squash",
@@ -1661,6 +1697,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Gently mashed chickpeas bound in zesty lime-garlic natural peanut sauce with finely diced red bell pepper, fresh cilantro, and tender baby spinach rolled inside soft whole-grain wraps.",
+      "image": "peanut/peanut-lunch-smashed-chickpea-peanut-cilantro-lime-wraps.webp",
+      "image_alt": "Warm whole-grain wrap halves show smashed chickpeas, diced red pepper, and baby spinach in creamy peanut dressing.",
       "ingredients": [
         "peanut",
         "chickpeas",
@@ -1756,6 +1794,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fluffy warm quinoa topped with savory sautéed shiitake mushrooms, wilted spinach, fragrant ground Sichuan pepper, rice vinegar, sesame oil, and silky peanut sauce.",
+      "image": "peanut/peanut-lunch-sichuan-style-mild-peanut-shiitake-quinoa-bowl.webp",
+      "image_alt": "Sautéed shiitakes and wilted spinach top warm quinoa beneath a smooth Sichuan peanut sauce.",
       "ingredients": [
         "peanut",
         "quinoa",
@@ -1858,6 +1898,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Rich, soothing Senegalese-inspired groundnut stew gently braising bite-size chicken, cubed sweet potato, crushed tomato, ginger, garlic, and natural smooth peanut butter.",
+      "image": "peanut/peanut-dinner-west-african-maafe-sweet-potato-chicken-stew.webp",
+      "image_alt": "Tender chicken and sweet potato cubes sit in thick groundnut and tomato stew topped with chopped cilantro.",
       "ingredients": [
         "peanut",
         "chicken",
@@ -1966,6 +2008,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky wild salmon fillets brushed with glossy natural peanut, fresh lime, ginger, and tamari glaze roasted on one sheet pan beside tender asparagus spears.",
+      "image": "peanut/peanut-dinner-satay-peanut-glazed-baked-salmon-asparagus.webp",
+      "image_alt": "Peanut-glazed baked salmon is served beside asparagus and topped with chopped cilantro and crushed peanuts.",
       "ingredients": [
         "peanut",
         "salmon",
@@ -2063,6 +2107,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Cozy one-pot split red lentil curry gently simmered with light coconut milk, natural peanut butter, turmeric, cumin, cracked black pepper, ginger, and wilted baby spinach.",
+      "image": "peanut/peanut-dinner-creamy-peanut-coconut-red-lentil-spinach-curry.webp",
+      "image_alt": "Golden red lentil and peanut butter curry is folded with wilted spinach and served beside brown rice.",
       "ingredients": [
         "peanut",
         "lentils",
@@ -2169,6 +2215,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Classic Veracruz-inspired chicken gently simmered in a velvety mole-like sauce blended from roasted unsalted peanuts, ripe tomatoes, garlic, onion, Ceylon cinnamon, and sweet paprika.",
+      "image": "peanut/peanut-dinner-mexican-encacahuatado-peanut-tomato-chicken-braise.webp",
+      "image_alt": "Tender chicken strips sit in a smooth roasted tomato and peanut sauce scattered with chopped cilantro.",
       "ingredients": [
         "peanut",
         "chicken",
@@ -2276,6 +2324,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Crisp-edged baked tofu cubes and sweet roasted broccoli tossed in glossy ginger-garlic natural peanut sauce over steaming brown rice with toasted sesame seeds.",
+      "image": "peanut/peanut-dinner-ginger-peanut-baked-tofu-broccoli-brown-rice.webp",
+      "image_alt": "Roasted tofu cubes and broccoli are served over brown rice with glossy peanut glaze and toasted sesame seeds.",
       "ingredients": [
         "peanut",
         "tofu",
@@ -2376,6 +2426,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized tender carrots and warm cumin-coriander chickpeas served over plump pearl barley with fresh flat-leaf parsley and a bright garlic-lemon natural peanut drizzle.",
+      "image": "peanut/peanut-dinner-moroccan-roasted-carrot-chickpea-peanut-barley-bowl.webp",
+      "image_alt": "Roasted carrots and chickpeas top warm pearl barley with lemon-peanut sauce and finely chopped parsley.",
       "ingredients": [
         "peanut",
         "carrot",
@@ -2477,6 +2529,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Meltingly soft peeled eggplant cubes gently braised with ripe tomato, garlic, fresh basil, and a glossy lime-tamari natural peanut reduction.",
+      "image": "peanut/peanut-dinner-creamy-peanut-eggplant-basil-tomato-skillet.webp",
+      "image_alt": "Braised eggplant cubes and tomatoes are coated in glossy peanut sauce with torn basil and crushed peanuts.",
       "ingredients": [
         "peanut",
         "eggplant",
@@ -2572,6 +2626,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Fragrant golden vegetable stew simmering petite cauliflower florets, sweet shelled edamame, yellow onion, fresh ginger, turmeric, and black pepper in a velvety peanut broth.",
+      "image": "peanut/peanut-dinner-turmeric-peanut-braised-cauliflower-edamame-stew.webp",
+      "image_alt": "Tender cauliflower and shelled edamame sit in golden peanut broth beneath a scattering of fresh cilantro.",
       "ingredients": [
         "peanut",
         "cauliflower",
@@ -2678,6 +2734,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Juicy oven-baked chicken tenders pressed with finely ground roasted peanuts, fresh rosemary, lemon zest, and olive oil roasted alongside sweet diced butternut squash.",
+      "image": "peanut/peanut-dinner-herb-peanut-crusted-baked-chicken-butternut-squash.webp",
+      "image_alt": "Chicken tenders with a browned rosemary-peanut crust are served alongside roasted butternut squash cubes.",
       "ingredients": [
         "peanut",
         "chicken",
@@ -2774,6 +2832,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Plump pearl barley gently simmered with savory sautéed shiitake mushrooms, grated ginger, garlic, and vegetable broth, then swirled off-heat with silky natural peanut butter and sesame oil.",
+      "image": "peanut/peanut-dinner-warm-peanut-ginger-shiitake-barley-risotto.webp",
+      "image_alt": "Creamy pearl barley risotto with glossy peanut butter holds browned shiitake slices and toasted sesame oil.",
       "ingredients": [
         "peanut",
         "barley",
@@ -2874,6 +2934,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Timeless dairy-free shake blending natural unsweetened peanut butter, frozen ripe banana, finely grated dark chocolate, Ceylon cinnamon, chia seeds, and cold oat milk.",
+      "image": "peanut/peanut-smoothies-classic-peanut-butter-banana-cacao-shake.webp",
+      "image_alt": "A tall clear glass holds a smooth cocoa-brown peanut butter and banana shake with fine bubbles.",
       "ingredients": [
         "peanut",
         "banana",
@@ -2952,6 +3014,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Nostalgic berry-and-peanut blend whirling frozen wild blueberries, natural peanut butter, soaked rolled oats, ground flaxseed, pure vanilla, and almond milk.",
+      "image": "peanut/peanut-smoothies-pbj-wild-blueberry-peanut-butter-oat-smoothie.webp",
+      "image_alt": "A clear tumbler holds a thick purple wild blueberry and peanut butter smoothie with a smooth surface.",
       "ingredients": [
         "peanut",
         "blueberry",
@@ -3028,6 +3092,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright probiotic smoothie blending frozen strawberries, plain unsweetened kefir, smooth natural peanut butter, shelled hemp hearts, and a sweet Medjool date.",
+      "image": "peanut/peanut-smoothies-strawberry-peanut-butter-kefir-hemp-swirl.webp",
+      "image_alt": "A short clear glass holds a rosy strawberry and kefir smoothie with a gently swirled surface.",
       "ingredients": [
         "peanut",
         "strawberry",
@@ -3104,6 +3170,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cozy autumn-inspired blend turning crisp apple and peanut butter into a velvet glass with frozen banana, Ceylon cinnamon, fresh ginger, and cold oat milk.",
+      "image": "peanut/peanut-smoothies-spiced-apple-cinnamon-peanut-butter-velvet.webp",
+      "image_alt": "A clear tumbler holds a creamy tan apple and peanut butter smoothie with fine cinnamon flecks.",
       "ingredients": [
         "peanut",
         "apple",
@@ -3181,6 +3249,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich garnet smoothie sneaking tender baby spinach seamlessly into pitted dark sweet cherries, smooth peanut butter, dark chocolate, cold-pressed flaxseed oil, and almond milk.",
+      "image": "peanut/peanut-smoothies-dark-cherry-peanut-cacao-spinach-smoothie.webp",
+      "image_alt": "A clear glass holds deep garnet dark cherry and cacao smoothie with a smooth, glossy top.",
       "ingredients": [
         "peanut",
         "cherry",
@@ -3258,6 +3328,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunlit anti-inflammatory smoothie pairing natural peanut butter and ripe frozen banana with golden turmeric, cracked black pepper, fresh ginger, Medjool date, and oat milk.",
+      "image": "peanut/peanut-smoothies-golden-banana-turmeric-peanut-ginger-shake.webp",
+      "image_alt": "A tall clear glass holds a golden banana and peanut butter smoothie with a smooth surface.",
       "ingredients": [
         "peanut",
         "banana",
@@ -3341,6 +3413,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Frosty café-style breakfast shake blending chilled brewed coffee, smooth peanut butter, dark chocolate, frozen banana, Medjool date, ice, and cold oat milk.",
+      "image": "peanut/peanut-smoothies-iced-coffee-peanut-butter-date-mocha.webp",
+      "image_alt": "A tall glass holds creamy mocha, peanut butter, and date smoothie with a softly swirled surface.",
       "ingredients": [
         "peanut",
         "coffee",
@@ -3424,6 +3498,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lively berry-cream smoothie combining tangy plain yogurt, frozen red raspberries, natural smooth peanut butter, vanilla, chia seeds, and chilled almond milk.",
+      "image": "peanut/peanut-smoothies-raspberry-vanilla-peanut-yogurt-smoothie.webp",
+      "image_alt": "A clear glass holds a bright raspberry-pink yogurt and peanut butter smoothie with a smooth top.",
       "ingredients": [
         "peanut",
         "raspberry",
@@ -3508,6 +3584,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cozy pie-like smoothie blending chilled roasted sweet potato, natural smooth peanut butter, pure maple syrup, Ceylon cinnamon, vanilla, and cold oat milk.",
+      "image": "peanut/peanut-smoothies-roasted-sweet-potato-peanut-maple-shake.webp",
+      "image_alt": "A clear glass holds a thick orange sweet potato and peanut butter shake over two ice cubes.",
       "ingredients": [
         "peanut",
         "sweet potato",
@@ -3584,6 +3662,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Surprising, vibrant green smoothie marrying tender baby spinach, frozen sweet mango, natural smooth peanut butter, fresh lime zest, grated ginger, and chilled coconut water.",
+      "image": "peanut/peanut-smoothies-green-spinach-mango-peanut-lime-smoothie.webp",
+      "image_alt": "A tall clear glass holds a bright green spinach, mango, and peanut butter smoothie with a silky finish.",
       "ingredients": [
         "peanut",
         "mango",
@@ -3661,6 +3741,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic chilled Mexican agua fresca blending lightly toasted soaked unsalted peanuts with sweet Medjool dates, Ceylon cinnamon, pure vanilla, and cold water, strained silky-smooth.",
+      "image": "peanut/peanut-juices-mexican-strained-toasted-peanut-cinnamon-horchata.webp",
+      "image_alt": "An iced peanut and cinnamon horchata fills a tall clear glass with a thin frothy rim.",
       "ingredients": [
         "peanut",
         "date",
@@ -3732,6 +3814,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Feather-light chilled Latin-inspired cacao-peanut horchata blending lightly toasted soaked peanuts, shaved dark chocolate, bright orange zest, Medjool dates, and cold filtered water.",
+      "image": "peanut/peanut-juices-strained-peanut-cacao-orange-agua-fresca.webp",
+      "image_alt": "A clear tumbler holds light cocoa-colored peanut agua fresca served over ice with a frothy rim.",
       "ingredients": [
         "peanut",
         "dark chocolate",
@@ -3812,6 +3896,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Soothing traditional East Asian drink simmering soaked blanched peanuts with sliced fresh ginger and sweet dates, then blending and fine-straining silky to sip warm or chilled.",
+      "image": "peanut/peanut-juices-cantonese-style-simmered-peanut-ginger-date-tonic.webp",
+      "image_alt": "A warm stoneware mug holds smooth pale beige peanut, ginger, and date tonic with a bare surface.",
       "ingredients": [
         "peanut",
         "ginger",
@@ -3884,6 +3970,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light orchard refresher blending sweet cored apples, soaked lightly toasted peanuts, Ceylon cinnamon, lemon juice, and cold water, pressed crystal-smooth through fine mesh.",
+      "image": "peanut/peanut-juices-strained-peanut-apple-cinnamon-orchard-cooler.webp",
+      "image_alt": "A clear tumbler holds golden apple and peanut cooler over ice beneath a thin ring of foam.",
       "ingredients": [
         "peanut",
         "apple",
@@ -3963,6 +4051,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Aromatic dairy-free nut horchata blending soaked roasted unsalted peanuts with freshly crushed green cardamom, pure vanilla, floral raw honey, and chilled water.",
+      "image": "peanut/peanut-juices-spiced-cardamom-vanilla-peanut-milk-horchata.webp",
+      "image_alt": "A clear tumbler holds creamy beige cardamom and peanut horchata with ice cubes at the surface.",
       "ingredients": [
         "peanut",
         "cardamom",
@@ -4041,6 +4131,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Caffeine-free ruby red rooibos tea blended chilled with soaked toasted peanuts, Medjool dates, Ceylon cinnamon, and sweet orange zest, strained smooth over ice.",
+      "image": "peanut/peanut-juices-cold-brew-rooibos-strained-peanut-date-tonic.webp",
+      "image_alt": "A tall clear glass holds deep reddish-amber rooibos and peanut tonic with several clear ice cubes.",
       "ingredients": [
         "peanut",
         "rooibos",
@@ -4121,6 +4213,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light, silky island peanut refresher inspired by Jamaican peanut punch—dairy-free and nutmeg-free—blending soaked roasted peanuts, a touch of ripe banana, Ceylon cinnamon, clove, vanilla, and cold water, strained velvety.",
+      "image": "peanut/peanut-juices-strained-peanut-banana-cinnamon-island-cooler.webp",
+      "image_alt": "A short glass holds iced toasted peanut and vanilla cooler topped with a light dusting of cinnamon.",
       "ingredients": [
         "peanut",
         "banana",
@@ -4206,6 +4300,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Crisp chilled brewed green tea blended with soaked lightly toasted peanuts, sliced fresh ginger, lemon zest, and a drizzle of raw honey, pressed clean through fine mesh.",
+      "image": "peanut/peanut-juices-toasted-peanut-green-tea-ginger-honey-cooler.webp",
+      "image_alt": "A clear tumbler holds pale green sencha and peanut cooler with clear ice and a bare rim.",
       "ingredients": [
         "peanut",
         "green tea",
@@ -4286,6 +4382,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Delicately sweet chilled cooler blending juicy ripe pear, soaked unsalted peanuts, a subtle hint of crushed anise seed, fresh lemon juice, and cold water, strained silky.",
+      "image": "peanut/peanut-juices-strained-peanut-pear-anise-orchard-refresher.webp",
+      "image_alt": "A short glass holds a creamy pale pear and peanut tonic served over clear ice cubes.",
       "ingredients": [
         "peanut",
         "pear",
@@ -4365,6 +4463,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous orange-gold refresher blending sweet sliced carrots, juicy navel orange, soaked unsalted peanuts, ginger, turmeric, and cracked black pepper, fine-strained without a juicer.",
+      "image": "peanut/peanut-juices-golden-turmeric-carrot-peanut-orange-tonic.webp",
+      "image_alt": "A clear tumbler holds golden orange carrot and turmeric peanut tonic over ice with a soft foamy rim.",
       "ingredients": [
         "peanut",
         "carrot",

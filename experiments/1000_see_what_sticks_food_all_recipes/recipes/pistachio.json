@@ -11,6 +11,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Golden fragrant stovetop rolled oats steeped with saffron threads, diced sweet apricots, Ceylon cinnamon, smooth pistachio butter, and finely crushed emerald pistachios.",
+      "image": "pistachio/pistachio-breakfast-persian-saffron-apricot-pistachio-oats.webp",
+      "image_alt": "Golden saffron oats with diced apricots are topped with finely crushed green pistachios.",
       "ingredients": [
         "pistachio",
         "oats",
@@ -105,6 +107,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead pale-jade chia pudding whisked with pistachio butter, oat milk, fresh lemon zest, ripe banana, bursting wild blueberries, and cold-pressed flaxseed oil.",
+      "image": "pistachio/pistachio-breakfast-emerald-pistachio-blueberry-chia-pudding.webp",
+      "image_alt": "Pale green chia pudding is topped with wild blueberries, banana slices, and ground pistachios.",
       "ingredients": [
         "pistachio",
         "chia seed",
@@ -191,6 +195,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Delicate egg-free silver-dollar pancakes blending finely ground pistachios, oat flour, mashed banana, orange zest, soaked chia binder, and crushed fresh raspberries.",
+      "image": "pistachio/pistachio-breakfast-sicilian-pistachio-orange-banana-pancakes.webp",
+      "image_alt": "A plate of small orange and pistachio pancakes is topped with crushed raspberries.",
       "ingredients": [
         "pistachio",
         "oats",
@@ -290,6 +296,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Cozy toasted buckwheat breakfast simmering juicy tart cherries, Ceylon cinnamon, fresh ginger, and almond milk, finished with smooth pistachio butter and walnut oil.",
+      "image": "pistachio/pistachio-breakfast-cherry-cinnamon-buckwheat-pistachio-porridge.webp",
+      "image_alt": "Warm buckwheat porridge studded with tart cherries is topped with finely crushed pistachios.",
       "ingredients": [
         "pistachio",
         "buckwheat groats",
@@ -377,6 +385,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Lightly toasted soft whole-grain bread spread with velvety pistachio-date cream, layered with juicy sliced ripe apricots, fresh raspberries, and a whisper of orange zest.",
+      "image": "pistachio/pistachio-breakfast-whipped-pistachio-date-toast-apricot-raspberry.webp",
+      "image_alt": "Apricot slices, raspberries, and ground pistachios top a slice of toast spread with pistachio-date cream.",
       "ingredients": [
         "pistachio",
         "date",
@@ -465,6 +475,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Fragrant South Asian-inspired warm morning rice pudding gently simmering cooked brown rice with oat milk, saffron, golden turmeric, Medjool dates, ginger, and fine pistachio meal.",
+      "image": "pistachio/pistachio-breakfast-golden-saffron-brown-rice-pistachio-kheer.webp",
+      "image_alt": "Golden brown rice kheer with pieces of date is dusted with finely ground pistachios.",
       "ingredients": [
         "pistachio",
         "brown rice",
@@ -558,6 +570,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Vibrant Middle Eastern savory morning bowl pairing warm lightly smashed chickpeas, baby arugula, peeled cucumber, lemon, olive oil, and aromatic coriander-cumin pistachio dukkah.",
+      "image": "pistachio/pistachio-breakfast-savory-mediterranean-chickpea-pistachio-dukkah-bowl.webp",
+      "image_alt": "Chickpeas and pistachio dukkah sit over a bowl of arugula and diced cucumber.",
       "ingredients": [
         "pistachio",
         "chickpeas",
@@ -651,6 +665,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Make-ahead custardy baked oats studded with juicy blackberries, ripe mashed banana, ground emerald pistachios, Ceylon cinnamon, chia seeds, and creamy oat milk.",
+      "image": "pistachio/pistachio-breakfast-baked-blackberry-banana-pistachio-oats.webp",
+      "image_alt": "A square of soft baked oatmeal is studded with blackberries and topped with finely ground pistachios.",
       "ingredients": [
         "pistachio",
         "oats",
@@ -744,6 +760,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Soothing orchard morning bowl simmering tender cooked pearl barley with diced sweet apple, gently crushed fennel seed, ginger, oat milk, and finely chopped pistachios.",
+      "image": "pistachio/pistachio-breakfast-barley-apple-fennel-pistachio-morning-bowl.webp",
+      "image_alt": "Warm pearled barley with cubes of stewed apple is topped with finely chopped pistachios.",
       "ingredients": [
         "pistachio",
         "barley",
@@ -839,6 +857,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cooling no-cook morning parfait layering blended raw pistachio-oat cream with juicy diced cantaloupe, quartered red grapes, pre-soaked chia seeds, and fresh spearmint.",
+      "image": "pistachio/pistachio-breakfast-whipped-pistachio-cream-cantaloupe-grape-parfait.webp",
+      "image_alt": "A clear bowl shows layers of pistachio chia cream, cantaloupe, and red grapes topped with spearmint.",
       "ingredients": [
         "pistachio",
         "oat milk",
@@ -929,6 +949,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Authentic Sicilian-style pesto blending shelled pistachios, fresh sweet basil, lemon, garlic, and olive oil folded generously over tender buckwheat groats and steamed broccoli.",
+      "image": "pistachio/pistachio-lunch-sicilian-pistachio-basil-pesto-broccoli-buckwheat.webp",
+      "image_alt": "Steamed broccoli and buckwheat groats are coated in bright green pistachio and basil pesto.",
       "ingredients": [
         "pistachio",
         "basil",
@@ -1022,6 +1044,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Vibrant warm midday mezze puréeing tender cumin-scented carrots with pistachios, lemon, olive oil, and garlic, finished with lemony crimson sumac and served with soft whole-grain bread.",
+      "image": "pistachio/pistachio-lunch-levantine-carrot-cumin-pistachio-sumac-dip.webp",
+      "image_alt": "Swirled carrot and pistachio dip is dusted with sumac and crushed pistachios beside warm bread.",
       "ingredients": [
         "pistachio",
         "carrot",
@@ -1118,6 +1142,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Jewel-bright lunch salad combining tender diced beetroot, juicy orange segments, baby arugula, warm pearl barley, olive oil, cumin, and finely crushed emerald pistachios.",
+      "image": "pistachio/pistachio-lunch-roasted-beetroot-orange-arugula-pistachio-salad.webp",
+      "image_alt": "Diced beetroot, orange pieces, and arugula sit over pearl barley with finely crushed pistachios.",
       "ingredients": [
         "pistachio",
         "beetroot",
@@ -1212,6 +1238,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Luminous jade spring soup simmering tender asparagus, celery stalk, fresh celery leaves, onion, and raw pistachios in vegetable broth until blended into dairy-free silk.",
+      "image": "pistachio/pistachio-lunch-creamy-asparagus-celery-leaf-pistachio-soup.webp",
+      "image_alt": "A ceramic bowl holds smooth green asparagus and pistachio soup with a gentle swirl.",
       "ingredients": [
         "pistachio",
         "asparagus",
@@ -1307,6 +1335,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Celebratory lunch pilaf warming cooked brown rice with steeped saffron, grated carrot, orange zest, plumped ruby cranberries, olive oil, cumin, and finely chopped emerald pistachios.",
+      "image": "pistachio/pistachio-lunch-persian-jeweled-brown-rice-saffron-cranberry-pistachio.webp",
+      "image_alt": "Saffron brown rice is tossed with grated carrot, ruby cranberries, and finely chopped pistachios.",
       "ingredients": [
         "pistachio",
         "brown rice",
@@ -1403,6 +1433,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Andalusian-inspired chilled green gazpacho blending peeled cucumber, soaked raw pistachios, fresh spearmint, garlic, olive oil, lemon juice, and celery stalk until satin-smooth.",
+      "image": "pistachio/pistachio-lunch-chilled-cucumber-spearmint-pistachio-gazpacho.webp",
+      "image_alt": "Pale green cucumber and pistachio gazpacho fills a ceramic bowl with a light olive oil drizzle.",
       "ingredients": [
         "pistachio",
         "cucumber",
@@ -1497,6 +1529,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook French-Mediterranean lunch tossing lightly smashed chickpeas, chopped roasted red bell pepper, baby arugula, and fresh tarragon in a silky whisked pistachio-lemon dressing.",
+      "image": "pistachio/pistachio-lunch-chickpea-bell-pepper-tarragon-pistachio-salad.webp",
+      "image_alt": "Chickpeas, roasted red pepper, and arugula are tossed in pistachio dressing with finely crushed pistachios.",
       "ingredients": [
         "pistachio",
         "chickpeas",
@@ -1593,6 +1627,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Warm savory Mediterranean grain bowl simmering tender artichoke hearts with garlic, fresh thyme, lemon, olive oil, and pearl barley, topped with finely crushed pistachios.",
+      "image": "pistachio/pistachio-lunch-braised-artichoke-barley-thyme-pistachio-bowl.webp",
+      "image_alt": "Braised artichoke hearts and pearl barley fill a bowl topped with finely crushed toasted pistachios.",
       "ingredients": [
         "pistachio",
         "artichoke",
@@ -1688,6 +1724,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Nourishing emerald soup simmering tender broccoli florets, chickpeas, coriander seed, garlic, and shelled pistachios in broth, blended completely smooth with fresh cilantro and lime.",
+      "image": "pistachio/pistachio-lunch-broccoli-chickpea-pistachio-cilantro-green-soup.webp",
+      "image_alt": "A ceramic bowl holds smooth emerald broccoli and pistachio soup with a soft swirl.",
       "ingredients": [
         "pistachio",
         "broccoli",
@@ -1787,6 +1825,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Sweet-tangy lunch bowl layering tender cubed butternut squash, warm brown rice, fresh sage, lemony sumac, olive oil, and finely crushed pistachios.",
+      "image": "pistachio/pistachio-lunch-roasted-butternut-sumac-pistachio-sage-bowl.webp",
+      "image_alt": "Butternut squash cubes with sage sit over brown rice topped with finely crushed pistachios.",
       "ingredients": [
         "pistachio",
         "butternut squash",
@@ -1881,6 +1921,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender flaky salmon fillets topped with an aromatic emerald crust of finely ground pistachios, fresh rosemary, lemon zest, and olive oil, baked on one sheet pan alongside thin asparagus.",
+      "image": "pistachio/pistachio-dinner-sicilian-pistachio-lemon-rosemary-baked-salmon.webp",
+      "image_alt": "Baked salmon with a finely ground pistachio crust shares a plate with tender asparagus spears.",
       "ingredients": [
         "pistachio",
         "salmon",
@@ -1979,6 +2021,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Fragrant golden skillet dinner simmering thin tender chicken cutlets in saffron-infused vegetable broth with ruby tart cherries, onion, cinnamon, olive oil, and crushed emerald pistachios.",
+      "image": "pistachio/pistachio-dinner-persian-braised-chicken-saffron-cherry-pistachio.webp",
+      "image_alt": "Saffron-braised chicken cutlets sit in a sauce of tart cherries and onions with chopped pistachios.",
       "ingredients": [
         "pistachio",
         "chicken",
@@ -2074,6 +2118,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Lush dairy-free green risotto folding sautéed button mushrooms and thyme into tender pearl barley swirled with freshly blended pistachio-basil cream.",
+      "image": "pistachio/pistachio-dinner-creamy-emerald-pistachio-basil-mushroom-barley-risotto.webp",
+      "image_alt": "Creamy green barley risotto is folded with browned mushroom slices and pistachio-basil cream.",
       "ingredients": [
         "pistachio",
         "basil",
@@ -2169,6 +2215,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Warming one-pot dinner simmering tender chickpeas, sweet carrots, diced apricots, cumin, coriander, ginger, and turmeric, brightened with fresh cilantro-lemon pistachio gremolata.",
+      "image": "pistachio/pistachio-dinner-spiced-chickpea-carrot-apricot-stew-pistachio-gremolata.webp",
+      "image_alt": "Chickpeas, carrots, and apricots stew beneath a topping of chopped pistachios, cilantro, and lemon zest.",
       "ingredients": [
         "pistachio",
         "chickpeas",
@@ -2285,6 +2333,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Coastal Mediterranean dinner gently simmering tender clams with garlic, crushed fennel seed, lemon, olive oil, and vegetable broth over warm brown rice, crowned with herbed pistachio crumb.",
+      "image": "pistachio/pistachio-dinner-steamed-clams-fennel-garlic-pistachio-crumb-rice.webp",
+      "image_alt": "Steamed clams sit over brown rice with fennel broth, sliced basil, and ground pistachios.",
       "ingredients": [
         "pistachio",
         "clams",
@@ -2389,6 +2439,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Savory plant-forward sheet-pan dinner pairing deeply tender roasted Brussels sprouts and sweet red bell peppers over creamy whipped garlic-basil pistachio crema.",
+      "image": "pistachio/pistachio-dinner-roasted-brussels-bell-pepper-pistachio-basil-crema.webp",
+      "image_alt": "Caramelized Brussels sprouts and red bell pepper strips are piled over green pistachio and basil crema.",
       "ingredients": [
         "pistachio",
         "brussels sprouts",
@@ -2485,6 +2537,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Aromatic gently braised lean beef strips simmered with onion, Ceylon cinnamon, ginger, sweet Medjool dates, and carrot, crowned with emerald crushed pistachios and cilantro.",
+      "image": "pistachio/pistachio-dinner-moroccan-beef-cinnamon-date-pistachio-tagine.webp",
+      "image_alt": "Braised beef strips, carrots, and dates sit in a tagine topped with pistachios and cilantro.",
       "ingredients": [
         "pistachio",
         "beef",
@@ -2595,6 +2649,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Royal Mughlai-inspired dairy-free curry blending soaked pistachios with broth into velvet korma sauce simmered with broccoli, chickpeas, golden turmeric, coriander, and ginger over brown rice.",
+      "image": "pistachio/pistachio-dinner-golden-turmeric-ginger-pistachio-korma.webp",
+      "image_alt": "Broccoli and chickpeas in golden pistachio korma sauce sit over a bed of brown rice.",
       "ingredients": [
         "pistachio",
         "broccoli",
@@ -2695,6 +2751,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Tender roasted sweet bell pepper halves filled with warm savory buckwheat groats, diced button mushrooms, fragrant summer savory, olive oil, lemon zest, and finely crushed pistachios.",
+      "image": "pistachio/pistachio-dinner-herbed-buckwheat-stuffed-bell-peppers-pistachio.webp",
+      "image_alt": "Roasted red bell pepper halves are filled with buckwheat and mushrooms and topped with crushed pistachios.",
       "ingredients": [
         "pistachio",
         "bell pepper",
@@ -2790,6 +2848,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Aromatic Mediterranean dinner tossing tender sautéed artichoke hearts and soft brown rice with freshly whirred emerald pistachio, sweet basil, and fresh spearmint pesto.",
+      "image": "pistachio/pistachio-dinner-roasted-artichoke-pistachio-spearmint-pesto-rice-bowl.webp",
+      "image_alt": "Warm artichoke hearts top brown rice coated in green pistachio and spearmint pesto.",
       "ingredients": [
         "pistachio",
         "artichoke",
@@ -2883,6 +2943,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky café-style green shake blending smooth pistachio butter, frozen ripe banana, fresh sweet basil leaves, Medjool date, and cold oat milk into dairy-free gelato creaminess.",
+      "image": "pistachio/pistachio-smoothies-sicilian-emerald-pistachio-banana-basil-gelato.webp",
+      "image_alt": "A clear glass holds a creamy green pistachio and banana smoothie with a soft swirl.",
       "ingredients": [
         "pistachio",
         "banana",
@@ -2960,6 +3022,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Fragrant sunlit smoothie blending steeped saffron threads, soaked raw pistachios, ripe apricots, Medjool date, cinnamon, and chilled almond milk.",
+      "image": "pistachio/pistachio-smoothies-persian-saffron-apricot-pistachio-date-smoothie.webp",
+      "image_alt": "A clear glass holds a golden apricot and pistachio smoothie with fine dark flecks.",
       "ingredients": [
         "pistachio",
         "saffron",
@@ -3041,6 +3105,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich jewel-pink dessert shake uniting tangy raspberries, smooth pistachio butter, finely chopped 70% dark chocolate, pre-soaked chia seeds, banana, and oat milk.",
+      "image": "pistachio/pistachio-smoothies-raspberry-pistachio-dark-chocolate-chia-shake.webp",
+      "image_alt": "A clear glass holds a deep raspberry shake with a thick, glossy, rippled surface.",
       "ingredients": [
         "pistachio",
         "raspberry",
@@ -3120,6 +3186,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hydrating pale-green summer refresher blending soaked raw pistachios, ripe cantaloupe, peeled cucumber, fresh spearmint leaves, lime juice, and cold filtered water.",
+      "image": "pistachio/pistachio-smoothies-cucumber-cantaloupe-spearmint-pistachio-refresher.webp",
+      "image_alt": "A clear glass holds a pale green cucumber and pistachio smoothie with fine froth.",
       "ingredients": [
         "pistachio",
         "cantaloupe",
@@ -3198,6 +3266,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Polyphenol-rich indigo smoothie blending wild blueberries, smooth pistachio butter, fresh garden lemon balm, frozen banana, almond milk, and cold-pressed flaxseed oil.",
+      "image": "pistachio/pistachio-smoothies-wild-blueberry-pistachio-lemon-balm-flax-smoothie.webp",
+      "image_alt": "A clear glass holds a thick purple blueberry and pistachio smoothie speckled with berry skins.",
       "ingredients": [
         "pistachio",
         "blueberry",
@@ -3274,6 +3344,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety ruby-rose shake combining pitted tart cherries, smooth pistachio butter, frozen banana, Ceylon cinnamon, rolled oats, and cold oat milk.",
+      "image": "pistachio/pistachio-smoothies-tart-cherry-pistachio-cinnamon-recovery-shake.webp",
+      "image_alt": "A clear glass holds a ruby-rose cherry and pistachio shake with a softly swirled surface.",
       "ingredients": [
         "pistachio",
         "cherry",
@@ -3350,6 +3422,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Aromatic digestive chai smoothie blending chilled black tea with soaked raw pistachios, lightly crushed fennel seed, fresh ginger, Medjool date, frozen banana, and oat milk.",
+      "image": "pistachio/pistachio-smoothies-spiced-black-tea-pistachio-fennel-chai-smoothie.webp",
+      "image_alt": "A tall clear glass holds a creamy tan pistachio chai smoothie with tiny bubbles.",
       "ingredients": [
         "pistachio",
         "black tea",
@@ -3435,6 +3509,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright citrus-gold shake combining steamed chilled carrot, sweet navel orange segments, soaked raw pistachios, fresh ginger, golden turmeric, and oat milk.",
+      "image": "pistachio/pistachio-smoothies-golden-carrot-orange-ginger-pistachio-smoothie.webp",
+      "image_alt": "A clear glass holds a bright orange carrot and pistachio smoothie with a creamy surface.",
       "ingredients": [
         "pistachio",
         "carrot",
@@ -3520,6 +3596,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Tranquil caffeine-free evening smoothie blending chilled chamomile-lavender infusion with soaked raw pistachios, peeled sweet apple, frozen banana, and a soft date.",
+      "image": "pistachio/pistachio-smoothies-chamomile-apple-pistachio-lavender-evening-smoothie.webp",
+      "image_alt": "A clear glass holds a pale beige apple and pistachio smoothie with fine bubbles.",
       "ingredients": [
         "pistachio",
         "chamomile",
@@ -3608,6 +3686,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Italian-café-inspired mocha blending chilled mild cold-brew coffee with smooth pistachio butter, finely chopped 70% dark chocolate, frozen banana, and creamy oat milk.",
+      "image": "pistachio/pistachio-smoothies-cold-brew-coffee-pistachio-dark-chocolate-mocha.webp",
+      "image_alt": "A clear glass holds a frosty cocoa-brown pistachio mocha shake with a fine foam cap.",
       "ingredients": [
         "pistachio",
         "coffee",
@@ -3685,6 +3765,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Festive pale-gold strained tonic blending soaked raw pistachios with steeped saffron threads, digestive fennel seed, Ceylon cinnamon, cracked black pepper, and Medjool dates.",
+      "image": "pistachio/pistachio-juices-royal-persian-saffron-fennel-pistachio-thandai.webp",
+      "image_alt": "A clear glass holds silky pale gold pistachio thandai poured over visible ice.",
       "ingredients": [
         "pistachio",
         "saffron",
@@ -3772,6 +3854,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright jade-tinted horchata blending soaked shelled pistachios, fresh spearmint leaves, sweet Medjool dates, and cold water, strained silky and finished with fresh orange juice.",
+      "image": "pistachio/pistachio-juices-sicilian-chilled-pistachio-orange-spearmint-horchata.webp",
+      "image_alt": "A clear glass holds pale jade pistachio and orange horchata poured over ice.",
       "ingredients": [
         "pistachio",
         "orange",
@@ -3845,6 +3929,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating jewel-green vegetable-fruit juice blending peeled cucumber, celery stalk, crisp apple, fresh ginger, and soaked raw pistachios, strained crystal-silky.",
+      "image": "pistachio/pistachio-juices-cucumber-celery-apple-strained-pistachio-green-juice.webp",
+      "image_alt": "A clear glass holds a bright green cucumber and pistachio juice with visible ice.",
       "ingredients": [
         "pistachio",
         "cucumber",
@@ -3934,6 +4020,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Striking pastel-ruby refresher combining freshly strained raw pistachio milk with unsweetened tart cherry juice, tangy Middle Eastern sumac, and sweet Medjool dates.",
+      "image": "pistachio/pistachio-juices-tart-cherry-sumac-strained-pistachio-velvet-cooler.webp",
+      "image_alt": "A clear glass holds a smooth pink tart cherry and pistachio cooler over ice.",
       "ingredients": [
         "pistachio",
         "cherry",
@@ -4006,6 +4094,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky peach-jade melon agua fresca blending soaked raw pistachios, ripe cantaloupe, fresh sweet basil leaves, lime juice, and cold water before straining crisp.",
+      "image": "pistachio/pistachio-juices-cooling-cantaloupe-basil-strained-pistachio-agua-fresca.webp",
+      "image_alt": "A clear glass holds golden cantaloupe and pistachio agua fresca poured over ice.",
       "ingredients": [
         "pistachio",
         "cantaloupe",
@@ -4085,6 +4175,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Tranquil caffeine-free evening tonic steeping chamomile and a whisper of culinary lavender, blended smooth with soaked raw pistachios, sweet apricot, and dates, then strained silky.",
+      "image": "pistachio/pistachio-juices-chamomile-lavender-strained-pistachio-evening-elixir.webp",
+      "image_alt": "A clear glass holds a smooth golden chamomile and pistachio drink with a thin foam line.",
       "ingredients": [
         "pistachio",
         "chamomile",
@@ -4167,6 +4259,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Chilled spiced tea cooler pairing mild brewed black tea steeped with ginger and cinnamon alongside freshly strained date-sweetened emerald pistachio milk.",
+      "image": "pistachio/pistachio-juices-iced-black-tea-strained-pistachio-cinnamon-cooler.webp",
+      "image_alt": "Amber black tea swirls with pale pistachio cream and ice in a tall clear glass.",
       "ingredients": [
         "pistachio",
         "black tea",
@@ -4247,6 +4341,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Unique botanical refresher blending seedless red grapes, aromatic fresh shiso leaves, peeled ginger, and soaked raw pistachios, pressed crystal-smooth through fine mesh.",
+      "image": "pistachio/pistachio-juices-red-grape-shiso-strained-pistachio-botanical-juice.webp",
+      "image_alt": "A clear glass holds a translucent rosy red grape and pistachio juice with ice.",
       "ingredients": [
         "pistachio",
         "grape",
@@ -4326,6 +4422,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunlit golden tonic marrying cold-pressed carrot juice with freshly strained pistachio milk, warming ginger, golden turmeric, a pinch of black pepper, and sweet Medjool date.",
+      "image": "pistachio/pistachio-juices-golden-carrot-ginger-turmeric-pistachio-cream-tonic.webp",
+      "image_alt": "A clear glass holds bright orange carrot and pistachio tonic with visible ice.",
       "ingredients": [
         "pistachio",
         "carrot",
@@ -4413,6 +4511,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky violet-tinted horchata blending soaked raw pistachios, wild blueberries, calming fresh lemon balm leaves, sweet dates, and cinnamon, strained crystal-smooth.",
+      "image": "pistachio/pistachio-juices-wild-blueberry-lemon-balm-pistachio-horchata.webp",
+      "image_alt": "A clear glass holds smooth pastel violet blueberry and pistachio horchata over ice.",
       "ingredients": [
         "pistachio",
         "blueberry",

@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Velvety dark-cocoa rolled oats simmered with mashed banana and oat milk, brightened at the finish with snipped fresh peppermint and toasted almonds.",
+      "image": "peppermint/peppermint-breakfast-cocoa-peppermint-oat-porridge.webp",
+      "image_alt": "Warm chocolate and banana rolled oats are topped with snipped peppermint and toasted sliced almonds.",
       "ingredients": [
         "peppermint",
         "oats",
@@ -97,6 +99,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead chilled rolled oats and chia seeds soaked in freshly brewed peppermint tea and almond milk, layered with wild blueberries and pumpkin seeds.",
+      "image": "peppermint/peppermint-breakfast-steeped-peppermint-berry-overnight-oats.webp",
+      "image_alt": "A jar of peppermint tea overnight oats is topped with wild blueberries and toasted pumpkin seeds.",
       "ingredients": [
         "peppermint",
         "oats",
@@ -182,6 +186,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool morning melon bowl pairing sweet cantaloupe cubes with tangy unsweetened coconut yogurt, bright lime zest, snipped peppermint, and shelled pistachios.",
+      "image": "peppermint/peppermint-breakfast-cantaloupe-peppermint-pistachio-bowl.webp",
+      "image_alt": "Diced cantaloupe and snipped peppermint top coconut yogurt with chopped pistachios and fresh lime zest.",
       "ingredients": [
         "peppermint",
         "cantaloupe",
@@ -262,6 +268,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Bright savory breakfast toast spread with tender mashed sweet green peas, olive oil, lemon zest, toasted sesame seeds, and snipped garden peppermint.",
+      "image": "peppermint/peppermint-breakfast-smashed-pea-peppermint-toast.webp",
+      "image_alt": "Whole-grain toast holds mashed green peas and peppermint with a scattering of toasted sesame seeds.",
       "ingredients": [
         "peppermint",
         "green peas",
@@ -350,6 +358,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Warm nutty buckwheat groats simmered in freshly steeped peppermint tea and oat milk with sweet Medjool dates, bright orange zest, and sliced almonds.",
+      "image": "peppermint/peppermint-breakfast-buckwheat-date-orange-peppermint.webp",
+      "image_alt": "Buckwheat porridge with soft dates is topped with toasted sliced almonds and fine orange zest.",
       "ingredients": [
         "peppermint",
         "buckwheat groats",
@@ -437,6 +447,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Comforting cooked pearl barley gently warmed with freshly brewed peppermint tea, diced Honeycrisp apple, fresh ginger, cinnamon, and chopped walnuts.",
+      "image": "peppermint/peppermint-breakfast-apple-ginger-peppermint-barley.webp",
+      "image_alt": "A bowl of warm pearl barley holds softened diced apple, cinnamon, and chopped toasted walnuts.",
       "ingredients": [
         "peppermint",
         "barley",
@@ -523,6 +535,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Light Levantine-inspired breakfast plate pairing warm cumin-olive oil chickpeas with crisp Persian cucumber, ripe tomato, toasted whole-grain bread, and fresh peppermint.",
+      "image": "peppermint/peppermint-breakfast-savory-chickpea-cucumber-mint-plate.webp",
+      "image_alt": "Warm lemon chickpeas with chopped peppermint sit beside cucumber and tomato salad and whole-grain toast.",
       "ingredients": [
         "peppermint",
         "chickpeas",
@@ -616,6 +630,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Fluffy warm quinoa brightened with sweet sliced strawberries, fresh orange juice, toasted pecans, cold-pressed walnut oil, and fragrant garden peppermint.",
+      "image": "peppermint/peppermint-breakfast-strawberry-peppermint-quinoa-salad.webp",
+      "image_alt": "Warm quinoa and sliced strawberries are tossed with snipped peppermint and topped with toasted pecans.",
       "ingredients": [
         "peppermint",
         "quinoa",
@@ -695,6 +711,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool, spoon-soft dairy-free chia pudding steeped gently with fresh peppermint leaves, dark cocoa powder, oat milk, Medjool date sweetness, and sliced almonds.",
+      "image": "peppermint/peppermint-breakfast-mint-cocoa-chia-pudding.webp",
+      "image_alt": "Dark chocolate chia pudding is topped with toasted sliced almonds and snipped peppermint leaves.",
       "ingredients": [
         "peppermint",
         "chia seed",
@@ -772,6 +790,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating chilled fruit bowl uniting sweet watermelon cubes, ripe blackberries, fresh lime juice, toasted pumpkin seeds, and crisp snipped peppermint.",
+      "image": "peppermint/peppermint-breakfast-watermelon-berry-peppermint-compote.webp",
+      "image_alt": "Chilled watermelon and blackberries are tossed with snipped peppermint and topped with toasted pumpkin seeds.",
       "ingredients": [
         "peppermint",
         "watermelon",
@@ -851,6 +871,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant no-cook Levantine grain salad brimming with snipped parsley and crisp peppermint, cooked pearl barley, diced cucumber, cherry tomatoes, and lemon-olive oil.",
+      "image": "peppermint/peppermint-lunch-tabbouleh-barley-tomato-peppermint.webp",
+      "image_alt": "Chilled pearl barley tabbouleh is tossed with diced cucumber, tomatoes, parsley, and fresh peppermint.",
       "ingredients": [
         "peppermint",
         "barley",
@@ -937,6 +959,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Warm cumin-scented chickpeas tumbled with cool Persian cucumber, baby arugula, toasted almonds, and bright lemon-peppermint extra-virgin olive oil.",
+      "image": "peppermint/peppermint-lunch-cucumber-chickpea-peppermint-bowl.webp",
+      "image_alt": "Warm roasted chickpeas and sliced cucumber sit over arugula scattered with toasted almonds and peppermint.",
       "ingredients": [
         "peppermint",
         "chickpeas",
@@ -1030,6 +1054,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Fragrant cool noodle bowl layering tender brown rice noodles, crisp shredded carrot, cucumber, sweet basil, cilantro, and fresh peppermint with lime-ginger tamari dressing.",
+      "image": "peppermint/peppermint-lunch-vietnamese-veggie-peppermint-rice-bowl.webp",
+      "image_alt": "Brown rice noodles hold sliced cucumber and carrot matchsticks with fresh cilantro, basil, and peppermint.",
       "ingredients": [
         "peppermint",
         "brown rice",
@@ -1137,6 +1163,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Vibrant emerald velvet soup blending tender sweet green peas, sautéed celery stalk, gentle shallot, vegetable broth, olive oil, and cooling fresh peppermint.",
+      "image": "peppermint/peppermint-lunch-green-pea-peppermint-velvet-soup.webp",
+      "image_alt": "A smooth, vivid green pea and peppermint soup fills a shallow bowl with an olive oil swirl.",
       "ingredients": [
         "peppermint",
         "green peas",
@@ -1225,6 +1253,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-bright no-cook salad combining pre-steamed ruby beetroot, sweet orange rounds, peppery baby arugula, toasted walnuts, and fresh peppermint.",
+      "image": "peppermint/peppermint-lunch-roasted-beet-orange-peppermint-salad.webp",
+      "image_alt": "Ruby beets and bright orange slices sit over arugula with toasted walnuts and snipped peppermint.",
       "ingredients": [
         "peppermint",
         "beetroot",
@@ -1313,6 +1343,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing summer lunch bowl combining chilled fluffy quinoa, crisp cucumber, juicy watermelon cubes, toasted pumpkin seeds, lime, and snipped peppermint.",
+      "image": "peppermint/peppermint-lunch-watermelon-cucumber-peppermint-quinoa.webp",
+      "image_alt": "Cold quinoa is tossed with watermelon cubes and diced cucumber, then scattered with toasted pumpkin seeds.",
       "ingredients": [
         "peppermint",
         "quinoa",
@@ -1399,6 +1431,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Turkish-inspired velvety red lentil and sweet carrot soup gently spiced with cumin and finished with a warm drizzle of dried-peppermint olive oil.",
+      "image": "peppermint/peppermint-lunch-spiced-carrot-lentil-peppermint-soup.webp",
+      "image_alt": "Smooth orange carrot and red lentil soup fills a bowl streaked with warm peppermint oil.",
       "ingredients": [
         "peppermint",
         "red lentils",
@@ -1494,6 +1528,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp Southeast Asian-inspired lunch salad tossing tender shredded chicken, matchstick carrots, Honeycrisp apple, toasted almonds, cilantro, and fresh peppermint.",
+      "image": "peppermint/peppermint-lunch-shredded-chicken-peppermint-cabbage-slaw.webp",
+      "image_alt": "Shredded chicken, matchstick carrots, and thin apple slices are tossed with herbs and toasted sliced almonds.",
       "ingredients": [
         "peppermint",
         "chicken",
@@ -1595,6 +1631,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Quick Mediterranean skillet tossing golden olive-oil zucchini half-moons with tender chickpeas, toasted pine nuts, bright lemon zest, and garden peppermint.",
+      "image": "peppermint/peppermint-lunch-roasted-zucchini-white-bean-peppermint.webp",
+      "image_alt": "Sautéed zucchini and chickpeas are tossed with toasted pine nuts, lemon zest, and snipped peppermint.",
       "ingredients": [
         "peppermint",
         "zucchini",
@@ -1683,6 +1721,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Savory crumbled ginger-tamari tofu spooned into crisp butter lettuce leaves with sweet bell pepper, matchstick carrots, cucumber, and fresh peppermint.",
+      "image": "peppermint/peppermint-lunch-tofu-cucumber-peppermint-lettuce-wraps.webp",
+      "image_alt": "Butter lettuce cups hold warm crumbled tofu, bell peppers, carrot matchsticks, cucumber, and chopped peppermint.",
       "ingredients": [
         "peppermint",
         "tofu",
@@ -1783,6 +1823,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Fragrant one-pot stew simmering sweet cubed butternut squash, chickpeas, soft dried apricots, cumin, and cinnamon, lifted off-heat with bright fresh peppermint.",
+      "image": "peppermint/peppermint-dinner-moroccan-peppermint-chickpea-tagine.webp",
+      "image_alt": "Chickpeas, tender butternut squash, and apricots fill a warm stew topped with sliced almonds and peppermint.",
       "ingredients": [
         "peppermint",
         "chickpeas",
@@ -1884,6 +1926,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist oven-baked salmon fillets finished with a sparkling herb gremolata of finely snipped peppermint, tender celery leaves, bright lemon zest, and olive oil.",
+      "image": "peppermint/peppermint-dinner-lemon-peppermint-herb-salmon.webp",
+      "image_alt": "A baked salmon fillet is topped with finely chopped peppermint and celery leaf gremolata.",
       "ingredients": [
         "peppermint",
         "salmon",
@@ -1974,6 +2018,8 @@
       "cook_minutes": 16,
       "servings": 4,
       "summary": "One-pan savory ground turkey sautéed with sweet carrots, green peas, tangy sumac, dried peppermint, and fluffy brown rice drizzled with lemon olive oil.",
+      "image": "peppermint/peppermint-dinner-turkish-spiced-turkey-peppermint-skillet.webp",
+      "image_alt": "Ground turkey, sweet peas, and diced carrots are tossed with warm brown rice and dried peppermint.",
       "ingredients": [
         "peppermint",
         "turkey",
@@ -2072,6 +2118,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Sweet caramelized cumin-roasted carrots piled over warm broth-simmered pearl barley and topped with a bright chopped pistachio, lemon, and peppermint relish.",
+      "image": "peppermint/peppermint-dinner-roasted-carrot-parsnip-peppermint-barley.webp",
+      "image_alt": "Cumin-roasted carrots sit over creamy pearl barley with a chunky pistachio and peppermint relish.",
       "ingredients": [
         "peppermint",
         "carrot",
@@ -2167,6 +2215,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Vibrant 20-minute skillet pairing plump ginger-garlic shrimp, crisp-tender broccoli florets, sweet bell pepper, sesame oil, and cooling fresh peppermint over brown rice.",
+      "image": "peppermint/peppermint-dinner-ginger-peppermint-shrimp-broccoli.webp",
+      "image_alt": "Ginger and garlic seared shrimp, broccoli, and red bell pepper are tossed with finely snipped peppermint.",
       "ingredients": [
         "peppermint",
         "shrimp",
@@ -2268,6 +2318,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Earthy toasted buckwheat groats folded with tender olive-oil seared asparagus tips, golden button mushrooms, lemon zest, toasted walnuts, and fresh peppermint.",
+      "image": "peppermint/peppermint-dinner-spring-asparagus-mushroom-buckwheat.webp",
+      "image_alt": "Tender asparagus and sautéed button mushrooms are tossed with buckwheat groats, walnuts, and chopped peppermint.",
       "ingredients": [
         "peppermint",
         "asparagus",
@@ -2363,6 +2415,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Fork-tender chicken thighs gently braised with sweet carrots, garlic, coriander seed, and lemon broth, finished with fragrant snipped garden peppermint.",
+      "image": "peppermint/peppermint-dinner-citrus-peppermint-braised-chicken.webp",
+      "image_alt": "Braised chicken thighs and sweet carrots sit in lemon and coriander broth scattered with chopped peppermint.",
       "ingredients": [
         "peppermint",
         "chicken",
@@ -2463,6 +2517,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Savory larb-inspired seared lean beef strips tossed with crisp cucumber, sliced shallot, fresh lime, cilantro, and abundant cooling peppermint over warm brown rice.",
+      "image": "peppermint/peppermint-dinner-grilled-beef-cucumber-peppermint-bowl.webp",
+      "image_alt": "Seared beef strips and shallots sit over brown rice with cucumber slices, cilantro, and fresh peppermint.",
       "ingredients": [
         "peppermint",
         "beef",
@@ -2563,6 +2619,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Golden pan-seared tempeh and tender-crisp broccoli glossed in a creamy almond-butter, ginger, and lime sauce over buckwheat noodles finished with fresh peppermint.",
+      "image": "peppermint/peppermint-dinner-crispy-tempeh-peanut-free-mint-noodles.webp",
+      "image_alt": "Golden tempeh, tender broccoli, and carrot matchsticks top buckwheat soba coated in almond and ginger glaze.",
       "ingredients": [
         "peppermint",
         "tempeh",
@@ -2671,6 +2729,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Delicate pin-boned rainbow trout baked alongside caramelized fennel wedges and finished with bright lemon-peppermint extra-virgin olive oil.",
+      "image": "peppermint/peppermint-dinner-baked-trout-fennel-peppermint-salad.webp",
+      "image_alt": "Baked trout, roasted fennel, and carrots are plated with a drizzle of lemon and peppermint oil.",
       "ingredients": [
         "peppermint",
         "trout",
@@ -2758,6 +2818,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ultra-silky dairy-free mint-chocolate shake blending ripe avocado, frozen banana, unsweetened dark cocoa, fresh peppermint leaves, and chilled oat milk.",
+      "image": "peppermint/peppermint-smoothies-dark-chocolate-peppermint-avocado.webp",
+      "image_alt": "A clear glass holds a mousse-smooth dark chocolate, avocado, banana, and peppermint shake.",
       "ingredients": [
         "peppermint",
         "dark chocolate",
@@ -2836,6 +2898,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing emerald smoothie blending tender baby spinach, crisp cucumber, cored apple, fresh peppermint leaves, lime juice, and cold coconut water.",
+      "image": "peppermint/peppermint-smoothies-cucumber-apple-peppermint-green.webp",
+      "image_alt": "A tall clear glass holds a bright green cucumber, apple, spinach, and peppermint smoothie.",
       "ingredients": [
         "peppermint",
         "cucumber",
@@ -2915,6 +2979,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep purple morning smoothie uniting chilled brewed peppermint tea, frozen wild blueberries, ripe banana, almond milk, and cold-pressed flaxseed oil.",
+      "image": "peppermint/peppermint-smoothies-blueberry-peppermint-flax-velvet.webp",
+      "image_alt": "A frothy violet blueberry, banana, and peppermint tea smoothie fills a plain clear glass.",
       "ingredients": [
         "peppermint",
         "blueberry",
@@ -2992,6 +3058,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety peach-orange cooler blending chilled cantaloupe cubes, creamy coconut yogurt, fresh peppermint leaves, grated ginger, and a squeeze of lime.",
+      "image": "peppermint/peppermint-smoothies-cantaloupe-ginger-peppermint-silk.webp",
+      "image_alt": "A clear glass holds a frothy pale orange cantaloupe, ginger, and coconut yogurt smoothie.",
       "ingredients": [
         "peppermint",
         "cantaloupe",
@@ -3069,6 +3137,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Playful dessert-like smoothie blending frozen strawberries, unsweetened dark cocoa, fresh peppermint leaves, oat milk, and sweet almond oil.",
+      "image": "peppermint/peppermint-smoothies-strawberry-cocoa-peppermint-bliss.webp",
+      "image_alt": "A clear glass holds a thick pink-brown strawberry, dark cocoa, and oat milk smoothie.",
       "ingredients": [
         "peppermint",
         "strawberry",
@@ -3145,6 +3215,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Tropical-garden refresher blending frozen pineapple chunks, tender chopped celery stalk, fresh peppermint leaves, lime juice, and cold filtered water.",
+      "image": "peppermint/peppermint-smoothies-pineapple-celery-peppermint-zest.webp",
+      "image_alt": "A short clear glass holds a frothy golden pineapple, celery, and peppermint smoothie with fine green flecks.",
       "ingredients": [
         "peppermint",
         "pineapple",
@@ -3222,6 +3294,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep crimson antioxidant smoothie pairing pre-steamed beetroot, frozen tart cherries, chilled brewed peppermint tea, Ceylon cinnamon, and almond milk.",
+      "image": "peppermint/peppermint-smoothies-beetroot-cherry-peppermint-ruby.webp",
+      "image_alt": "A vivid ruby beetroot and tart cherry smoothie fills a short clear glass.",
       "ingredients": [
         "peppermint",
         "beetroot",
@@ -3300,6 +3374,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hearty pink breakfast smoothie blending chilled peppermint tea, rolled oats, frozen raspberries, chia seeds, oat milk, and a sweet Medjool date.",
+      "image": "peppermint/peppermint-smoothies-raspberry-chia-peppermint-oat.webp",
+      "image_alt": "A tall clear glass holds a thick rosy raspberry, rolled oat, and chia smoothie.",
       "ingredients": [
         "peppermint",
         "raspberry",
@@ -3377,6 +3453,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sun-bright tropical smoothie blending frozen mango chunks, sweet orange juice, fresh peppermint leaves, golden turmeric, black pepper, and olive oil.",
+      "image": "peppermint/peppermint-smoothies-mango-turmeric-peppermint-sun.webp",
+      "image_alt": "A short glass holds a silky golden mango, orange, and turmeric smoothie.",
       "ingredients": [
         "peppermint",
         "mango",
@@ -3460,6 +3538,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Satisfying midday shake uniting creamy unsweetened almond butter, Medjool dates, dark cocoa, fresh peppermint leaves, oat milk, and ice.",
+      "image": "peppermint/peppermint-smoothies-date-almond-cocoa-peppermint.webp",
+      "image_alt": "A tall clear glass holds a frothy brown Medjool date, almond butter, and cocoa shake.",
       "ingredients": [
         "peppermint",
         "almond",
@@ -3536,6 +3616,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-clear caffeine-free iced infusion uniting freshly steeped garden peppermint, sweet squeezed orange juice, orange peel, and a hint of raw honey.",
+      "image": "peppermint/peppermint-juices-moroccan-iced-peppermint-orange-tea.webp",
+      "image_alt": "A tall clear glass holds amber peppermint and orange tea with visible ice.",
       "ingredients": [
         "peppermint",
         "orange",
@@ -3609,6 +3691,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright emerald garden press combining crisp seedless cucumber, celery stalks, cored apple, fresh peppermint leaves, and bright lime juice.",
+      "image": "peppermint/peppermint-juices-cucumber-celery-peppermint-green-press.webp",
+      "image_alt": "A clear glass holds vivid green cucumber, celery, and peppermint juice over ice.",
       "ingredients": [
         "peppermint",
         "cucumber",
@@ -3689,6 +3773,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Thirst-quenching summer cooler blending chilled seedless watermelon cubes, fresh lime juice, and cooling peppermint leaves, strained silky over ice.",
+      "image": "peppermint/peppermint-juices-watermelon-lime-peppermint-cooler.webp",
+      "image_alt": "A clear glass holds frosty coral watermelon and peppermint juice poured over ice.",
       "ingredients": [
         "peppermint",
         "watermelon",
@@ -3760,6 +3846,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Uplifting amber-gold tonic uniting chilled brewed peppermint tea, pure unfiltered apple juice, freshly squeezed lemon, and zesty ginger juice.",
+      "image": "peppermint/peppermint-juices-ginger-lemon-peppermint-digestif.webp",
+      "image_alt": "A tall clear glass holds a golden apple, ginger, and peppermint tonic over ice.",
       "ingredients": [
         "peppermint",
         "apple",
@@ -3832,6 +3920,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sparkling indigo botanical spritzer pairing strained wild blueberry puree, chilled brewed peppermint tea, lemon juice, and crisp plain sparkling water.",
+      "image": "peppermint/peppermint-juices-blueberry-peppermint-sparkling-refresher.webp",
+      "image_alt": "A tall glass holds deep violet blueberry and peppermint spritz with ice and rising bubbles.",
       "ingredients": [
         "peppermint",
         "blueberry",
@@ -3903,6 +3993,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright sunlit press uniting sweet carrots, peeled navel orange, fresh peppermint leaves, earthy turmeric, and a tiny pinch of black pepper.",
+      "image": "peppermint/peppermint-juices-carrot-orange-peppermint-sunrise.webp",
+      "image_alt": "A clear glass holds bright orange carrot and peppermint juice with visible ice.",
       "ingredients": [
         "peppermint",
         "carrot",
@@ -3982,6 +4074,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant crimson press combining beetroot, crisp Honeycrisp apple, celery stalk, fresh peppermint leaves, and bright lemon juice.",
+      "image": "peppermint/peppermint-juices-beetroot-apple-peppermint-ruby-press.webp",
+      "image_alt": "A clear glass holds crimson beet and peppermint juice with ice and a thin foamy rim.",
       "ingredients": [
         "peppermint",
         "beetroot",
@@ -4061,6 +4155,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky honeyed summer juice pairing chilled cantaloupe cubes, English cucumber, crisp fresh peppermint leaves, and a splash of lime.",
+      "image": "peppermint/peppermint-juices-cantaloupe-cucumber-peppermint-nectar.webp",
+      "image_alt": "A clear glass holds silky golden cantaloupe and peppermint nectar poured over ice.",
       "ingredients": [
         "peppermint",
         "cantaloupe",
@@ -4139,6 +4235,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-red sparkling cooler uniting chilled brewed peppermint tea, pure unsweetened cranberry juice, strained pomegranate arils, orange juice, and sparkling water.",
+      "image": "peppermint/peppermint-juices-cranberry-pomegranate-peppermint-fizz.webp",
+      "image_alt": "A tall glass holds a sparkling ruby cranberry and peppermint cooler with visible ice.",
       "ingredients": [
         "peppermint",
         "pomegranate arils",
@@ -4217,6 +4315,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ruby spiced botanical cooler pairing chilled peppermint-cinnamon herbal brew with 100% pure tart cherry juice and a whisper of orange zest.",
+      "image": "peppermint/peppermint-juices-cherry-cinnamon-peppermint-iced-brew.webp",
+      "image_alt": "A tall glass holds a ruby tart cherry and peppermint infusion with ice and orange zest.",
       "ingredients": [
         "peppermint",
         "cherry",

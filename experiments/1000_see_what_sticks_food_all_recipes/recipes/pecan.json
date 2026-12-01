@@ -11,6 +11,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Velvety stovetop rolled oats swirled with smooth roasted pecan butter, tender diced sweet apple, Ceylon cinnamon, ginger, plump chia seeds, and flaxseed oil.",
+      "image": "pecan/pecan-breakfast-pecan-butter-spiced-apple-cinnamon-oats.webp",
+      "image_alt": "Creamy cinnamon rolled oats with softened diced apple are topped with finely chopped toasted pecans.",
       "ingredients": [
         "pecan",
         "oats",
@@ -104,6 +106,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Nutty toasted buckwheat groats simmered in oat milk with velvety mashed butternut squash, Medjool dates, fresh ginger, cinnamon, and crushed buttery pecans.",
+      "image": "pecan/pecan-breakfast-roasted-pecan-butternut-ginger-buckwheat.webp",
+      "image_alt": "Mashed butternut squash buckwheat porridge with dates is topped with finely ground pecans and walnut oil.",
       "ingredients": [
         "pecan",
         "buckwheat groats",
@@ -198,6 +202,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead chilled chia pudding layered with mashed ripe banana, finely ground pecans, bursting wild blueberries, cinnamon, lemon zest, and cold-pressed flaxseed oil.",
+      "image": "pecan/pecan-breakfast-overnight-blueberry-banana-pecan-chia-pudding.webp",
+      "image_alt": "Chilled banana chia pudding is topped with wild blueberries and a fine scattering of pecan meal.",
       "ingredients": [
         "pecan",
         "chia seed",
@@ -291,6 +297,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Naturally egg-free, pillow-soft silver-dollar pancakes whisked from fine pecan meal, oat flour, mashed ripe banana, soaked chia binder, cinnamon, and juicy crushed raspberries.",
+      "image": "pecan/pecan-breakfast-pecan-oat-banana-raspberry-skillet-pancakes.webp",
+      "image_alt": "Small golden banana and pecan meal pancakes are topped with lightly mashed red raspberries.",
       "ingredients": [
         "pecan",
         "oats",
@@ -389,6 +397,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Soothing warm breakfast porridge simmering pre-cooked brown rice in oat milk with tender diced apricots, clove, cinnamon, fresh ginger, and a plush swirl of pecan butter.",
+      "image": "pecan/pecan-breakfast-brown-rice-pecan-apricot-clove-congee.webp",
+      "image_alt": "Soft brown rice congee holds cooked apricots beneath finely grated orange zest and minced toasted pecans.",
       "ingredients": [
         "pecan",
         "brown rice",
@@ -482,6 +492,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Savory autumn breakfast skillet sautéing small diced sweet potato, red bell pepper, onion, fragrant rosemary, rubbed sage, olive oil, and finely chopped toasted pecans.",
+      "image": "pecan/pecan-breakfast-sweet-potato-pecan-rosemary-sage-hash.webp",
+      "image_alt": "Golden sweet potato, red pepper, and onion breakfast hash is tossed with chopped pecans and herbs.",
       "ingredients": [
         "pecan",
         "sweet potato",
@@ -579,6 +591,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Cake-tender baked oatmeal uniting rolled oats, ripe mashed banana, smooth pecan butter, juicy blackberries, chopped 70% dark chocolate, cinnamon, and warm oat milk.",
+      "image": "pecan/pecan-breakfast-blackberry-pecan-dark-chocolate-baked-oats.webp",
+      "image_alt": "A serving of baked oatmeal is studded with soft blackberries, melting dark chocolate, and chopped pecans.",
       "ingredients": [
         "pecan",
         "oats",
@@ -673,6 +687,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Earthy, warming savory morning grain bowl folding sautéed button mushrooms, fresh thyme, baby arugula, black pepper, olive oil, and finely crushed pecans into cooked pearl barley.",
+      "image": "pecan/pecan-breakfast-savory-barley-mushroom-thyme-pecan-bowl.webp",
+      "image_alt": "Cooked pearl barley with browned button mushroom slices and wilted arugula is topped with crushed pecans.",
       "ingredients": [
         "pecan",
         "barley",
@@ -768,6 +784,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Lightly toasted soft whole-grain bread spread thickly with cinnamon pecan-date butter and topped with quick stovetop ginger-spiced apple compote and flaxseed oil.",
+      "image": "pecan/pecan-breakfast-whipped-pecan-date-toast-warm-apple-compote.webp",
+      "image_alt": "Lightly toasted whole grain bread holds whipped pecan date butter and a mound of warm apple compote.",
       "ingredients": [
         "pecan",
         "date",
@@ -857,6 +875,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Creamy ruby-swirled morning pudding simmering cooked pearl barley in fresh blended pecan-oat milk with tart cherries, fresh ginger, cinnamon, and a touch of dark chocolate.",
+      "image": "pecan/pecan-breakfast-barley-tart-cherry-ginger-pecan-milk-pudding.webp",
+      "image_alt": "A bowl of creamy pearl barley pudding holds tart cherries beneath fine dark chocolate shavings.",
       "ingredients": [
         "pecan",
         "barley",
@@ -952,6 +972,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Glowing golden autumn bisque simmering sweet butternut squash, carrot, onion, fresh sage, and black pepper in broth, then puréed directly with toasted pecans until dairy-free velvet.",
+      "image": "pecan/pecan-lunch-velvet-butternut-squash-sage-pecan-bisque.webp",
+      "image_alt": "Smooth golden squash and sage bisque is topped with a small mound of finely crushed pecans.",
       "ingredients": [
         "pecan",
         "butternut squash",
@@ -1045,6 +1067,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Jewel-toned lunch salad tossing tender cooked beetroot, sweet orange segments, peppery baby arugula, warm pearl barley, cumin, walnut oil, and finely chopped toasted pecans.",
+      "image": "pecan/pecan-lunch-roasted-beetroot-arugula-orange-pecan-barley-salad.webp",
+      "image_alt": "Pearl barley, cooked beetroot, orange segments, and baby arugula are tossed under chopped toasted pecans.",
       "ingredients": [
         "pecan",
         "beetroot",
@@ -1139,6 +1163,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fragrant dairy-free pesto whirred from toasted pecans, fresh sweet basil, garlic, lemon juice, and olive oil tossed generously over tender buckwheat groats and soft-steamed broccoli.",
+      "image": "pecan/pecan-lunch-creamy-pecan-basil-pesto-broccoli-buckwheat-bowl.webp",
+      "image_alt": "Tender bright green broccoli and cooked buckwheat groats are folded together in a creamy pecan basil pesto.",
       "ingredients": [
         "pecan",
         "basil",
@@ -1232,6 +1258,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Silky sunset-orange soup simmering sweet carrots, red bell pepper, cumin, coriander seed, and turmeric with toasted pecans until blended creamy and finished with fresh cilantro.",
+      "image": "pecan/pecan-lunch-sweet-carrot-bell-pepper-cumin-pecan-soup.webp",
+      "image_alt": "A bowl of smooth orange carrot and red pepper soup is topped with chopped fresh cilantro.",
       "ingredients": [
         "pecan",
         "carrot",
@@ -1332,6 +1360,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Cozy Southern-inspired warm skillet lunch pairing tender-braised curly kale, creamy chickpeas, garlic, lemon, rosemary, olive oil, and fragrant finely chopped toasted pecans.",
+      "image": "pecan/pecan-lunch-warm-kale-chickpea-pecan-skillet-salad.webp",
+      "image_alt": "Wilted kale and tender chickpeas with sliced garlic are tossed with chopped toasted pecans and lemon zest.",
       "ingredients": [
         "pecan",
         "kale",
@@ -1429,6 +1459,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook Waldorf-inspired lunch salad combining fork-mashed chickpeas with silky pecan-lemon dressing, finely diced celery stalk, peeled apple, halved red grapes, and fresh tarragon.",
+      "image": "pecan/pecan-lunch-tender-celery-apple-grape-pecan-tarragon-chickpea-salad.webp",
+      "image_alt": "A soft lettuce leaf holds creamy smashed chickpea salad with apple, celery, halved grapes, and minced pecans.",
       "ingredients": [
         "pecan",
         "chickpeas",
@@ -1526,6 +1558,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Fragrant harvest rice pilaf folding tender caramelized halved Brussels sprouts, plumped cranberries, fresh thyme, olive oil, and finely crushed pecan-lemon gremolata into warm brown rice.",
+      "image": "pecan/pecan-lunch-roasted-brussels-cranberry-thyme-brown-rice-pilaf.webp",
+      "image_alt": "Brown rice pilaf is tossed with tender sliced Brussels sprouts, dried cranberries, thyme, and finely crushed pecans.",
       "ingredients": [
         "pecan",
         "brussels sprouts",
@@ -1621,6 +1655,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fresh no-cook Mediterranean lunch spreading whipped lemon-garlic pecan crema over soft whole-grain flatbread layered with tender artichoke hearts, peeled cucumber, and baby arugula.",
+      "image": "pecan/pecan-lunch-mediterranean-artichoke-cucumber-pecan-crema-wrap.webp",
+      "image_alt": "Two halves of a soft flatbread show chopped artichoke, sliced cucumber, arugula, and pale pecan crema.",
       "ingredients": [
         "pecan",
         "artichoke",
@@ -1723,6 +1759,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Silky savory mezze lunch puréeing roasted sweet carrots, lightly toasted fennel seed, garlic, toasted pecans, lemon, and olive oil into a plush warm spread for soft whole-grain bread.",
+      "image": "pecan/pecan-lunch-roasted-carrot-fennel-pecan-olive-oil-dip.webp",
+      "image_alt": "A shallow bowl of orange roasted carrot and pecan dip is topped with cilantro and served with bread.",
       "ingredients": [
         "pecan",
         "carrot",
@@ -1820,6 +1858,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Comforting stovetop risotto simmering pearl barley with finely diced celery, sweet apple, onion, bay leaf, and vegetable broth, finished with pecan butter and roasted walnut oil.",
+      "image": "pecan/pecan-lunch-sweet-apple-celery-walnut-oil-pecan-barley-risotto.webp",
+      "image_alt": "Creamy pearl barley risotto holds diced apple and soft celery beneath chopped toasted pecans.",
       "ingredients": [
         "pecan",
         "barley",
@@ -1915,6 +1955,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky oven-baked salmon fillets pressed with finely ground pecans, fresh rosemary, lemon zest, and olive oil, roasted alongside tender trimmed asparagus spears on one sheet pan.",
+      "image": "pecan/pecan-dinner-herb-crusted-pecan-rosemary-baked-salmon-asparagus.webp",
+      "image_alt": "A baked salmon fillet with a golden pecan rosemary crust is plated beside tender asparagus spears.",
       "ingredients": [
         "pecan",
         "salmon",
@@ -2013,6 +2055,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Silky, aromatic plant-based mole blending roasted red bell pepper, toasted pecans, 70% dark chocolate, cinnamon, cumin, and sweet dates simmered with tender chickpeas over brown rice.",
+      "image": "pecan/pecan-dinner-oaxaca-mild-pecan-dark-chocolate-chickpea-mole.webp",
+      "image_alt": "Cooked chickpeas in a smooth dark chocolate and pecan mole sauce are spooned over warm brown rice.",
       "ingredients": [
         "pecan",
         "dark chocolate",
@@ -2114,6 +2158,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Deeply savory umami dinner folding golden thyme-sautéed button mushrooms into tender pearl barley enriched with freshly blended pecan-garlic cream and cracked black pepper.",
+      "image": "pecan/pecan-dinner-creamy-mushroom-thyme-pecan-barley-risotto.webp",
+      "image_alt": "A bowl of creamy pearl barley risotto holds browned button mushroom slices and thyme in pecan cream.",
       "ingredients": [
         "pecan",
         "button mushroom",
@@ -2209,6 +2255,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender thin-cut chicken breast gently simmered in a fragrant golden pan sauce of diced apricots, fresh sage, shallots-onion, vegetable broth, olive oil, and finely chopped toasted pecans.",
+      "image": "pecan/pecan-dinner-pan-seared-chicken-sage-apricot-pecan-sauce.webp",
+      "image_alt": "Golden seared chicken cutlets sit in a glossy sage and apricot pan sauce with finely chopped pecans.",
       "ingredients": [
         "pecan",
         "chicken",
@@ -2305,6 +2353,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Caramelized sheet-pan autumn vegetables roasted with olive oil, rosemary, and black pepper, served over warm buckwheat groats and showered with savory toasted pecan-sage crumble.",
+      "image": "pecan/pecan-dinner-glazed-butternut-brussels-pecan-sage-crumble.webp",
+      "image_alt": "Roasted butternut squash and Brussels sprouts sit on warm buckwheat under a toasted pecan and sage crumble.",
       "ingredients": [
         "pecan",
         "butternut squash",
@@ -2401,6 +2451,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Fragrant North African stew gently simmering sweet carrots, chickpeas, Medjool dates, Ceylon cinnamon, cumin, coriander, and ginger, finished with toasted pecans and fresh cilantro.",
+      "image": "pecan/pecan-dinner-moroccan-chickpea-carrot-date-cinnamon-pecan-tagine.webp",
+      "image_alt": "A bowl of chickpea, carrot, and date tagine is topped with chopped toasted pecans and fresh cilantro.",
       "ingredients": [
         "pecan",
         "chickpeas",
@@ -2510,6 +2562,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Comforting braised strips of lean beef simmered with sweet red bell pepper, onion, cumin, bay leaf, and broth, brightened at serving with zesty pecan-cilantro-lemon gremolata.",
+      "image": "pecan/pecan-dinner-tender-beef-bell-pepper-cumin-pecan-gremolata-stew.webp",
+      "image_alt": "Tender beef strips and sweet red bell pepper stew is topped with minced pecans, cilantro, and lemon zest.",
       "ingredients": [
         "pecan",
         "beef",
@@ -2620,6 +2674,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Fragrant dairy-free golden curry simmering tender broccoli florets, sweet carrots, ginger, turmeric, coriander, and black pepper in freshly blended pecan cream over warm brown rice.",
+      "image": "pecan/pecan-dinner-golden-turmeric-broccoli-pecan-cream-curry.webp",
+      "image_alt": "Broccoli and sliced carrots in smooth golden pecan turmeric curry are served over warm brown rice.",
       "ingredients": [
         "pecan",
         "broccoli",
@@ -2720,6 +2776,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Festive yet simple roasted squash halves filled with tender buckwheat groats, sautéed celery, plumped cranberries, thyme, sage, olive oil, and finely chopped toasted pecans.",
+      "image": "pecan/pecan-dinner-stuffed-butternut-buckwheat-cranberry-pecan-boats.webp",
+      "image_alt": "Two roasted butternut squash halves are filled with buckwheat, cranberries, diced celery, and toasted pecans.",
       "ingredients": [
         "pecan",
         "butternut squash",
@@ -2816,6 +2874,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Catalan-inspired vibrant dinner spooning rich blended toasted-pecan and roasted red pepper romesco sauce over warm tender asparagus spears and sautéed garlic chickpeas.",
+      "image": "pecan/pecan-dinner-roasted-pecan-bell-pepper-romesco-asparagus-chickpeas.webp",
+      "image_alt": "Tender asparagus pieces and chickpeas sit over a thick layer of warm red pepper pecan romesco.",
       "ingredients": [
         "pecan",
         "bell pepper",
@@ -2911,6 +2971,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cozy pie-inspired velvet smoothie blending roasted pecan butter, cooked chilled butternut squash, frozen ripe banana, Medjool date, Ceylon cinnamon, ginger, and oat milk.",
+      "image": "pecan/pecan-smoothies-spiced-butternut-pecan-pie-banana-smoothie.webp",
+      "image_alt": "A clear tumbler holds a thick orange butternut squash, banana, and spiced pecan smoothie.",
       "ingredients": [
         "pecan",
         "butternut squash",
@@ -2995,6 +3057,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush polyphenol-rich shake blending wild blueberries, smooth roasted pecan butter, finely chopped 70% dark chocolate, banana, cold-pressed flaxseed oil, and almond milk.",
+      "image": "pecan/pecan-smoothies-wild-blueberry-pecan-dark-chocolate-shake.webp",
+      "image_alt": "A clear glass holds a thick violet wild blueberry, pecan butter, and dark chocolate smoothie.",
       "ingredients": [
         "pecan",
         "blueberry",
@@ -3079,6 +3143,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Energizing morning café shake swirling smooth cold-brew coffee with roasted pecan butter, frozen banana, rolled oats, Medjool date, cinnamon, and creamy oat milk.",
+      "image": "pecan/pecan-smoothies-cold-brew-coffee-pecan-butter-banana-mocha.webp",
+      "image_alt": "A glass of creamy tan cold brew coffee and pecan butter smoothie has a lightly frothy top.",
       "ingredients": [
         "pecan",
         "coffee",
@@ -3163,6 +3229,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-red smoothie blending pitted dark cherries, cooked sweet beetroot, soaked raw pecans, fresh grated ginger, banana, and chilled water into satin smoothness.",
+      "image": "pecan/pecan-smoothies-tart-cherry-pecan-beetroot-ginger-smoothie.webp",
+      "image_alt": "A clear tumbler holds a smooth deep ruby tart cherry, beetroot, and pecan cream smoothie.",
       "ingredients": [
         "pecan",
         "cherry",
@@ -3248,6 +3316,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Comforting apple-crumble smoothie uniting sweet cored apple, rolled oats, smooth pecan butter, Ceylon cinnamon, a whisper of clove, Medjool date, and cold oat milk.",
+      "image": "pecan/pecan-smoothies-spiced-apple-oats-pecan-butter-clove-smoothie.webp",
+      "image_alt": "A clear tumbler holds a smooth tan spiced apple, rolled oat, and pecan butter smoothie.",
       "ingredients": [
         "pecan",
         "apple",
@@ -3333,6 +3403,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing violet berry smoothie blending juicy blackberries, raw soaked pecans, pre-hydrated chia seeds, fresh calming lemon balm leaves, ripe banana, and almond milk.",
+      "image": "pecan/pecan-smoothies-blackberry-pecan-chia-lemon-balm-shake.webp",
+      "image_alt": "A clear glass holds a creamy pink violet blackberry, hydrated chia, and pecan shake with fine flecks.",
       "ingredients": [
         "pecan",
         "blackberry",
@@ -3412,6 +3484,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright citrus-golden smoothie combining cooked chilled carrot, fresh orange segments, smooth pecan butter, turmeric, ginger, a pinch of black pepper, and oat milk.",
+      "image": "pecan/pecan-smoothies-golden-turmeric-carrot-orange-pecan-smoothie.webp",
+      "image_alt": "A short clear glass holds a vivid golden carrot, orange, and turmeric pecan butter smoothie.",
       "ingredients": [
         "pecan",
         "carrot",
@@ -3496,6 +3570,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Gentle caffeine-free evening smoothie blending chilled brewed chamomile tea with raw soaked pecans, ripe apricots, frozen banana, and a touch of Ceylon cinnamon.",
+      "image": "pecan/pecan-smoothies-chamomile-apricot-pecan-banana-evening-smoothie.webp",
+      "image_alt": "A plain clear glass holds a pale golden smoothie of chamomile, apricot, and blended pecans.",
       "ingredients": [
         "pecan",
         "chamomile",
@@ -3574,6 +3650,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing pale-coral summer shake whipping raw soaked pecans with cold water, ripe cantaloupe, peeled cucumber, fresh spearmint leaves, and a soft Medjool date.",
+      "image": "pecan/pecan-smoothies-cantaloupe-cucumber-spearmint-pecan-gelato-smoothie.webp",
+      "image_alt": "A glass of pale coral cantaloupe, cucumber, and pecan smoothie has a layer of fine froth.",
       "ingredients": [
         "pecan",
         "cantaloupe",
@@ -3653,6 +3731,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Aromatic café-style chai smoothie blending chilled strong black tea with smooth roasted pecan butter, frozen banana, Medjool date, ginger, cinnamon, and clove.",
+      "image": "pecan/pecan-smoothies-spiced-black-tea-chai-pecan-date-smoothie.webp",
+      "image_alt": "A short glass holds a creamy tan black tea chai and pecan butter smoothie with tiny bubbles.",
       "ingredients": [
         "pecan",
         "black tea",
@@ -3744,6 +3824,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Chilled, silky pecan horchata blending lightly toasted soaked pecans with sweet Medjool dates, Ceylon cinnamon, bright orange zest, and a whisper of anise seed before fine-straining.",
+      "image": "pecan/pecan-juices-southern-strained-toasted-pecan-cinnamon-date-horchata.webp",
+      "image_alt": "A clear glass holds creamy toasted pecan and date horchata with visible ice.",
       "ingredients": [
         "pecan",
         "date",
@@ -3824,6 +3906,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing autumn orchard cooler blending soaked raw pecans, crisp sweet apple, fresh ginger, Ceylon cinnamon, and a subtle hint of rosemary, strained crystal-smooth.",
+      "image": "pecan/pecan-juices-pressed-apple-ginger-strained-pecan-orchard-tonic.webp",
+      "image_alt": "A clear glass holds an amber apple, ginger, and pecan tonic poured over ice.",
       "ingredients": [
         "pecan",
         "apple",
@@ -3904,6 +3988,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Chilled spiced tea cooler steeping mild black tea with whole cloves, fresh ginger, and cinnamon, then softened with freshly strained date-sweetened pecan milk.",
+      "image": "pecan/pecan-juices-iced-spiced-black-tea-pecan-clove-cream-cooler.webp",
+      "image_alt": "A clear glass holds iced black tea blended with creamy strained pecan milk.",
       "ingredients": [
         "pecan",
         "black tea",
@@ -3993,6 +4079,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant ruby-rose tonic blending chilled cooked beetroot, raw soaked pecans, fresh ginger, and water, strained smooth and brightened with freshly squeezed sweet orange juice.",
+      "image": "pecan/pecan-juices-ruby-beetroot-orange-strained-pecan-ginger-juice.webp",
+      "image_alt": "A clear glass holds ruby beetroot, orange, and pecan juice with visible ice.",
       "ingredients": [
         "pecan",
         "beetroot",
@@ -4074,6 +4162,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous golden elixir combining cold-pressed carrot juice with freshly strained toasted pecan milk, warming turmeric, fresh ginger, sweet date, and a tiny pinch of black pepper.",
+      "image": "pecan/pecan-juices-golden-carrot-turmeric-strained-pecan-cream-elixir.webp",
+      "image_alt": "A clear glass holds bright golden carrot juice and strained pecan cream over ice.",
       "ingredients": [
         "pecan",
         "carrot",
@@ -4161,6 +4251,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tranquil amber evening tonic blending chilled chamomile tea with soaked raw pecans, sweet apricots, Medjool dates, and a whisper of ginger, then fine-strained completely clear of pulp.",
+      "image": "pecan/pecan-juices-chilled-chamomile-apricot-strained-pecan-silk-tonic.webp",
+      "image_alt": "A clear glass holds a smooth amber chamomile, apricot, and pecan tonic.",
       "ingredients": [
         "pecan",
         "chamomile",
@@ -4242,6 +4334,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ruby-chocolate horchata blending soaked toasted pecans, sweet pitted dark cherries, finely grated 70% dark chocolate, Ceylon cinnamon, and dates, strained completely silky.",
+      "image": "pecan/pecan-juices-dark-cherry-cacao-strained-pecan-horchata.webp",
+      "image_alt": "A clear glass holds smooth cocoa-red cherry and pecan horchata poured over ice.",
       "ingredients": [
         "pecan",
         "cherry",
@@ -4322,6 +4416,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Café-smooth iced pecan latte pouring chilled cold-brew coffee over freshly strained roasted pecan, Medjool date, and Ceylon cinnamon milk.",
+      "image": "pecan/pecan-juices-iced-cold-brew-coffee-strained-pecan-cinnamon-cooler.webp",
+      "image_alt": "Pale pecan milk swirls through dark cold-brew coffee and ice in a clear glass.",
       "ingredients": [
         "pecan",
         "coffee",
@@ -4394,6 +4490,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Pastel-violet botanical agua fresca blending soaked raw pecans, wild blueberries, calming fresh lemon balm leaves, sweet dates, and cinnamon, then strained clear and crisp.",
+      "image": "pecan/pecan-juices-blueberry-lemon-balm-strained-pecan-agua-fresca.webp",
+      "image_alt": "A clear glass holds violet blueberry, lemon balm, and pecan agua fresca over ice.",
       "ingredients": [
         "pecan",
         "blueberry",
@@ -4473,6 +4571,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky pale-peach summer nectar blending raw soaked pecans, ripe cantaloupe, peeled cucumber, fresh sweet basil leaves, and a Medjool date before fine-straining.",
+      "image": "pecan/pecan-juices-cantaloupe-sweet-basil-strained-pecan-melon-nectar.webp",
+      "image_alt": "A clear glass holds pale peach cantaloupe and pecan nectar poured over ice.",
       "ingredients": [
         "pecan",
         "cantaloupe",
