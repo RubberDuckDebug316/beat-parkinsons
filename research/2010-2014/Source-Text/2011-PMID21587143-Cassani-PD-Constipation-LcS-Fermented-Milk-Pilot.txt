@@ -1,13 +1,16 @@
 Title: Use of probiotics for the treatment of constipation in Parkinson's disease patients.
 PMID: 21587143
 First published: 2011
-Authors: Cassani E, Privitera G, Pezzoli G, Pusani C, Madio C, Iorio L
+Authors: Cassani E, Privitera G, Pezzoli G, Pusani C, Madio C, Iorio L, Barichella M
 Journal: Minerva gastroenterologica e dietologica
 Source: https://pubmed.ncbi.nlm.nih.gov/21587143/
-Coverage: Local factual extract from verified primary abstract/record (Round 7 review).
+Full-text source: https://popline.org/node/15955.pdf#page=3
+Coverage: Original abstract and factual extract from full-text Methods and Results (pp. 118–120, Table II on p. 119).
 
 Primary Abstract:
 The aim of this paper was to assess the effects of milk fermented with the probiotic strain Lactobacillus casei Shirota on constipation in Parkinson's disease patients. Constipation is a common secondary symptom in patients suffering from Parkinson's Disease (PD), generally treated with dietary therapy, soluble fiber supplements and macrogol laxatives without sodium sulfate. There are no studies on the use of probiotics in the treatment of constipation in these patients. The effects of the administration of Lactobacillus casei Shirota on gastrointestinal symptoms have been assessed in two randomized controlled trials on patients suffering from chronic constipation. Forty PD patients suffering from constipation according to Rome III criteria were recruited. We compared the characteristic of intestinal function during two periods with different treatments: in the first week the patients treated constipation only with dietetic therapy; in the following 5 weeks the patients treated constipation not only with dietetic therapy, but also taking a 65 mL fermented milk drink containing 6.5×109 CFU of Lactobacilus casei Shirota daily.They completed a daily diary for 6 weeks, recording details related to their intestinal function. After probiotic intake we observed a statistically significant increase in the number of days per week in which stools were of normal consistency (P<0.01) and significant reductions in the number of days per week in which patients felt bloated (P<0.01), experienced abdominal pain (P<0.01) and sensation of incomplete emptying (P<0.01). This pilot study showed that a regular intake of probiotics can significantly improve stool consistency and bowel habits in Parkinson's disease patients.
 
-Verified Round 7 Primary Facts & Critical Appraisal:
-Open-label single-arm before-and-after pilot study in 40 PD patients with Rome III constipation: week 1 dietetic therapy alone followed by 5 weeks of dietetic therapy plus 65 mL/day fermented milk drink containing 6.5x10^9 CFU Lactobacillus casei Shirota. Reported improved days with normal stool consistency, bloating, abdominal pain, and incomplete emptying (all p<0.01 vs week 1). Limitations: uncontrolled single-arm before-after design, concurrent dietetic therapy, single-strain LcS drink rather than plain starter yogurt.
+Verified Primary Facts and Critical Appraisal:
+All 40 participants with Parkinson’s disease and Rome III constipation completed six weeks of daily diaries. Week 1 used dietary therapy alone. During weeks 2–6, participants continued dietary therapy and added 65 mL/day of fermented milk containing 6.5 × 10^9 CFU of Lactobacillus casei Shirota. There was no separate control group.
+
+Table II compares week 1 with week 6. Mean bowel movements per week were 4.75 (SD 2.59) and 4.93 (SD 1.85), respectively. Mean days per week without a bowel movement were 2.85 (SD 1.64) and 2.13 (SD 1.71). Both differences were statistically nonsignificant. Days with normal stool consistency increased, and days with bloating, abdominal pain, and incomplete emptying decreased (all p<0.01). The before-and-after design limits attribution to the added single-strain fermented-milk drink, and the formulation limits transfer to plain starter yogurt.
