@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Velvety cinnamon rolled oats simmered in oat milk and crowned with sparkling fresh pomegranate arils, shelled pistachios, and warm maple-almond oil.",
+      "image": "pomegranate-arils/pomegranate-arils-breakfast-cinnamon-oats-pistachio.webp",
+      "image_alt": "Warm cinnamon oat porridge is topped with glossy ruby pomegranate arils and finely crushed pistachios.",
       "ingredients": [
         "pomegranate arils",
         "oats",
@@ -96,6 +98,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Warm nutty buckwheat porridge simmered with chopped Medjool dates and cardamom, topped with juicy pomegranate arils, sliced almonds, and walnut oil.",
+      "image": "pomegranate-arils/pomegranate-arils-breakfast-buckwheat-date-rose-bowl.webp",
+      "image_alt": "Tender buckwheat porridge with chopped dates is topped with sliced almonds and a scatter of pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "buckwheat groats",
@@ -182,6 +186,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool, creamy dairy-free parfait layering unsweetened coconut yogurt, vanilla chia seed gel, wild blueberries, ruby pomegranate arils, and toasted pumpkin seeds.",
+      "image": "pomegranate-arils/pomegranate-arils-breakfast-coconut-yogurt-chia-parfait.webp",
+      "image_alt": "A clear glass layers coconut yogurt, chia pudding, blueberries, and pomegranate under toasted pumpkin seeds.",
       "ingredients": [
         "pomegranate arils",
         "coconut yogurt",
@@ -267,6 +273,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Hearty cooked pearl barley warmed in fragrant sweet orange juice and oat milk with toasted pecans, cinnamon, and generous jewels of pomegranate arils.",
+      "image": "pomegranate-arils/pomegranate-arils-breakfast-orange-cardamom-barley.webp",
+      "image_alt": "Creamy orange scented pearl barley porridge is sprinkled with toasted chopped pecans and pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "barley",
@@ -352,6 +360,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Crisp whole-grain toast spread with creamy sesame tahini, layered with soft banana coins, pomegranate arils, Ceylon cinnamon, and a drizzle of honey.",
+      "image": "pomegranate-arils/pomegranate-arils-breakfast-tahini-banana-pomegranate-toast.webp",
+      "image_alt": "Whole grain toast with tahini and banana slices is topped with pomegranate arils, cinnamon, and honey.",
       "ingredients": [
         "pomegranate arils",
         "whole grain bread",
@@ -431,6 +441,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Cake-soft baked dark cocoa rolled oats sweetened naturally with mashed banana and baked in oven-safe bowls, topped warm with pomegranate arils and walnuts.",
+      "image": "pomegranate-arils/pomegranate-arils-breakfast-cocoa-oat-baked-cups.webp",
+      "image_alt": "A dark chocolate baked oatmeal square is topped with walnut pieces and fresh ruby pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "oats",
@@ -525,6 +537,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Savory golden skillet sautéing pre-diced butternut squash, cumin-spiced chickpeas, baby spinach, and olive oil, brightened off-heat with pomegranate arils and cilantro.",
+      "image": "pomegranate-arils/pomegranate-arils-breakfast-savory-chickpea-pomegranate-hash.webp",
+      "image_alt": "Cooked butternut squash, chickpeas, and wilted spinach are topped with chopped cilantro and fresh pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "chickpeas",
@@ -616,6 +630,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fluffy cooked quinoa simmered with tender diced Honeycrisp apple, Ceylon cinnamon, and almond milk, finished with walnut oil and bright pomegranate arils.",
+      "image": "pomegranate-arils/pomegranate-arils-breakfast-apple-walnut-quinoa-bowl.webp",
+      "image_alt": "Creamy cinnamon quinoa with tender diced apples is topped with chopped walnuts and ruby pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "quinoa",
@@ -700,6 +716,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Golden oat-and-almond waffles topped with a quick warm citrus syrup studded with bursting ruby pomegranate arils and cinnamon.",
+      "image": "pomegranate-arils/pomegranate-arils-breakfast-almond-waffles-pomegranate-syrup.webp",
+      "image_alt": "A crisp golden waffle holds warm orange and pomegranate compote spooned into its pockets.",
       "ingredients": [
         "pomegranate arils",
         "oats",
@@ -795,6 +813,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Fragrant Persian-inspired breakfast rice simmered in golden saffron oat milk and rose-free cardamom, topped with pomegranate arils and toasted almonds.",
+      "image": "pomegranate-arils/pomegranate-arils-breakfast-brown-rice-pudding-saffron.webp",
+      "image_alt": "Creamy golden saffron brown rice porridge is topped with ruby pomegranate arils and toasted sliced almonds.",
       "ingredients": [
         "pomegranate arils",
         "brown rice",
@@ -879,6 +899,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant no-cook lunch salad combining tender vacuum-steamed beetroot, peppery baby arugula, ruby pomegranate arils, toasted walnuts, and balsamic-walnut oil vinaigrette.",
+      "image": "pomegranate-arils/pomegranate-arils-lunch-arugula-beetroot-pomegranate-salad.webp",
+      "image_alt": "Roasted beetroot wedges and baby arugula are topped with toasted walnuts and fresh pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "beetroot",
@@ -964,6 +986,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Herb-laden chilled pearl barley salad overflowing with snipped cilantro, spearmint, diced cucumber, sumac, olive oil, and gleaming pomegranate arils.",
+      "image": "pomegranate-arils/pomegranate-arils-lunch-persian-herb-barley-tabbouleh.webp",
+      "image_alt": "Pearl barley tabbouleh is tossed with diced cucumber, fresh cilantro, spearmint, and glossy pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "barley",
@@ -1057,6 +1081,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Sweet cumin-roasted baby carrots and golden chickpeas piled over creamy lemon-garlic tahini and finished with fresh pomegranate arils and cilantro.",
+      "image": "pomegranate-arils/pomegranate-arils-lunch-roasted-carrot-chickpea-tahini.webp",
+      "image_alt": "Cumin roasted carrots and crisp chickpeas sit on lemon tahini with pomegranate arils and chopped cilantro.",
       "ingredients": [
         "pomegranate arils",
         "carrot",
@@ -1152,6 +1178,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky lemon-olive-oil massaged kale tossed with crisp Honeycrisp apple slices, roasted pecans, ruby pomegranate arils, and tangy apple cider vinaigrette.",
+      "image": "pomegranate-arils/pomegranate-arils-lunch-kale-apple-pecan-harvest-bowl.webp",
+      "image_alt": "Glossy massaged kale is tossed with thin apple slices, toasted pecans, and fresh pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "kale",
@@ -1244,6 +1272,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sicilian-inspired winter crunch salad pairing sweet navel orange segments, crisp celery stalks, thinly sliced fennel bulb, toasted almonds, and pomegranate arils.",
+      "image": "pomegranate-arils/pomegranate-arils-lunch-shaved-fennel-orange-celery-salad.webp",
+      "image_alt": "Shaved fennel and celery over orange rounds are topped with pomegranate arils, fennel fronds, and sliced almonds.",
       "ingredients": [
         "pomegranate arils",
         "orange",
@@ -1331,6 +1361,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Comforting autumn grain bowl tossing caramelized cubed butternut squash, warm farro, olive-oil crisped sage leaves, pumpkin seeds, and fresh pomegranate arils.",
+      "image": "pomegranate-arils/pomegranate-arils-lunch-warm-squash-farro-sage-bowl.webp",
+      "image_alt": "Warm farro is tossed with roasted butternut squash and crisp sage under pumpkin seeds and pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "butternut squash",
@@ -1416,6 +1448,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Protein-rich no-cook bowl uniting tender cooked black lentils, crisp diced cucumber, fresh spearmint, toasted cumin seed, and juicy pomegranate arils.",
+      "image": "pomegranate-arils/pomegranate-arils-lunch-cucumber-mint-lentil-salad.webp",
+      "image_alt": "Diced cucumber and glossy black lentils are tossed with fresh spearmint and scattered pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "black lentils",
@@ -1500,6 +1534,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soft whole-grain flatbread wraps layered with lemon-tahini spread, sumac-tossed shredded chicken, crisp baby arugula, cucumber, and bursts of pomegranate arils.",
+      "image": "pomegranate-arils/pomegranate-arils-lunch-shredded-chicken-pomegranate-wraps.webp",
+      "image_alt": "Two cut flatbread wrap halves show sumac chicken, arugula, cucumber sticks, and fresh pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "chicken",
@@ -1592,6 +1628,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Bright green roasted broccoli florets tossed with warm fluffy quinoa, garlic-lemon olive oil, toasted pumpkin seeds, and sparkling pomegranate arils.",
+      "image": "pomegranate-arils/pomegranate-arils-lunch-broccoli-quinoa-pumpkin-seed.webp",
+      "image_alt": "Charred broccoli and warm quinoa are topped with green pumpkin seeds and ruby pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "broccoli",
@@ -1678,6 +1716,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Velvety golden cauliflower and sweet carrot soup spiced with turmeric, ginger, and black pepper, finished in the bowl with ruby pomegranate arils and olive oil.",
+      "image": "pomegranate-arils/pomegranate-arils-lunch-golden-cauliflower-turmeric-soup.webp",
+      "image_alt": "A smooth golden cauliflower and carrot soup is topped with olive oil and bright pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "cauliflower",
@@ -1778,6 +1818,8 @@
       "cook_minutes": 28,
       "servings": 4,
       "summary": "Velvety braised chicken thighs simmered in a rich toasted ground walnut, crushed pomegranate aril, cinnamon, and turmeric sauce served over brown rice.",
+      "image": "pomegranate-arils/pomegranate-arils-dinner-fesenjan-walnut-chicken-stew.webp",
+      "image_alt": "Tender chicken in dark walnut and pomegranate sauce is served over brown rice scattered with fresh arils.",
       "ingredients": [
         "pomegranate arils",
         "chicken",
@@ -1880,6 +1922,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender slow-baked salmon fillets brightened by a sparkling no-cook salsa of ruby pomegranate arils, sweet orange segments, fresh cilantro, and olive oil.",
+      "image": "pomegranate-arils/pomegranate-arils-dinner-herb-salmon-pomegranate-salsa.webp",
+      "image_alt": "A baked salmon fillet is topped with a bright salsa of pomegranate arils, diced orange, and cilantro.",
       "ingredients": [
         "pomegranate arils",
         "salmon",
@@ -1975,6 +2019,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Fragrant one-skillet brown rice pilaf studded with sweet bell pepper, hearty chickpeas, warm coriander, toasted almonds, and bright fresh pomegranate arils.",
+      "image": "pomegranate-arils/pomegranate-arils-dinner-moroccan-chickpea-eggplant-pilaf.webp",
+      "image_alt": "Brown rice pilaf with chickpeas and diced bell peppers is topped with sliced almonds and pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "chickpeas",
@@ -2075,6 +2121,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Caramelized halved Brussels sprouts and savory maple-balsamic tempeh cubes roasted crisp on one pan, finished with pecans and ruby pomegranate arils.",
+      "image": "pomegranate-arils/pomegranate-arils-dinner-roasted-brussels-tempeh-maple.webp",
+      "image_alt": "Roasted Brussels sprouts and glazed tempeh cubes are tossed with chopped pecans and glossy pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "brussels sprouts",
@@ -2168,6 +2216,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Juicy oven-baked ground turkey meatballs seasoned with sumac, coriander, and finely grated carrot, served over warm olive-oil pearl barley and fresh pomegranate arils.",
+      "image": "pomegranate-arils/pomegranate-arils-dinner-sumac-turkey-meatballs-barley.webp",
+      "image_alt": "Golden turkey meatballs rest on warm pearl barley with chopped cilantro and scattered pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "turkey",
@@ -2270,6 +2320,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Sweet halved red bell peppers roasted tender around a savory filling of toasted buckwheat groats, golden button mushrooms, thyme, pine nuts, and ruby pomegranate arils.",
+      "image": "pomegranate-arils/pomegranate-arils-dinner-stuffed-bell-peppers-buckwheat.webp",
+      "image_alt": "Two roasted pepper halves are stuffed with buckwheat, browned mushrooms, and pine nuts under pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "bell pepper",
@@ -2364,6 +2416,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Plump olive-oil seared shrimp scented with garlic and bright lemon juice tossed over warm farro, softly wilted arugula, and sparkling pomegranate arils.",
+      "image": "pomegranate-arils/pomegranate-arils-dinner-garlicky-shrimp-arugula-farro.webp",
+      "image_alt": "Pink garlic seared shrimp rest on warm farro and wilted arugula with scattered ruby pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "shrimp",
@@ -2459,6 +2513,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Savory coriander-crusted beef strips quickly seared with sweet pre-steamed beetroot wedges, fresh thyme, balsamic glaze, and crisp pomegranate arils.",
+      "image": "pomegranate-arils/pomegranate-arils-dinner-coriander-beef-beetroot-skillet.webp",
+      "image_alt": "Tender beef strips, beetroot wedges, and softened red onion are glazed and topped with fresh pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "beef",
@@ -2553,6 +2609,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Golden sheet-pan cubes of cumin-spiced tofu and caramelized butternut squash drizzled with velvety lemon-tahini and scattered with pomegranate arils and pistachios.",
+      "image": "pomegranate-arils/pomegranate-arils-dinner-spiced-tofu-butternut-tahini.webp",
+      "image_alt": "Roasted tofu and butternut squash cubes are drizzled with lemon tahini and topped with pistachios and pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "tofu",
@@ -2647,6 +2705,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky oven-baked rainbow trout scented with fresh rosemary and lemon, served beneath a warm olive-oil relish of tender celery stalk, fennel, and ruby pomegranate arils.",
+      "image": "pomegranate-arils/pomegranate-arils-dinner-rosemary-trout-celery-fennel.webp",
+      "image_alt": "A baked rainbow trout fillet is topped with tender celery and fennel relish studded with pomegranate arils.",
       "ingredients": [
         "pomegranate arils",
         "trout",
@@ -2734,6 +2794,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep purple antioxidant smoothie uniting fresh pomegranate arils, frozen wild blueberries, ripe banana, oat milk, and cold-pressed flaxseed oil.",
+      "image": "pomegranate-arils/pomegranate-arils-smoothies-blueberry-banana-pomegranate.webp",
+      "image_alt": "A tall clear glass holds a thick purple blueberry, banana, and pomegranate smoothie with a frothy surface.",
       "ingredients": [
         "pomegranate arils",
         "blueberry",
@@ -2811,6 +2873,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luxurious dairy-free cocoa smoothie pairing freshly strained pomegranate aril juice with frozen dark cherries, unsweetened dark cocoa, Medjool date, and almond milk.",
+      "image": "pomegranate-arils/pomegranate-arils-smoothies-cherry-dark-chocolate-velvet.webp",
+      "image_alt": "A clear tumbler holds a smooth dark chocolate brown cherry and pomegranate smoothie with fine natural froth.",
       "ingredients": [
         "pomegranate arils",
         "cherry",
@@ -2888,6 +2952,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Energizing crimson blend of pre-steamed beetroot, fresh pomegranate arils, crisp Honeycrisp apple, grated ginger, lemon juice, and cold water.",
+      "image": "pomegranate-arils/pomegranate-arils-smoothies-beetroot-ginger-pomegranate.webp",
+      "image_alt": "Deep ruby steamed beetroot, apple, ginger, and pomegranate smoothie fills a clear tumbler with fine foam.",
       "ingredients": [
         "pomegranate arils",
         "beetroot",
@@ -2967,6 +3033,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Satisfying fiber-rich pink smoothie combining fresh pomegranate arils, frozen raspberries, finely milled rolled oats, creamy almond butter, and almond milk.",
+      "image": "pomegranate-arils/pomegranate-arils-smoothies-raspberry-oat-almond-bliss.webp",
+      "image_alt": "A glass of creamy bright pink raspberry, oat, and pomegranate smoothie has a lightly frothy top.",
       "ingredients": [
         "pomegranate arils",
         "raspberry",
@@ -3043,6 +3111,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous coral smoothie pairing sweet navel orange, tender steamed carrots, fresh pomegranate arils, ground turmeric, black pepper, and olive oil.",
+      "image": "pomegranate-arils/pomegranate-arils-smoothies-orange-carrot-turmeric-glow.webp",
+      "image_alt": "A plain clear glass holds a bright orange, carrot, turmeric, and pomegranate smoothie with fine foam.",
       "ingredients": [
         "pomegranate arils",
         "orange",
@@ -3128,6 +3198,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush velvety green smoothie blending tender baby spinach, creamy ripe avocado, frozen banana, freshly strained pomegranate arils, and chilled oat milk.",
+      "image": "pomegranate-arils/pomegranate-arils-smoothies-spinach-avocado-pomegranate.webp",
+      "image_alt": "A clear glass holds a smooth emerald spinach, avocado, banana, and pomegranate smoothie on neutral stone.",
       "ingredients": [
         "pomegranate arils",
         "spinach",
@@ -3205,6 +3277,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Thick berry-rich shake combining fresh pomegranate arils, frozen blackberries, chia seeds, creamy coconut yogurt, unsweetened almond milk, and walnut oil.",
+      "image": "pomegranate-arils/pomegranate-arils-smoothies-blackberry-chia-walnut-oil.webp",
+      "image_alt": "A short clear glass holds a thick deep purple blackberry, chia, and pomegranate smoothie.",
       "ingredients": [
         "pomegranate arils",
         "blackberry",
@@ -3281,6 +3355,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Fragrant jewel-pink smoothie blending fresh pomegranate arils, shelled pistachios, sweet Medjool date, Ceylon cinnamon, cardamom, and creamy oat milk.",
+      "image": "pomegranate-arils/pomegranate-arils-smoothies-date-cinnamon-pistachio-cream.webp",
+      "image_alt": "A glass of pale dusky pink pomegranate, date, and pistachio smoothie has a lightly frothy surface.",
       "ingredients": [
         "pomegranate arils",
         "pistachio",
@@ -3364,6 +3440,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ultra-hydrating summer cooler blending chilled ripe cantaloupe cubes, fresh pomegranate arils, crisp spearmint leaves, lime juice, and coconut water.",
+      "image": "pomegranate-arils/pomegranate-arils-smoothies-cantaloupe-mint-coconut-cool.webp",
+      "image_alt": "A clear glass holds a bright coral cantaloupe, coconut water, and pomegranate smoothie with fine foam.",
       "ingredients": [
         "pomegranate arils",
         "cantaloupe",
@@ -3440,6 +3518,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety sunset-colored smoothie blending soft ripe apricots, raw cashews, fresh pomegranate arils, grated ginger, sweet orange juice, and almond milk.",
+      "image": "pomegranate-arils/pomegranate-arils-smoothies-apricot-ginger-cashew-silk.webp",
+      "image_alt": "A clear glass holds a smooth sunset pink apricot, cashew, ginger, and pomegranate smoothie.",
       "ingredients": [
         "pomegranate arils",
         "apricot",
@@ -3518,6 +3598,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant ruby-amber morning juice pulsing fresh pomegranate arils with sweet orange juice and fresh ginger, strained crisp and crystal-clear over ice.",
+      "image": "pomegranate-arils/pomegranate-arils-juices-pure-pomegranate-orange-press.webp",
+      "image_alt": "A clear glass holds a ruby-red pomegranate and orange press with visible ice.",
       "ingredients": [
         "pomegranate arils",
         "orange",
@@ -3588,6 +3670,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep crimson juice pressing fresh pomegranate arils alongside sweet carrots, earthy beetroot, Honeycrisp apple, and bright lemon.",
+      "image": "pomegranate-arils/pomegranate-arils-juices-ruby-beet-carrot-pomegranate.webp",
+      "image_alt": "A clear glass holds deep crimson beetroot, carrot, and pomegranate juice over ice.",
       "ingredients": [
         "pomegranate arils",
         "beetroot",
@@ -3668,6 +3752,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cooling ruby-blush garden tonic combining pressed pomegranate arils with crisp seedless cucumber, hydrating celery stalk, fresh lemon, and mint.",
+      "image": "pomegranate-arils/pomegranate-arils-juices-cucumber-celery-pomegranate-cooler.webp",
+      "image_alt": "A clear glass holds a rosy pomegranate and cucumber refresher poured over ice.",
       "ingredients": [
         "pomegranate arils",
         "cucumber",
@@ -3746,6 +3832,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp autumn refresher uniting freshly pressed pomegranate arils, unfiltered Honeycrisp apple juice, pure cranberry juice, cinnamon-infused water, and sparkling water.",
+      "image": "pomegranate-arils/pomegranate-arils-juices-cranberry-apple-cinnamon-spritz.webp",
+      "image_alt": "A clear glass holds ruby cranberry and pomegranate tonic with ice and a cinnamon stick.",
       "ingredients": [
         "pomegranate arils",
         "apple",
@@ -3824,6 +3912,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Effortless bright pink cooler pulsing chilled seedless watermelon, fresh pomegranate arils, sweet basil leaves, and lime juice, strained clean over ice.",
+      "image": "pomegranate-arils/pomegranate-arils-juices-watermelon-basil-pomegranate.webp",
+      "image_alt": "A clear glass holds vivid pink watermelon and pomegranate juice over ice.",
       "ingredients": [
         "pomegranate arils",
         "watermelon",
@@ -3894,6 +3984,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Botanical garnet spritzer combining strained fresh pomegranate aril juice, pure tart cherry juice, a clapped sprig of rosemary, orange peel, and sparkling water.",
+      "image": "pomegranate-arils/pomegranate-arils-juices-cherry-rosemary-sparkling-press.webp",
+      "image_alt": "An iced garnet cherry and pomegranate spritzer holds a rosemary sprig and orange peel twist.",
       "ingredients": [
         "pomegranate arils",
         "cherry",
@@ -3972,6 +4064,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Concentrated jewel-colored wellness tonic uniting freshly strained pomegranate aril juice with zesty lemon, fresh ginger, golden turmeric, and black pepper.",
+      "image": "pomegranate-arils/pomegranate-arils-juices-turmeric-lemon-ginger-shot.webp",
+      "image_alt": "A small clear glass holds ruby pomegranate and turmeric juice with orange froth.",
       "ingredients": [
         "pomegranate arils",
         "lemon",
@@ -4050,6 +4144,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Polyphenol-rich dark purple juice uniting freshly pulsed pomegranate arils, wild blueberries, pure Concord grape juice, lemon zest, and chilled water.",
+      "image": "pomegranate-arils/pomegranate-arils-juices-grape-blueberry-pomegranate-elixir.webp",
+      "image_alt": "A clear glass holds deep purple grape, blueberry, and pomegranate juice with bright berry froth.",
       "ingredients": [
         "pomegranate arils",
         "blueberry",
@@ -4127,6 +4223,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Caffeine-free jewel-red iced brew pairing strong chilled South African red rooibos tea with freshly strained pomegranate aril juice and sweet orange.",
+      "image": "pomegranate-arils/pomegranate-arils-juices-rooibos-pomegranate-iced-brew.webp",
+      "image_alt": "A tall clear glass holds red rooibos and pomegranate cooler poured over ice.",
       "ingredients": [
         "pomegranate arils",
         "rooibos",
@@ -4199,6 +4297,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Soothing rose-gold afternoon juice pairing chilled cantaloupe melon, freshly strained pomegranate arils, fragrant bruised lemon balm, and a squeeze of lemon.",
+      "image": "pomegranate-arils/pomegranate-arils-juices-cantaloupe-lemon-balm-pomegranate.webp",
+      "image_alt": "A clear glass holds rose-gold cantaloupe and pomegranate juice with floating lemon balm leaves and ice.",
       "ingredients": [
         "pomegranate arils",
         "cantaloupe",

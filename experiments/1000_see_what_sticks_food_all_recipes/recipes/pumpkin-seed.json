@@ -11,6 +11,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Velvety autumn rolled oats simmered with mashed butternut squash, Ceylon cinnamon, ginger, chia seeds, smooth green pumpkin seed butter, and pumpkin seed oil.",
+      "image": "pumpkin-seed/pumpkin-seed-breakfast-spiced-butternut-pepita-butter-oats.webp",
+      "image_alt": "Warm butternut squash oats are topped with finely crushed pepitas and a swirl of roasted pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed",
         "oats",
@@ -103,6 +105,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead chilled morning pudding whisking smooth pumpkin seed butter into cinnamon oat milk with chia seeds, mashed ripe banana, wild blueberries, and flaxseed oil.",
+      "image": "pumpkin-seed/pumpkin-seed-breakfast-emerald-pepita-blueberry-chia-pudding.webp",
+      "image_alt": "Green pepita butter chia pudding is topped with wild blueberries, ground pepitas, and flaxseed oil.",
       "ingredients": [
         "pumpkin seed",
         "chia seed",
@@ -189,6 +193,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Egg-free savory Mexican-inspired morning skillet folding lightly smashed chickpeas, diced red bell pepper, cumin, turmeric, baby arugula, lime, and finely crushed toasted pepitas.",
+      "image": "pumpkin-seed/pumpkin-seed-breakfast-savory-mexican-chickpea-bell-pepper-pepita-skillet.webp",
+      "image_alt": "Lightly smashed chickpeas, diced peppers, and wilted arugula are topped with cilantro and crushed toasted pepitas.",
       "ingredients": [
         "pumpkin seed",
         "chickpeas",
@@ -292,6 +298,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Naturally egg-free, nut-free silver-dollar pancakes whisked from finely milled raw pumpkin seeds, oat flour, grated sweet apple, soaked chia binder, cinnamon, and crushed blackberries.",
+      "image": "pumpkin-seed/pumpkin-seed-breakfast-pepita-meal-grated-apple-ginger-pancakes.webp",
+      "image_alt": "Golden pumpkin-seed and grated apple pancakes are topped with a spoonful of lightly mashed blackberries.",
       "ingredients": [
         "pumpkin seed",
         "oats",
@@ -398,6 +406,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Comforting gluten-free morning porridge simmering toasted buckwheat groats in almond milk with diced apricots, cinnamon, a pinch of clove, pumpkin seed oil, and crushed pepitas.",
+      "image": "pumpkin-seed/pumpkin-seed-breakfast-buckwheat-apricot-clove-pepita-porridge.webp",
+      "image_alt": "Warm buckwheat porridge holds diced apricots and is finished with crushed pepitas and roasted pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed",
         "buckwheat groats",
@@ -485,6 +495,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Fresh savory morning toast spreading silky blended pumpkin-seed, cilantro, and lemon crema on soft whole-grain bread layered with thinly sliced peeled cucumber and baby arugula.",
+      "image": "pumpkin-seed/pumpkin-seed-breakfast-creamy-pepita-cilantro-toast-cucumber-arugula.webp",
+      "image_alt": "Whole-grain toast spread with cilantro and pepita crema is topped with thin cucumber slices and arugula.",
       "ingredients": [
         "pumpkin seed",
         "cilantro",
@@ -579,6 +591,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Tender make-ahead breakfast squares baking rolled oats, mashed banana, finely milled pumpkin seeds, juicy blackberries, chia seeds, Ceylon cinnamon, and oat milk until custardy.",
+      "image": "pumpkin-seed/pumpkin-seed-breakfast-baked-blackberry-cinnamon-pepita-oat-squares.webp",
+      "image_alt": "A square of baked oatmeal is studded with blackberries and scattered with ground pumpkin seeds.",
       "ingredients": [
         "pumpkin seed",
         "oats",
@@ -672,6 +686,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Soothing savory morning rice porridge simmering cooked brown rice in vegetable broth with golden sautéed button mushrooms, fresh sage, black pepper, and finely crushed toasted pepitas.",
+      "image": "pumpkin-seed/pumpkin-seed-breakfast-savory-brown-rice-mushroom-sage-pepita-congee.webp",
+      "image_alt": "Sautéed button mushrooms and sage fill savory brown rice congee topped with crushed toasted pepitas.",
       "ingredients": [
         "pumpkin seed",
         "brown rice",
@@ -759,6 +775,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Hearty warm breakfast bowl simmering cooked pearl barley in oat milk with plumped ruby cranberries, mashed banana, fresh ginger, cinnamon, and smooth pumpkin seed butter.",
+      "image": "pumpkin-seed/pumpkin-seed-breakfast-cranberry-banana-ginger-pepita-barley-bowl.webp",
+      "image_alt": "Warm pearl barley porridge holds plump cranberries beneath a topping of finely crushed pepitas.",
       "ingredients": [
         "pumpkin seed",
         "barley",
@@ -846,6 +864,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing no-cook breakfast layering sweet whipped raw pumpkin-seed date cream with ripe diced cantaloupe, fresh raspberries, pre-soaked chia seeds, and garden lemon balm.",
+      "image": "pumpkin-seed/pumpkin-seed-breakfast-chilled-cantaloupe-raspberry-pepita-cream-bowl.webp",
+      "image_alt": "Diced cantaloupe, raspberries, and lemon balm ribbons sit over chilled whipped pumpkin-seed cream.",
       "ingredients": [
         "pumpkin seed",
         "oat milk",
@@ -935,6 +955,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Inspired by classic Maya sikil pak, blending toasted pumpkin seeds with roasted red bell pepper, fresh cilantro, lime juice, cumin, garlic, and olive oil alongside warm soft bread and cucumber.",
+      "image": "pumpkin-seed/pumpkin-seed-lunch-yucatan-sikil-pak-roasted-pepper-pepita-dip.webp",
+      "image_alt": "Terracotta-colored roasted pepper and pumpkin-seed dip is served with soft whole-grain bread and peeled cucumber slices.",
       "ingredients": [
         "pumpkin seed",
         "bell pepper",
@@ -1037,6 +1059,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Classic Austrian-inspired golden soup simmering sweet butternut squash, carrot, onion, and fresh ginger with raw pumpkin seeds until blended creamy and finished with dark-green pumpkin seed oil.",
+      "image": "pumpkin-seed/pumpkin-seed-lunch-styrian-velvet-butternut-ginger-pepita-soup.webp",
+      "image_alt": "A bowl of smooth golden butternut squash and ginger soup is finished with dark green pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed",
         "butternut squash",
@@ -1131,6 +1155,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Vibrant nut-free pesto pulsing toasted pumpkin seeds, fresh cilantro, lime, garlic, and olive oil, folded warmly over tender buckwheat groats and fork-soft steamed broccoli.",
+      "image": "pumpkin-seed/pumpkin-seed-lunch-cilantro-lime-pepita-pesto-broccoli-buckwheat.webp",
+      "image_alt": "Warm buckwheat groats and tender steamed broccoli are tossed in green cilantro and pepita pesto.",
       "ingredients": [
         "pumpkin seed",
         "cilantro",
@@ -1224,6 +1250,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Colorful midday grain bowl tossing tender diced beetroot, sweet orange segments, baby arugula, warm pearl barley, cumin, pumpkin seed oil, and finely crushed toasted pepitas.",
+      "image": "pumpkin-seed/pumpkin-seed-lunch-roasted-beetroot-orange-arugula-pepita-barley-salad.webp",
+      "image_alt": "Pearl barley, diced beetroot, arugula, and orange segments are tossed with finely crushed toasted pepitas.",
       "ingredients": [
         "pumpkin seed",
         "beetroot",
@@ -1318,6 +1346,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Luminous spring bisque simmering trimmed asparagus, celery stalk, fresh thyme, and raw pepitas in vegetable broth, then puréed smooth with bright lemon juice.",
+      "image": "pumpkin-seed/pumpkin-seed-lunch-creamy-asparagus-celery-blended-pepita-bisque.webp",
+      "image_alt": "A shallow ceramic bowl holds a silky green purée of asparagus, celery, and pumpkin seeds.",
       "ingredients": [
         "pumpkin seed",
         "asparagus",
@@ -1412,6 +1442,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Cozy spiced midday bowl combining fork-tender cumin-coriander carrots, warm chickpeas, baby arugula, lemon-olive oil dressing, and fragrant finely crushed toasted pepitas.",
+      "image": "pumpkin-seed/pumpkin-seed-lunch-warm-chickpea-roasted-carrot-cumin-pepita-bowl.webp",
+      "image_alt": "Roasted carrots, tender chickpeas, and wilted arugula are topped with finely crushed toasted pepitas.",
       "ingredients": [
         "pumpkin seed",
         "chickpeas",
@@ -1505,6 +1537,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing no-cook summer green soup blending soaked raw pumpkin seeds with peeled English cucumber, fresh spearmint, aromatic shiso leaves, garlic, lime, and olive oil.",
+      "image": "pumpkin-seed/pumpkin-seed-lunch-chilled-cucumber-shiso-spearmint-pepita-soup.webp",
+      "image_alt": "A pale green chilled cucumber and pumpkin-seed soup fills a shallow ceramic bowl.",
       "ingredients": [
         "pumpkin seed",
         "cucumber",
@@ -1597,6 +1631,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Autumnal lunch skillet folding tender shaved Brussels sprouts, finely diced sweet apple, fresh sage, warm brown rice, pumpkin seed oil, and finely crushed toasted pepitas.",
+      "image": "pumpkin-seed/pumpkin-seed-lunch-brussels-apple-sage-brown-rice-pepita-salad.webp",
+      "image_alt": "Warm brown rice is tossed with shaved Brussels sprouts, diced apple, sage, and crushed pepitas.",
       "ingredients": [
         "pumpkin seed",
         "brussels sprouts",
@@ -1691,6 +1727,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook Mediterranean wrap spreading velvety garlic-rosemary pumpkin seed cream across soft whole-grain flatbread layered with chopped artichoke hearts, roasted bell pepper, and arugula.",
+      "image": "pumpkin-seed/pumpkin-seed-lunch-mediterranean-artichoke-bell-pepper-rosemary-pepita-wrap.webp",
+      "image_alt": "Two diagonal flatbread wrap halves show artichokes, roasted red pepper, arugula, and rosemary pepita cream.",
       "ingredients": [
         "pumpkin seed",
         "artichoke",
@@ -1794,6 +1832,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Soothing golden-jade comfort soup simmering sweet carrot, celery stalk, fresh celery leaves, golden turmeric, black pepper, and raw pumpkin seeds in broth until satin-smooth.",
+      "image": "pumpkin-seed/pumpkin-seed-lunch-golden-turmeric-celery-leaf-pepita-broth-soup.webp",
+      "image_alt": "A plain ceramic bowl holds a smooth golden turmeric, carrot, and pumpkin-seed soup.",
       "ingredients": [
         "pumpkin seed",
         "carrot",
@@ -1887,6 +1927,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Beloved Mesoamerican emerald sauce blending toasted pumpkin seeds, fresh cilantro, cumin, garlic, lime, and broth, simmered gently with tender thin-cut chicken breast over brown rice.",
+      "image": "pumpkin-seed/pumpkin-seed-dinner-mexican-pipian-verde-braised-chicken-cilantro.webp",
+      "image_alt": "Thin chicken strips in smooth green pipián pumpkin seed sauce are served over warm brown rice.",
       "ingredients": [
         "pumpkin seed",
         "chicken",
@@ -1987,6 +2029,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky sheet-pan salmon fillets pressed with finely ground toasted pumpkin seeds, ground coriander, garlic, lemon zest, and olive oil, roasted alongside tender trimmed asparagus.",
+      "image": "pumpkin-seed/pumpkin-seed-dinner-herb-crusted-pepita-coriander-baked-salmon.webp",
+      "image_alt": "A baked salmon fillet with a finely ground pepita crust sits beside tender roasted asparagus.",
       "ingredients": [
         "pumpkin seed",
         "salmon",
@@ -2084,6 +2128,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Deeply savory dinner risotto folding golden thyme-sautéed button mushrooms into tender pearl barley swirled with freshly blended raw pumpkin seed cream and cracked black pepper.",
+      "image": "pumpkin-seed/pumpkin-seed-dinner-creamy-mushroom-thyme-pepita-barley-risotto.webp",
+      "image_alt": "Tender pearl barley and sliced button mushrooms are coated in glossy thyme and pumpkin-seed cream.",
       "ingredients": [
         "pumpkin seed",
         "button mushroom",
@@ -2179,6 +2225,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Cozy plant-based mole blending toasted pumpkin seeds, roasted red bell pepper, 70% dark chocolate, cinnamon, cumin, and broth simmered with sweet squash and chickpeas over brown rice.",
+      "image": "pumpkin-seed/pumpkin-seed-dinner-chickpea-butternut-mild-pepita-mole-brown-rice.webp",
+      "image_alt": "Chickpeas and butternut squash in glossy dark pepita mole are ladled over warm brown rice.",
       "ingredients": [
         "pumpkin seed",
         "butternut squash",
@@ -2279,6 +2327,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Soft-baked sweet bell pepper halves brimming with tender buckwheat groats, diced carrots, cumin, black pepper, fresh cilantro, olive oil, and finely crushed toasted pumpkin seeds.",
+      "image": "pumpkin-seed/pumpkin-seed-dinner-buckwheat-stuffed-bell-peppers-cumin-pepitas.webp",
+      "image_alt": "Roasted red and yellow pepper halves are filled with buckwheat, diced carrots, and crushed pepitas.",
       "ingredients": [
         "pumpkin seed",
         "bell pepper",
@@ -2374,6 +2424,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Tender slow-simmered strips of lean beef with sweet carrots, onion, bay leaf, and vegetable broth, enlivened at the table with bright toasted pumpkin-seed, cilantro, and lime gremolata.",
+      "image": "pumpkin-seed/pumpkin-seed-dinner-braised-beef-carrot-bay-leaf-pepita-gremolata.webp",
+      "image_alt": "Thin strips of braised beef and sweet carrots are topped with minced pepita and cilantro gremolata.",
       "ingredients": [
         "pumpkin seed",
         "beef",
@@ -2478,6 +2530,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Aromatic South Indian-inspired golden curry tempering fragrant curry leaves, ginger, turmeric, and coriander in olive oil before simmering broccoli in thick blended pepita cream.",
+      "image": "pumpkin-seed/pumpkin-seed-dinner-golden-curry-leaf-broccoli-pepita-cream-curry.webp",
+      "image_alt": "Broccoli florets in golden pumpkin-seed cream curry are ladled over a bed of brown rice.",
       "ingredients": [
         "pumpkin seed",
         "broccoli",
@@ -2585,6 +2639,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Caramelized autumn sheet-pan dinner spooning velvety whipped raw pumpkin-seed, garlic, and sage crema beneath deeply tender roasted butternut squash and quartered Brussels sprouts.",
+      "image": "pumpkin-seed/pumpkin-seed-dinner-roasted-brussels-squash-pepita-sage-crema.webp",
+      "image_alt": "Roasted Brussels sprouts and butternut squash are mounded over a pale green pepita and sage crema.",
       "ingredients": [
         "pumpkin seed",
         "butternut squash",
@@ -2681,6 +2737,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Briny coastal bowl simmering tender chopped clams in garlic, celery leaf, olive oil, lemon, and broth over warm pearl barley, finished with finely crushed toasted pepitas.",
+      "image": "pumpkin-seed/pumpkin-seed-dinner-garlicky-clams-celery-leaf-pepita-barley.webp",
+      "image_alt": "Tender chopped clams over pearl barley are topped with celery leaves and finely crushed toasted pepitas.",
       "ingredients": [
         "pumpkin seed",
         "clams",
@@ -2777,6 +2835,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Effortless 18-minute Mediterranean dinner warming tender artichoke hearts and chickpeas in a skillet, then folding through lush nut-free toasted pumpkin seed and sweet basil pesto.",
+      "image": "pumpkin-seed/pumpkin-seed-dinner-artichoke-chickpea-pepita-basil-pesto-skillet.webp",
+      "image_alt": "Artichoke hearts and warm chickpeas are coated with glossy green pumpkin-seed and basil pesto.",
       "ingredients": [
         "pumpkin seed",
         "artichoke",
@@ -2871,6 +2931,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Comforting harvest velvet shake blending smooth roasted pumpkin seed butter, chilled cooked butternut squash, frozen banana, Medjool date, Ceylon cinnamon, ginger, and oat milk.",
+      "image": "pumpkin-seed/pumpkin-seed-smoothies-autumn-butternut-pepita-butter-pie-smoothie.webp",
+      "image_alt": "A clear glass holds a thick golden butternut squash, cinnamon, and pumpkin seed butter smoothie.",
       "ingredients": [
         "pumpkin seed",
         "butternut squash",
@@ -2955,6 +3017,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Antioxidant powerhouse blending raw soaked pumpkin seeds, wild blueberries, a gentle handful of baby arugula, fresh grated ginger, frozen banana, and cold water.",
+      "image": "pumpkin-seed/pumpkin-seed-smoothies-emerald-pepita-wild-blueberry-arugula-smoothie.webp",
+      "image_alt": "A short clear glass holds a dark purple blueberry, arugula, and pumpkin seed smoothie.",
       "ingredients": [
         "pumpkin seed",
         "blueberry",
@@ -3039,6 +3103,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Decadent nut-free cocoa shake blending smooth pumpkin seed butter, frozen pitted dark cherries, finely chopped 70% dark chocolate, frozen banana, cinnamon, and oat milk.",
+      "image": "pumpkin-seed/pumpkin-seed-smoothies-dark-chocolate-pepita-butter-cherry-shake.webp",
+      "image_alt": "A plain clear glass holds a smooth dark chocolate, pumpkin seed butter, and cherry shake.",
       "ingredients": [
         "pumpkin seed",
         "cherry",
@@ -3116,6 +3182,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Light pale-coral summer shake whipping soaked raw pumpkin seeds with ripe cantaloupe, peeled cucumber, fresh spearmint leaves, lime juice, and cold filtered water.",
+      "image": "pumpkin-seed/pumpkin-seed-smoothies-cantaloupe-cucumber-spearmint-pepita-smoothie.webp",
+      "image_alt": "A clear glass holds a frothy pale coral cantaloupe, cucumber, and raw pumpkin seed smoothie.",
       "ingredients": [
         "pumpkin seed",
         "cantaloupe",
@@ -3194,6 +3262,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright sunlit smoothie combining steamed chilled carrot coins, sweet orange segments, smooth pumpkin seed butter, golden turmeric, fresh ginger, cracked black pepper, and oat milk.",
+      "image": "pumpkin-seed/pumpkin-seed-smoothies-golden-carrot-orange-turmeric-pepita-smoothie.webp",
+      "image_alt": "A short clear glass holds a bright golden carrot, orange, and turmeric smoothie.",
       "ingredients": [
         "pumpkin seed",
         "carrot",
@@ -3278,6 +3348,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Orchard-inspired filling shake blending peeled sweet apple, rolled oats, smooth pumpkin seed butter, Medjool date, Ceylon cinnamon, a pinch of clove, and cold oat milk.",
+      "image": "pumpkin-seed/pumpkin-seed-smoothies-apple-oats-pepita-butter-clove-harvest-smoothie.webp",
+      "image_alt": "A plain clear glass holds a smooth pale tan apple, oat, and pumpkin seed butter smoothie.",
       "ingredients": [
         "pumpkin seed",
         "apple",
@@ -3363,6 +3435,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Tranquil caffeine-free evening shake blending chilled chamomile tea with soaked raw pumpkin seeds, ripe apricots, frozen banana, cinnamon, and a splash of oat milk.",
+      "image": "pumpkin-seed/pumpkin-seed-smoothies-chamomile-apricot-pepita-banana-evening-smoothie.webp",
+      "image_alt": "A rounded clear glass holds a frothy golden apricot and chamomile pumpkin seed smoothie.",
       "ingredients": [
         "pumpkin seed",
         "chamomile",
@@ -3441,6 +3515,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep jewel-purple berry shake combining blackberries, raspberries, soaked raw pumpkin seeds, pre-hydrated chia gel, ripe banana, and almond milk.",
+      "image": "pumpkin-seed/pumpkin-seed-smoothies-blackberry-raspberry-pepita-chia-berry-shake.webp",
+      "image_alt": "A short clear glass holds a thick ruby blackberry and raspberry smoothie with pumpkin seed cream.",
       "ingredients": [
         "pumpkin seed",
         "blackberry",
@@ -3520,6 +3596,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Aromatic iced chai smoothie combining chilled brewed black tea, smooth roasted pumpkin seed butter, frozen banana, Medjool date, fresh ginger, cinnamon, and oat milk.",
+      "image": "pumpkin-seed/pumpkin-seed-smoothies-spiced-black-tea-chai-pepita-butter-date-smoothie.webp",
+      "image_alt": "A tall clear glass holds a frothy tan black tea, date, and pumpkin seed butter smoothie.",
       "ingredients": [
         "pumpkin seed",
         "black tea",
@@ -3604,6 +3682,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Smooth low-acid morning coffee shake blending chilled cold-brew coffee with roasted pumpkin seed butter, frozen ripe banana, rolled oats, cinnamon, and creamy oat milk.",
+      "image": "pumpkin-seed/pumpkin-seed-smoothies-cold-brew-coffee-pepita-butter-banana-shake.webp",
+      "image_alt": "A clear glass holds a smooth light-brown cold-brew coffee, banana, and pumpkin seed butter shake.",
       "ingredients": [
         "pumpkin seed",
         "coffee",
@@ -3680,6 +3760,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Authentic chilled Mesoamerican-style pepita horchata blending soaked lightly toasted pumpkin seeds with Medjool dates, Ceylon cinnamon, bright orange zest, and cold filtered water, strained crystal-silky.",
+      "image": "pumpkin-seed/pumpkin-seed-juices-mexican-horchata-de-pepita-cinnamon-date.webp",
+      "image_alt": "A clear glass holds creamy pale tan pumpkin seed horchata poured over ice.",
       "ingredients": [
         "pumpkin seed",
         "date",
@@ -3753,6 +3835,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing pale-emerald vegetable-fruit juice blending peeled cucumber, celery stalk, crisp sweet apple, fresh ginger, and soaked raw pumpkin seeds, strained smooth.",
+      "image": "pumpkin-seed/pumpkin-seed-juices-cucumber-celery-apple-strained-pepita-green-juice.webp",
+      "image_alt": "A clear glass holds pale emerald cucumber, apple, and pepita juice over ice.",
       "ingredients": [
         "pumpkin seed",
         "cucumber",
@@ -3842,6 +3926,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunlit golden tonic marrying cold-pressed carrot juice with freshly strained pumpkin seed milk, warming ginger, golden turmeric, cracked black pepper, and sweet date.",
+      "image": "pumpkin-seed/pumpkin-seed-juices-golden-carrot-ginger-turmeric-pepita-elixir.webp",
+      "image_alt": "A clear glass holds golden carrot juice and pepita milk with visible ice.",
       "ingredients": [
         "pumpkin seed",
         "carrot",
@@ -3929,6 +4015,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-red refresher blending cooked chilled beetroot, soaked raw pumpkin seeds, fresh ginger, and cold water, strained smooth and brightened with freshly squeezed orange juice.",
+      "image": "pumpkin-seed/pumpkin-seed-juices-ruby-beetroot-orange-strained-pepita-cooler.webp",
+      "image_alt": "A clear glass holds ruby beet and orange pepita cooler over ice with bright froth.",
       "ingredients": [
         "pumpkin seed",
         "beetroot",
@@ -4010,6 +4098,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cooling pale-peach summer agua fresca blending soaked raw pumpkin seeds, ripe cantaloupe, fresh sweet basil leaves, lime juice, and cold water, then strained crystal-clear of pulp.",
+      "image": "pumpkin-seed/pumpkin-seed-juices-cantaloupe-basil-lime-strained-pepita-agua-fresca.webp",
+      "image_alt": "A clear glass holds pale peach cantaloupe and pepita agua fresca poured over ice.",
       "ingredients": [
         "pumpkin seed",
         "cantaloupe",
@@ -4089,6 +4179,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Tranquil rosy-amber evening tonic pairing chilled chamomile infusion and unsweetened tart cherry juice with freshly strained date-sweetened raw pumpkin seed milk.",
+      "image": "pumpkin-seed/pumpkin-seed-juices-tart-cherry-chamomile-strained-pepita-silk-tonic.webp",
+      "image_alt": "A clear glass holds rosy tart cherry, chamomile, and strained pepita tonic with fine froth.",
       "ingredients": [
         "pumpkin seed",
         "cherry",
@@ -4168,6 +4260,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Pastel-lavender botanical horchata blending soaked raw pumpkin seeds, wild blueberries, calming fresh lemon balm leaves, sweet dates, and cinnamon before straining smooth.",
+      "image": "pumpkin-seed/pumpkin-seed-juices-wild-blueberry-lemon-balm-strained-pepita-horchata.webp",
+      "image_alt": "A clear glass holds smooth pastel violet blueberry and pepita horchata over ice.",
       "ingredients": [
         "pumpkin seed",
         "blueberry",
@@ -4247,6 +4341,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Chilled spiced tea cooler steeping mild black tea with whole cloves, then swirled smoothly with freshly strained lightly toasted pumpkin seed, ginger, and cinnamon milk.",
+      "image": "pumpkin-seed/pumpkin-seed-juices-iced-black-tea-clove-strained-pepita-cream-cooler.webp",
+      "image_alt": "Pale pepita milk swirls through amber black tea and ice in a tall clear glass.",
       "ingredients": [
         "pumpkin seed",
         "black tea",
@@ -4336,6 +4432,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp rosy botanical tonic blending seedless red grapes, fresh shiso leaves, peeled ginger, and soaked raw pumpkin seeds, pressed cleanly through fine mesh.",
+      "image": "pumpkin-seed/pumpkin-seed-juices-red-grape-shiso-ginger-strained-pepita-refresher.webp",
+      "image_alt": "A clear glass holds rosy red grape, shiso, and pepita juice poured over ice.",
       "ingredients": [
         "pumpkin seed",
         "grape",
@@ -4415,6 +4513,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright green orchard cooler blending sweet cored apple, soaked raw pumpkin seeds, digestive fennel seed, fresh spearmint leaves, and lemon juice before straining crystal-smooth.",
+      "image": "pumpkin-seed/pumpkin-seed-juices-apple-fennel-spearmint-strained-pepita-orchard-tonic.webp",
+      "image_alt": "A clear glass holds bright green apple, spearmint, and pepita tonic with visible ice.",
       "ingredients": [
         "pumpkin seed",
         "apple",

@@ -11,6 +11,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Creamy rolled oats swirled with fork-tender cardamom-poached black plums, Ceylon cinnamon, toasted sliced almonds, and silky almond oil.",
+      "image": "plum/plum-breakfast-cardamom-poached-oat-porridge.webp",
+      "image_alt": "Creamy cardamom oatmeal is topped with soft poached plum slices, toasted almonds, and a light oil sheen.",
       "ingredients": [
         "plum",
         "oats",
@@ -96,6 +98,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Fluffy ground buckwheat pancakes layered with a glossy warm compote of red plums, grated fresh ginger, orange zest, and chopped walnuts.",
+      "image": "plum/plum-breakfast-buckwheat-pancakes-plum-compote.webp",
+      "image_alt": "A stack of warm buckwheat pancakes is topped with ginger-plum compote and finely chopped walnuts.",
       "ingredients": [
         "plum",
         "buckwheat groats",
@@ -193,6 +197,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead chilled rolled oats and chia seeds soaked in almond milk and sweet orange juice, layered with diced ripe plums, cinnamon, and pumpkin seeds.",
+      "image": "plum/plum-breakfast-overnight-chia-plum-orange-parfait.webp",
+      "image_alt": "A clear jar shows layers of chia oats and diced red plum topped with toasted pumpkin seeds.",
       "ingredients": [
         "plum",
         "oats",
@@ -279,6 +285,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Chewy cooked pearl barley baked in spiced oat milk beneath jammy halved plums, chopped Medjool dates, and toasted pecans.",
+      "image": "plum/plum-breakfast-baked-barley-plum-pecan-skillet.webp",
+      "image_alt": "Baked barley is topped with jammy roasted plum halves, chopped dates, and toasted pieces of pecan.",
       "ingredients": [
         "plum",
         "barley",
@@ -366,6 +374,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Toasted whole-grain bread layered with lemon-olive oil smashed chickpeas, tender pan-seared rosemary plums, and freshly cracked black pepper.",
+      "image": "plum/plum-breakfast-savory-plum-rosemary-chickpea-toast.webp",
+      "image_alt": "Roasted rosemary plum wedges top lemony smashed chickpeas on a piece of toasted whole-grain bread.",
       "ingredients": [
         "plum",
         "chickpeas",
@@ -455,6 +465,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soothing velvety brown rice porridge simmered with fresh ginger coins and topped with warm stewed plums, toasted sesame seeds, and a drop of sesame oil.",
+      "image": "plum/plum-breakfast-brown-rice-congee-ginger-plum.webp",
+      "image_alt": "Stewed plums are spooned over creamy ginger brown rice congee with a scattering of toasted sesame seeds.",
       "ingredients": [
         "plum",
         "brown rice",
@@ -542,6 +554,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Cool unsweetened coconut yogurt crowned with warm balsamic-simmered plums, shaved 70% dark chocolate, shelled pistachios, and ground cinnamon.",
+      "image": "plum/plum-breakfast-coconut-yogurt-plum-pistachio-bowl.webp",
+      "image_alt": "Cool coconut yogurt is crowned with balsamic-simmered plums, chopped pistachios, and dark chocolate shavings.",
       "ingredients": [
         "plum",
         "coconut yogurt",
@@ -622,6 +636,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Fluffy golden millet simmered with saffron threads, diced plums, soft apricots, and dates, finished off-heat with cold-pressed flaxseed oil.",
+      "image": "plum/plum-breakfast-millet-breakfast-pilaf-apricot-plum.webp",
+      "image_alt": "Golden saffron millet porridge holds softened diced plums, apricots, and dates with a glossy oil finish.",
       "ingredients": [
         "plum",
         "millet",
@@ -711,6 +727,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "One-skillet morning crisp simmering diced plums and Honeycrisp apple in cinnamon-ginger juice beneath a crunchy oat, walnut, and flaxseed oil topping.",
+      "image": "plum/plum-breakfast-sheet-pan-plum-apple-granola-bake.webp",
+      "image_alt": "Stewed plum and apple pieces fill a warm bowl beneath a mound of toasted oat and walnut crumble.",
       "ingredients": [
         "plum",
         "apple",
@@ -804,6 +822,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Pliable dark-cocoa buckwheat crepes folded warm around a jewel-toned compote of stewed plums, tart cherries, cinnamon, and crushed almonds.",
+      "image": "plum/plum-breakfast-cocoa-buckwheat-crepes-plum.webp",
+      "image_alt": "Folded cocoa buckwheat crepes hold warm plum and cherry compote beneath a scattering of sliced almonds.",
       "ingredients": [
         "plum",
         "cherry",
@@ -899,6 +919,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Juicy oven-roasted plum wedges tossed warm over baby arugula, crisp shaved fennel, toasted walnuts, and a bright lemon-walnut oil vinaigrette.",
+      "image": "plum/plum-lunch-arugula-roasted-plum-walnut-salad.webp",
+      "image_alt": "Roasted plum wedges sit on arugula and shaved fennel with toasted walnuts and a light vinaigrette.",
       "ingredients": [
         "plum",
         "arugula",
@@ -993,6 +1015,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Nutty cooked farro and warm chickpeas tumbled with lightly seared plum wedges, fresh spearmint, diced cucumber, and tangy sumac-olive oil vinaigrette.",
+      "image": "plum/plum-lunch-farro-plum-chickpea-herb-bowl.webp",
+      "image_alt": "Seared plum wedges, chickpeas, and diced cucumber are tossed with warm farro, spearmint, and sumac dressing.",
       "ingredients": [
         "plum",
         "farro",
@@ -1088,6 +1112,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Tender shredded rosemary chicken folded with sweet sliced plums, crisp cucumber, baby arugula, and lemon-olive oil hummus inside soft whole-grain wraps.",
+      "image": "plum/plum-lunch-grilled-plum-chicken-buckwheat-wraps.webp",
+      "image_alt": "Whole-grain wrap halves reveal shredded rosemary chicken, thin plum slices, crisp cucumber, and baby arugula.",
       "ingredients": [
         "plum",
         "chicken",
@@ -1180,6 +1206,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-bright no-cook salad combining steamed ruby beetroot, sweet diced plums, cooked pearl barley, fresh cilantro, celery leaf, and zesty lemon dressing.",
+      "image": "plum/plum-lunch-plum-beetroot-barley-tabbouleh.webp",
+      "image_alt": "Diced beetroot and plum are tossed with pearl barley, chopped cilantro, and celery leaves.",
       "ingredients": [
         "plum",
         "beetroot",
@@ -1275,6 +1303,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Silky autumn soup blending tender cubed butternut squash, sweet-tart plums, fresh ginger, and turmeric in vegetable broth, drizzled with pumpkin seed oil.",
+      "image": "plum/plum-lunch-butternut-plum-ginger-velvet-soup.webp",
+      "image_alt": "A bowl of smooth orange butternut, plum, and ginger soup is finished with dark green pumpkin seed oil.",
       "ingredients": [
         "plum",
         "butternut squash",
@@ -1369,6 +1399,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Golden pan-seared extra-firm tofu cubes glossed in a savory-sweet crushed plum, fresh ginger, and tamari glaze served beside warm brown rice and crisp broccoli.",
+      "image": "plum/plum-lunch-savory-plum-glaze-tofu-brown-rice-bowl.webp",
+      "image_alt": "Ginger-plum glazed tofu cubes are served over brown rice beside bright florets of steamed broccoli.",
       "ingredients": [
         "plum",
         "tofu",
@@ -1465,6 +1497,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright, cooling lunch bowl pairing fluffy chilled quinoa with juicy diced plums, crisp cucumber, sweet torn basil, shelled pistachios, and citrus olive oil.",
+      "image": "plum/plum-lunch-plum-cucumber-basil-quinoa-salad.webp",
+      "image_alt": "Diced plums and cucumber are tossed with chilled quinoa and torn basil beneath chopped pistachios.",
       "ingredients": [
         "plum",
         "quinoa",
@@ -1552,6 +1586,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Earthy cooked lentils warmed in a fragrant skillet of sautéed carrots, celery stalk, toasted caraway seed, fresh thyme, and softening sweet-tart plums.",
+      "image": "plum/plum-lunch-warm-lentil-plum-caraway-skillet.webp",
+      "image_alt": "Warm green lentils are tossed with tender plum quarters, carrots, celery, and toasted caraway seed.",
       "ingredients": [
         "plum",
         "black lentils",
@@ -1644,6 +1680,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp refreshing slaw tossing thin celery stalks, Honeycrisp apple matchsticks, firm ripe plum slices, toasted almonds, and bright lemon-sumac dressing.",
+      "image": "plum/plum-lunch-plum-sumac-celery-almond-slaw.webp",
+      "image_alt": "Celery, apple matchsticks, and thin plum slices are tossed with toasted almonds and a lemon-sumac dressing.",
       "ingredients": [
         "plum",
         "celery stalk",
@@ -1731,6 +1769,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Warm toasted rye slices spread with silky garlic-lemon tahini, crowned with honeyed broiled thyme plums, baby arugula, and toasted sesame seeds.",
+      "image": "plum/plum-lunch-sourdough-plum-tahini-thyme-tartine.webp",
+      "image_alt": "Broiled thyme plum slices and baby arugula top toasted dark rye spread with smooth lemon tahini.",
       "ingredients": [
         "plum",
         "rye bread",
@@ -1818,6 +1858,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Tender boneless chicken thighs simmered in a tangy-aromatic Georgian-style sauce of tart plums, fresh cilantro, coriander seed, garlic, and olive oil.",
+      "image": "plum/plum-dinner-georgian-tkemali-plum-herb-chicken.webp",
+      "image_alt": "Braised chicken thighs sit over brown rice with a glossy red plum sauce and chopped cilantro.",
       "ingredients": [
         "plum",
         "chicken",
@@ -1913,6 +1955,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Flaky baked salmon fillets brushed with a vibrant crushed plum-ginger glaze roasted on one parchment tray alongside sweet plum wedges and broccoli florets.",
+      "image": "plum/plum-dinner-plum-ginger-glazed-baked-salmon.webp",
+      "image_alt": "Plum-ginger glazed salmon is plated with roasted broccoli and softened plum wedges beneath toasted sesame seeds.",
       "ingredients": [
         "plum",
         "salmon",
@@ -2001,6 +2045,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Aromatic one-pot stew simmering sweet cubed butternut squash, hearty chickpeas, and softening plums with Ceylon cinnamon, cumin, ginger, and toasted almonds.",
+      "image": "plum/plum-dinner-moroccan-plum-chickpea-squash-tagine.webp",
+      "image_alt": "Plums, chickpeas, and butternut squash fill a Moroccan-style stew bowl topped with toasted sliced almonds.",
       "ingredients": [
         "plum",
         "chickpeas",
@@ -2108,6 +2154,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Nutty seared tempeh strips tossed in an aromatic crushed plum, anise seed, and ginger glaze with colorful bell pepper strips over fluffy brown rice.",
+      "image": "plum/plum-dinner-five-spice-plum-tempeh-broccoli-stirfry.webp",
+      "image_alt": "Glossy plum and anise glazed tempeh strips and sweet peppers are spooned over brown rice.",
       "ingredients": [
         "plum",
         "tempeh",
@@ -2203,6 +2251,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Lean turkey tenderloin medallions seared golden and finished in a velvety balsamic, rosemary, and ruby plum pan reduction alongside warm pearl barley.",
+      "image": "plum/plum-dinner-balsamic-rosemary-plum-turkey-skillet.webp",
+      "image_alt": "Seared turkey medallions sit over pearl barley with tender plum slices in glossy balsamic sauce.",
       "ingredients": [
         "plum",
         "turkey",
@@ -2297,6 +2347,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Delicate rainbow trout fillets roasted beside sweet baby carrots, ripe plum halves, toasted fennel seed, lemon slices, and olive oil.",
+      "image": "plum/plum-dinner-plum-fennel-roasted-trout-trays.webp",
+      "image_alt": "Roasted trout with thin lemon rounds is plated with tender baby carrots and roasted plum halves.",
       "ingredients": [
         "plum",
         "trout",
@@ -2386,6 +2438,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Creamy broth-simmered toasted buckwheat groats folded with golden button mushrooms, fresh thyme, balsamic-seared plums, and toasted walnuts.",
+      "image": "plum/plum-dinner-savory-plum-mushroom-buckwheat-risotto.webp",
+      "image_alt": "Creamy buckwheat risotto holds browned button mushrooms and seared plum pieces beneath chopped toasted walnuts.",
       "ingredients": [
         "plum",
         "buckwheat groats",
@@ -2478,6 +2532,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Quick-seared thin beef strips glazed with crushed ripe plums, fragrant ground Sichuan pepper, sweet bell pepper, ginger, and tamari over warm brown rice.",
+      "image": "plum/plum-dinner-plum-sichuan-pepper-beef-veggie-bowl.webp",
+      "image_alt": "Seared beef strips, red bell pepper, and sliced plums are served over brown rice in a glossy sauce.",
       "ingredients": [
         "plum",
         "beef",
@@ -2573,6 +2629,8 @@
       "cook_minutes": 35,
       "servings": 2,
       "summary": "Sweet caramelized squash halves filled with nutty pearl barley, tender diced plums, crisp sage, celery stalk, and toasted pecans.",
+      "image": "plum/plum-dinner-stuffed-acorn-squash-plum-barley.webp",
+      "image_alt": "Two roasted butternut squash halves hold pearl barley, diced plums, chopped pecans, celery, and sage.",
       "ingredients": [
         "plum",
         "butternut squash",
@@ -2669,6 +2727,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Hearty one-pot comfort dish simmering red lentils, sweet carrots, celery stalk, fresh sage, and ruby plums into a velvety savory stew with olive oil.",
+      "image": "plum/plum-dinner-plum-sage-lentil-shepherds-skillet.webp",
+      "image_alt": "A bowl of soft red lentils is dotted with braised plum pieces, diced carrots, celery, and sage.",
       "ingredients": [
         "plum",
         "red lentils",
@@ -2765,6 +2825,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Antioxidant-packed violet smoothie blending ripe purple plums, frozen wild blueberries, creamy oat milk, cinnamon, and cold-pressed flaxseed oil.",
+      "image": "plum/plum-smoothies-blueberry-plum-flax-velvet.webp",
+      "image_alt": "A tall clear glass holds a smooth deep violet plum and wild blueberry smoothie with tiny bubbles.",
       "ingredients": [
         "plum",
         "blueberry",
@@ -2842,6 +2904,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Thick, comforting drinkable breakfast uniting ripe red plums, frozen banana slices, rolled oats, Ceylon cinnamon, and unsweetened almond milk.",
+      "image": "plum/plum-smoothies-plum-banana-cinnamon-oat-shake.webp",
+      "image_alt": "A clear tumbler holds a creamy rosy plum, banana, and oat smoothie with a softly frothy surface.",
       "ingredients": [
         "plum",
         "banana",
@@ -2921,6 +2985,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety dark-cocoa blend combining ripe black plums, frozen tart cherries, unsweetened dark cocoa, Medjool date, and creamy oat milk.",
+      "image": "plum/plum-smoothies-dark-chocolate-plum-cherry-bliss.webp",
+      "image_alt": "A clear glass holds a velvety dark burgundy plum, tart cherry, and cocoa smoothie.",
       "ingredients": [
         "plum",
         "cherry",
@@ -2998,6 +3064,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright sunset-colored smoothie pairing sweet steamed carrot, juicy plums, fresh ginger, ground turmeric, black pepper, and sweet orange juice.",
+      "image": "plum/plum-smoothies-plum-ginger-carrot-turmeric-glow.webp",
+      "image_alt": "A tall clear glass holds a bright coral-orange plum, carrot, and ginger smoothie with a smooth surface.",
       "ingredients": [
         "plum",
         "carrot",
@@ -3082,6 +3150,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep crimson blend of ripe plums, pre-steamed beetroot, frozen raspberries, chia seeds, fresh lemon juice, and chilled coconut water.",
+      "image": "plum/plum-smoothies-plum-beetroot-raspberry-recovery.webp",
+      "image_alt": "A short clear glass holds a deep crimson plum, beetroot, and raspberry smoothie with bright surface sheen.",
       "ingredients": [
         "plum",
         "beetroot",
@@ -3160,6 +3230,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Fragrant nutty shake blending soft ripe plums, creamy almond butter, Medjool date, green cardamom, oat milk, and ice.",
+      "image": "plum/plum-smoothies-plum-almond-butter-date-cardamom.webp",
+      "image_alt": "A tall clear glass holds a pale rosy plum and almond butter shake with a fine airy foam.",
       "ingredients": [
         "plum",
         "almond",
@@ -3237,6 +3309,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Surprisingly lush emerald-mauve smoothie pairing tender baby spinach, juicy plums, crisp Honeycrisp apple, fresh spearmint, and chilled water.",
+      "image": "plum/plum-smoothies-plum-spinach-apple-mint-green.webp",
+      "image_alt": "A clear tumbler holds a bright green spinach, plum, and apple smoothie with a smooth surface.",
       "ingredients": [
         "plum",
         "spinach",
@@ -3316,6 +3390,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Tangy-sweet berry smoothie combining ripe black plums, frozen blackberries, creamy coconut yogurt, unsweetened almond milk, and walnut oil.",
+      "image": "plum/plum-smoothies-plum-blackberry-walnut-oil-silk.webp",
+      "image_alt": "A short clear glass holds a thick burgundy plum and blackberry smoothie with a gently swirled surface.",
       "ingredients": [
         "plum",
         "blackberry",
@@ -3394,6 +3470,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright citrus-stone-fruit smoothie blending peeled sweet orange, ripe plums, raw shelled pumpkin seeds, banana, and chilled oat milk.",
+      "image": "plum/plum-smoothies-plum-orange-pumpkin-seed-sunrise.webp",
+      "image_alt": "A clear tumbler holds a bright coral orange and plum smoothie with fine bubbles at the rim.",
       "ingredients": [
         "plum",
         "orange",
@@ -3472,6 +3550,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Soothing caffeine-free evening smoothie blending chilled brewed chamomile tea, soft ripe plums, frozen banana, culinary lavender, and oat milk.",
+      "image": "plum/plum-smoothies-plum-chamomile-lavender-evening.webp",
+      "image_alt": "A tall clear glass holds a pale lavender-pink plum and chamomile smoothie with a soft frothy top.",
       "ingredients": [
         "plum",
         "chamomile",
@@ -3550,6 +3630,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright, jewel-toned orchard press pairing juicy pitted plums with crisp Honeycrisp apple, zesty fresh ginger, and a squeeze of lemon.",
+      "image": "plum/plum-juices-plum-apple-ginger-press.webp",
+      "image_alt": "A clear tumbler holds bright ruby plum and apple juice over ice with fine bubbles at the rim.",
       "ingredients": [
         "plum",
         "apple",
@@ -3630,6 +3712,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant crimson root-and-stone-fruit tonic uniting pitted dark plums, fresh or pre-steamed beetroot, sweet carrots, celery stalk, and bright lemon.",
+      "image": "plum/plum-juices-plum-beetroot-carrot-ruby-tonic.webp",
+      "image_alt": "A short clear glass holds deep crimson plum, beetroot, and carrot juice served over ice cubes.",
       "ingredients": [
         "plum",
         "beetroot",
@@ -3710,6 +3794,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ultra-hydrating garden cooler combining juicy pitted plums, crisp seedless cucumber, celery stalks, fresh sweet basil, and a splash of lime.",
+      "image": "plum/plum-juices-plum-cucumber-celery-hydrator.webp",
+      "image_alt": "A clear glass holds rosy plum, cucumber, and celery cooler with ice and a lightly foamy surface.",
       "ingredients": [
         "plum",
         "cucumber",
@@ -3789,6 +3875,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright amber-coral morning juice pairing freshly pressed plum and sweet orange with earthy turmeric, black pepper, and a touch of honey.",
+      "image": "plum/plum-juices-plum-orange-turmeric-citrus-blend.webp",
+      "image_alt": "A short glass holds bright orange plum and turmeric juice over ice with fine black pepper flecks.",
       "ingredients": [
         "plum",
         "orange",
@@ -3868,6 +3956,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Effervescent ruby spritzer combining gently simmered or muddled plum nectar, pure tart cherry juice, a clapped rosemary sprig, and crisp sparkling water.",
+      "image": "plum/plum-juices-plum-cherry-sparkling-cooler.webp",
+      "image_alt": "Sparkling ruby plum and tart cherry cooler fills a tall iced glass with a fresh rosemary sprig.",
       "ingredients": [
         "plum",
         "cherry",
@@ -3947,6 +4037,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Effortless summer cooler blending seedless watermelon cubes, ripe pitted plums, fresh spearmint leaves, and zesty lime juice, strained ultra-silky.",
+      "image": "plum/plum-juices-plum-watermelon-mint-refresher.webp",
+      "image_alt": "A rounded clear glass holds ruby watermelon and plum cooler with clear ice and a smooth rim.",
       "ingredients": [
         "plum",
         "watermelon",
@@ -4018,6 +4110,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Honeyed peach-hued juice combining ripe plums, juicy cantaloupe cubes, tender fennel fronds, fresh orange juice, and chilled filtered water.",
+      "image": "plum/plum-juices-plum-cantaloupe-fennel-nectar.webp",
+      "image_alt": "A clear tumbler holds smooth peach-orange plum, cantaloupe, and fennel nectar with a fine foam ring.",
       "ingredients": [
         "plum",
         "cantaloupe",
@@ -4088,6 +4182,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Jewel-red spiced cider gently simmering pitted plums with whole cinnamon stick and clove, blended with unfiltered apple and cranberry juices and served chilled.",
+      "image": "plum/plum-juices-plum-cranberry-cinnamon-spiced-cider.webp",
+      "image_alt": "A short clear glass holds ruby plum, cranberry, and spiced apple cider poured over clear ice cubes.",
       "ingredients": [
         "plum",
         "apple",
@@ -4166,6 +4262,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep purple antioxidant refresher pairing strained fresh plum juice, pure dark grape juice, fragrant lemon balm leaves, and crisp sparkling water.",
+      "image": "plum/plum-juices-plum-grape-lemon-balm-spritzer.webp",
+      "image_alt": "A clear tumbler holds deep purple plum and grape spritzer with ice, bubbles, and fresh lemon balm leaves.",
       "ingredients": [
         "plum",
         "grape",
@@ -4245,6 +4343,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Garnet-colored botanical juice uniting strained fresh plum, gently pulsed pomegranate arils, chilled red rooibos tea, and a twist of sweet orange.",
+      "image": "plum/plum-juices-plum-pomegranate-hibiscus-elixir.webp",
+      "image_alt": "A tall clear glass holds garnet plum, pomegranate, and rooibos tea with ice at the surface.",
       "ingredients": [
         "plum",
         "pomegranate arils",

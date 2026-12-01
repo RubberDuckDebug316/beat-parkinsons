@@ -11,6 +11,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Beloved Austrian breakfast classic of pillowy soft scrambled eggs finished off the stove with emerald toasted pumpkin seed oil and chives.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-breakfast-styrian-soft-eggs.webp",
+      "image_alt": "Soft scrambled eggs are finished with chives and pumpkin seed oil beside slices of toast.",
       "ingredients": [
         "pumpkin seed oil",
         "egg",
@@ -89,6 +91,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Creamy rolled oats cooked with diced ripe pear and cinnamon, finished with a fragrant nutty swirl of toasted pumpkin seed oil and pepitas.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-breakfast-spiced-oats.webp",
+      "image_alt": "Creamy pear oatmeal is topped with toasted pumpkin seeds and a swirl of pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "oats",
@@ -166,6 +170,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Whole-grain toast spread with creamy ricotta, crisp sweet apple slices, a nutty ribbon of pumpkin seed oil, and warm honey.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-breakfast-ricotta-apple-toast.webp",
+      "image_alt": "Ricotta toast is topped with sliced apple, cinnamon, and a glossy drizzle of pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "whole grain bread",
@@ -243,6 +249,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy plain Greek yogurt swirled with toasted pumpkin seed oil and pure maple syrup, topped with raspberries and rolled oats.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-breakfast-yogurt-berry-swirl.webp",
+      "image_alt": "Greek yogurt streaked with pumpkin seed oil and maple syrup is topped with raspberries and toasted oats.",
       "ingredients": [
         "pumpkin seed oil",
         "greek yogurt",
@@ -311,6 +319,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Savory whole-grain toast layered with whipped cottage cheese, sliced avocado, lemon juice, and toasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-breakfast-avocado-quark-toast.webp",
+      "image_alt": "Avocado slices sit over cottage cheese toast with dark pumpkin seed oil and cracked pepper.",
       "ingredients": [
         "pumpkin seed oil",
         "whole grain bread",
@@ -388,6 +398,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Iconic golden pumpkin-squash soup simmered with apple and onion, blended velvety smooth and crowned with dark emerald toasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-lunch-velvet-squash-soup.webp",
+      "image_alt": "Golden butternut squash soup is topped with pepitas and a dark swirl of pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "butternut squash",
@@ -474,6 +486,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Earthy steamed beets, crisp apple, and leafy greens dressed in a tangy apple cider vinegar and toasted pumpkin seed oil vinaigrette.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-lunch-styrian-beet-salad.webp",
+      "image_alt": "Beets, apple slices, and greens are dressed with pumpkin seed oil vinaigrette, goat cheese, and pepitas.",
       "ingredients": [
         "pumpkin seed oil",
         "beet",
@@ -557,6 +571,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender baby potatoes and thin crisp cucumber coins dressed warm in vegetable broth, cider vinegar, red onion, and dark toasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-lunch-potato-cucumber-salad.webp",
+      "image_alt": "Baby potatoes and cucumber slices are tossed with red onion, chives, and pumpkin seed oil dressing.",
       "ingredients": [
         "pumpkin seed oil",
         "potato",
@@ -641,6 +657,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Nourishing plant-based lunch bowl of cannellini beans, cooked quinoa, roasted carrots, and parsley finished in rich toasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-lunch-white-bean-radish-bowl.webp",
+      "image_alt": "Cannellini beans, quinoa, carrots, and baby spinach share a bowl with parsley and pumpkin seed oil dressing.",
       "ingredients": [
         "pumpkin seed oil",
         "cannellini beans",
@@ -724,6 +742,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Savory warmed green lentils folded with diced sweet bell pepper, fresh parsley, tangy feta, and nutty cold-pressed pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-lunch-lentil-roasted-carrot.webp",
+      "image_alt": "Green lentils, diced red pepper, and parsley are topped with crumbled feta and cracked pepper.",
       "ingredients": [
         "pumpkin seed oil",
         "lentils",
@@ -807,6 +827,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Cozy pearl barley simmered creamy with squash and Parmesan, plated with a striking dark green finish of toasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-dinner-roasted-squash-risotto.webp",
+      "image_alt": "Pearled barley risotto with tender squash cubes is finished with a dark pumpkin seed oil swirl.",
       "ingredients": [
         "pumpkin seed oil",
         "barley",
@@ -891,6 +913,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Delicate oven-baked trout fillets plated with boiled parsley potatoes and finished off-heat with nutty toasted pumpkin seed oil and lemon.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-dinner-herb-baked-trout.webp",
+      "image_alt": "Baked trout and parsley potatoes share a plate with a drizzle of pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "trout",
@@ -978,6 +1002,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Sheet-pan roasted chicken thighs, carrots, and parsnips finished right before serving with a fragrant drizzle of toasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-dinner-roast-chicken-root-veg.webp",
+      "image_alt": "Roasted chicken thighs, carrots, and parsnips share a plate finished with pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "chicken",
@@ -1065,6 +1091,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Nut-free vivid emerald pasta sauce blended from baby spinach, parsley, toasted pepitas, garlic, and cold-pressed pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-dinner-pepita-pesto-pasta.webp",
+      "image_alt": "Short pasta is coated in a glossy green spinach and pepita pesto.",
       "ingredients": [
         "pumpkin seed oil",
         "pasta",
@@ -1147,6 +1175,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Soft cauliflower-potato mash enriched off-heat with toasted pumpkin seed oil and crowned with thyme-sauteed cremini mushrooms.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-dinner-cauliflower-mash-mushrooms.webp",
+      "image_alt": "Browned cremini mushrooms top creamy cauliflower and potato mash with a drizzle of pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "cauliflower",
@@ -1234,6 +1264,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cozy autumn-spiced smoothie blending real pumpkin puree, frozen banana, oat milk, cinnamon, and nutty toasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-smoothie-pumpkin-banana.webp",
+      "image_alt": "A clear glass holds a creamy orange pumpkin and banana smoothie with a soft swirl.",
       "ingredients": [
         "pumpkin seed oil",
         "pumpkin",
@@ -1309,6 +1341,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy apple-pie inspired breakfast glass blending crisp apple, rolled oats, Greek yogurt, cinnamon, and roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-smoothie-apple-cinnamon-oat.webp",
+      "image_alt": "A tall clear glass holds a pale apple and oat smoothie with tiny cinnamon flecks.",
       "ingredients": [
         "pumpkin seed oil",
         "apple",
@@ -1385,6 +1419,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Antioxidant-rich purple-green blend of frozen blueberries, baby spinach, banana, almond milk, and toasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-smoothie-blueberry-spinach.webp",
+      "image_alt": "A clear glass holds a thick purple blueberry and spinach smoothie with a soft swirl.",
       "ingredients": [
         "pumpkin seed oil",
         "blueberry",
@@ -1453,6 +1489,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Inspired by Austrian vanilla-and-pumpkin-seed-oil gelato: ripe pear, Greek yogurt, milk, vanilla, and toasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-smoothie-pear-vanilla.webp",
+      "image_alt": "A clear glass holds a pale green pear and vanilla shake with light froth.",
       "ingredients": [
         "pumpkin seed oil",
         "pear",
@@ -1529,6 +1567,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich nut-free chocolate-hazelnut-style smoothie combining cocoa powder, Medjool date, frozen banana, oat milk, and toasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-smoothie-cocoa-date.webp",
+      "image_alt": "A clear glass holds a thick cocoa and date smoothie with a smooth swirled surface.",
       "ingredients": [
         "pumpkin seed oil",
         "cocoa powder",
@@ -1597,6 +1637,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sweet pressed carrot and apple juice brightened with ginger and shaken smooth with a nutty teaspoon of cold-pressed pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-juice-carrot-apple-ginger.webp",
+      "image_alt": "A clear glass holds bright orange carrot and apple juice with a thin foamy cap.",
       "ingredients": [
         "pumpkin seed oil",
         "carrot",
@@ -1665,6 +1707,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Earthy beet juice and bright sweet orange juice shaken briskly with cold-pressed toasted pumpkin seed oil for a smooth, nutty tonic.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-juice-beet-orange-tonic.webp",
+      "image_alt": "A clear glass holds crimson beet and orange juice poured over visible ice.",
       "ingredients": [
         "pumpkin seed oil",
         "beet",
@@ -1733,6 +1777,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich savory vegetable juice pairing low-sodium tomato and carrot juices with cider vinegar, black pepper, and toasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-juice-savory-tomato-carrot.webp",
+      "image_alt": "A clear glass holds ruby-orange tomato and carrot juice poured over ice.",
       "ingredients": [
         "pumpkin seed oil",
         "tomato",
@@ -1801,6 +1847,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Gentle sweet pear nectar brightened with fresh lemon juice, cool water, spearmint, and a velvety shaken teaspoon of pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-juice-pear-lemon-mint.webp",
+      "image_alt": "A clear glass holds golden pear and lemon juice over ice with fresh spearmint leaves.",
       "ingredients": [
         "pumpkin seed oil",
         "pear",
@@ -1869,6 +1917,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny citrus-pineapple tonic whisked smooth with warm turmeric and a rich teaspoon of toasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-juice-citrus-turmeric-glow.webp",
+      "image_alt": "A clear glass holds golden orange and pineapple juice poured over ice.",
       "ingredients": [
         "pumpkin seed oil",
         "orange",
@@ -1937,6 +1987,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Nutty quick-cooking pearl barley cooked with mashed banana and cinnamon, crowned with sweet blueberries and emerald roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-breakfast-pumpkin-oil-banana-cinnamon-barley-porridge.webp",
+      "image_alt": "Fresh blueberries top creamy banana barley with a drizzle of pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "barley",
@@ -2014,6 +2066,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Thick creamy Greek yogurt drizzled with nutty emerald pumpkin seed oil, quartered dark cherries, shaved 70% dark chocolate, and a pinch of clove.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-breakfast-pumpkin-oil-cherry-dark-choc-yogurt-bowl.webp",
+      "image_alt": "Thick yogurt is topped with dark cherries, shaved chocolate, and a drizzle of pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "cherry",
@@ -2084,6 +2138,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Whipped ricotta topped with sweet orange cantaloupe cubes, grated fresh ginger, torn spearmint, and deeply aromatic roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-breakfast-pumpkin-oil-cantaloupe-ginger-ricotta-bowl.webp",
+      "image_alt": "Whipped ricotta is topped with cantaloupe, fresh spearmint, and a swirl of pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "cantaloupe",
@@ -2153,6 +2209,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Make-ahead saffron-scented overnight oats topped with sweet orange segments, fresh raspberries, and a finishing ribbon of roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-breakfast-pumpkin-oil-orange-saffron-overnight-oats.webp",
+      "image_alt": "Golden saffron oats are topped with orange segments, raspberries, and a drizzle of pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "saffron",
@@ -2230,6 +2288,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Tender custard-soft eggs folded with softened celery stalk, flaked salmon, minced sage, and black pepper, finished off-heat with roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-breakfast-pumpkin-oil-salmon-celery-sage-soft-eggs.webp",
+      "image_alt": "Soft scrambled eggs are folded with flaked salmon and celery and drizzled with pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "salmon",
@@ -2317,6 +2377,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Velvety autumn-gold squash soup gently spiced with celery stalk, grated ginger, turmeric, cumin, and black pepper, crowned with emerald pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-lunch-pumpkin-oil-celery-ginger-butternut-soup.webp",
+      "image_alt": "Smooth golden butternut squash and ginger soup is finished with a swirl of dark pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "celery stalk",
@@ -2415,6 +2477,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender chilled lunch bowl tossing cooked pearl barley, shredded poached chicken, halved red grapes, finely diced celery stalk, tarragon, and pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-lunch-pumpkin-oil-chicken-barley-grape-tarragon-bowl.webp",
+      "image_alt": "Shredded poached chicken, halved red grapes, celery, and tarragon are tossed with pearl barley.",
       "ingredients": [
         "pumpkin seed oil",
         "chicken",
@@ -2499,6 +2563,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright jewel-toned lunch layering flaky poached salmon, sweet orange segments, thinly sliced celery stalk, ruby sumac, cilantro, and pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-lunch-pumpkin-oil-salmon-orange-sumac-celery-plate.webp",
+      "image_alt": "Flaked salmon, orange segments, sliced celery, sumac, and chopped cilantro fill a shallow salad plate.",
       "ingredients": [
         "pumpkin seed oil",
         "salmon",
@@ -2576,6 +2642,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Savory plant-forward lunch tossing gently warmed chickpeas, finely diced celery stalk, toasted nigella seed, cumin, cilantro, and roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-lunch-pumpkin-oil-chickpea-cilantro-nigella-salad.webp",
+      "image_alt": "Warm chickpeas and diced celery are tossed with black nigella, cilantro, and pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "celery stalk",
@@ -2659,6 +2727,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Delicate cool fusion bowl uniting chilled silken tofu, cooked pearl barley, grated ginger, ribboned fresh shiso, orange zest, and roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-lunch-pumpkin-oil-shiso-barley-tofu-bowl.webp",
+      "image_alt": "Silken tofu and pearl barley sit under orange zest, shiso ribbons, and pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "barley",
@@ -2735,6 +2805,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Flaky baked salmon served over creamy rosemary-thyme barley and diced celery stalk, finished off the heat with aromatic roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-dinner-pumpkin-oil-finished-salmon-rosemary-barley.webp",
+      "image_alt": "Baked salmon rests over creamy rosemary barley and diced celery with a glistening pumpkin seed oil drizzle.",
       "ingredients": [
         "pumpkin seed oil",
         "salmon",
@@ -2834,6 +2906,8 @@
       "cook_minutes": 17,
       "servings": 2,
       "summary": "Comforting autumn skillet simmering tender chicken, small-diced butternut squash, celery stalk, fresh sage, and black pepper, finished with pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-dinner-pumpkin-oil-finished-chicken-sage-squash-stew.webp",
+      "image_alt": "Braised chicken, diced butternut squash, and celery sit in a sage broth with pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "chicken",
@@ -2926,6 +3000,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Smooth golden red lentil stew gently seasoned with crushed fennel seed, turmeric, ginger, black pepper, and celery stalk, finished with pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-dinner-pumpkin-oil-finished-lentil-fennel-turmeric-stew.webp",
+      "image_alt": "Creamy golden red lentil stew is finished with a dark swirl of pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "turmeric",
@@ -3018,6 +3094,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender ground turkey simmered with diced celery stalk, halved dark cherries, fresh thyme, cinnamon, and black pepper, finished with roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-dinner-pumpkin-oil-finished-turkey-cherry-thyme-skillet.webp",
+      "image_alt": "Ground turkey, dark cherries, and diced celery top warm barley with pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "cherry",
@@ -3117,6 +3195,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky white cod gently poached with saffron and summer savory, served over cloud-soft mashed yellow potato drizzled with roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-dinner-pumpkin-oil-finished-cod-saffron-summer-savory.webp",
+      "image_alt": "Flaky cod in golden saffron broth sits over mashed yellow potatoes with pumpkin seed oil.",
       "ingredients": [
         "pumpkin seed oil",
         "saffron",
@@ -3208,6 +3288,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety dark-berry shake uniting frozen banana, pitted dark cherries, ground cinnamon, oat milk, and roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-smoothie-pumpkin-oil-banana-cinnamon-cherry-smoothie.webp",
+      "image_alt": "A clear glass holds a deep cherry-red banana smoothie with a fine layer of froth.",
       "ingredients": [
         "pumpkin seed oil",
         "banana",
@@ -3276,6 +3358,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Toasted-nutty cafe shake blending chilled coffee, finely chopped 70% dark chocolate, soft chilled cooked barley, banana, and roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-smoothie-pumpkin-oil-dark-choc-coffee-barley-smoothie.webp",
+      "image_alt": "A clear glass holds a cocoa-brown coffee and barley smoothie with a lightly foamy surface.",
       "ingredients": [
         "pumpkin seed oil",
         "dark chocolate",
@@ -3352,6 +3436,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy violet smoothie blending wild blueberries, peeled sweet orange, grated fresh ginger, Greek yogurt, and roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-smoothie-pumpkin-oil-blueberry-ginger-yogurt-smoothie.webp",
+      "image_alt": "A clear glass holds a thick violet blueberry yogurt smoothie speckled with berry skins.",
       "ingredients": [
         "pumpkin seed oil",
         "blueberry",
@@ -3427,6 +3513,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Warm-spiced orange smoothie uniting chilled cantaloupe, turmeric, cinnamon, a pinch of clove, black pepper, oat milk, and roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-smoothie-pumpkin-oil-cantaloupe-turmeric-clove-smoothie.webp",
+      "image_alt": "A clear glass holds a bright orange spiced cantaloupe smoothie with fine dark flecks.",
       "ingredients": [
         "pumpkin seed oil",
         "cantaloupe",
@@ -3509,6 +3597,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Smooth botanical berry shake blending frozen raspberries, seedless red grapes, calming lemon balm, yogurt, and roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-smoothie-pumpkin-oil-raspberry-lemon-balm-grape-smoothie.webp",
+      "image_alt": "A clear glass holds a thick raspberry and grape smoothie with a softly foamy top.",
       "ingredients": [
         "pumpkin seed oil",
         "raspberry",
@@ -3585,6 +3675,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright golden-spiced citrus juice gently whisked with roasted pumpkin seed oil, turmeric, cinnamon, and a tiny crack of black pepper.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-juice-pumpkin-oil-orange-turmeric-cinnamon-press.webp",
+      "image_alt": "A clear glass holds golden spiced orange juice with a narrow ring of froth.",
       "ingredients": [
         "pumpkin seed oil",
         "orange",
@@ -3654,6 +3746,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing golden melon press combining cantaloupe, grated ginger, and cooling spearmint, finished with a brisk whisk of roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-juice-pumpkin-oil-cantaloupe-ginger-spearmint-press.webp",
+      "image_alt": "A clear glass holds smooth golden cantaloupe and ginger cooler with a fine foamy top.",
       "ingredients": [
         "pumpkin seed oil",
         "cantaloupe",
@@ -3723,6 +3817,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp jade garden juice pressing celery stalk, sweet green grapes, and sweet basil, emulsified lightly with roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-juice-pumpkin-oil-celery-grape-basil-press.webp",
+      "image_alt": "A clear glass holds bright green celery, grape, and basil juice with a lightly foamed surface.",
       "ingredients": [
         "pumpkin seed oil",
         "celery stalk",
@@ -3793,6 +3889,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety violet iced tea mixing strained blueberry nectar, mild black tea, and a whisper of clove with a silky drop of roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-juice-pumpkin-oil-blueberry-black-tea-clove-press.webp",
+      "image_alt": "A clear glass holds deep violet blueberry and black tea with a thin foamy rim.",
       "ingredients": [
         "pumpkin seed oil",
         "blueberry",
@@ -3862,6 +3960,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Smooth ruby tonic uniting strained dark cherries, fragrant shiso, and chilled barley water whisked lightly with roasted pumpkin seed oil.",
+      "image": "pumpkin-seed-oil/pumpkin-seed-oil-syn-juice-pumpkin-oil-cherry-barley-water-shiso-press.webp",
+      "image_alt": "A clear glass holds smooth ruby cherry and barley water tonic with a narrow pale rim.",
       "ingredients": [
         "pumpkin seed oil",
         "cherry",
