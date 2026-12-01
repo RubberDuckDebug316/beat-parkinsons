@@ -11,6 +11,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Silky, tender French-style folded omelet perfumed with finely snipped fresh tarragon, chives, and mild olive oil.",
+      "image": "tarragon/tarragon-breakfast-french-fines-herbes-omelet.webp",
+      "image_alt": "A soft golden folded omelet with chopped tarragon and chives rests on a plain ceramic plate.",
       "ingredients": [
         "tarragon",
         "egg",
@@ -80,6 +82,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Warm whole-grain toast layered with soft ricotta and olive-oil sautéed cremini mushrooms finished with fragrant chopped fresh tarragon.",
+      "image": "tarragon/tarragon-breakfast-mushroom-ricotta-toast.webp",
+      "image_alt": "Golden sliced mushrooms and fine tarragon flecks top whipped ricotta on a slice of whole-grain toast.",
       "ingredients": [
         "tarragon",
         "mushroom",
@@ -158,6 +162,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Whole-grain toast topped with lemony avocado mashed with tender fresh tarragon leaves and crowned with a soft-cooked egg.",
+      "image": "tarragon/tarragon-breakfast-avocado-soft-egg-toast.webp",
+      "image_alt": "A soft egg with flowing yolk tops mashed tarragon avocado on a slice of whole-grain toast.",
       "ingredients": [
         "tarragon",
         "avocado",
@@ -235,6 +241,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool plain Greek yogurt layered with macerated strawberries, rolled oats, honey, and delicate ribbons of sweet fresh tarragon.",
+      "image": "tarragon/tarragon-breakfast-strawberry-tarragon-yogurt.webp",
+      "image_alt": "Juicy sliced strawberries with fine tarragon flecks and toasted oats top a bowl of Greek yogurt.",
       "ingredients": [
         "tarragon",
         "greek yogurt",
@@ -311,6 +319,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Springtime single-skillet soft eggs nestled with tender asparagus tips, olive oil, creamy goat cheese, and fresh tarragon.",
+      "image": "tarragon/tarragon-breakfast-asparagus-egg-bake.webp",
+      "image_alt": "Soft eggs sit among tender asparagus pieces with crumbled goat cheese and chopped tarragon.",
       "ingredients": [
         "tarragon",
         "asparagus",
@@ -387,6 +397,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Signature lightened tarragon chicken salad folding tender poached chicken, halved grapes, celery, Greek yogurt, Dijon, and abundant fresh tarragon.",
+      "image": "tarragon/tarragon-lunch-classic-poached-chicken-salad.webp",
+      "image_alt": "Creamy diced chicken, red grape halves, and celery are piled on whole-grain bread.",
       "ingredients": [
         "tarragon",
         "chicken",
@@ -471,6 +483,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Mayo-free Parisian lunch salad tossing tender baby potatoes, crisp-tender green beans, and chickpeas in Dijon, olive oil, and fresh tarragon.",
+      "image": "tarragon/tarragon-lunch-french-potato-green-bean-salad.webp",
+      "image_alt": "Halved baby potatoes, green beans, and chickpeas are tossed in a flecked tarragon vinaigrette.",
       "ingredients": [
         "tarragon",
         "potato",
@@ -557,6 +571,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Silky French-inspired carrot soup simmered with sweet onion and orange zest, finished off-heat with bright fresh tarragon and olive oil.",
+      "image": "tarragon/tarragon-lunch-carrot-tarragon-velvet-soup.webp",
+      "image_alt": "A fine olive oil thread rests on velvety bright orange carrot soup in a stoneware bowl.",
       "ingredients": [
         "tarragon",
         "carrot",
@@ -636,6 +652,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender flaked poached salmon, cool diced cucumber, cooked quinoa, and bright lemon-tarragon yogurt dressing in a calm midday bowl.",
+      "image": "tarragon/tarragon-lunch-poached-salmon-cucumber-tarragon.webp",
+      "image_alt": "Flaked poached salmon and diced cucumber sit on quinoa with creamy tarragon yogurt dressing.",
       "ingredients": [
         "tarragon",
         "salmon",
@@ -718,6 +736,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook plant-based wrap spreading creamy mashed cannellini beans and avocado accented with bright fresh tarragon, lemon, and baby spinach.",
+      "image": "tarragon/tarragon-lunch-white-bean-avocado-tarragon-wrap.webp",
+      "image_alt": "Two whole-wheat wrap halves show a creamy white bean and avocado filling with layered baby spinach.",
       "ingredients": [
         "tarragon",
         "cannellini beans",
@@ -794,6 +814,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Beloved Parisian classic lightened with Greek yogurt instead of heavy cream: tender chicken thighs braised in lemon-garlic broth and abundant fresh tarragon.",
+      "image": "tarragon/tarragon-dinner-french-tarragon-braised-chicken.webp",
+      "image_alt": "Braised chicken thighs sit over white rice with silky yogurt sauce and chopped tarragon.",
       "ingredients": [
         "tarragon",
         "chicken",
@@ -880,6 +902,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Silky, tender cod fillets gently poached in fragrant vegetable broth with sweet green peas, lemon, olive oil, and generous fresh tarragon.",
+      "image": "tarragon/tarragon-dinner-poached-cod-tarragon-peas.webp",
+      "image_alt": "A flaky poached cod fillet sits among green peas and sliced garlic in a light tarragon broth.",
       "ingredients": [
         "tarragon",
         "cod",
@@ -964,6 +988,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist oven-baked salmon glazed lightly with Dijon mustard, olive oil, lemon, and abundant fresh tarragon alongside tender roasted asparagus.",
+      "image": "tarragon/tarragon-dinner-baked-salmon-tarragon-mustard.webp",
+      "image_alt": "A golden Dijon baked salmon fillet topped with chopped tarragon sits beside tender asparagus spears.",
       "ingredients": [
         "tarragon",
         "salmon",
@@ -1042,6 +1068,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Short pasta folded with browned cremini mushrooms, garlic, silky ricotta-pasta-water sauce, baby spinach, and aromatic fresh tarragon.",
+      "image": "tarragon/tarragon-dinner-creamy-mushroom-tarragon-pasta.webp",
+      "image_alt": "Rigatoni, browned sliced mushrooms, and wilted spinach are tossed in a creamy tarragon ricotta sauce.",
       "ingredients": [
         "tarragon",
         "pasta",
@@ -1126,6 +1154,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized honey-olive oil roasted carrots piled over warm brothy cannellini beans and baby spinach finished with fresh tarragon and lemon.",
+      "image": "tarragon/tarragon-dinner-roasted-carrots-white-beans-tarragon.webp",
+      "image_alt": "Glazed roasted carrot slices and chopped tarragon top white beans and wilted spinach in a shallow bowl.",
       "ingredients": [
         "tarragon",
         "carrot",
@@ -1211,6 +1241,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky French-patisserie-inspired smoothie blending frozen strawberries, Greek yogurt, milk, honey, and delicate fresh tarragon leaves.",
+      "image": "tarragon/tarragon-smoothie-strawberry-tarragon-yogurt.webp",
+      "image_alt": "A light pink strawberry and Greek yogurt smoothie fills a clear glass with fine berry specks.",
       "ingredients": [
         "tarragon",
         "strawberry",
@@ -1279,6 +1311,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety dairy-free summer blend uniting frozen peaches, oat milk, pure vanilla, lemon juice, and fresh green tarragon.",
+      "image": "tarragon/tarragon-smoothie-peach-apricot-tarragon.webp",
+      "image_alt": "A golden peach and oat smoothie fills a clear glass with fine blended tarragon flecks.",
       "ingredients": [
         "tarragon",
         "peach",
@@ -1347,6 +1381,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean, refreshing emerald smoothie blending ripe pear, baby spinach, banana, fresh tarragon leaves, lime, and cold water.",
+      "image": "tarragon/tarragon-smoothie-pear-spinach-tarragon.webp",
+      "image_alt": "A bright green pear and spinach smoothie fills a tall clear glass with a fine froth.",
       "ingredients": [
         "tarragon",
         "pear",
@@ -1423,6 +1459,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Antioxidant-rich morning smoothie pairing frozen blueberries, rolled oats, almond milk, banana, lemon zest, and fresh tarragon.",
+      "image": "tarragon/tarragon-smoothie-blueberry-oat-tarragon.webp",
+      "image_alt": "A deep violet blueberry and oat smoothie fills a clear glass with fine berry specks.",
       "ingredients": [
         "tarragon",
         "blueberry",
@@ -1498,6 +1536,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright probiotic smoothie blending plain kefir, sweet frozen pineapple, fresh tarragon leaves, lime juice, and honey.",
+      "image": "tarragon/tarragon-smoothie-pineapple-lime-kefir.webp",
+      "image_alt": "A pale yellow pineapple and kefir smoothie fills a clear glass with blended tarragon flecks and fine foam.",
       "ingredients": [
         "tarragon",
         "pineapple",
@@ -1566,6 +1606,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Iconic Republic of Georgia emerald summer refresher blending fresh tarragon leaves with cold water, lemon juice, and honey, strained clear and topped with fizz.",
+      "image": "tarragon/tarragon-juice-georgian-tarkhun-lemonade.webp",
+      "image_alt": "A tall clear glass holds bright green sparkling tarragon and lemon cooler with ice and fine bubbles.",
       "ingredients": [
         "tarragon",
         "lemon",
@@ -1642,6 +1684,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean spa-green press blending chopped cucumber, pressed apple juice, fresh tarragon leaves, and lime, strained silky over ice.",
+      "image": "tarragon/tarragon-juice-cucumber-apple-tarragon.webp",
+      "image_alt": "A clear glass holds bright green cucumber and apple juice over several ice cubes.",
       "ingredients": [
         "tarragon",
         "cucumber",
@@ -1711,6 +1755,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Delicate pure pear juice briefly pulsed with fresh tarragon leaves and lemon juice, then strained smooth over ice.",
+      "image": "tarragon/tarragon-juice-pear-lemon-tarragon-press.webp",
+      "image_alt": "Pale golden pear and lemon juice fills a clear glass with large ice cubes.",
       "ingredients": [
         "tarragon",
         "pear",
@@ -1780,6 +1826,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny tropical juice pressing pure pineapple juice with fresh tarragon leaves, lime, and chilled water, strained frosty smooth.",
+      "image": "tarragon/tarragon-juice-pineapple-lime-tarragon.webp",
+      "image_alt": "A clear glass holds golden pineapple and lime cooler over ice with a fine froth.",
       "ingredients": [
         "tarragon",
         "pineapple",
@@ -1849,6 +1897,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright coral berry cooler blending hulled strawberries, fresh tarragon leaves, lemon juice, honey, and chilled water, strained spotless.",
+      "image": "tarragon/tarragon-juice-strawberry-tarragon-agua-fresca.webp",
+      "image_alt": "A clear glass holds bright red strawberry and lemon agua fresca over several ice cubes.",
       "ingredients": [
         "tarragon",
         "strawberry",
@@ -1925,6 +1975,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Classic French soft scrambled eggs gently cooked in olive oil with finely diced celery stalk, flaked poached salmon, black pepper, and fresh tarragon.",
+      "image": "tarragon/tarragon-syn-breakfast-tarragon-salmon-celery-olive-oil-eggs.webp",
+      "image_alt": "Soft scrambled eggs are folded with flaked salmon, diced celery, and chopped tarragon.",
       "ingredients": [
         "tarragon",
         "salmon",
@@ -2002,6 +2054,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Cloud-soft French-style omelet filled with warm shredded poached chicken, finely chopped fresh tarragon, thyme, black pepper, and sunflower oil.",
+      "image": "tarragon/tarragon-syn-breakfast-tarragon-chicken-thyme-sunflower-omelet.webp",
+      "image_alt": "A tender folded omelet is filled with shredded chicken and flecked with finely chopped herbs.",
       "ingredients": [
         "tarragon",
         "chicken",
@@ -2078,6 +2132,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky ricotta topped with ripe cantaloupe cubes, halved red grapes, finely chopped tarragon, black pepper, and cold-pressed walnut oil.",
+      "image": "tarragon/tarragon-syn-breakfast-tarragon-cantaloupe-grape-walnut-ricotta.webp",
+      "image_alt": "Cantaloupe cubes and halved red grapes top ricotta with chopped tarragon and a drizzle of walnut oil.",
       "ingredients": [
         "tarragon",
         "cantaloupe",
@@ -2155,6 +2211,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Gentle morning bowl combining warm pearl barley, finely diced celery stalk, bright orange segments, chopped fresh tarragon, flaxseed oil, and cottage cheese.",
+      "image": "tarragon/tarragon-syn-breakfast-tarragon-barley-orange-cottage-savory-bowl.webp",
+      "image_alt": "Pearl barley, cottage cheese, and orange segments share a bowl topped with tarragon and orange zest.",
       "ingredients": [
         "tarragon",
         "barley",
@@ -2232,6 +2290,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy Greek yogurt layered with quartered dark cherries, wild blueberries, finely snipped fresh tarragon, and fruity extra-virgin olive oil.",
+      "image": "tarragon/tarragon-syn-breakfast-tarragon-cherry-blueberry-yogurt-parfait.webp",
+      "image_alt": "Dark cherries, blueberries, and finely chopped tarragon top Greek yogurt with a thread of olive oil.",
       "ingredients": [
         "tarragon",
         "cherry",
@@ -2301,6 +2361,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Beloved bistro lunch combining shredded poached chicken, finely diced celery stalk, halved red grapes, generous fresh tarragon, black pepper, and walnut oil.",
+      "image": "tarragon/tarragon-syn-lunch-tarragon-chicken-celery-grape-walnut-salad.webp",
+      "image_alt": "Shredded chicken, halved red grapes, and diced celery in creamy tarragon dressing sit over baby spinach.",
       "ingredients": [
         "tarragon",
         "chicken",
@@ -2386,6 +2448,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright coastal lunch uniting flaky poached salmon, cooled cooked pearl barley, sweet orange segments, chopped tarragon, black pepper, and extra-virgin olive oil.",
+      "image": "tarragon/tarragon-syn-lunch-tarragon-salmon-orange-barley-olive-plate.webp",
+      "image_alt": "Flaked poached salmon tops a pearl barley salad tossed with orange segments and chopped tarragon.",
       "ingredients": [
         "tarragon",
         "salmon",
@@ -2462,6 +2526,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Smooth French-inspired puree simmering celery stalk, yellow potato, and creamy white beans with black pepper, olive oil, and generous fresh tarragon.",
+      "image": "tarragon/tarragon-syn-lunch-tarragon-celery-potato-white-bean-soup.webp",
+      "image_alt": "Silky pale green white bean and celery soup is topped with chopped tarragon and a little olive oil.",
       "ingredients": [
         "tarragon",
         "celery stalk",
@@ -2546,6 +2612,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Colorful midday salad combining soft chickpeas, finely diced celery stalk, fresh raspberries, chopped tarragon, sumac, and roasted pumpkin seed oil.",
+      "image": "tarragon/tarragon-syn-lunch-tarragon-raspberry-chickpea-pumpkin-oil-salad.webp",
+      "image_alt": "Chickpeas, fresh raspberries, and finely diced celery are tossed with chopped tarragon in a shallow bowl.",
       "ingredients": [
         "tarragon",
         "raspberry",
@@ -2629,6 +2697,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soft cool midday plate pairing fresh mozzarella pearls, ripe blueberries, torn sweet basil, chopped tarragon, black pepper, and cold-pressed flaxseed oil.",
+      "image": "tarragon/tarragon-syn-lunch-tarragon-basil-blueberry-mozzarella-plate.webp",
+      "image_alt": "Fresh mozzarella pearls and blueberries are tossed with basil, chopped tarragon, and cracked black pepper.",
       "ingredients": [
         "tarragon",
         "basil",
@@ -2704,6 +2774,8 @@
       "cook_minutes": 17,
       "servings": 2,
       "summary": "Classic poulet a l'estragon made light—tender diced chicken gently simmered with celery stalk, pearl barley, thyme, generous fresh tarragon, and olive oil.",
+      "image": "tarragon/tarragon-syn-dinner-tarragon-chicken-celery-barley-fricassee.webp",
+      "image_alt": "Chicken pieces, pearl barley, and diced celery sit in a creamy tarragon sauce in a shallow bowl.",
       "ingredients": [
         "tarragon",
         "chicken",
@@ -2803,6 +2875,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Delicate salmon fillets gently poached in golden saffron-orange broth with thinly sliced celery stalk, extra-virgin olive oil, and generous fresh tarragon.",
+      "image": "tarragon/tarragon-syn-dinner-tarragon-salmon-saffron-orange-poach.webp",
+      "image_alt": "A poached salmon fillet rests in golden saffron broth with sliced celery and chopped tarragon.",
       "ingredients": [
         "tarragon",
         "salmon",
@@ -2886,6 +2960,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky white cod gently poached with celery stalk, lightly crushed fennel seed, and fresh tarragon, finished off-heat with cold-pressed walnut oil.",
+      "image": "tarragon/tarragon-syn-dinner-tarragon-cod-fennel-walnut-oil-skillet.webp",
+      "image_alt": "Flaky poached cod sits in a light golden broth with sliced celery and chopped tarragon.",
       "ingredients": [
         "tarragon",
         "fennel seed",
@@ -2969,6 +3045,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender crumbled turkey gently simmered with halved dark cherries, diced celery stalk, summer savory, fresh tarragon, and sunflower oil.",
+      "image": "tarragon/tarragon-syn-dinner-tarragon-turkey-cherry-summer-savory-bowl.webp",
+      "image_alt": "Crumbled turkey, dark cherry halves, and diced celery sit over warm pearl barley.",
       "ingredients": [
         "tarragon",
         "cherry",
@@ -3060,6 +3138,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Velvety plant-forward stew simmering red lentils and small-diced squash with turmeric, black pepper, olive oil, and bright fresh tarragon.",
+      "image": "tarragon/tarragon-syn-dinner-tarragon-turmeric-lentil-squash-braise.webp",
+      "image_alt": "Creamy golden red lentil stew with butternut squash cubes and chopped tarragon fills a stoneware bowl.",
       "ingredients": [
         "tarragon",
         "turmeric",
@@ -3143,6 +3223,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Silky pastel-peach smoothie blending chilled cantaloupe, frozen banana, tender fresh tarragon leaves, oat milk, and cold-pressed flaxseed oil.",
+      "image": "tarragon/tarragon-syn-smoothie-tarragon-cantaloupe-banana-flax-smoothie.webp",
+      "image_alt": "A pale orange cantaloupe and banana smoothie fills a clear glass with a lightly frothy surface.",
       "ingredients": [
         "tarragon",
         "cantaloupe",
@@ -3211,6 +3293,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Antioxidant purple smoothie blending wild blueberries, frozen red grapes, tender fresh tarragon, Greek yogurt, and mild olive oil.",
+      "image": "tarragon/tarragon-syn-smoothie-tarragon-blueberry-grape-yogurt-smoothie.webp",
+      "image_alt": "A creamy purple blueberry and red grape smoothie fills a clear tumbler with fine blended specks.",
       "ingredients": [
         "tarragon",
         "blueberry",
@@ -3286,6 +3370,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright green-gold refresher combining peeled sweet orange, peeled celery stalk, fresh tarragon, cooling spearmint, and sunflower oil.",
+      "image": "tarragon/tarragon-syn-smoothie-tarragon-orange-celery-spearmint-smoothie.webp",
+      "image_alt": "A creamy yellow green orange and celery smoothie fills a clear glass with fine foam.",
       "ingredients": [
         "tarragon",
         "orange",
@@ -3362,6 +3448,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety ruby-grain shake combining frozen dark cherries, chilled soft cooked barley, fresh tarragon leaves, oat milk, and cold-pressed walnut oil.",
+      "image": "tarragon/tarragon-syn-smoothie-tarragon-cherry-barley-walnut-smoothie.webp",
+      "image_alt": "A muted burgundy cherry and barley smoothie fills a clear glass with fine bubbles.",
       "ingredients": [
         "tarragon",
         "cherry",
@@ -3430,6 +3518,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lively coral herb smoothie blending frozen raspberries, calming lemon balm, fresh tarragon, grated ginger, yogurt, and pumpkin seed oil.",
+      "image": "tarragon/tarragon-syn-smoothie-tarragon-raspberry-lemon-balm-ginger-smoothie.webp",
+      "image_alt": "A vivid rosy raspberry and ginger smoothie fills a clear glass with a finely frothy surface.",
       "ingredients": [
         "tarragon",
         "raspberry",
@@ -3513,6 +3603,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Inspired by classic Georgian Tarkhun—crisp emerald juice pressing sweet green grapes, fresh tarragon, celery stalk, and spearmint.",
+      "image": "tarragon/tarragon-syn-juice-tarragon-grape-celery-spearmint-press.webp",
+      "image_alt": "A green grape and celery press fills a clear glass with a thin ring of bubbles.",
       "ingredients": [
         "tarragon",
         "grape",
@@ -3583,6 +3675,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright golden garden cooler pressing fresh orange juice, ripe cantaloupe, tender fresh tarragon, and sweet basil leaves.",
+      "image": "tarragon/tarragon-syn-juice-tarragon-orange-cantaloupe-basil-cooler.webp",
+      "image_alt": "A clear glass holds bright orange and cantaloupe juice with a thin ring of bubbles.",
       "ingredients": [
         "tarragon",
         "orange",
@@ -3645,6 +3739,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing botanical iced tea uniting mild black tea with strained blueberry, fresh tarragon, and calming lemon balm.",
+      "image": "tarragon/tarragon-syn-juice-tarragon-blueberry-lemon-balm-black-tea-iced.webp",
+      "image_alt": "A clear tumbler holds deep burgundy blueberry and black tea with fine condensation on the outside.",
       "ingredients": [
         "tarragon",
         "blueberry",
@@ -3714,6 +3810,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lively ruby pressed juice combining pitted dark cherries, fresh tarragon, aromatic shiso, grated ginger, and chilled water.",
+      "image": "tarragon/tarragon-syn-juice-tarragon-cherry-ginger-shiso-tonic.webp",
+      "image_alt": "A clear glass holds a ruby cherry and ginger tonic with a fine ring of foam.",
       "ingredients": [
         "tarragon",
         "cherry",
@@ -3783,6 +3881,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soothing coral press combining chilled strained barley water, fresh raspberries, fresh tarragon, turmeric, and a tiny crack of black pepper.",
+      "image": "tarragon/tarragon-syn-juice-tarragon-barley-water-raspberry-turmeric-press.webp",
+      "image_alt": "A clear glass holds bright coral raspberry and turmeric barley water with a fine foamy edge.",
       "ingredients": [
         "tarragon",
         "barley",

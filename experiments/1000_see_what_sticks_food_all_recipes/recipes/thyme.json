@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Fluffy low-heat scrambled eggs folded with olive-oil browned mushrooms, wilted baby spinach, and fragrant pantry dried thyme.",
+      "image": "thyme/thyme-breakfast-mushroom-spinach-scramble.webp",
+      "image_alt": "Soft golden scrambled eggs are folded around sautéed cremini mushroom slices and wilted spinach, with cracked pepper.",
       "ingredients": [
         "thyme",
         "egg",
@@ -86,6 +88,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Creamy cannellini beans warmed gently in extra-virgin olive oil, garlic, dried thyme, and lemon, spread thick on whole-grain toast.",
+      "image": "thyme/thyme-breakfast-warm-white-bean-toast.webp",
+      "image_alt": "Warm whole grain toast is piled with creamy whole and mashed cannellini beans flecked with dried thyme.",
       "ingredients": [
         "thyme",
         "cannellini beans",
@@ -165,6 +169,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Comforting savory rolled oats simmered in vegetable broth with grated sweet potato, dried thyme, olive oil, and Parmesan.",
+      "image": "thyme/thyme-breakfast-savory-carrot-thyme-oats.webp",
+      "image_alt": "A stoneware bowl holds tender savory oats with fine orange shreds of sweet potato and dried thyme.",
       "ingredients": [
         "thyme",
         "oats",
@@ -240,6 +246,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Crisp whole-grain toast spread with cool creamy ricotta, juicy peach or pear slices, and a warm 1-minute dried thyme-steeped honey drizzle.",
+      "image": "thyme/thyme-breakfast-honey-thyme-ricotta-peach-toast.webp",
+      "image_alt": "Thin ripe peach slices sit over creamy ricotta on whole grain toast drizzled with thyme honey.",
       "ingredients": [
         "thyme",
         "whole grain bread",
@@ -312,6 +320,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Tender oven-baked vegetable frittata pairing diced zucchini, baby potatoes, milk, eggs, and aromatic dried thyme into soft sliceable wedges.",
+      "image": "thyme/thyme-breakfast-potato-zucchini-frittata.webp",
+      "image_alt": "A golden wedge of baked egg frittata shows diced zucchini, tender potato and flecks of dried thyme.",
       "ingredients": [
         "thyme",
         "egg",
@@ -388,6 +398,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Classic everyday French lentil soup simmered with sweet carrots, celery, onion, garlic, olive oil, and generous aromatic dried thyme.",
+      "image": "thyme/thyme-lunch-french-lentil-vegetable-soup.webp",
+      "image_alt": "A stoneware bowl holds thick green lentil soup with finely diced carrots, celery and onion.",
       "ingredients": [
         "thyme",
         "lentils",
@@ -474,6 +486,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Hearty, soothing mushroom and barley broth scented deeply with pantry dried thyme, garlic, onion, and olive oil.",
+      "image": "thyme/thyme-lunch-velvet-mushroom-barley-soup.webp",
+      "image_alt": "Sliced cremini mushrooms and plump pearl barley fill a bowl of warm broth flecked with cracked pepper.",
       "ingredients": [
         "thyme",
         "mushroom",
@@ -559,6 +573,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Fast skillet-warmed chickpeas infused with olive oil, garlic, dried thyme, and lemon, served over fluffy quinoa and wilted baby spinach.",
+      "image": "thyme/thyme-lunch-lemon-thyme-chickpea-quinoa-bowl.webp",
+      "image_alt": "Warm chickpeas and wilted spinach are folded through fluffy quinoa dressed with lemon and thyme.",
       "ingredients": [
         "thyme",
         "chickpea",
@@ -643,6 +659,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Soothing homestyle chicken soup simmering carrots, celery, shredded poached chicken, soft cooked rice, and comforting dried thyme.",
+      "image": "thyme/thyme-lunch-poached-chicken-thyme-rice-soup.webp",
+      "image_alt": "Shredded poached chicken, white rice, sliced carrots and celery sit in golden broth flecked with dried thyme.",
       "ingredients": [
         "thyme",
         "chicken",
@@ -727,6 +745,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Tender diced beets, baby spinach, toasted walnuts, and goat cheese dressed in a fragrant warmed olive oil, cider vinegar, and dried thyme vinaigrette.",
+      "image": "thyme/thyme-lunch-roasted-beet-thyme-goat-cheese-salad.webp",
+      "image_alt": "Diced steamed beets and baby spinach are dressed with thyme vinaigrette and topped with walnuts and goat cheese.",
       "ingredients": [
         "thyme",
         "beet",
@@ -809,6 +829,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Juicy sheet-pan chicken thighs, sweet carrots, and baby potatoes roasted in extra-virgin olive oil, garlic, lemon, and abundant pantry dried thyme.",
+      "image": "thyme/thyme-dinner-lemon-thyme-roast-chicken-carrots.webp",
+      "image_alt": "Golden roast chicken sits beside caramelized carrot slices and baby potato halves flecked with dried thyme.",
       "ingredients": [
         "thyme",
         "chicken",
@@ -895,6 +917,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Warm bubbling Mediterranean casserole baking zucchini, cherry tomatoes, cannellini beans, garlic, olive oil, and dried thyme until spoon-soft.",
+      "image": "thyme/thyme-dinner-ratatouille-white-bean-bake.webp",
+      "image_alt": "Roasted zucchini half moons, burst tomatoes and white beans sit under golden Parmesan beside a piece of crusty bread.",
       "ingredients": [
         "thyme",
         "zucchini",
@@ -980,6 +1004,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist baked salmon fillets rubbed with olive oil, garlic, lemon zest, and dried thyme, served alongside sweet green peas and soft mashed potatoes.",
+      "image": "thyme/thyme-dinner-garlic-thyme-baked-salmon.webp",
+      "image_alt": "A baked salmon fillet flecked with dried thyme sits beside steamed green peas on a stoneware plate.",
       "ingredients": [
         "thyme",
         "salmon",
@@ -1058,6 +1084,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Tender chicken pieces and golden mushrooms simmered in savory thyme-garlic broth and spooned generously over creamy quick-cooking polenta.",
+      "image": "thyme/thyme-dinner-braised-chicken-mushrooms-polenta.webp",
+      "image_alt": "Braised chicken pieces and sliced cremini mushrooms in thyme gravy sit over creamy golden polenta.",
       "ingredients": [
         "thyme",
         "chicken",
@@ -1144,6 +1172,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Plant-based comfort classic simmering brown lentils, carrots, peas, and tomato with hearty dried thyme beneath a blanket of silky mashed sweet potato.",
+      "image": "thyme/thyme-dinner-shepherds-style-lentil-sweet-potato-bake.webp",
+      "image_alt": "Bright orange mashed sweet potato tops a warm lentil and vegetable filling with diced carrots and green peas.",
       "ingredients": [
         "thyme",
         "lentils",
@@ -1229,6 +1259,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Soothing botanical berry smoothie blending chilled freshly steeped dried thyme tea, frozen blueberries, Greek yogurt, banana, and honey.",
+      "image": "thyme/thyme-smoothie-blueberry-thyme-tea-yogurt.webp",
+      "image_alt": "A clear tumbler holds a velvety violet blueberry and Greek yogurt smoothie with a softly swirled surface.",
       "ingredients": [
         "thyme",
         "blueberry",
@@ -1306,6 +1338,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Creamy dairy-free breakfast smoothie pairing chilled steeped thyme tea, oat milk, frozen peaches, rolled oats, and a drop of honey.",
+      "image": "thyme/thyme-smoothie-peach-honey-thyme-oat.webp",
+      "image_alt": "A clear glass holds a smooth peach gold smoothie blended with rolled oats and brewed thyme.",
       "ingredients": [
         "thyme",
         "peach",
@@ -1383,6 +1417,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Gentle orchard smoothie uniting ripe peeled pear, almond milk, chilled brewed dried thyme tea, vanilla, and lemon zest.",
+      "image": "thyme/thyme-smoothie-pear-lemon-thyme-silk.webp",
+      "image_alt": "A clear tumbler holds pale creamy pear and almond milk smoothie with a light froth from blending.",
       "ingredients": [
         "thyme",
         "pear",
@@ -1461,6 +1497,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Deep ruby probiotic smoothie blending plain kefir, chilled brewed thyme tea, frozen blackberries, banana, and maple syrup.",
+      "image": "thyme/thyme-smoothie-blackberry-banana-kefir.webp",
+      "image_alt": "A clear tumbler holds a deep berry purple blackberry and kefir smoothie with a softly swirled surface.",
       "ingredients": [
         "thyme",
         "blackberry",
@@ -1538,6 +1576,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Bright garden green smoothie uniting chilled brewed dried thyme tea, crisp diced apple, baby spinach, banana, and fresh lemon juice.",
+      "image": "thyme/thyme-smoothie-apple-spinach-thyme-green.webp",
+      "image_alt": "A bright green apple and spinach smoothie with brewed thyme fills a clear glass under a fine froth.",
       "ingredients": [
         "thyme",
         "apple",
@@ -1616,6 +1656,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Time-honored European herbal lemon-thyme drink steeping dried thyme leaves with honey and freshly squeezed lemon juice, served iced or warm.",
+      "image": "thyme/thyme-juice-soothing-lemon-honey-thyme.webp",
+      "image_alt": "A tall clear glass holds pale golden lemon and honey thyme tea poured over visible ice.",
       "ingredients": [
         "thyme",
         "lemon",
@@ -1685,6 +1727,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Crisp unfiltered pressed apple cider infused cleanly with dried thyme and fresh ginger, brightened with lemon and served over ice.",
+      "image": "thyme/thyme-juice-spiced-apple-cider-thyme.webp",
+      "image_alt": "Amber apple cider infused with ginger and thyme fills a tall clear glass over ice.",
       "ingredients": [
         "thyme",
         "apple",
@@ -1754,6 +1798,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Uplifting citrus spritzer pairing freshly squeezed sweet orange juice, chilled steeped dried thyme tea, and sparkling water over ice.",
+      "image": "thyme/thyme-juice-orange-thyme-sparkling-press.webp",
+      "image_alt": "Fine bubbles rise through a tall glass of golden orange and thyme sparkling tonic with visible ice.",
       "ingredients": [
         "thyme",
         "orange",
@@ -1823,6 +1869,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Gentle, mellow pure pear juice layered with chilled brewed dried thyme tea, a crisp drop of lemon, and fresh ginger juice.",
+      "image": "thyme/thyme-juice-pear-ginger-thyme-cooler.webp",
+      "image_alt": "A short clear glass holds pale golden pear and ginger juice infused with thyme and poured over ice.",
       "ingredients": [
         "thyme",
         "pear",
@@ -1899,6 +1947,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Jewel-red non-alcoholic aperitif combining unsweetened tart cherry juice, freshly steeped thyme tea, a touch of honey, and sparkling water.",
+      "image": "thyme/thyme-juice-tart-cherry-thyme-tonic.webp",
+      "image_alt": "Fine bubbles rise through a clear glass of ruby tart cherry and thyme sparkling press over ice.",
       "ingredients": [
         "thyme",
         "cherry",
@@ -1975,6 +2025,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Warm halved red grapes softly simmered with fresh thyme leaves, orange juice, and fruity olive oil over whipped whole-milk ricotta.",
+      "image": "thyme/thyme-syn-breakfast-thyme-grape-orange-olive-oil-ricotta.webp",
+      "image_alt": "Softened red grape halves and their glossy thyme pan juices are spooned over orange scented ricotta.",
       "ingredients": [
         "thyme",
         "grape",
@@ -2052,6 +2104,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Nourishing savory morning grain bowl uniting cooked pearl barley, finely diced celery stalk, flaky poached salmon, fresh thyme, rosemary, and olive oil.",
+      "image": "thyme/thyme-syn-breakfast-thyme-salmon-celery-barley-morning-skillet.webp",
+      "image_alt": "Flaked poached salmon and finely diced celery are mixed into warm pearl barley flecked with fresh thyme.",
       "ingredients": [
         "thyme",
         "barley",
@@ -2135,6 +2189,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Creamy stovetop scrambled eggs folded with finely shredded poached chicken, softened celery stalk, fresh thyme, minced sage, black pepper, and sunflower oil.",
+      "image": "thyme/thyme-syn-breakfast-thyme-chicken-sage-sunflower-eggs.webp",
+      "image_alt": "Soft scrambled eggs are folded with fine shreds of poached chicken, diced celery, thyme and sage.",
       "ingredients": [
         "thyme",
         "chicken",
@@ -2220,6 +2276,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Soothing rolled oats gently cooked with mashed ripe banana, fresh thyme leaves, sweet blueberries, orange zest, and cold-pressed walnut oil.",
+      "image": "thyme/thyme-syn-breakfast-thyme-blueberry-banana-walnut-oats.webp",
+      "image_alt": "Blueberries and fine orange zest are folded into warm creamy banana oats finished with a light walnut oil sheen.",
       "ingredients": [
         "thyme",
         "blueberry",
@@ -2303,6 +2361,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Tender dark cherries gently poached in mild black tea with fresh thyme leaves and a tiny pinch of clove, served over cottage cheese with flaxseed oil.",
+      "image": "thyme/thyme-syn-breakfast-thyme-cherry-black-tea-cottage-bowl.webp",
+      "image_alt": "Softened dark cherry halves and their black tea poaching juices are spooned over white cottage cheese.",
       "ingredients": [
         "thyme",
         "cherry",
@@ -2379,6 +2439,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Comforting homestyle soup simmering tender chicken, cooked pearl barley, finely diced celery stalk, generous fresh thyme, black pepper, and olive oil.",
+      "image": "thyme/thyme-syn-lunch-thyme-chicken-celery-barley-velvet-soup.webp",
+      "image_alt": "Shredded chicken, plump pearl barley and finely diced celery sit in clear golden broth with fresh thyme.",
       "ingredients": [
         "thyme",
         "chicken",
@@ -2462,6 +2524,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Mediterranean midday bowl uniting tender white beans, thinly sliced celery stalk, flaky poached salmon, fresh thyme, ruby sumac, orange juice, and olive oil.",
+      "image": "thyme/thyme-syn-lunch-thyme-salmon-white-bean-sumac-salad.webp",
+      "image_alt": "Flaked poached salmon sits over tender white beans and thinly sliced celery dressed with thyme oil and sumac.",
       "ingredients": [
         "thyme",
         "salmon",
@@ -2545,6 +2609,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing no-cook plant-forward salad tossing soft chickpeas, sweet cantaloupe, finely diced celery stalk, fresh thyme, tarragon, and cold-pressed walnut oil.",
+      "image": "thyme/thyme-syn-lunch-thyme-cantaloupe-tarragon-chickpea-bowl.webp",
+      "image_alt": "Cantaloupe cubes, tender chickpeas and finely diced celery are tossed with fresh thyme and chopped tarragon.",
       "ingredients": [
         "thyme",
         "cantaloupe",
@@ -2628,6 +2694,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Silky bright-gold soup simmering carrots and celery stalk with generous thyme, grated ginger, turmeric, black pepper, and sunflower oil.",
+      "image": "thyme/thyme-syn-lunch-thyme-turmeric-carrot-celery-ginger-soup.webp",
+      "image_alt": "A stoneware bowl holds silky bright orange carrot, celery and ginger purée blended with turmeric and thyme.",
       "ingredients": [
         "thyme",
         "celery stalk",
@@ -2718,6 +2786,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Cozy fruit-and-grain lunch warming cooked pearl barley with halved red grapes, fresh thyme, black pepper, fresh raspberries, and roasted pumpkin seed oil.",
+      "image": "thyme/thyme-syn-lunch-thyme-raspberry-grape-pumpkin-oil-barley.webp",
+      "image_alt": "Warm pearl barley and glossy red grape halves are topped with fresh raspberries and roasted pumpkin seed oil.",
       "ingredients": [
         "thyme",
         "barley",
@@ -2794,6 +2864,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Moist baked salmon fillets glazed with generous fresh thyme, minced rosemary, sweet orange juice and zest, black pepper, and extra-virgin olive oil.",
+      "image": "thyme/thyme-syn-dinner-thyme-salmon-rosemary-orange-bake.webp",
+      "image_alt": "Orange zest and finely chopped herbs fleck a flaky baked salmon fillet served over soft pearl barley.",
       "ingredients": [
         "thyme",
         "salmon",
@@ -2870,6 +2942,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender diced chicken simmered with diced celery stalk, generous fresh thyme, summer savory, halved dark cherries, black pepper, and olive oil.",
+      "image": "thyme/thyme-syn-dinner-thyme-chicken-summer-savory-cherry-braise.webp",
+      "image_alt": "Braised chicken pieces and halved dark cherries sit in a glossy ruby sauce with thyme and summer savory.",
       "ingredients": [
         "thyme",
         "chicken",
@@ -2961,6 +3035,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky white cod gently poached atop saffron pearl barley with celery stalk, fresh thyme, crushed fennel seed, and extra-virgin olive oil.",
+      "image": "thyme/thyme-syn-dinner-thyme-cod-saffron-fennel-barley-pot.webp",
+      "image_alt": "A tender white cod fillet rests in golden saffron pearl barley with finely diced celery and thyme.",
       "ingredients": [
         "thyme",
         "barley",
@@ -3051,6 +3127,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Velvety stovetop stew simmering red lentils and small-diced butternut squash with generous thyme, fresh sage, black pepper, and cold-pressed walnut oil.",
+      "image": "thyme/thyme-syn-dinner-thyme-sage-lentil-squash-walnut-stew.webp",
+      "image_alt": "Tender orange butternut cubes sit in creamy red lentil stew with thyme, minced sage and walnut oil.",
       "ingredients": [
         "thyme",
         "sage",
@@ -3142,6 +3220,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Rich homestyle ground turkey gently simmered with celery stalk, mild brewed black tea, generous thyme, cinnamon, black pepper, and sunflower oil over barley.",
+      "image": "thyme/thyme-syn-dinner-thyme-turkey-black-tea-mushroom-barley.webp",
+      "image_alt": "Finely crumbled turkey and diced celery in thyme scented braising juices are spooned over warm pearl barley.",
       "ingredients": [
         "thyme",
         "black tea",
@@ -3239,6 +3319,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety violet smoothie blending wild blueberries, frozen ripe banana, fresh thyme leaves, oat milk, and cold-pressed flaxseed oil.",
+      "image": "thyme/thyme-syn-smoothie-thyme-blueberry-banana-flax-smoothie.webp",
+      "image_alt": "A clear glass holds a velvety violet blueberry and thyme smoothie with a soft swirl.",
       "ingredients": [
         "thyme",
         "blueberry",
@@ -3307,6 +3389,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunlit orange-peach blend uniting sweet orange, chilled cantaloupe, fresh thyme leaves, Greek yogurt, and fruity extra-virgin olive oil.",
+      "image": "thyme/thyme-syn-smoothie-thyme-orange-cantaloupe-olive-smoothie.webp",
+      "image_alt": "A clear glass holds a creamy peach-orange cantaloupe and thyme smoothie with fine froth.",
       "ingredients": [
         "thyme",
         "orange",
@@ -3375,6 +3459,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep ruby smoothie combining frozen dark cherries, purple grapes, fresh thyme leaves, soft chilled barley, and cold-pressed walnut oil.",
+      "image": "thyme/thyme-syn-smoothie-thyme-cherry-grape-walnut-smoothie.webp",
+      "image_alt": "A clear glass holds a thick dark ruby cherry, grape, and thyme smoothie.",
       "ingredients": [
         "thyme",
         "cherry",
@@ -3450,6 +3536,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright herbal berry blend pairing frozen raspberries, calming lemon balm, fresh thyme leaves, grated ginger, yogurt, and sunflower oil.",
+      "image": "thyme/thyme-syn-smoothie-thyme-raspberry-lemon-balm-ginger-smoothie.webp",
+      "image_alt": "A clear glass holds a bright pink raspberry and thyme yogurt smoothie with fine froth.",
       "ingredients": [
         "thyme",
         "raspberry",
@@ -3533,6 +3621,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Aromatic velvety cacao shake blending frozen banana, finely chopped 70% dark chocolate, cinnamon, a pinch of fresh thyme, and pumpkin seed oil.",
+      "image": "thyme/thyme-syn-smoothie-thyme-dark-choc-banana-cinnamon-smoothie.webp",
+      "image_alt": "A clear glass holds a creamy cocoa-brown chocolate, banana, and thyme smoothie.",
       "ingredients": [
         "thyme",
         "dark chocolate",
@@ -3609,6 +3699,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Traditional throat-soothing thyme tea chilled and blended with fresh orange juice, grated ginger, turmeric, and a tiny crack of black pepper.",
+      "image": "thyme/thyme-syn-juice-thyme-orange-ginger-turmeric-tonic.webp",
+      "image_alt": "A clear glass holds smooth bright orange thyme and turmeric juice.",
       "ingredients": [
         "thyme",
         "orange",
@@ -3679,6 +3771,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Deep purple orchard juice combining chilled thyme tea, pressed sweet red grapes, fresh blueberries, and cooling spearmint.",
+      "image": "thyme/thyme-syn-juice-thyme-grape-blueberry-spearmint-press.webp",
+      "image_alt": "A rounded clear glass holds deep purple red grape, blueberry, and thyme juice.",
       "ingredients": [
         "thyme",
         "grape",
@@ -3742,6 +3836,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Refreshing golden-green press uniting chilled thyme tea, ripe cantaloupe, celery stalk, and fresh sweet basil leaves.",
+      "image": "thyme/thyme-syn-juice-thyme-celery-cantaloupe-basil-cooler.webp",
+      "image_alt": "A clear glass holds smooth yellow-green cantaloupe, celery, and thyme juice.",
       "ingredients": [
         "thyme",
         "celery stalk",
@@ -3806,6 +3902,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Smooth ruby iced tea steeping mild black tea with fresh thyme, then blending with strained sweet dark cherries and calming lemon balm.",
+      "image": "thyme/thyme-syn-juice-thyme-black-tea-cherry-lemon-balm-iced.webp",
+      "image_alt": "A clear glass holds translucent ruby dark cherry and thyme-infused black tea.",
       "ingredients": [
         "thyme",
         "black tea",
@@ -3876,6 +3974,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Silky ruby press pairing chilled barley water, steeped thyme tea, strained fresh raspberries, and aromatic shiso leaves.",
+      "image": "thyme/thyme-syn-juice-thyme-barley-water-raspberry-shiso-press.webp",
+      "image_alt": "A clear glass holds smooth rose-red raspberry, barley water, and thyme juice.",
       "ingredients": [
         "thyme",
         "barley",

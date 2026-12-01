@@ -11,6 +11,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Lightly toasted rye bread spread with lemon-mashed avocado and topped with moist olive-oil-flaked light skipjack tuna, fresh dill, and cracked black pepper.",
+      "image": "tuna/tuna-breakfast-avocado-lemon-skipjack-rye-tartine.webp",
+      "image_alt": "Flaked skipjack tuna and fresh dill top mashed avocado on a slice of seeded rye toast.",
       "ingredients": [
         "tuna",
         "rye bread",
@@ -100,6 +102,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Restorative warm brown rice topped with ginger-and-sesame-warmed flaked skipjack tuna, silky wilted baby spinach, scallions, and toasted sesame seeds.",
+      "image": "tuna/tuna-breakfast-japanese-ginger-sesame-tuna-brown-rice-bowl.webp",
+      "image_alt": "Flaked tuna and wilted spinach sit over brown rice with scallions and toasted sesame seeds.",
       "ingredients": [
         "tuna",
         "brown rice",
@@ -192,6 +196,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Spoon-soft rolled oats simmered in ginger-scented vegetable broth and folded gently with moist flaked light skipjack tuna, scallions, and toasted sesame oil.",
+      "image": "tuna/tuna-breakfast-savory-oat-congee-flaked-tuna-scallion.webp",
+      "image_alt": "Soft oat congee with flaked tuna is finished with sliced scallions and toasted sesame oil.",
       "ingredients": [
         "tuna",
         "oats",
@@ -278,6 +284,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Cloud-soft warmed mashed sweet potato swirled with olive oil and crowned with moist lemon-thyme flaked light skipjack tuna and fresh parsley.",
+      "image": "tuna/tuna-breakfast-warm-sweet-potato-mash-lemon-thyme-tuna.webp",
+      "image_alt": "Flaked herbed skipjack tuna tops smooth sweet potato mash with a scattering of chopped parsley.",
       "ingredients": [
         "tuna",
         "sweet potato",
@@ -366,6 +374,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Warm seeded rye toast layered with lemon-garlic smashed cannellini beans, olive-oil-moistened skipjack tuna, peppery baby arugula, and cracked black pepper.",
+      "image": "tuna/tuna-breakfast-white-bean-olive-oil-tuna-arugula-rye-toast.webp",
+      "image_alt": "Seeded rye toast is layered with whipped white beans, baby arugula, and flaked skipjack tuna.",
       "ingredients": [
         "tuna",
         "cannellini beans",
@@ -461,6 +471,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Cozy whole-grain buckwheat groats tossed warm with olive oil, flaked light skipjack tuna, aromatic celery leaves, diced cucumber, and bright lemon.",
+      "image": "tuna/tuna-breakfast-buckwheat-groats-tuna-celery-leaf-bowl.webp",
+      "image_alt": "Flaked skipjack tuna, finely diced cucumber, and chopped celery leaves are folded into warm buckwheat groats.",
       "ingredients": [
         "tuna",
         "buckwheat groats",
@@ -549,6 +561,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Egg-free golden morning scramble gently warming crumbled soft tofu with turmeric, olive oil, moist flaked light skipjack tuna, lemon, and snipped chives.",
+      "image": "tuna/tuna-breakfast-turmeric-soft-tofu-tuna-chive-skillet.webp",
+      "image_alt": "Golden turmeric tofu is folded with flaked skipjack tuna and snipped chives.",
       "ingredients": [
         "tuna",
         "tofu",
@@ -636,6 +650,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook Mediterranean morning salad folding light skipjack tuna into a silky lemon-tahini sauce with finely diced peeled cucumber, spearmint, and romaine hearts.",
+      "image": "tuna/tuna-breakfast-tahini-cucumber-skipjack-tuna-romaine-cups.webp",
+      "image_alt": "Tender romaine leaves hold flaked tuna and diced cucumber in a creamy lemon-tahini dressing.",
       "ingredients": [
         "tuna",
         "sesame seed",
@@ -723,6 +739,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Vibrant Spanish-inspired breakfast warming diced red bell pepper, tender chickpeas, smoked paprika, garlic, and flaked light skipjack tuna in fruity olive oil.",
+      "image": "tuna/tuna-breakfast-bell-pepper-chickpea-skipjack-tuna-skillet.webp",
+      "image_alt": "Flaked skipjack tuna, chickpeas, and diced red bell pepper are tossed with chopped parsley.",
       "ingredients": [
         "tuna",
         "bell pepper",
@@ -819,6 +837,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Velvety yellow cornmeal porridge crowned with juicy rosemary-and-garlic blistered cherry tomatoes and olive-oil-moistened flaked skipjack tuna.",
+      "image": "tuna/tuna-breakfast-soft-polenta-tomato-rosemary-skipjack-tuna.webp",
+      "image_alt": "Soft golden polenta is topped with flaked skipjack tuna and warm rosemary-scented cherry tomatoes.",
       "ingredients": [
         "tuna",
         "cornmeal",
@@ -908,6 +928,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Nutty warmed pearl barley topped with olive-oil-flaked skipjack tuna, creamy diced avocado, juicy pomegranate arils, fresh parsley, and lemon.",
+      "image": "tuna/tuna-breakfast-barley-avocado-pomegranate-skipjack-tuna-bowl.webp",
+      "image_alt": "Warm pearl barley is topped with flaked tuna, diced avocado, and ruby pomegranate arils.",
       "ingredients": [
         "tuna",
         "barley",
@@ -994,6 +1016,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Savory Parisian-inspired open toast pairing finely chopped tender artichoke hearts and olive-oil skipjack tuna with fresh tarragon, lemon zest, and soft rye bread.",
+      "image": "tuna/tuna-breakfast-tarragon-artichoke-skipjack-tuna-rye-toast.webp",
+      "image_alt": "Flaked tuna, chopped artichoke hearts, and tarragon sit on a slice of lightly toasted rye.",
       "ingredients": [
         "tuna",
         "artichoke",
@@ -1083,6 +1107,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Velvety warmed butternut squash puree crowned with fragrant sage-and-olive-oil warmed skipjack tuna, finely minced walnuts, and freshly cracked black pepper.",
+      "image": "tuna/tuna-breakfast-butternut-squash-sage-skipjack-tuna-bowl.webp",
+      "image_alt": "Sage-warmed flaked skipjack tuna tops creamy butternut squash mash with finely minced walnuts.",
       "ingredients": [
         "tuna",
         "butternut squash",
@@ -1171,6 +1197,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook savory breakfast stuffing creamy ripe avocado halves with zesty lime-and-olive-oil skipjack tuna, tender black beans, diced bell pepper, and fresh cilantro.",
+      "image": "tuna/tuna-breakfast-avocado-halves-lime-cilantro-black-bean-tuna.webp",
+      "image_alt": "Ripe avocado halves hold flaked skipjack tuna, black beans, diced red pepper, and cilantro.",
       "ingredients": [
         "tuna",
         "avocado",
@@ -1267,6 +1295,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Middle Eastern-inspired breakfast platter swirling creamy chickpea hummus beneath olive-oil-moistened skipjack tuna, finely shredded sweet carrot, sumac, and soft rye bread.",
+      "image": "tuna/tuna-breakfast-hummus-sumac-carrot-skipjack-tuna-plate.webp",
+      "image_alt": "Flaked tuna tops creamy hummus with shredded carrots, soft rye strips, and ground sumac.",
       "ingredients": [
         "tuna",
         "chickpeas",
@@ -1353,6 +1383,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Deeply comforting morning congee uniting creamy ginger-simmered brown rice, thoroughly browned shiitake caps, moist flaked skipjack tuna, and toasted sesame oil.",
+      "image": "tuna/tuna-breakfast-seared-shiitake-ginger-skipjack-tuna-congee.webp",
+      "image_alt": "Browned shiitakes and scallions top creamy brown rice congee with flaky skipjack tuna.",
       "ingredients": [
         "tuna",
         "brown rice",
@@ -1440,6 +1472,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Provencal bistro salad combining olive-oil-packed light skipjack tuna, quartered artichoke hearts, sweet cherry tomatoes, steamed baby potatoes or white beans, romaine, and lemon-thyme vinaigrette.",
+      "image": "tuna/tuna-lunch-egg-free-nicoise-artichoke-skipjack-tuna-bowl.webp",
+      "image_alt": "A romaine salad holds flaked tuna, artichoke hearts, cherry tomatoes, and white beans.",
       "ingredients": [
         "tuna",
         "artichoke",
@@ -1543,6 +1577,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Egg-free, mayo-free classic deli-style tuna salad bound silkily with mashed ripe avocado, lemon juice, finely minced peeled celery, fresh tarragon, and tender romaine.",
+      "image": "tuna/tuna-lunch-avocado-celery-tarragon-skipjack-tuna-salad-cups.webp",
+      "image_alt": "Tender romaine leaves hold flaked tuna in creamy avocado dressing with celery and tarragon.",
       "ingredients": [
         "tuna",
         "avocado",
@@ -1631,6 +1667,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Classic Italian tonno e fagioli warming creamy white beans with garlic, fresh rosemary, fruity extra-virgin olive oil, bright lemon, and tender flaked skipjack tuna.",
+      "image": "tuna/tuna-lunch-tuscan-warm-cannellini-rosemary-skipjack-tuna-bowl.webp",
+      "image_alt": "Flaked skipjack tuna and creamy cannellini beans are tossed with lemon zest and chopped parsley.",
       "ingredients": [
         "tuna",
         "cannellini beans",
@@ -1728,6 +1766,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp sunlit lunch bowl tossing chickpeas, peeled cucumber, sweet red bell pepper, olive-oil light skipjack tuna, parsley, lemon, and tangy ruby sumac.",
+      "image": "tuna/tuna-lunch-mediterranean-chickpea-cucumber-sumac-tuna-bowl.webp",
+      "image_alt": "Flaked tuna tops chickpeas, diced cucumber, and red pepper with a ruby sumac dressing.",
       "ingredients": [
         "tuna",
         "chickpeas",
@@ -1823,6 +1863,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Refreshing Japanese-inspired noodle salad pairing tender 100% buckwheat soba with flaked skipjack tuna, peeled cucumber ribbons, grated ginger, tamari, and toasted sesame oil.",
+      "image": "tuna/tuna-lunch-chilled-ginger-sesame-soba-skipjack-tuna-bowl.webp",
+      "image_alt": "Flaked tuna tops chilled soba and cucumber with scallions and toasted sesame seeds.",
       "ingredients": [
         "tuna",
         "buckwheat groats",
@@ -1917,6 +1959,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Fragrant warm grain salad uniting cooked pearl barley, tender steamed carrot ribbons, juicy navel orange segments, cumin, cilantro, olive oil, and light skipjack tuna.",
+      "image": "tuna/tuna-lunch-moroccan-carrot-orange-cumin-skipjack-tuna-barley.webp",
+      "image_alt": "Flaked tuna, steamed carrot ribbons, and diced orange are tossed with pearl barley and chopped cilantro.",
       "ingredients": [
         "tuna",
         "barley",
@@ -2012,6 +2056,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Warm brown rice and tender-steamed small broccoli florets tossed in silky dairy-free basil-walnut pesto and topped with moist flaked light skipjack tuna.",
+      "image": "tuna/tuna-lunch-basil-walnut-pesto-broccoli-skipjack-tuna-rice-bowl.webp",
+      "image_alt": "Flaked skipjack tuna tops brown rice and steamed broccoli with a spoonful of green basil pesto.",
       "ingredients": [
         "tuna",
         "broccoli",
@@ -2097,6 +2143,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Nordic-inspired lunch pairing fluffy warm buckwheat groats with pre-cooked diced beetroot, moist flaked skipjack tuna, fresh dill, lemon, and roasted walnut oil.",
+      "image": "tuna/tuna-lunch-beetroot-dill-skipjack-tuna-buckwheat-salad.webp",
+      "image_alt": "Flaked skipjack tuna rests over buckwheat, diced ruby beetroot, and fresh dill.",
       "ingredients": [
         "tuna",
         "buckwheat groats",
@@ -2192,6 +2240,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Syrian-inspired roasted red bell pepper and walnut muhammara spread beneath moist olive-oil skipjack tuna, diced cucumber, parsley, and soft rye bread.",
+      "image": "tuna/tuna-lunch-muhammara-bell-pepper-walnut-skipjack-tuna-rye-plate.webp",
+      "image_alt": "Flaked skipjack tuna tops roasted red pepper spread beside sliced cucumber and soft rye strips.",
       "ingredients": [
         "tuna",
         "bell pepper",
@@ -2286,6 +2336,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Soothing warm broth bowl simmering baby bok choy, cooked brown rice, grated fresh ginger, and scallions finished gently with flaked light skipjack tuna and sesame oil.",
+      "image": "tuna/tuna-lunch-ginger-broth-skipjack-tuna-bok-choy-rice-soup.webp",
+      "image_alt": "Flaked tuna, brown rice, and tender baby bok choy sit in a scallion-topped ginger broth.",
       "ingredients": [
         "tuna",
         "brown rice",
@@ -2373,6 +2425,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Nourishing warm-and-cool lunch pairing silky steamed sweet potato cubes, finely chopped olive-oil-softened baby kale, creamy lemon-tahini sauce, and skipjack tuna.",
+      "image": "tuna/tuna-lunch-lemon-tahini-kale-sweet-potato-skipjack-tuna-bowl.webp",
+      "image_alt": "Flaked tuna and warm sweet potato cubes sit over softened kale with lemon-tahini dressing.",
       "ingredients": [
         "tuna",
         "sweet potato",
@@ -2459,6 +2513,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp orchard-meets-sea salad folding flaked light skipjack tuna with ripe avocado, peeled diced sweet apple, finely minced walnuts, celery leaf, and lemon over shredded romaine.",
+      "image": "tuna/tuna-lunch-apple-walnut-avocado-skipjack-tuna-chopped-bowl.webp",
+      "image_alt": "Finely shredded romaine holds tuna, diced apple, avocado, and minced walnuts.",
       "ingredients": [
         "tuna",
         "apple",
@@ -2556,6 +2612,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Mediterranean citrus salad pairing juicy navel orange segments with olive-oil-flaked light skipjack tuna, peeled shaved celery, crushed fennel seed, and baby arugula.",
+      "image": "tuna/tuna-lunch-sicilian-orange-celery-fennel-skipjack-tuna-bowl.webp",
+      "image_alt": "Flaked skipjack tuna, orange segments, and shaved celery sit over baby arugula.",
       "ingredients": [
         "tuna",
         "orange",
@@ -2642,6 +2700,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Cozy Greek-style lunch warming cooked brown lentils with chopped jarred roasted red bell peppers, oregano, fruity olive oil, lemon, and flaked light skipjack tuna.",
+      "image": "tuna/tuna-lunch-warm-lentil-roasted-red-pepper-oregano-tuna-bowl.webp",
+      "image_alt": "Flaked skipjack tuna tops warm brown lentils with chopped roasted red peppers and parsley.",
       "ingredients": [
         "tuna",
         "lentils",
@@ -2736,6 +2796,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Colorful warm brown rice bowl layered with cumin-warmed black beans, olive-oil-moistened skipjack tuna, ripe avocado, fresh cilantro, and bright lime.",
+      "image": "tuna/tuna-lunch-cilantro-lime-black-bean-avocado-tuna-rice-bowl.webp",
+      "image_alt": "Flaked tuna, cumin black beans, and diced avocado top brown rice with chopped cilantro.",
       "ingredients": [
         "tuna",
         "brown rice",
@@ -2830,6 +2892,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Fresh spring grain bowl uniting warm pearl barley, tender 1-inch steamed asparagus bites, olive-oil-flaked light skipjack tuna, snipped chives, and bright lemon zest.",
+      "image": "tuna/tuna-lunch-asparagus-lemon-chive-skipjack-tuna-barley-bowl.webp",
+      "image_alt": "Flaked skipjack tuna tops warm pearl barley with short asparagus pieces and chives.",
       "ingredients": [
         "tuna",
         "asparagus",
@@ -2918,6 +2982,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Moist pan-seared light skipjack or yellowfin tuna steaks glazed lightly with ginger, tamari, and toasted sesame oil beside tender steamed broccoli and warm brown rice.",
+      "image": "tuna/tuna-dinner-ginger-sesame-seared-tuna-broccoli-brown-rice.webp",
+      "image_alt": "Seared tuna medallions sit beside steamed broccoli and brown rice with ginger-sesame glaze and scallions.",
       "ingredients": [
         "tuna",
         "broccoli",
@@ -3011,6 +3077,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Silky, melt-in-the-mouth skipjack tuna gently poached in rosemary-garlic olive oil and served over velvety whipped sweet potato mash with bright lemon.",
+      "image": "tuna/tuna-dinner-olive-oil-poached-tuna-rosemary-sweet-potato-mash.webp",
+      "image_alt": "A flaky poached tuna fillet rests on whipped sweet potato with rosemary-infused oil and cracked pepper.",
       "ingredients": [
         "tuna",
         "sweet potato",
@@ -3099,6 +3167,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Cozy southern Italian skillet simmering crushed tomatoes, quartered artichoke hearts, garlic, fennel seed, oregano, and tender flaked skipjack tuna over warm pearl barley.",
+      "image": "tuna/tuna-dinner-sicilian-tomato-artichoke-braised-tuna-barley.webp",
+      "image_alt": "Flaked tuna and artichoke hearts in chunky tomato sauce sit over warm pearl barley.",
       "ingredients": [
         "tuna",
         "tomato",
@@ -3201,6 +3271,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Tender pan-seared skipjack tuna sliced over silky buckwheat soba noodles and braised baby bok choy with fresh ginger, scallions, and toasted sesame oil.",
+      "image": "tuna/tuna-dinner-ginger-tamari-seared-tuna-bok-choy-soba-bowl.webp",
+      "image_alt": "Sliced seared tuna is fanned over soba noodles and baby bok choy with sliced scallions.",
       "ingredients": [
         "tuna",
         "buckwheat groats",
@@ -3295,6 +3367,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Hearty one-pan Italian supper simmering cannellini beans, finely chopped baby kale, fresh sage, and garlic in savory broth finished with tender chunks of skipjack tuna.",
+      "image": "tuna/tuna-dinner-tuscan-skillet-skipjack-tuna-white-beans-kale-sage.webp",
+      "image_alt": "Chunks of cooked skipjack tuna sit with cannellini beans and wilted kale in savory broth.",
       "ingredients": [
         "tuna",
         "cannellini beans",
@@ -3391,6 +3465,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Fragrant golden coastal curry simmering pre-cubed sweet potato with ginger, turmeric, coriander seed, curry leaves, oat milk, and tender skipjack tuna over brown rice.",
+      "image": "tuna/tuna-dinner-turmeric-coriander-skipjack-tuna-sweet-potato-curry.webp",
+      "image_alt": "Flaked tuna and sweet potato cubes in golden oat milk curry sit over brown rice.",
       "ingredients": [
         "tuna",
         "sweet potato",
@@ -3490,6 +3566,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Sweet halved bell peppers baked tender around a juicy Mediterranean filling of olive-oil light skipjack tuna, cooked brown rice, crushed tomatoes, garlic, and sweet basil.",
+      "image": "tuna/tuna-dinner-mediterranean-skipjack-tuna-stuffed-bell-peppers.webp",
+      "image_alt": "Roasted red bell pepper halves hold flaked tuna, brown rice, crushed tomatoes, and basil.",
       "ingredients": [
         "tuna",
         "bell pepper",
@@ -3585,6 +3663,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Single-tray omega-3 dinner baking skipjack tuna steaks under a fragrant moist crust of finely ground walnuts, fresh thyme, lemon zest, and olive oil beside tender asparagus.",
+      "image": "tuna/tuna-dinner-walnut-lemon-thyme-baked-tuna-asparagus-sheet-pan.webp",
+      "image_alt": "Walnut-crusted baked tuna shares a plate with tender asparagus spears.",
       "ingredients": [
         "tuna",
         "walnut",
@@ -3674,6 +3754,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soft yellow cornmeal polenta topped with a sun-ripened ratatouille-style skillet of diced zucchini, red bell pepper, crushed tomatoes, thyme, basil, and flaked skipjack tuna.",
+      "image": "tuna/tuna-dinner-provencal-zucchini-pepper-tomato-tuna-polenta.webp",
+      "image_alt": "Tuna, zucchini, bell peppers, and tomatoes are ladled over soft golden polenta.",
       "ingredients": [
         "tuna",
         "zucchini",
@@ -3769,6 +3851,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Fragrant golden paella-style supper simmering cooked brown rice with steeped saffron broth, sweet red bell pepper, quartered artichoke hearts, smoked paprika, and skipjack tuna.",
+      "image": "tuna/tuna-dinner-spanish-saffron-artichoke-skipjack-tuna-rice-skillet.webp",
+      "image_alt": "Flaked skipjack tuna tops saffron brown rice with artichoke hearts and diced red peppers.",
       "ingredients": [
         "tuna",
         "artichoke",
@@ -3872,6 +3956,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Aromatic noodle soup simmering thoroughly cooked shiitake caps and fresh ginger in savory broth, gently poaching bite-size skipjack tuna cubes over silky flat rice noodles.",
+      "image": "tuna/tuna-dinner-shiitake-ginger-broth-poached-tuna-rice-noodles.webp",
+      "image_alt": "Poached tuna cubes and shiitake mushrooms sit over flat rice noodles in scallion-topped ginger broth.",
       "ingredients": [
         "tuna",
         "shiitake mushroom",
@@ -3959,6 +4045,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Sweet-savory North African skillet stewing chickpeas, diced dried apricots, onion, cinnamon, cumin, and coriander seed topped with warm olive-oil skipjack tuna.",
+      "image": "tuna/tuna-dinner-moroccan-chickpea-apricot-skipjack-tuna-tagine.webp",
+      "image_alt": "Flaked skipjack tuna tops chickpeas and apricots in a spiced stew with fresh cilantro.",
       "ingredients": [
         "tuna",
         "chickpeas",
@@ -4062,6 +4150,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Silky buckwheat soba noodles tossed with tender sautéed zucchini ribbons, emerald basil-walnut pesto, bright lemon, and moist chunks of light skipjack tuna.",
+      "image": "tuna/tuna-dinner-basil-walnut-pesto-tuna-zucchini-soba-bowl.webp",
+      "image_alt": "Warm soba, softened zucchini slices, and flaked tuna are tossed in green basil-walnut pesto.",
       "ingredients": [
         "tuna",
         "buckwheat groats",
@@ -4148,6 +4238,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Velvety risotto-style pearl barley simmered with mashed butternut squash, fragrant fresh sage, lemon zest, olive oil, and warm flaked light skipjack tuna.",
+      "image": "tuna/tuna-dinner-butternut-squash-sage-creamy-barley-tuna-bowl.webp",
+      "image_alt": "Flakes of skipjack tuna are folded through creamy golden pearl barley and butternut squash.",
       "ingredients": [
         "tuna",
         "butternut squash",
@@ -4243,6 +4335,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Cozy whole-grain supper pairing nutty buckwheat kasha and softly braised shaved Brussels sprouts with lemon-thyme seared skipjack tuna and extra-virgin olive oil.",
+      "image": "tuna/tuna-dinner-shaved-brussels-lemon-thyme-seared-tuna-kasha.webp",
+      "image_alt": "Sliced seared tuna sits over toasted buckwheat kasha with tender shaved Brussels sprouts.",
       "ingredients": [
         "tuna",
         "brussels sprouts",
@@ -4330,6 +4424,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Mediterranean one-pot supper simmering thinly sliced sweet carrots and tender brown lentils with oregano, bay leaf, lemon, olive oil, and warm flaked light skipjack tuna.",
+      "image": "tuna/tuna-dinner-greek-oregano-lentil-sweet-carrot-skipjack-tuna.webp",
+      "image_alt": "Flaked skipjack tuna, brown lentils, and sliced carrots fill a warm oregano-scented bowl.",
       "ingredients": [
         "tuna",
         "lentils",
@@ -4423,6 +4519,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Caramelized paprika-and-turmeric roasted cauliflower florets and chickpeas tossed warm with lemon-parsley olive oil and succulent chunks of light skipjack tuna.",
+      "image": "tuna/tuna-dinner-smoky-paprika-cauliflower-chickpea-skipjack-tuna-bake.webp",
+      "image_alt": "Flaked tuna tops roasted golden cauliflower and chickpeas with a scattering of chopped parsley.",
       "ingredients": [
         "tuna",
         "cauliflower",
@@ -4518,6 +4616,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Colorful evening bowl uniting cumin-warmed black beans, steamed sweet potato cubes, juicy pan-seared skipjack tuna medallions, creamy ripe avocado, cilantro, and bright lime.",
+      "image": "tuna/tuna-dinner-avocado-cilantro-lime-seared-tuna-black-bean-bowl.webp",
+      "image_alt": "Seared tuna slices, sweet potato cubes, black beans, and creamy avocado share a bowl with cilantro.",
       "ingredients": [
         "tuna",
         "sweet potato",

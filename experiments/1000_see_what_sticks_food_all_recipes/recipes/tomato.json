@@ -11,6 +11,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Crisp toasted rye bread rubbed gently with garlic, spooned with juicy grated ripe tomato, olive oil, sliced avocado, black pepper, and toasted pepitas.",
+      "image": "tomato/tomato-breakfast-catalan-rye-avocado-pumpkin-toast.webp",
+      "image_alt": "Grated tomato pulp and overlapping avocado slices top seeded rye toast with toasted pepitas and snipped basil.",
       "ingredients": [
         "tomato",
         "rye bread",
@@ -106,6 +108,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Creamy savory rolled oats simmered with thyme and garlic, topped with olive-oil-blistered cherry tomatoes, fresh basil, walnuts, and cracked black pepper.",
+      "image": "tomato/tomato-breakfast-savory-basil-olive-oil-oats.webp",
+      "image_alt": "Blistered cherry tomatoes, chopped toasted walnuts, and snipped basil top a bowl of creamy savory rolled oats.",
       "ingredients": [
         "tomato",
         "oats",
@@ -201,6 +205,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Fragrant cumin-and-coriander tomato-bell pepper shakshuka sauce cradling tender chickpeas and creamy avocado wedges, served with toasted rye strips.",
+      "image": "tomato/tomato-breakfast-chickpea-smoky-shakshuka-skillet.webp",
+      "image_alt": "Sliced avocado and snipped cilantro top a smoky skillet dish of chickpeas, diced bell pepper, and crushed tomatoes.",
       "ingredients": [
         "tomato",
         "chickpeas",
@@ -296,6 +302,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Fluffy morning buckwheat groats simmered with juicy diced tomatoes, fresh ginger, turmeric, coriander seed, green peas or broccoli bits, and toasted cashews.",
+      "image": "tomato/tomato-breakfast-south-indian-buckwheat-upma.webp",
+      "image_alt": "Warm turmeric-tinted buckwheat groats are tossed with softened diced tomato, slivered almonds, and snipped cilantro.",
       "ingredients": [
         "tomato",
         "buckwheat groats",
@@ -398,6 +406,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Golden, naturally egg-free oat-and-chickpea-style savory breakfast griddle flatbread topped with seared shiitake mushrooms, blistered cherry tomatoes, and baby arugula.",
+      "image": "tomato/tomato-breakfast-roasted-cherry-shiitake-buckwheat-crepe.webp",
+      "image_alt": "Browned shiitake slices, blistered cherry tomato halves, and baby arugula top a golden chickpea and oat flatbread.",
       "ingredients": [
         "tomato",
         "shiitake mushroom",
@@ -494,6 +504,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Toasted whole-grain rye smeared with velvety garlicky chickpea spread, crowned with warm olive-oil-blistered cherry tomatoes, lemony sumac, and cucumber.",
+      "image": "tomato/tomato-breakfast-hummus-sumac-blistered-tomato-rye.webp",
+      "image_alt": "Rye toast with creamy chickpea spread is topped with burst tomatoes, diced cucumber, sumac, and toasted sesame seeds.",
       "ingredients": [
         "tomato",
         "rye bread",
@@ -588,6 +600,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Comforting warm pearl barley tossed with room-temperature chopped heirloom tomatoes, sweet basil, toasted walnuts, garlic whisper, and nutty walnut oil.",
+      "image": "tomato/tomato-breakfast-barley-heirloom-bruschetta-bowl.webp",
+      "image_alt": "Juicy diced heirloom tomatoes, snipped basil, and toasted walnuts top a bowl of warm pearl barley.",
       "ingredients": [
         "tomato",
         "barley",
@@ -684,6 +698,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Hearty egg-free breakfast hash pairing golden diced sweet potato, cumin-kissed sweet tomatoes, wilted baby kale, and crunchy toasted pumpkin seeds.",
+      "image": "tomato/tomato-breakfast-sweet-potato-kale-cumin-hash.webp",
+      "image_alt": "Diced sweet potato, softened tomatoes, and wilted kale fill a warm hash topped with toasted pepitas.",
       "ingredients": [
         "tomato",
         "sweet potato",
@@ -778,6 +794,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Aromatic rosemary-infused rolled oats topped with jammy skillet-charred cherry tomatoes, sweet red bell pepper ribbons, olive oil, and crushed pistachios.",
+      "image": "tomato/tomato-breakfast-roasted-tomato-bell-pepper-rosemary-oats.webp",
+      "image_alt": "Charred cherry tomatoes and softened red pepper strips top creamy savory oats with crushed pistachios.",
       "ingredients": [
         "tomato",
         "oats",
@@ -866,6 +884,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soothing, spoon-soft brown rice morning porridge simmered with sweet chopped tomatoes, fresh ginger coins, toasted sesame oil, and snipped cilantro.",
+      "image": "tomato/tomato-breakfast-brown-rice-ginger-tomato-congee.webp",
+      "image_alt": "Snipped cilantro and toasted sesame seeds top a creamy bowl of tomato and ginger brown rice congee.",
       "ingredients": [
         "tomato",
         "brown rice",
@@ -960,6 +980,8 @@
       "cook_minutes": 0,
       "servings": 3,
       "summary": "Velvety no-cook Spanish tomato soup emulsified with extra-virgin olive oil, crisp cucumber, sweet red bell pepper, mild garlic, and fresh basil.",
+      "image": "tomato/tomato-lunch-andalusian-cucumber-bell-pepper-gazpacho.webp",
+      "image_alt": "A fine thread of olive oil circles the surface of silky terracotta tomato and cucumber gazpacho.",
       "ingredients": [
         "tomato",
         "cucumber",
@@ -1055,6 +1077,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Juicy ripe tomatoes marinated in olive oil and lemon tossed with warm crunchy rye bread cubes, tender chickpeas, cucumber, red onion, and fragrant basil.",
+      "image": "tomato/tomato-lunch-tuscan-rye-chickpea-panzanella.webp",
+      "image_alt": "Tomato chunks, toasted rye cubes, chickpeas, diced cucumber, red onion, and torn basil fill a panzanella bowl.",
       "ingredients": [
         "tomato",
         "rye bread",
@@ -1152,6 +1176,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Deeply comforting blended soup uniting roasted tomatoes, sweet carrots, cumin, coriander seed, olive oil, and tender whole chickpeas stirred in at the end.",
+      "image": "tomato/tomato-lunch-moroccan-roasted-tomato-carrot-chickpea-soup.webp",
+      "image_alt": "Whole chickpeas and snipped cilantro sit in a smooth reddish-orange soup of roasted tomato and carrot.",
       "ingredients": [
         "tomato",
         "carrot",
@@ -1247,6 +1273,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Nutty warm pearl barley tumbled with skillet-blistered cherry tomatoes, wilted baby arugula, roasted pistachios, fresh lemon zest, and extra-virgin olive oil.",
+      "image": "tomato/tomato-lunch-warm-cherry-tomato-arugula-barley-pistachio.webp",
+      "image_alt": "Blistered cherry tomatoes and wilted arugula are tossed with warm pearl barley beneath chopped roasted pistachios.",
       "ingredients": [
         "tomato",
         "barley",
@@ -1343,6 +1371,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Luxuriously smooth dairy-free soup balancing bright tomatoes with sweet orange butternut squash, fragrant sage, olive oil, and crunchy toasted pumpkin seeds.",
+      "image": "tomato/tomato-lunch-butternut-squash-tomato-sage-velvet-soup.webp",
+      "image_alt": "Crisp sage leaves and toasted pepitas top a velvety bowl of tomato and butternut squash soup.",
       "ingredients": [
         "tomato",
         "butternut squash",
@@ -1437,6 +1467,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Crisp romaine lettuce boats filled with creamy smashed chickpeas and avocado, topped with warm skillet-blistered cherry tomatoes, cilantro, and lemon.",
+      "image": "tomato/tomato-lunch-charred-tomato-avocado-chickpea-romaine-cups.webp",
+      "image_alt": "Crisp romaine cups hold creamy smashed avocado and chickpeas topped with warm blistered cherry tomatoes.",
       "ingredients": [
         "tomato",
         "romaine lettuce",
@@ -1533,6 +1565,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Levant-inspired grain salad uniting diced ripe tomatoes, cool cucumber, jewel-like pomegranate arils, lemony sumac, spearmint, olive oil, and brown rice.",
+      "image": "tomato/tomato-lunch-lebanese-sumac-pomegranate-brown-rice-bowl.webp",
+      "image_alt": "Diced tomato, cucumber, and ruby pomegranate arils are tossed through brown rice topped with chopped toasted walnuts.",
       "ingredients": [
         "tomato",
         "brown rice",
@@ -1636,6 +1670,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Savory umami lunch pairing deeply browned shiitake mushrooms and olive-oil-blistered cherry tomatoes tossed over fluffy buckwheat groats with basil and garlic.",
+      "image": "tomato/tomato-lunch-blistered-tomato-shiitake-basil-buckwheat.webp",
+      "image_alt": "Blistered cherry tomato halves and browned shiitake slices are folded into warm buckwheat groats with snipped basil.",
       "ingredients": [
         "tomato",
         "shiitake mushroom",
@@ -1724,6 +1760,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Fragrant rustic Italian stew simmering crushed tomatoes, sweet celery, crushed fennel seed, rosemary, garlic, and tender chickpeas in golden olive oil.",
+      "image": "tomato/tomato-lunch-roasted-tomato-fennel-chickpea-rosemary-stew.webp",
+      "image_alt": "Chickpeas and softened diced celery fill a thick crushed tomato stew finished with a gloss of olive oil.",
       "ingredients": [
         "tomato",
         "chickpeas",
@@ -1821,6 +1859,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Late-summer bistro salad pairing thick slices of sweet heirloom tomato and ripe red plum over baby arugula, showered with toasted almonds, basil, and walnut oil.",
+      "image": "tomato/tomato-lunch-heirloom-tomato-plum-almond-walnut-oil-salad.webp",
+      "image_alt": "Heirloom tomato and red plum wedges sit over baby arugula with toasted sliced almonds and torn basil.",
       "ingredients": [
         "tomato",
         "plum",
@@ -1915,6 +1955,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "One-dish Mediterranean dinner where sweet cherry tomatoes, plump garlic cloves, and chickpeas bake together in fragrant olive oil until jammy and spoon-tender.",
+      "image": "tomato/tomato-dinner-slow-roasted-cherry-tomato-garlic-chickpeas.webp",
+      "image_alt": "Jammy roasted cherry tomatoes, chickpeas, and soft garlic cloves sit in olive oil beside toasted rye bread.",
       "ingredients": [
         "tomato",
         "chickpeas",
@@ -2011,6 +2053,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Sun-warmed French vegetable stew gently simmering sweet tomatoes, red bell pepper, diced carrot, onion, garlic, and thyme in olive oil over fluffy brown rice.",
+      "image": "tomato/tomato-dinner-provencal-bell-pepper-thyme-ratatouille-rice.webp",
+      "image_alt": "A glossy tomato, bell pepper, and carrot ratatouille is spooned over brown rice and topped with snipped basil.",
       "ingredients": [
         "tomato",
         "bell pepper",
@@ -2114,6 +2158,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky omega-3 salmon nestled into a bright 10-minute skillet ragout of burst cherry tomatoes, crushed fennel seed, garlic, lemon zest, and sweet basil.",
+      "image": "tomato/tomato-dinner-seared-salmon-cherry-tomato-fennel-ragout.webp",
+      "image_alt": "A golden seared salmon fillet rests on a glossy ragout of burst cherry tomatoes, sliced garlic, and snipped basil.",
       "ingredients": [
         "tomato",
         "salmon",
@@ -2211,6 +2257,8 @@
       "cook_minutes": 28,
       "servings": 3,
       "summary": "Paella-inspired one-pan dinner simmering pearl barley in golden saffron water with grated ripe tomatoes, sweet red bell pepper, chickpeas, and olive oil.",
+      "image": "tomato/tomato-dinner-spanish-smoky-tomato-saffron-barley-skillet.webp",
+      "image_alt": "Plump saffron pearl barley is tossed with chickpeas, diced red bell pepper, tomato, and snipped cilantro.",
       "ingredients": [
         "tomato",
         "barley",
@@ -2316,6 +2364,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Velvety mild Indian-style tomato and chickpea masala perfumed with fresh ginger, turmeric, cumin, coriander seed, and black pepper over warm brown rice.",
+      "image": "tomato/tomato-dinner-spiced-tomato-ginger-turmeric-chickpea-masala.webp",
+      "image_alt": "Tomato chickpea masala sits over warm brown rice with a small scattering of snipped cilantro.",
       "ingredients": [
         "tomato",
         "chickpeas",
@@ -2431,6 +2481,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Rich meaty-textured braised shiitake mushrooms and crushed tomatoes infused with rosemary and garlic spooned over velvety olive-oil sweet potato mash.",
+      "image": "tomato/tomato-dinner-shiitake-rosemary-tomato-braise-sweet-potato.webp",
+      "image_alt": "A thick ragout of crushed tomatoes, browned shiitake slices, and snipped basil sits over smooth orange sweet potato mash.",
       "ingredients": [
         "tomato",
         "shiitake mushroom",
@@ -2526,6 +2578,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Juicy chicken thighs gently braised in a bright garlicky cherry tomato and thyme pan sauce alongside tender broccoli florets and extra-virgin olive oil.",
+      "image": "tomato/tomato-dinner-mediterranean-tomato-broccoli-braised-chicken.webp",
+      "image_alt": "Braised chicken pieces and tender broccoli florets are nestled in a glossy cherry tomato sauce.",
       "ingredients": [
         "tomato",
         "chicken",
@@ -2620,6 +2674,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Effortless oven traybake caramelizing plum tomato wedges, cubed sweet potato, chickpeas, red onion, and sage, finished with aromatic toasted sesame oil.",
+      "image": "tomato/tomato-dinner-heirloom-sweet-potato-sage-sesame-traybake.webp",
+      "image_alt": "Roasted plum tomato quarters, sweet potato cubes, chickpeas, and red onion wedges are scattered with toasted sesame seeds.",
       "ingredients": [
         "tomato",
         "sweet potato",
@@ -2716,6 +2772,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Sweet-savory tagine-style tomato stew gently simmered with chopped apricots, carrots, chickpeas, Ceylon cinnamon, and cumin, crowned with toasted almonds over brown rice.",
+      "image": "tomato/tomato-dinner-moroccan-tomato-apricot-cumin-brown-rice.webp",
+      "image_alt": "Tomato stew with chickpeas, carrot coins, and softened apricot pieces sits over brown rice topped with toasted sliced almonds.",
       "ingredients": [
         "tomato",
         "apricot",
@@ -2817,6 +2875,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Comforting East-Asian-inspired tomato skillet pairing sweet ripe tomato wedges, thoroughly browned shiitake mushrooms, fresh ginger, tender kale, and sesame oil over rice.",
+      "image": "tomato/tomato-dinner-ginger-tomato-kale-shiitake-brown-rice.webp",
+      "image_alt": "Soft tomato wedges, browned shiitake slices, and wilted kale sit over brown rice with snipped cilantro.",
       "ingredients": [
         "tomato",
         "shiitake mushroom",
@@ -2912,6 +2972,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp, invigorating savory smoothie blending vine-ripened tomatoes, crunchy celery stalk, cool cucumber, fresh basil, lemon, olive oil, and cracked black pepper.",
+      "image": "tomato/tomato-smoothies-garden-celery-cucumber-black-pepper.webp",
+      "image_alt": "A tall glass holds a smooth terracotta-colored tomato smoothie blended with cucumber, celery, and basil.",
       "ingredients": [
         "tomato",
         "celery stalk",
@@ -3005,6 +3067,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright, softly sweet berry-tomato fusion uniting ripe cherry tomatoes, frozen strawberries, garden basil, chia seeds, lemon, and chilled water.",
+      "image": "tomato/tomato-smoothies-ruby-strawberry-basil-chia.webp",
+      "image_alt": "A clear tumbler holds a thick ruby-red tomato and strawberry smoothie with a softly swirled surface.",
       "ingredients": [
         "tomato",
         "strawberry",
@@ -3088,6 +3152,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Spoon-silky savory green-coral smoothie where buttery avocado cushions sweet plum tomatoes, fresh cilantro, cucumber, and gentle cumin.",
+      "image": "tomato/tomato-smoothies-avocado-cilantro-creamy-garden.webp",
+      "image_alt": "A clear glass holds a thick coral tomato and avocado smoothie with tiny blended cilantro flecks.",
       "ingredients": [
         "tomato",
         "avocado",
@@ -3174,6 +3240,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Glowing tangerine-red smoothie blending sweet cherry tomatoes, finely shredded carrot, juicy navel orange segments, fresh ginger, and flaxseed oil.",
+      "image": "tomato/tomato-smoothies-cherry-tomato-carrot-orange-ginger.webp",
+      "image_alt": "Clear ice cubes float in a vivid orange tomato, carrot, citrus, and ginger smoothie in a tumbler.",
       "ingredients": [
         "tomato",
         "carrot",
@@ -3258,6 +3326,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Nutty, deeply satisfying drinkable gazpacho blending tomatoes, sweet red bell pepper, walnuts, celery stalk, garlic whisper, and extra-virgin olive oil.",
+      "image": "tomato/tomato-smoothies-roasted-bell-pepper-walnut-gazpacho-blend.webp",
+      "image_alt": "A clear tumbler holds a silky terracotta gazpacho smoothie blended with tomatoes, sweet red pepper, and toasted walnuts.",
       "ingredients": [
         "tomato",
         "bell pepper",
@@ -3343,6 +3413,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep garnet smoothie combining sweet plum tomatoes, pre-steamed beetroot, crisp sweet apple, ground turmeric, cracked black pepper, and walnut oil.",
+      "image": "tomato/tomato-smoothies-beetroot-apple-turmeric-earthy-velvet.webp",
+      "image_alt": "A clear glass holds a smooth deep garnet smoothie blended with tomato, beetroot, apple, and turmeric.",
       "ingredients": [
         "tomato",
         "beetroot",
@@ -3428,6 +3500,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky sunset-coral refresher uniting juicy cantaloupe, sun-ripened tomatoes, fresh spearmint leaves, chia seeds, and bright lemon.",
+      "image": "tomato/tomato-smoothies-cantaloupe-spearmint-lemon-refresher.webp",
+      "image_alt": "A clear glass holds a softly frothy coral-colored tomato and cantaloupe smoothie with fine blended speckles.",
       "ingredients": [
         "tomato",
         "cantaloupe",
@@ -3511,6 +3585,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Unexpectedly velvety, fruit-forward blend where frozen banana, smooth almond butter, Ceylon cinnamon, and oat milk cradle sweet cherry tomatoes.",
+      "image": "tomato/tomato-smoothies-banana-cinnamon-flax-mellow-ruby.webp",
+      "image_alt": "A clear tumbler holds a thick blush-pink smoothie blended with tomato, banana, and almond butter.",
       "ingredients": [
         "tomato",
         "banana",
@@ -3588,6 +3664,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp, invigorating ruby smoothie blending sweet plum tomatoes, jewel-like pomegranate arils, crisp celery stalk, apple, and chia seeds.",
+      "image": "tomato/tomato-smoothies-pomegranate-celery-chia-antioxidant.webp",
+      "image_alt": "A bright ruby tomato and pomegranate smoothie fills a plain clear tumbler with a smooth surface.",
       "ingredients": [
         "tomato",
         "pomegranate arils",
@@ -3674,6 +3752,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy chilled soup-smoothie blending sweet cooked orange sweet potato with vine tomatoes, unsweetened oat milk, toasted cumin, coriander seed, and olive oil.",
+      "image": "tomato/tomato-smoothies-sweet-potato-cumin-oat-milk-savory.webp",
+      "image_alt": "A clear glass holds a creamy pale coral smoothie blended with tomato, sweet potato, and oat milk.",
       "ingredients": [
         "tomato",
         "sweet potato",
@@ -3757,6 +3837,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp, clean ruby vegetable press balancing ripe vine tomatoes with mineral-rich celery stalks, sweet carrots, fresh lemon, and aromatic cracked black pepper.",
+      "image": "tomato/tomato-juices-classic-garden-celery-carrot-pepper.webp",
+      "image_alt": "A clear glass holds orange-red tomato, celery, and carrot juice with ice and cracked black pepper.",
       "ingredients": [
         "tomato",
         "celery stalk",
@@ -3830,6 +3912,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright crimson morning tonic pressing sweet ripe tomatoes, juicy red bell pepper, warming ginger root, crisp cucumber, and fresh lemon.",
+      "image": "tomato/tomato-juices-ginger-red-bell-pepper-lemon-wakeup.webp",
+      "image_alt": "A clear glass holds bright crimson tomato and red bell pepper juice poured over ice.",
       "ingredients": [
         "tomato",
         "bell pepper",
@@ -3904,6 +3988,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-deep crimson juice marrying sweet heirloom tomatoes, raw baby beetroot, crisp orchard apple, garden basil leaves, and a squeeze of lemon.",
+      "image": "tomato/tomato-juices-heirloom-apple-beetroot-basil-ruby.webp",
+      "image_alt": "A clear tumbler holds deep crimson tomato, beetroot, and apple juice with a foamy rim.",
       "ingredients": [
         "tomato",
         "apple",
@@ -3976,6 +4062,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing liquid-salad press combining juicy tomatoes, cool English cucumber, aromatic celery leaves, lemon, and a silky swirl of extra-virgin olive oil.",
+      "image": "tomato/tomato-juices-mediterranean-cucumber-celery-leaf-olive-oil.webp",
+      "image_alt": "A clear glass holds reddish-brown tomato and cucumber juice over ice with fine pepper flecks.",
       "ingredients": [
         "tomato",
         "cucumber",
@@ -4056,6 +4144,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Radiant sunrise press combining sweet tomatoes, freshly pressed navel orange, carrots, anti-inflammatory turmeric, and cracked black pepper.",
+      "image": "tomato/tomato-juices-orange-turmeric-black-pepper-tonic.webp",
+      "image_alt": "A clear glass holds bright orange tomato, navel orange, and turmeric juice with fine froth.",
       "ingredients": [
         "tomato",
         "orange",
@@ -4130,6 +4220,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Delicate coral summer cooler pressing sweet vine tomatoes with juicy cantaloupe, English cucumber, garden spearmint, and fresh lemon.",
+      "image": "tomato/tomato-juices-cantaloupe-spearmint-cucumber-cooler.webp",
+      "image_alt": "A clear glass holds pale coral tomato, cantaloupe, and cucumber juice over visible ice.",
       "ingredients": [
         "tomato",
         "cantaloupe",
@@ -4201,6 +4293,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Glowing amber-gold vegetable press featuring ultra-sweet yellow or orange cherry tomatoes, carrots, fresh ginger, lemon, and chilled fennel-seed tea.",
+      "image": "tomato/tomato-juices-sungold-carrot-fennel-ginger-golden.webp",
+      "image_alt": "A clear glass holds golden yellow tomato, carrot, and fennel juice.",
       "ingredients": [
         "tomato",
         "carrot",
@@ -4275,6 +4369,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant savory green-red press pairing ripe tomatoes with crisp hydrating romaine hearts, garden cilantro, cucumber, celery stalk, and lemon.",
+      "image": "tomato/tomato-juices-romaine-cilantro-lemon-green-red-press.webp",
+      "image_alt": "A clear glass holds muted olive-amber tomato and romaine juice with a fine foam cap.",
       "ingredients": [
         "tomato",
         "romaine lettuce",
@@ -4354,6 +4450,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Silky strained chilled sipping elixir made from oven-roasted sweet cherry tomatoes and red bell pepper infused with cumin, basil, and olive oil—maximum lycopene.",
+      "image": "tomato/tomato-juices-roasted-tomato-bell-pepper-cumin-sipper.webp",
+      "image_alt": "A small clear tumbler holds smooth brick-red roasted tomato and bell pepper juice.",
       "ingredients": [
         "tomato",
         "bell pepper",
@@ -4440,6 +4538,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sparkling-bright ruby press combining sweet tomatoes, fresh strawberries, pomegranate arils, crisp celery stalk, and lemon into a deeply polyphenol-rich refresher.",
+      "image": "tomato/tomato-juices-pomegranate-strawberry-celery-antioxidant.webp",
+      "image_alt": "A clear glass holds bright ruby tomato, pomegranate, and strawberry juice poured over ice.",
       "ingredients": [
         "tomato",
         "strawberry",
