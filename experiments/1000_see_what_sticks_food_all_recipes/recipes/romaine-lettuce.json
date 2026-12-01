@@ -11,6 +11,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Tender romaine heart leaves cradled with warm olive-oil smashed turmeric chickpeas, creamy diced avocado, fresh cilantro, lemon juice, and cracked black pepper.",
+      "image": "romaine-lettuce/romaine-lettuce-breakfast-warm-chickpea-avocado-wraps.webp",
+      "image_alt": "Two crisp romaine leaves hold warm golden chickpeas and soft avocado cubes with chopped cilantro.",
       "ingredients": [
         "romaine lettuce",
         "chickpeas",
@@ -105,6 +107,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp romaine heart boats spread with lemony cashew cream and layered with silky smoked salmon, finely diced cucumber, toasted sesame seeds, and fragrant dill seed.",
+      "image": "romaine-lettuce/romaine-lettuce-breakfast-smoked-salmon-dill-boats.webp",
+      "image_alt": "Crisp romaine heart boats hold herbed cashew cream, torn smoked salmon, diced cucumber, and toasted sesame.",
       "ingredients": [
         "romaine lettuce",
         "salmon",
@@ -201,6 +205,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Toasty cooked buckwheat groats tossed in a warm skillet with golden garlic-crumbled tofu, silky wilted ribbons of romaine lettuce, thyme, and walnut oil.",
+      "image": "romaine-lettuce/romaine-lettuce-breakfast-wilted-tofu-buckwheat-skillet.webp",
+      "image_alt": "Cooked buckwheat groats, crumbled garlic tofu, and softly wilted romaine ribbons are tossed in walnut oil.",
       "ingredients": [
         "romaine lettuce",
         "buckwheat groats",
@@ -296,6 +302,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Delicate chiffonade ribbons of sweet inner romaine tossed with juicy blueberries, sliced toasted almonds, fresh orange segments, flaxseed oil, and a pinch of cinnamon.",
+      "image": "romaine-lettuce/romaine-lettuce-breakfast-blueberry-almond-ribbon-salad.webp",
+      "image_alt": "Fine romaine ribbons are topped with fresh blueberries, juicy orange pieces, toasted almonds, and torn spearmint.",
       "ingredients": [
         "romaine lettuce",
         "blueberry",
@@ -384,6 +392,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Soothing Japanese-inspired breakfast soup simmering brown rice, grated fresh ginger, white miso, and tender ribbons of romaine lettuce finished with toasted sesame oil.",
+      "image": "romaine-lettuce/romaine-lettuce-breakfast-ginger-miso-broth-wilted.webp",
+      "image_alt": "Brown rice and silky wilted romaine sit in ginger miso broth finished with sliced scallion tops.",
       "ingredients": [
         "romaine lettuce",
         "brown rice",
@@ -470,6 +480,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Golden pan-roasted butternut squash cubes and sweet onion perfumed with fresh sage and folded with crisp-tender romaine ribbons, pumpkin seeds, and olive oil.",
+      "image": "romaine-lettuce/romaine-lettuce-breakfast-roasted-squash-sage-hash.webp",
+      "image_alt": "Golden butternut squash cubes and softened romaine ribbons are tossed with sage and toasted pumpkin seeds.",
       "ingredients": [
         "romaine lettuce",
         "butternut squash",
@@ -558,6 +570,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Warm whole-grain toast layered with lemon-whipped tahini, finely shredded sweet romaine heart, juicy orange segments, crushed pistachios, and sumac.",
+      "image": "romaine-lettuce/romaine-lettuce-breakfast-orange-pistachio-tahini-toast.webp",
+      "image_alt": "Whole grain toast with whipped tahini and shredded romaine is topped with orange, pistachios, and sumac.",
       "ingredients": [
         "romaine lettuce",
         "whole grain bread",
@@ -647,6 +661,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Creamy steel-cut or rolled oats simmered with golden turmeric, sautéed button mushrooms, softly wilted romaine ribbons, peppery arugula, and pumpkin seed oil.",
+      "image": "romaine-lettuce/romaine-lettuce-breakfast-savory-oat-arugula-bowl.webp",
+      "image_alt": "A bowl of savory turmeric oats with wilted romaine is topped with sautéed button mushrooms and baby arugula.",
       "ingredients": [
         "romaine lettuce",
         "oats",
@@ -739,6 +755,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing morning bowl uniting sweet cubed cantaloupe, crisp bite-size romaine squares, minced Medjool date, cooling spearmint, almond oil, and lime zest.",
+      "image": "romaine-lettuce/romaine-lettuce-breakfast-cantaloupe-spearmint-crunch.webp",
+      "image_alt": "Crisp romaine and cantaloupe cubes are topped with snipped dates, fresh spearmint, and a dusting of chia seeds.",
       "ingredients": [
         "romaine lettuce",
         "cantaloupe",
@@ -827,6 +845,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Cumin-warmed black beans and tender red bell pepper tucked inside sturdy romaine leaves with diced avocado, fresh cilantro, and a bright squeeze of lime.",
+      "image": "romaine-lettuce/romaine-lettuce-breakfast-black-bean-bell-pepper-tacos.webp",
+      "image_alt": "Three crisp romaine leaves hold warm black beans and red bell pepper under avocado and chopped cilantro.",
       "ingredients": [
         "romaine lettuce",
         "black beans",
@@ -922,6 +942,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Levantine chopped salad tossing crisp romaine ribbons, cucumber, sweet bell pepper, chickpeas, fresh spearmint, tangy sumac, and fruity olive oil.",
+      "image": "romaine-lettuce/romaine-lettuce-lunch-mediterranean-chickpea-sumac-chop.webp",
+      "image_alt": "Chopped romaine, chickpeas, diced cucumber, and yellow bell peppers are tossed in a speckled sumac vinaigrette.",
       "ingredients": [
         "romaine lettuce",
         "chickpeas",
@@ -1018,6 +1040,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Flaky lemon-poached salmon nestled over crisp romaine ribbons dressed in a velvety dairy-free cashew, garlic, caper, black pepper, and fresh tarragon dressing.",
+      "image": "romaine-lettuce/romaine-lettuce-lunch-poached-salmon-tarragon-caesar.webp",
+      "image_alt": "Warm flaked salmon sits on shredded romaine dressed with creamy cashew tarragon sauce and fresh tarragon.",
       "ingredients": [
         "romaine lettuce",
         "salmon",
@@ -1111,6 +1135,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Shredded roasted chicken tossed with fine romaine ribbons, diced sweet apricots, crisp celery stalk, toasted walnuts, thyme, and aromatic cold-pressed walnut oil.",
+      "image": "romaine-lettuce/romaine-lettuce-lunch-grilled-chicken-apricot-walnut.webp",
+      "image_alt": "Fine romaine ribbons are tossed with tender shredded chicken, diced apricots, sliced celery, and fresh thyme.",
       "ingredients": [
         "romaine lettuce",
         "chicken",
@@ -1206,6 +1232,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Savory golden tofu sautéed with grated carrot, fresh ginger, tamari, toasted sesame oil, and cilantro, scooped warm into cool crisp romaine heart leaves.",
+      "image": "romaine-lettuce/romaine-lettuce-lunch-sesame-ginger-tofu-cups.webp",
+      "image_alt": "Three crisp romaine leaves hold sesame ginger crumbled tofu and carrot topped with cilantro and toasted sesame.",
       "ingredients": [
         "romaine lettuce",
         "tofu",
@@ -1299,6 +1327,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Chewy cooked pearl barley layered over shredded romaine with sweet vacuum-packed roasted beetroot, blood orange segments, toasted pecans, and cumin-olive vinaigrette.",
+      "image": "romaine-lettuce/romaine-lettuce-lunch-roasted-beetroot-orange-barley.webp",
+      "image_alt": "Chopped romaine and pearl barley hold ruby beetroot cubes, blood orange segments, and chopped toasted pecans.",
       "ingredients": [
         "romaine lettuce",
         "beetroot",
@@ -1394,6 +1424,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Mediterranean chopped lunch bowl combining tender artichoke hearts, creamy white beans, crisp romaine, fresh sweet basil, oregano, lemon, and extra-virgin olive oil.",
+      "image": "romaine-lettuce/romaine-lettuce-lunch-artichoke-white-bean-olive-chop.webp",
+      "image_alt": "Chopped romaine, tender artichoke hearts, and white beans are tossed with torn fresh basil.",
       "ingredients": [
         "romaine lettuce",
         "artichoke",
@@ -1490,6 +1522,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender diced turkey folded with crisp honeycrisp apple, turmeric, coriander seed, creamy coconut yogurt, and sliced almonds inside sturdy romaine lettuce leaves.",
+      "image": "romaine-lettuce/romaine-lettuce-lunch-curried-turkey-apple-wraps.webp",
+      "image_alt": "Crisp romaine leaves hold golden curried turkey, diced apple, and toasted sliced almonds in a creamy dressing.",
       "ingredients": [
         "romaine lettuce",
         "turkey",
@@ -1583,6 +1617,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Earthy green lentils warmed with cumin, coriander seed, grated carrot, and olive oil, spooned over crisp romaine ribbons so the edges soften gently.",
+      "image": "romaine-lettuce/romaine-lettuce-lunch-warm-lentil-roasted-carrot-bed.webp",
+      "image_alt": "Warm spiced lentils and grated carrot sit over lemon dressed romaine ribbons with chopped cilantro.",
       "ingredients": [
         "romaine lettuce",
         "lentils",
@@ -1675,6 +1711,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Plump lime-poached shrimp paired with ripe avocado, crisp romaine lettuce, sweet bell pepper, fresh cilantro, toasted pumpkin seeds, and cold-pressed olive oil.",
+      "image": "romaine-lettuce/romaine-lettuce-lunch-shrimp-avocado-cilantro-lime-salad.webp",
+      "image_alt": "Pink poached shrimp, diced avocado, and red bell pepper sit on chopped romaine with toasted pumpkin seeds.",
       "ingredients": [
         "romaine lettuce",
         "shrimp",
@@ -1769,6 +1807,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Classic French-inspired emerald soup blending sweet green peas, tender braised romaine hearts, shallot, fresh spearmint, and silky cold-pressed olive oil.",
+      "image": "romaine-lettuce/romaine-lettuce-lunch-sweet-pea-spearmint-romaine-soup.webp",
+      "image_alt": "A plain ceramic bowl holds velvety green pea and braised romaine soup with a smooth surface.",
       "ingredients": [
         "romaine lettuce",
         "peas",
@@ -1861,6 +1901,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Sweet caramelized skillet-seared romaine hearts crowned with warm golden olive-oil chickpeas infused with garlic, fresh rosemary, cracked black pepper, and lemon zest.",
+      "image": "romaine-lettuce/romaine-lettuce-dinner-pan-seared-romaine-garlic-chickpeas.webp",
+      "image_alt": "Two seared romaine heart halves are covered with warm rosemary garlic chickpeas and fine lemon zest.",
       "ingredients": [
         "romaine lettuce",
         "chickpeas",
@@ -1948,6 +1990,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Silky herb-poached salmon fillets nestled in a fragrant lemon-dill broth over delicately braised romaine wedges, tender celery stalk, and golden olive oil.",
+      "image": "romaine-lettuce/romaine-lettuce-dinner-braised-romaine-salmon-dill-broth.webp",
+      "image_alt": "Gently poached salmon rests on soft braised romaine hearts and tender celery in light dill seed broth.",
       "ingredients": [
         "romaine lettuce",
         "salmon",
@@ -2041,6 +2085,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Classic Cantonese-style flash-braised romaine leaves tossed with savory ginger-garlic shiitake mushrooms, low-sodium tamari, toasted sesame oil, and steamed brown rice.",
+      "image": "romaine-lettuce/romaine-lettuce-dinner-cantonese-oyster-mushroom-wilted.webp",
+      "image_alt": "Sautéed shiitake mushroom slices and tender wilted romaine are served over brown rice in ginger garlic glaze.",
       "ingredients": [
         "romaine lettuce",
         "shiitake mushroom",
@@ -2134,6 +2180,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Inspired by petits pois à la française: tender pan-seared chicken strips simmered with sweet green peas, shallot, braised romaine ribbons, and fragrant fresh tarragon.",
+      "image": "romaine-lettuce/romaine-lettuce-dinner-french-braised-peas-tarragon-chicken.webp",
+      "image_alt": "Tender braised chicken, sweet peas, and soft romaine ribbons sit in a light tarragon pan sauce.",
       "ingredients": [
         "romaine lettuce",
         "chicken",
@@ -2227,6 +2275,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Savory lean ground beef browned with diced red bell pepper, fresh ginger, toasted Sichuan pepper, cilantro, and tamari, served warm in crisp romaine cups.",
+      "image": "romaine-lettuce/romaine-lettuce-dinner-beef-sichuan-pepper-lettuce-wraps.webp",
+      "image_alt": "Three crisp romaine leaves hold browned ground beef, diced red bell pepper, and chopped fresh cilantro.",
       "ingredients": [
         "romaine lettuce",
         "beef",
@@ -2320,6 +2370,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Aromatic coastal stew steaming tender clams in saffron, crushed fennel seed, tomato, and garlic broth finished with lush ribbons of quickly wilted romaine lettuce.",
+      "image": "romaine-lettuce/romaine-lettuce-dinner-saffron-clam-wilted-romaine-stew.webp",
+      "image_alt": "A saffron tomato stew holds tender baby clam meat, wilted romaine ribbons, and fresh torn basil.",
       "ingredients": [
         "romaine lettuce",
         "clams",
@@ -2414,6 +2466,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Caramelized sheet-pan broccoli florets and lightly charred romaine wedges arranged beside nutty buckwheat groats and drizzled with lemon-garlic tahini and olive oil.",
+      "image": "romaine-lettuce/romaine-lettuce-dinner-roasted-broccoli-tahini-romaine-plate.webp",
+      "image_alt": "A charred romaine heart, roasted broccoli, and warm buckwheat groats share a plate with creamy tahini.",
       "ingredients": [
         "romaine lettuce",
         "broccoli",
@@ -2507,6 +2561,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Fragrant golden curry simmering plump shrimp in light coconut milk, turmeric, curry leaf, fresh ginger, and black pepper with tender romaine ribbons folded in at the finish.",
+      "image": "romaine-lettuce/romaine-lettuce-dinner-turmeric-coconut-shrimp-romaine-curry.webp",
+      "image_alt": "Pink shrimp and silky wilted romaine in golden turmeric coconut sauce sit over warm brown rice.",
       "ingredients": [
         "romaine lettuce",
         "shrimp",
@@ -2599,6 +2655,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Juicy skillet-simmered turkey and oat meatballs seasoned with sage and rosemary, plated over softly wilted romaine ribbons and sweet roasted butternut squash.",
+      "image": "romaine-lettuce/romaine-lettuce-dinner-herb-turkey-meatballs-romaine-bowl.webp",
+      "image_alt": "Sage turkey meatballs, cooked butternut squash, and silky wilted romaine ribbons sit together in light pan juices.",
       "ingredients": [
         "romaine lettuce",
         "turkey",
@@ -2691,6 +2749,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Hearty dinner boats filling tender lightly steamed romaine leaves with warm cumin lentils, sweet roasted red bell pepper, chopped walnuts, basil, and walnut oil.",
+      "image": "romaine-lettuce/romaine-lettuce-dinner-roasted-pepper-walnut-romaine-boats.webp",
+      "image_alt": "Two supple romaine leaves hold warm lentils, chopped roasted red pepper, finely chopped walnuts, and thin sliced basil.",
       "ingredients": [
         "romaine lettuce",
         "lentils",
@@ -2784,6 +2844,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety violet smoothie blending sweet inner romaine leaves effortlessly with wild blueberries, ripe banana, oat milk, flaxseed oil, and Ceylon cinnamon.",
+      "image": "romaine-lettuce/romaine-lettuce-smoothies-blueberry-banana-cinnamon-green.webp",
+      "image_alt": "A short clear glass holds a thick deep purple blueberry, banana, and romaine smoothie with tiny berry flecks.",
       "ingredients": [
         "romaine lettuce",
         "blueberry",
@@ -2863,6 +2925,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lush emerald smoothie uniting sweet golden pineapple, creamy avocado, cooling romaine leaves, zesty fresh ginger, lime juice, and cold water.",
+      "image": "romaine-lettuce/romaine-lettuce-smoothies-pineapple-avocado-ginger-silk.webp",
+      "image_alt": "A clear glass holds a creamy pale green pineapple, avocado, ginger, and romaine smoothie.",
       "ingredients": [
         "romaine lettuce",
         "pineapple",
@@ -2940,6 +3004,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Orchard-fresh green smoothie pairing cored honeycrisp apple, smooth almond butter, tender romaine leaves, oat milk, flaxseed oil, and warming cinnamon.",
+      "image": "romaine-lettuce/romaine-lettuce-smoothies-apple-almond-flaxseed-orchard.webp",
+      "image_alt": "A clear glass holds a frothy pale green Honeycrisp apple and almond smoothie blended with romaine.",
       "ingredients": [
         "romaine lettuce",
         "apple",
@@ -3019,6 +3085,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Indulgent dark-cherry and unsweetened dark chocolate smoothie hiding two crisp cups of hydrating romaine lettuce, omega-rich chia seeds, and oat milk.",
+      "image": "romaine-lettuce/romaine-lettuce-smoothies-cherry-dark-chocolate-velvet.webp",
+      "image_alt": "A short glass holds a thick red brown dark cherry, cacao, and romaine smoothie with a glossy surface.",
       "ingredients": [
         "romaine lettuce",
         "cherry",
@@ -3095,6 +3163,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright golden-green blend combining sweet cantaloupe, tender apricot, mild romaine leaves, ground turmeric, black pepper, and cold-pressed almond oil.",
+      "image": "romaine-lettuce/romaine-lettuce-smoothies-cantaloupe-apricot-turmeric-glow.webp",
+      "image_alt": "A clear glass holds a frothy golden green cantaloupe, apricot, turmeric, and romaine smoothie.",
       "ingredients": [
         "romaine lettuce",
         "cantaloupe",
@@ -3178,6 +3248,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fiber-rich berry smoothie swirling tart raspberries, gentle rolled oats, cooling spearmint, romaine lettuce, sweet Medjool date, and chilled oat milk.",
+      "image": "romaine-lettuce/romaine-lettuce-smoothies-raspberry-oat-spearmint-cooler.webp",
+      "image_alt": "A clear tumbler holds a smooth bright raspberry pink smoothie with romaine, oats, and spearmint.",
       "ingredients": [
         "romaine lettuce",
         "raspberry",
@@ -3255,6 +3327,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Calming deep-violet blend uniting juicy blackberries, creamy soaked cashews, crisp romaine leaves, banana, almond milk, and a floral whisper of culinary lavender.",
+      "image": "romaine-lettuce/romaine-lettuce-smoothies-blackberry-cashew-lavender-dream.webp",
+      "image_alt": "A plain glass holds deep violet blackberry, cashew, lavender, and romaine smoothie with fine berry flecks.",
       "ingredients": [
         "romaine lettuce",
         "blackberry",
@@ -3333,6 +3407,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunny citrus smoothie blending peeled orange, tender steamed carrot, crisp romaine lettuce, oat milk, fresh ginger, and nutty cold-pressed walnut oil.",
+      "image": "romaine-lettuce/romaine-lettuce-smoothies-orange-carrot-walnut-oil-creamsicle.webp",
+      "image_alt": "A clear tumbler holds vivid orange carrot, citrus, and romaine smoothie with a fine natural froth.",
       "ingredients": [
         "romaine lettuce",
         "orange",
@@ -3410,6 +3486,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp garden-fresh green smoothie pairing sweet ripe pear, peeled cucumber, hydrating romaine hearts, calming lemon balm, lime juice, and chia seeds.",
+      "image": "romaine-lettuce/romaine-lettuce-smoothies-pear-cucumber-lemon-balm-dew.webp",
+      "image_alt": "A glass of creamy pale green pear, cucumber, and romaine smoothie shows fine blended flecks.",
       "ingredients": [
         "romaine lettuce",
         "pear",
@@ -3495,6 +3573,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Smooth mocha-caramel morning shake blending mild cold-brew coffee, Medjool date, frozen banana, rolled oats, cinnamon, and subtle hydrating romaine leaves.",
+      "image": "romaine-lettuce/romaine-lettuce-smoothies-date-coffee-banana-breakfast.webp",
+      "image_alt": "A tan cold brew coffee, date, banana, and romaine smoothie has a layer of fine bubbles.",
       "ingredients": [
         "romaine lettuce",
         "coffee",
@@ -3571,6 +3651,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic hydrating emerald juice pressing crisp romaine hearts, cool cucumber, celery stalk, sweet apple, and fresh lemon juice into a clean fiber-free sip.",
+      "image": "romaine-lettuce/romaine-lettuce-juices-cucumber-celery-apple-hydrator.webp",
+      "image_alt": "A clear glass holds bright emerald romaine, cucumber, and apple juice over ice.",
       "ingredients": [
         "romaine lettuce",
         "cucumber",
@@ -3651,6 +3733,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant amber-green morning juice uniting fresh orange, sweet carrot, crisp romaine hearts, zesty ginger, and a whisper of cold-pressed olive oil.",
+      "image": "romaine-lettuce/romaine-lettuce-juices-orange-carrot-ginger-romaine-gold.webp",
+      "image_alt": "A clear glass holds a golden green orange, carrot, and romaine press with fine froth.",
       "ingredients": [
         "romaine lettuce",
         "orange",
@@ -3730,6 +3814,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-toned press blending sweet beetroot, juicy blueberries, cooling romaine leaves, aromatic fresh shiso, and fresh lemon juice.",
+      "image": "romaine-lettuce/romaine-lettuce-juices-beetroot-berry-shiso-ruby-press.webp",
+      "image_alt": "A clear glass holds deep ruby beetroot, blueberry, and romaine juice with a thin foamy rim.",
       "ingredients": [
         "romaine lettuce",
         "beetroot",
@@ -3809,6 +3895,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ultra-hydrating afternoon cooler pressing sweet melon, crisp romaine lettuce, cooling spearmint leaves, and zesty lime juice.",
+      "image": "romaine-lettuce/romaine-lettuce-juices-cantaloupe-spearmint-lime-cooler.webp",
+      "image_alt": "A clear glass holds a yellow-green cantaloupe and romaine press with a lightly foamed surface.",
       "ingredients": [
         "romaine lettuce",
         "cantaloupe",
@@ -3880,6 +3968,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Zesty tropical-garden press marrying sweet pineapple, crisp cucumber, romaine hearts, fresh cilantro, and a light hint of steeped fennel seed.",
+      "image": "romaine-lettuce/romaine-lettuce-juices-pineapple-cilantro-fennel-zing.webp",
+      "image_alt": "A clear glass holds vivid green pineapple, cilantro, and romaine juice with a thin foam line.",
       "ingredients": [
         "romaine lettuce",
         "pineapple",
@@ -3961,6 +4051,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Rosy-purple botanical press balancing sweet seedless purple grapes and crisp romaine lettuce against bright cranberries and soothing lemon balm.",
+      "image": "romaine-lettuce/romaine-lettuce-juices-grape-cranberry-lemon-balm-spritz.webp",
+      "image_alt": "A clear glass holds reddish-purple grape, cranberry, and romaine juice with fine froth.",
       "ingredients": [
         "romaine lettuce",
         "grape",
@@ -4039,6 +4131,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing savory garden press combining sweet red bell pepper, low-sodium tomato juice, romaine hearts, celery stalk, fresh basil, cracked black pepper, and olive oil.",
+      "image": "romaine-lettuce/romaine-lettuce-juices-bell-pepper-tomato-basil-savory.webp",
+      "image_alt": "A clear glass holds smooth red pepper, tomato, and romaine gazpacho juice.",
       "ingredients": [
         "romaine lettuce",
         "bell pepper",
@@ -4126,6 +4220,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refined iced botanical press uniting lightly steeped mild black tea, sweet pitted dark cherries, hydrating romaine leaves, fresh basil, and bright orange juice.",
+      "image": "romaine-lettuce/romaine-lettuce-juices-black-tea-cherry-romaine-infusion.webp",
+      "image_alt": "A straight-sided clear glass holds a deep red dark cherry, black tea, and romaine press.",
       "ingredients": [
         "romaine lettuce",
         "black tea",
@@ -4197,6 +4293,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Gentle golden-green tonic pairing chilled brewed chamomile tea, juicy ripe pear, mild romaine heart, grated fresh ginger, and a squeeze of lemon.",
+      "image": "romaine-lettuce/romaine-lettuce-juices-chamomile-pear-ginger-calm.webp",
+      "image_alt": "A clear glass holds golden green chamomile, pear, and romaine juice with a thin foam line.",
       "ingredients": [
         "romaine lettuce",
         "chamomile",
@@ -4269,6 +4367,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety rosy tonic blending chilled strained barley water, tart raspberries, hydrating romaine hearts, golden turmeric, black pepper, and sweet orange juice.",
+      "image": "romaine-lettuce/romaine-lettuce-juices-barley-water-raspberry-turmeric-tonic.webp",
+      "image_alt": "A clear glass holds a smooth coral raspberry, barley water, and romaine tonic.",
       "ingredients": [
         "romaine lettuce",
         "barley",

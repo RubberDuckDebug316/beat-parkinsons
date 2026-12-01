@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Velvety rolled oats simmered in freshly brewed South African red rooibos tea and oat milk with Ceylon cinnamon, sweet Medjool dates, ginger, and toasted almonds.",
+      "image": "rooibos/rooibos-breakfast-spiced-chai-rooibos-oats.webp",
+      "image_alt": "Creamy rooibos oats are topped with toasted almond slices and studded with pieces of soft date.",
       "ingredients": [
         "rooibos",
         "oats",
@@ -104,6 +106,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Nutty cooked pearl barley warmed in fragrant orange-rooibos infusion with tender poached apricots, toasted pecans, and cold-pressed walnut oil.",
+      "image": "rooibos/rooibos-breakfast-rooibos-poached-apricot-barley.webp",
+      "image_alt": "Tender orange apricots top a bowl of pearl barley with toasted pecans and fine orange zest.",
       "ingredients": [
         "rooibos",
         "barley",
@@ -191,6 +195,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead chilled rolled oats and chia seeds soaked overnight in strong cooled red rooibos tea and almond milk, layered with wild blueberries and pumpkin seeds.",
+      "image": "rooibos/rooibos-breakfast-overnight-rooibos-blueberry-chia.webp",
+      "image_alt": "Layers of rooibos oat and chia pudding and wild blueberries fill a glass jar topped with pumpkin seeds.",
       "ingredients": [
         "rooibos",
         "oats",
@@ -276,6 +282,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Pillowy toasted buckwheat simmered directly in ruby red rooibos tea with finely diced Honeycrisp apple, cinnamon, dates, and cold-pressed walnut oil.",
+      "image": "rooibos/rooibos-breakfast-buckwheat-apple-rooibos-porridge.webp",
+      "image_alt": "Diced apple and dark date pieces are folded into a bowl of creamy, cinnamon-flecked buckwheat porridge.",
       "ingredients": [
         "rooibos",
         "buckwheat groats",
@@ -364,6 +372,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Cake-tender baked oatmeal whisked with strong red rooibos tea, unsweetened dark cocoa, ripe mashed banana, cinnamon, and chopped pecans.",
+      "image": "rooibos/rooibos-breakfast-rooibos-cocoa-banana-baked-oats.webp",
+      "image_alt": "A ceramic baking dish holds cocoa banana oats with a baked top speckled with dark chocolate and pecans.",
       "ingredients": [
         "rooibos",
         "oats",
@@ -458,6 +468,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Velvety unsweetened coconut yogurt topped with warm ruby plums poached until fork-tender in spiced red rooibos tea, cinnamon, and shelled pistachios.",
+      "image": "rooibos/rooibos-breakfast-rooibos-poached-plum-coconut-yogurt.webp",
+      "image_alt": "Ruby poached plum halves and chopped pistachios sit on coconut yogurt streaked with red poaching syrup.",
       "ingredients": [
         "rooibos",
         "plum",
@@ -545,6 +557,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Warm protein-rich quinoa gently simmered in golden turmeric-ginger red rooibos infusion with snipped apricots, black pepper, and sliced almonds.",
+      "image": "rooibos/rooibos-breakfast-golden-turmeric-rooibos-quinoa.webp",
+      "image_alt": "Toasted almond slices top a bowl of golden rooibos quinoa with pieces of tender apricot.",
       "ingredients": [
         "rooibos",
         "quinoa",
@@ -638,6 +652,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Creamy slow-simmered brown rice porridge cooked in vanilla-scented red rooibos tea and oat milk with tart cherries, cinnamon, and cold-pressed flaxseed oil.",
+      "image": "rooibos/rooibos-breakfast-rooibos-cherry-flax-brown-rice.webp",
+      "image_alt": "Glossy tart cherries nestle into a bowl of creamy brown rice porridge speckled with cinnamon.",
       "ingredients": [
         "rooibos",
         "brown rice",
@@ -723,6 +739,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Pliable nutty buckwheat crepes whisked with cooled red rooibos tea and sweet almond oil, folded warm around fresh orange segments, almond butter, and cinnamon.",
+      "image": "rooibos/rooibos-breakfast-citrus-rooibos-buckwheat-crepes.webp",
+      "image_alt": "Soft buckwheat crepes are folded around sweet orange slices, fresh zest, and almond butter.",
       "ingredients": [
         "rooibos",
         "buckwheat groats",
@@ -811,6 +829,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Golden hulled millet simmered in honeyed red rooibos tea and pureed or soft-diced butternut squash with cinnamon, maple syrup, and toasted pumpkin seeds.",
+      "image": "rooibos/rooibos-breakfast-rooibos-squash-cinnamon-millet.webp",
+      "image_alt": "Golden butternut and rooibos millet porridge is topped with a scattering of toasted pumpkin seeds.",
       "ingredients": [
         "rooibos",
         "millet",
@@ -897,6 +917,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Luminous amber soup simmering pre-cubed butternut squash, sweet carrots, ginger, and turmeric in vegetable broth and brewed red rooibos tea, finished with pumpkin seed oil.",
+      "image": "rooibos/rooibos-lunch-rooibos-butternut-ginger-velvet-soup.webp",
+      "image_alt": "A shallow bowl holds silky golden butternut and ginger soup with a dark green pumpkin seed oil swirl.",
       "ingredients": [
         "rooibos",
         "butternut squash",
@@ -991,6 +1013,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Fragrant South African Cape Malay-inspired bowl pairing cumin-coriander chickpeas, soft apricots, and baby spinach over aromatic rooibos-warmed brown rice.",
+      "image": "rooibos/rooibos-lunch-cape-malay-rooibos-chickpea-rice-bowl.webp",
+      "image_alt": "Spiced chickpeas, soft apricots, and wilted spinach top a bowl of rooibos-cooked brown rice.",
       "ingredients": [
         "rooibos",
         "chickpeas",
@@ -1092,6 +1116,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Ruby pre-steamed beetroot gently glazed in reduced orange-rooibos tea, tossed over warm pearl barley, baby arugula, toasted walnuts, and walnut oil.",
+      "image": "rooibos/rooibos-lunch-rooibos-beetroot-barley-arugula-salad.webp",
+      "image_alt": "Glossy rooibos-glazed beetroot wedges sit over pearl barley, fresh arugula, and toasted walnuts.",
       "ingredients": [
         "rooibos",
         "beetroot",
@@ -1185,6 +1211,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Golden seared tofu cubes coated in a glossy reduced red rooibos, tamari, fresh orange, and ginger glaze alongside steamed broccoli and warm quinoa.",
+      "image": "rooibos/rooibos-lunch-rooibos-glaze-tofu-broccoli-quinoa.webp",
+      "image_alt": "Golden glazed tofu and tender broccoli florets are served over warm quinoa with a glossy orange sauce.",
       "ingredients": [
         "rooibos",
         "tofu",
@@ -1279,6 +1307,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Hearty velvet red lentil stew simmered in half vegetable broth and half brewed red rooibos tea with carrots, celery stalk, thyme, and extra-virgin olive oil.",
+      "image": "rooibos/rooibos-lunch-rooibos-smoky-lentil-carrot-stew.webp",
+      "image_alt": "Soft red lentils, diced carrots, and celery fill a thick red rooibos and smoked paprika stew.",
       "ingredients": [
         "rooibos",
         "red lentils",
@@ -1381,6 +1411,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Moist chicken breast gently poached in fragrant red rooibos tea and thyme, flaked into a crisp lunch salad of Honeycrisp apple, celery stalk, pecans, and lemon olive oil.",
+      "image": "rooibos/rooibos-lunch-rooibos-poached-chicken-apple-salad.webp",
+      "image_alt": "Shredded rooibos-poached chicken is tossed with diced Honeycrisp apple, sliced celery, and toasted pecans.",
       "ingredients": [
         "rooibos",
         "chicken",
@@ -1475,6 +1507,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Sweet cumin-roasted baby carrots tumbled over warm nutty farro with baby arugula, toasted almonds, and a bright orange-rooibos extra-virgin olive oil vinaigrette.",
+      "image": "rooibos/rooibos-lunch-rooibos-vinaigrette-roasted-carrot-farro.webp",
+      "image_alt": "Cumin-roasted carrots and toasted sliced almonds sit over warm farro tossed with baby arugula.",
       "ingredients": [
         "rooibos",
         "carrot",
@@ -1570,6 +1604,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Restorative sipping noodle bowl uniting earthy sautéed shiitake and button mushrooms, ginger, tamari, buckwheat soba noodles, and clear amber red rooibos broth.",
+      "image": "rooibos/rooibos-lunch-rooibos-mushroom-buckwheat-broth-bowl.webp",
+      "image_alt": "Buckwheat soba, sliced mushrooms, and snipped cilantro fill a stoneware bowl of amber rooibos broth.",
       "ingredients": [
         "rooibos",
         "buckwheat groats",
@@ -1670,6 +1706,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Vibrant nourishing grain bowl layering roasted cubed sweet potato, bell pepper, and chickpeas over fragrant rooibos-infused brown rice with lime and cilantro.",
+      "image": "rooibos/rooibos-lunch-rooibos-sweet-potato-black-bean-bowl.webp",
+      "image_alt": "Roasted sweet potato, red bell pepper, and chickpeas sit over brown rice with snipped cilantro.",
       "ingredients": [
         "rooibos",
         "sweet potato",
@@ -1771,6 +1809,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing no-cook grain salad tossing pearl barley steeped briefly in strong red rooibos with diced cucumber, shaved fennel, spearmint, and lemon olive oil.",
+      "image": "rooibos/rooibos-lunch-rooibos-fennel-cucumber-herb-grain-salad.webp",
+      "image_alt": "Chilled pearl barley is tossed with diced cucumber, shaved fennel, fresh mint, and toasted pumpkin seeds.",
       "ingredients": [
         "rooibos",
         "barley",
@@ -1863,6 +1903,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Succulent boneless chicken thighs gently braised in fragrant red rooibos tea with soft dried apricots, sweet carrots, Ceylon cinnamon, coriander seed, and toasted almonds.",
+      "image": "rooibos/rooibos-dinner-rooibos-braised-apricot-chicken-tagine.webp",
+      "image_alt": "Rooibos-braised chicken, apricots, and carrots are served with warm brown rice and toasted sliced almonds.",
       "ingredients": [
         "rooibos",
         "chicken",
@@ -1964,6 +2006,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky oven-baked salmon brushed with a glossy reduced red rooibos, fresh ginger, maple, and tamari glaze roasted alongside tender asparagus spears.",
+      "image": "rooibos/rooibos-dinner-rooibos-ginger-glazed-baked-salmon.webp",
+      "image_alt": "A glossy ginger and rooibos glazed salmon fillet sits beside roasted asparagus and is sprinkled with sesame.",
       "ingredients": [
         "rooibos",
         "salmon",
@@ -2058,6 +2102,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Savory lean beef strips and golden button mushrooms simmered briefly in a rich rosemary, balsamic, and strong red rooibos pan reduction served over warm pearl barley.",
+      "image": "rooibos/rooibos-dinner-rooibos-balsamic-mushroom-beef-skillet.webp",
+      "image_alt": "Rooibos-braised beef strips, sliced mushrooms, and shallots are spooned over warm pearl barley.",
       "ingredients": [
         "rooibos",
         "beef",
@@ -2152,6 +2198,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Warming plant-based curry simmering cubed butternut squash, chickpeas, fresh curry leaves, turmeric, and ginger in red rooibos tea and creamy coconut milk.",
+      "image": "rooibos/rooibos-dinner-rooibos-spiced-butternut-chickpea-curry.webp",
+      "image_alt": "Cubed butternut squash and chickpeas simmer in a golden coconut curry with fragrant curry leaves.",
       "ingredients": [
         "rooibos",
         "butternut squash",
@@ -2251,6 +2299,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Delicate baked rainbow trout fillets basted with a warm sweet orange and red rooibos reduction, roasted on parchment beside tender baby carrots and thyme.",
+      "image": "rooibos/rooibos-dinner-rooibos-citrus-roasted-trout-carrots.webp",
+      "image_alt": "Orange-glazed baked trout is topped with roasted orange rounds beside caramelized carrots and thyme.",
       "ingredients": [
         "rooibos",
         "trout",
@@ -2339,6 +2389,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Nutty cubed tempeh and halved Brussels sprouts roasted crisp on one tray and glossed in a savory-sweet red rooibos, pure maple, tamari, and sesame glaze.",
+      "image": "rooibos/rooibos-dinner-rooibos-maple-glazed-tempeh-brussels.webp",
+      "image_alt": "Caramelized tempeh cubes and roasted Brussels sprout halves are coated in maple rooibos glaze with sesame seeds.",
       "ingredients": [
         "rooibos",
         "tempeh",
@@ -2432,6 +2484,8 @@
       "cook_minutes": 22,
       "servings": 4,
       "summary": "Savory one-pot skillet simmering lean ground turkey, diced carrots, celery stalk, fragrant fresh sage, and nutty pearl barley in broth and red rooibos tea.",
+      "image": "rooibos/rooibos-dinner-rooibos-sage-turkey-barley-pilaf.webp",
+      "image_alt": "Browned ground turkey, diced carrots, and celery are simmered with pearl barley and fresh sage.",
       "ingredients": [
         "rooibos",
         "turkey",
@@ -2532,6 +2586,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Plump olive-oil seared shrimp and sweet bell pepper strips bathed in garlic, lemon, and warm rooibos pan juices served over rooibos-scented brown rice.",
+      "image": "rooibos/rooibos-dinner-rooibos-garlic-shrimp-bell-pepper-rice.webp",
+      "image_alt": "Garlic and paprika shrimp with red bell pepper strips and chopped parsley are served over rooibos rice.",
       "ingredients": [
         "rooibos",
         "shrimp",
@@ -2627,6 +2683,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Velvety plant-based ragu simmering red lentils, finely chopped button mushrooms, sweet tomato, rosemary, and ruby rooibos tea spooned over tender roasted butternut squash.",
+      "image": "rooibos/rooibos-dinner-rooibos-tomato-lentil-bolognese-squash.webp",
+      "image_alt": "A thick red lentil and mushroom ragù sits over tender roasted cubes of butternut squash.",
       "ingredients": [
         "rooibos",
         "red lentils",
@@ -2721,6 +2779,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Warm aromatic braise simmering cubed tofu, sweet sliced carrots, and broccoli in fragrant red rooibos tea with star anise, ginger, and tamari over buckwheat groats.",
+      "image": "rooibos/rooibos-dinner-rooibos-star-anise-tofu-buckwheat-braise.webp",
+      "image_alt": "Rooibos-braised tofu, broccoli florets, and carrot coins are served over toasted buckwheat groats.",
       "ingredients": [
         "rooibos",
         "tofu",
@@ -2822,6 +2882,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Antioxidant-rich purple smoothie uniting chilled brewed red rooibos tea, frozen wild blueberries, rolled oats, pure vanilla, and unsweetened almond milk.",
+      "image": "rooibos/rooibos-smoothies-vanilla-rooibos-blueberry-oat.webp",
+      "image_alt": "A plain clear glass holds a dark violet blueberry, oat, and rooibos smoothie.",
       "ingredients": [
         "rooibos",
         "blueberry",
@@ -2899,6 +2961,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Caffeine-free chai-style milkshake blending chilled red rooibos tea, frozen ripe banana, Medjool date, Ceylon cinnamon, cardamom, and creamy oat milk.",
+      "image": "rooibos/rooibos-smoothies-spiced-chai-rooibos-banana-date.webp",
+      "image_alt": "A tall clear glass holds a smooth tan banana, date, cinnamon, and rooibos shake.",
       "ingredients": [
         "rooibos",
         "banana",
@@ -2983,6 +3047,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep ruby-chocolate evening smoothie uniting strong chilled red rooibos tea, frozen pitted tart cherries, unsweetened dark cocoa, almond milk, and walnut oil.",
+      "image": "rooibos/rooibos-smoothies-dark-chocolate-rooibos-cherry.webp",
+      "image_alt": "A short clear glass holds a velvety ruby-brown dark chocolate, tart cherry, and rooibos smoothie.",
       "ingredients": [
         "rooibos",
         "cherry",
@@ -3059,6 +3125,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous amber-gold smoothie blending chilled red rooibos tea, steamed baby carrots, sweet orange juice, turmeric, ginger, black pepper, and olive oil.",
+      "image": "rooibos/rooibos-smoothies-rooibos-carrot-orange-turmeric.webp",
+      "image_alt": "A tall clear glass holds a vivid orange carrot, sweet orange, and rooibos smoothie.",
       "ingredients": [
         "rooibos",
         "carrot",
@@ -3142,6 +3210,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety stone-fruit smoothie blending chilled red rooibos tea, ripe fresh apricots, warm-soaked cashews, grated ginger, and sweet almond milk.",
+      "image": "rooibos/rooibos-smoothies-rooibos-apricot-ginger-cashew.webp",
+      "image_alt": "A short clear glass holds a frothy golden apricot, cashew, and rooibos smoothie.",
       "ingredients": [
         "rooibos",
         "apricot",
@@ -3220,6 +3290,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant crimson smoothie uniting chilled red rooibos tea, pre-steamed beetroot, frozen raspberries, chia seeds, lemon juice, and flaxseed oil.",
+      "image": "rooibos/rooibos-smoothies-rooibos-beetroot-raspberry-flax.webp",
+      "image_alt": "A smooth deep crimson beetroot, raspberry, and rooibos smoothie fills a plain clear glass.",
       "ingredients": [
         "rooibos",
         "beetroot",
@@ -3297,6 +3369,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Fragrant rose-amber smoothie blending chilled red rooibos tea, ripe pitted plums, creamy almond butter, green cardamom, oat milk, and ice.",
+      "image": "rooibos/rooibos-smoothies-rooibos-plum-almond-cardamom.webp",
+      "image_alt": "A clear glass holds a frothy rose-colored plum, almond butter, and cardamom rooibos shake.",
       "ingredients": [
         "rooibos",
         "plum",
@@ -3374,6 +3448,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Tastes-like-pie breakfast shake uniting chilled red rooibos tea, crisp Honeycrisp apple, rolled oats, Ceylon cinnamon, toasted walnuts, and cold-pressed walnut oil.",
+      "image": "rooibos/rooibos-smoothies-rooibos-apple-cinnamon-walnut-oil.webp",
+      "image_alt": "A clear tumbler holds a thick tan apple and rooibos smoothie flecked with cinnamon.",
       "ingredients": [
         "rooibos",
         "apple",
@@ -3458,6 +3534,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Tangy deep-purple smoothie pairing chilled red rooibos tea, frozen blackberries, creamy coconut yogurt, chia seeds, and pure vanilla.",
+      "image": "rooibos/rooibos-smoothies-rooibos-blackberry-chia-coconut.webp",
+      "image_alt": "A deep magenta blackberry and rooibos smoothie fills a clear tumbler with a smooth, thick surface.",
       "ingredients": [
         "rooibos",
         "blackberry",
@@ -3535,6 +3613,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety autumn-pie smoothie blending chilled red rooibos tea, cooked pureed butternut squash, frozen banana, pecans, cinnamon, ginger, and oat milk.",
+      "image": "rooibos/rooibos-smoothies-rooibos-pumpkin-ginger-pecan.webp",
+      "image_alt": "A clear glass holds a thick golden-orange butternut squash and rooibos smoothie with a soft swirl on top.",
       "ingredients": [
         "rooibos",
         "butternut squash",
@@ -3618,6 +3698,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Signature South African-style ruby iced refresher uniting strong caffeine-free red rooibos steeped with whole cinnamon stick, fresh orange juice, and bright lemon.",
+      "image": "rooibos/rooibos-juices-classic-cape-orange-cinnamon-iced-tea.webp",
+      "image_alt": "A tall clear glass holds amber rooibos and orange juice poured over ice.",
       "ingredients": [
         "rooibos",
         "orange",
@@ -3690,6 +3772,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous amber cooler pairing chilled red rooibos tea with freshly pressed or unfiltered Honeycrisp apple juice, bright fresh ginger juice, and lemon.",
+      "image": "rooibos/rooibos-juices-rooibos-apple-ginger-spiced-cider.webp",
+      "image_alt": "A tall clear glass holds amber apple, ginger, and rooibos cooler with ice.",
       "ingredients": [
         "rooibos",
         "apple",
@@ -3761,6 +3845,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-dark antioxidant juice uniting freshly pressed beetroot and crisp apple with cold-brewed red rooibos tea and bright lemon.",
+      "image": "rooibos/rooibos-juices-rooibos-beetroot-lemon-ruby-tonic.webp",
+      "image_alt": "A clear glass holds deep ruby beetroot and rooibos juice with visible ice.",
       "ingredients": [
         "rooibos",
         "beetroot",
@@ -3832,6 +3918,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Effervescent garnet evening mocktail uniting chilled red rooibos tea, 100% pure tart cherry juice, a drop of pure vanilla, orange peel, and sparkling water.",
+      "image": "rooibos/rooibos-juices-rooibos-cherry-vanilla-sparkler.webp",
+      "image_alt": "A tall glass holds a sparkling garnet cherry and rooibos drink with ice and an orange twist.",
       "ingredients": [
         "rooibos",
         "cherry",
@@ -3908,6 +3996,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ultra-crisp garden cooler blending chilled seedless cucumber and fresh spearmint, strained cleanly into cold-brewed red rooibos tea with bright lime.",
+      "image": "rooibos/rooibos-juices-rooibos-cucumber-mint-garden-cooler.webp",
+      "image_alt": "A tall glass holds olive-green cucumber, spearmint, and rooibos juice poured over ice.",
       "ingredients": [
         "rooibos",
         "cucumber",
@@ -3979,6 +4069,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunlit amber botanical press combining sweet juiced carrots, fresh ginger, golden turmeric, black pepper, orange juice, and chilled red rooibos tea.",
+      "image": "rooibos/rooibos-juices-rooibos-carrot-turmeric-amber-press.webp",
+      "image_alt": "A clear glass holds golden orange carrot and rooibos juice with visible ice.",
       "ingredients": [
         "rooibos",
         "carrot",
@@ -4056,6 +4148,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Festive spiced ruby spritzer uniting red rooibos steeped with whole cloves and orange peel, pure unsweetened cranberry juice, apple juice, and sparkling water.",
+      "image": "rooibos/rooibos-juices-rooibos-cranberry-clove-holiday-spritz.webp",
+      "image_alt": "A clear glass holds a ruby cranberry and rooibos spritz with ice and tiny bubbles.",
       "ingredients": [
         "rooibos",
         "cranberry",
@@ -4143,6 +4237,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Soothing indigo-ruby botanical juice combining strained wild blueberries, cold-brewed red rooibos tea, fragrant clapped lemon balm leaves, and lemon juice.",
+      "image": "rooibos/rooibos-juices-rooibos-blueberry-lemon-balm-elixir.webp",
+      "image_alt": "A clear glass holds deep ruby blueberry and rooibos juice over ice with floating lemon balm leaves.",
       "ingredients": [
         "rooibos",
         "blueberry",
@@ -4214,6 +4310,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright rose-red summer thirst quencher uniting strained seedless watermelon, fragrant sweet basil leaves, fresh lime, and chilled red rooibos tea.",
+      "image": "rooibos/rooibos-juices-rooibos-watermelon-basil-summer-press.webp",
+      "image_alt": "A clear glass holds bright rose-red watermelon and rooibos cooler over ice.",
       "ingredients": [
         "rooibos",
         "watermelon",
@@ -4284,6 +4382,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous amber-gold botanical juice uniting chilled saffron-infused red rooibos tea, 100% pure apricot nectar, sweet orange juice, and a drop of ginger.",
+      "image": "rooibos/rooibos-juices-rooibos-apricot-saffron-golden-nectar.webp",
+      "image_alt": "A tall clear glass holds an amber apricot and saffron rooibos drink with ice.",
       "ingredients": [
         "rooibos",
         "saffron",

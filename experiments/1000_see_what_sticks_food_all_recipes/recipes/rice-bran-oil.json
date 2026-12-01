@@ -11,6 +11,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Silky folded Japanese-style omelet cooked gently in light, neutral refined rice bran oil with a hint of mirin, soy sauce, and scallions.",
+      "image": "rice-bran-oil/rice-bran-oil-breakfast-japanese-rolled-omelet.webp",
+      "image_alt": "A soft golden rolled omelet flecked with scallions is cut into bite-sized slices on a ceramic plate.",
       "ingredients": [
         "rice bran oil",
         "egg",
@@ -80,6 +82,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Golden skillet-roasted sweet potato dice cooked cleanly in high-heat rice bran oil with onion, garlic, wilted spinach, and soft eggs.",
+      "image": "rice-bran-oil/rice-bran-oil-breakfast-sweet-potato-hash.webp",
+      "image_alt": "Two softly set eggs sit over golden sweet potato cubes and wilted spinach in a breakfast hash.",
       "ingredients": [
         "rice bran oil",
         "sweet potato",
@@ -156,6 +160,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Fluffy whole-grain oat and mashed banana pancakes baked tender with mild rice bran oil right in the batter and pan.",
+      "image": "rice-bran-oil/rice-bran-oil-breakfast-banana-oat-pancakes.webp",
+      "image_alt": "Three fluffy golden banana and oat pancakes are stacked on a plain ceramic plate.",
       "ingredients": [
         "rice bran oil",
         "oats",
@@ -241,6 +247,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soothing Asian-style silky rice porridge topped with gently sauteed ginger, garlic, and scallions in fragrant light rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-breakfast-scallion-rice-porridge.webp",
+      "image_alt": "Silky rice congee is topped with sautéed ginger and scallions in a glossy soy and oil dressing.",
       "ingredients": [
         "rice bran oil",
         "rice",
@@ -318,6 +326,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Fast stovetop toasted oat and sliced almond topping made lightly crisp in neutral rice bran oil and maple syrup, served over yogurt and berries.",
+      "image": "rice-bran-oil/rice-bran-oil-breakfast-cinnamon-toasted-granola.webp",
+      "image_alt": "Toasted oat and sliced almond clusters top Greek yogurt with fresh blueberries.",
       "ingredients": [
         "rice bran oil",
         "oats",
@@ -401,6 +411,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Restaurant-favorite bright orange ginger-carrot vinaigrette emulsified silky with neutral rice bran oil, poured over crisp greens, edamame, and cucumber.",
+      "image": "rice-bran-oil/rice-bran-oil-lunch-ginger-carrot-dressing-salad.webp",
+      "image_alt": "Bright orange ginger and carrot dressing coats crisp greens, cucumber slices, and edamame.",
       "ingredients": [
         "rice bran oil",
         "carrot",
@@ -483,6 +495,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender cubes of extra-firm tofu seared lightly crisp in high-heat rice bran oil, tossed with soy-ginger glaze over warm rice and edamame.",
+      "image": "rice-bran-oil/rice-bran-oil-lunch-crispy-tofu-edamame-bowl.webp",
+      "image_alt": "Glazed tofu cubes sit over warm rice with shelled edamame and sliced scallions.",
       "ingredients": [
         "rice bran oil",
         "tofu",
@@ -568,6 +582,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Clean, non-greasy homemade fried rice tossed swiftly in high-heat rice bran oil with chilled rice, sweet peas, diced carrots, egg, and soy sauce.",
+      "image": "rice-bran-oil/rice-bran-oil-lunch-vegetable-fried-rice.webp",
+      "image_alt": "Golden fried rice is tossed with green peas, diced carrots, soft eggs, and scallions.",
       "ingredients": [
         "rice bran oil",
         "rice",
@@ -652,6 +668,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Fluffy pearl couscous toasted lightly in neutral rice bran oil before simmering, then tossed with chickpeas, cucumber, lemon, and parsley.",
+      "image": "rice-bran-oil/rice-bran-oil-lunch-lemon-chickpea-couscous.webp",
+      "image_alt": "Pearl couscous, chickpeas, diced cucumber, and parsley are tossed in a light lemon dressing.",
       "ingredients": [
         "rice bran oil",
         "couscous",
@@ -736,6 +754,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Crisp-outside, soft-inside grated zucchini cakes pan-cooked lightly golden in clean rice bran oil and served with cool lemon-dill Greek yogurt.",
+      "image": "rice-bran-oil/rice-bran-oil-lunch-zucchini-fritter-yogurt.webp",
+      "image_alt": "Golden zucchini fritters share a plate with a small bowl of lemon and dill yogurt.",
       "ingredients": [
         "rice bran oil",
         "zucchini",
@@ -821,6 +841,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Smoke-free golden pan-seared salmon fillets served over garlicky tender baby bok choy cooked in light high-heat rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-dinner-ginger-salmon-bok-choy.webp",
+      "image_alt": "A crisp-seared salmon fillet shares a plate with garlicky baby bok choy and steamed rice.",
       "ingredients": [
         "rice bran oil",
         "salmon",
@@ -907,6 +929,8 @@
       "cook_minutes": 12,
       "servings": 3,
       "summary": "Fast, light stir-fry of tender chicken strips, broccoli florets, and sweet bell pepper cooked cleanly in high-heat rice bran oil with garlic-soy sauce.",
+      "image": "rice-bran-oil/rice-bran-oil-dinner-chicken-broccoli-stir-fry.webp",
+      "image_alt": "Glossy chicken strips are tossed with bright broccoli florets and red bell pepper.",
       "ingredients": [
         "rice bran oil",
         "chicken",
@@ -994,6 +1018,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Caramelized golden cauliflower florets and nutty roasted chickpeas coated in high-heat rice bran oil, turmeric, cumin, and lemon.",
+      "image": "rice-bran-oil/rice-bran-oil-dinner-roasted-cauliflower-chickpeas.webp",
+      "image_alt": "Golden roasted cauliflower and chickpeas are scattered with chopped parsley on a ceramic plate.",
       "ingredients": [
         "rice bran oil",
         "cauliflower",
@@ -1078,6 +1104,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Silky Japanese-inspired roasted eggplant brushed with light rice bran oil and sweet white miso alongside flaky oven-baked cod.",
+      "image": "rice-bran-oil/rice-bran-oil-dinner-miso-roasted-eggplant-cod.webp",
+      "image_alt": "Miso-glazed eggplant and baked cod sit over warm rice with sesame seeds and sliced scallions.",
       "ingredients": [
         "rice bran oil",
         "eggplant",
@@ -1164,6 +1192,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Springy rice noodles tossed in clean rice bran oil with sweet shrimp, crisp snow peas, shredded carrots, garlic, and lime.",
+      "image": "rice-bran-oil/rice-bran-oil-dinner-shrimp-snow-pea-noodles.webp",
+      "image_alt": "Shrimp, snow peas, and shredded carrots are tossed with glossy rice noodles.",
       "ingredients": [
         "rice bran oil",
         "shrimp",
@@ -1248,6 +1278,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny tropical smoothie using neutral refined rice bran oil for effortless velvet texture and enhanced vitamin A uptake from golden mango.",
+      "image": "rice-bran-oil/rice-bran-oil-smoothie-mango-banana-silky.webp",
+      "image_alt": "A clear glass holds a thick golden mango and banana smoothie with a smooth swirl.",
       "ingredients": [
         "rice bran oil",
         "mango",
@@ -1316,6 +1348,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean-tasting purple breakfast smoothie combining frozen blueberries, rolled oats, milk, vanilla, and vitamin-E-rich rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-smoothie-blueberry-oats.webp",
+      "image_alt": "A clear glass holds a creamy purple blueberry and oat smoothie speckled with berry skins.",
       "ingredients": [
         "rice bran oil",
         "blueberry",
@@ -1391,6 +1425,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Delicate emerald smoothie blending ripe pear, baby spinach, a light spoon of green tea matcha, oat milk, and neutral rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-smoothie-matcha-pear.webp",
+      "image_alt": "A clear glass holds a bright green matcha and pear smoothie with fine bubbles.",
       "ingredients": [
         "rice bran oil",
         "pear",
@@ -1467,6 +1503,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright coral fruit smoothie uniting frozen strawberries, peaches, plain yogurt, milk, and light neutral rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-smoothie-strawberry-peach.webp",
+      "image_alt": "A clear glass holds a creamy coral strawberry and peach smoothie with a gentle swirl.",
       "ingredients": [
         "rice bran oil",
         "strawberry",
@@ -1535,6 +1573,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Gentle digestion-friendly tropical smoothie blending sweet ripe papaya, coconut milk beverage, lime, ginger, and light rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-smoothie-papaya-ginger.webp",
+      "image_alt": "A clear glass holds a thick orange papaya and ginger smoothie with a glossy swirl.",
       "ingredients": [
         "rice bran oil",
         "papaya",
@@ -1611,6 +1651,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp carrot and freshly squeezed orange juice shaken smooth with a clean neutral teaspoon of rice bran oil for effortless carotenoid absorption.",
+      "image": "rice-bran-oil/rice-bran-oil-juice-carrot-ginger-citrus.webp",
+      "image_alt": "A clear glass holds bright orange carrot and orange juice with a thin foamy top.",
       "ingredients": [
         "rice bran oil",
         "carrot",
@@ -1679,6 +1721,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant yellow tropical press uniting pure pineapple juice, lime, warm turmeric, black pepper, and neutral rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-juice-pineapple-turmeric.webp",
+      "image_alt": "A clear glass holds golden pineapple and turmeric juice poured over visible ice.",
       "ingredients": [
         "rice bran oil",
         "pineapple",
@@ -1754,6 +1798,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Garden-fresh tomato juice shaken with a splash of lemon, sweet paprika, celery salt, and neutral rice bran oil to boost lycopene uptake.",
+      "image": "rice-bran-oil/rice-bran-oil-juice-tomato-red-pepper.webp",
+      "image_alt": "A clear glass holds savory red tomato and paprika juice poured over ice.",
       "ingredients": [
         "rice bran oil",
         "tomato",
@@ -1822,6 +1868,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Japanese-inspired spa cooler mixing pressed apple juice, fresh cucumber juice, bright lemon-lime citrus, and a smooth teaspoon of rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-juice-apple-cucumber-yuzu.webp",
+      "image_alt": "A clear glass holds pale green apple and cucumber cooler poured over ice.",
       "ingredients": [
         "rice bran oil",
         "apple",
@@ -1890,6 +1938,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Strained sweet cantaloupe melon juice shaken bright with lime and a clean neutral teaspoon of rice bran oil for beta-carotene absorption.",
+      "image": "rice-bran-oil/rice-bran-oil-juice-cantaloupe-lime-cooler.webp",
+      "image_alt": "A clear glass holds orange cantaloupe and lime juice with ice and fresh spearmint leaves.",
       "ingredients": [
         "rice bran oil",
         "cantaloupe",
@@ -1959,6 +2009,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Feather-light banana-oat griddle cakes gently cooked in clean-tasting rice bran oil with grated ginger, cinnamon, and warm blueberries.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-breakfast-rice-bran-banana-ginger-cinnamon-griddle-cakes.webp",
+      "image_alt": "Golden banana oat griddle cakes are topped with a small pile of fresh blueberries.",
       "ingredients": [
         "rice bran oil",
         "banana",
@@ -2043,6 +2095,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Custard-tender Japanese-inspired scrambled eggs gently cooked in rice bran oil with flaky salmon, grated ginger, black pepper, and ribboned shiso.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-breakfast-rice-bran-salmon-shiso-ginger-tamago-eggs.webp",
+      "image_alt": "Soft scrambled eggs are folded with flaked salmon and thin green shiso ribbons.",
       "ingredients": [
         "rice bran oil",
         "salmon",
@@ -2120,6 +2174,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Warm breakfast congee simmering quick barley and celery stalk in broth with grated ginger, saffron, orange zest, and a glossy swirl of rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-breakfast-rice-bran-barley-orange-saffron-savory-porridge.webp",
+      "image_alt": "Silky golden barley congee is topped with fine orange zest and a glossy rice bran oil drizzle.",
       "ingredients": [
         "rice bran oil",
         "barley",
@@ -2203,6 +2259,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Light savory morning rice bowl warming finely diced celery stalk, shredded poached chicken, turmeric, black pepper, and fresh cilantro in rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-breakfast-rice-bran-chicken-celery-cilantro-breakfast-bowl.webp",
+      "image_alt": "Shredded turmeric chicken and diced celery sit over soft rice with a sprinkling of fresh cilantro.",
       "ingredients": [
         "rice bran oil",
         "chicken",
@@ -2286,6 +2344,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Tender single-serve microwave oat mug cake made velvety with rice bran oil, mashed banana, finely chopped 70% dark chocolate, cinnamon, and cherries.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-breakfast-rice-bran-dark-choc-cherry-banana-muffin-bowl.webp",
+      "image_alt": "A ceramic mug holds a warm oat cake studded with dark chocolate and cherries.",
       "ingredients": [
         "rice bran oil",
         "banana",
@@ -2371,6 +2431,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender pan-cooked salmon glazed in rice bran oil with grated ginger, a floral whisper of Sichuan pepper, orange juice, and ribboned shiso over soft soba.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-lunch-rice-bran-salmon-ginger-sichuan-noodle-bowl.webp",
+      "image_alt": "Flaked ginger-glazed salmon and thin shiso ribbons top a bowl of soba.",
       "ingredients": [
         "rice bran oil",
         "salmon",
@@ -2454,6 +2516,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Mild home-style skillet gently sautéing diced chicken and thinly sliced celery stalk in rice bran oil with ginger, cilantro, barley, and a drop of sesame oil.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-lunch-rice-bran-chicken-celery-sesame-barley-stirfry.webp",
+      "image_alt": "Diced chicken, sliced celery, and pearled barley fill a bowl finished with chopped cilantro.",
       "ingredients": [
         "rice bran oil",
         "chicken",
@@ -2537,6 +2601,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Golden soft cubed tofu warmed in rice bran oil with turmeric, cumin, black pepper, fresh orange juice, celery stalk, and fresh cilantro.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-lunch-rice-bran-tofu-turmeric-cumin-cilantro-bowl.webp",
+      "image_alt": "Golden spiced tofu cubes sit over pearled barley with diced celery and fresh cilantro.",
       "ingredients": [
         "rice bran oil",
         "turmeric",
@@ -2628,6 +2694,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Feather-light midday salad uniting sweet cantaloupe, halved grapes, soft chickpeas, sweet basil, and spearmint tossed in clean rice bran oil citrus dressing.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-lunch-rice-bran-cantaloupe-basil-spearmint-dressing-salad.webp",
+      "image_alt": "Cantaloupe cubes, halved grapes, and chickpeas are tossed with basil and spearmint.",
       "ingredients": [
         "rice bran oil",
         "cantaloupe",
@@ -2711,6 +2779,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Delicate midday chicken salad pairing shredded poached chicken, finely diced celery stalk, quartered dark cherries, tarragon, black pepper, and rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-lunch-rice-bran-black-tea-poached-chicken-tarragon-wrap.webp",
+      "image_alt": "Shredded chicken, diced celery, and quartered dark cherries sit over baby greens with tarragon.",
       "ingredients": [
         "rice bran oil",
         "chicken",
@@ -2795,6 +2865,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist oven-baked salmon brushed with clean rice bran oil, crushed anise seed, fresh orange juice, and thinly sliced celery stalk over tender barley.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-dinner-rice-bran-salmon-orange-anise-sheet-pan.webp",
+      "image_alt": "Baked salmon rests over pearl barley and sliced celery with finely grated orange zest.",
       "ingredients": [
         "rice bran oil",
         "salmon",
@@ -2872,6 +2944,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Fragrant gentle skillet simmering tender chicken in rice bran oil with grated ginger, a floral pinch of Sichuan pepper, toasted nigella seed, celery stalk, and cilantro.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-dinner-rice-bran-chicken-sichuan-nigella-braise.webp",
+      "image_alt": "Ginger chicken and celery sit over soft rice with chopped cilantro and black nigella seeds.",
       "ingredients": [
         "rice bran oil",
         "chicken",
@@ -2962,6 +3036,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Clean coastal skillet gently poaching white cod in saffron-fennel broth started with mild rice bran oil, celery stalk, thyme, and orange juice.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-dinner-rice-bran-cod-saffron-fennel-stew.webp",
+      "image_alt": "Flaky cod rests in golden saffron broth with diced celery and thyme.",
       "ingredients": [
         "rice bran oil",
         "saffron",
@@ -3052,6 +3128,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Comforting one-pan dinner cooking lean ground turkey and small-diced butternut squash in rice bran oil with turmeric, cumin, black pepper, and ruby sumac.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-dinner-rice-bran-turkey-turmeric-sumac-squash-skillet.webp",
+      "image_alt": "Ground turkey and golden butternut squash cubes are topped with ruby sumac and fresh cilantro.",
       "ingredients": [
         "rice bran oil",
         "turmeric",
@@ -3148,6 +3226,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Clean, light vegetarian stew simmering red lentils and finely diced celery stalk in broth started with rice bran oil, minced rosemary, sage, and black pepper.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-dinner-rice-bran-lentil-rosemary-sage-comfort-stew.webp",
+      "image_alt": "A ceramic bowl holds creamy red lentils with small pieces of celery and minced herbs.",
       "ingredients": [
         "rice bran oil",
         "celery stalk",
@@ -3233,6 +3313,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean, ultra-smooth violet smoothie blending frozen banana, wild blueberries, grated fresh ginger, oat milk, and mild cold-pressed rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-smoothie-rice-bran-banana-blueberry-ginger-smoothie.webp",
+      "image_alt": "A clear glass holds a thick violet blueberry and banana smoothie flecked with berry skins.",
       "ingredients": [
         "rice bran oil",
         "banana",
@@ -3301,6 +3383,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright citrus-melon shake blending peeled orange, chilled cantaloupe, golden turmeric, a tiny pinch of black pepper, yogurt, and mild rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-smoothie-rice-bran-orange-cantaloupe-turmeric-smoothie.webp",
+      "image_alt": "A clear glass holds a bright golden orange and cantaloupe smoothie with fine froth.",
       "ingredients": [
         "rice bran oil",
         "orange",
@@ -3376,6 +3460,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Japanese-inspired botanical berry blend combining frozen dark cherries, fragrant shiso leaves, chilled soft barley, oat milk, and mild rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-smoothie-rice-bran-cherry-shiso-barley-smoothie.webp",
+      "image_alt": "A clear glass holds a thick dark cherry and barley smoothie with a softly foamed surface.",
       "ingredients": [
         "rice bran oil",
         "cherry",
@@ -3444,6 +3530,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright ruby smoothie uniting frozen raspberries, seedless red grapes, cooling spearmint, calming lemon balm, and mild rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-smoothie-rice-bran-raspberry-spearmint-grape-smoothie.webp",
+      "image_alt": "A clear glass holds a smooth ruby raspberry and grape smoothie with a gentle swirl.",
       "ingredients": [
         "rice bran oil",
         "raspberry",
@@ -3520,6 +3608,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety iced mocha smoothie blending chilled coffee, 70% dark chocolate, frozen banana, cinnamon, oat milk, and mild rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-smoothie-rice-bran-dark-choc-coffee-cinnamon-smoothie.webp",
+      "image_alt": "A clear glass holds a creamy cocoa-brown mocha shake with a thin layer of froth.",
       "ingredients": [
         "rice bran oil",
         "dark chocolate",
@@ -3596,6 +3686,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Smooth golden citrus juice whisked with neutral rice bran oil, grated ginger, golden turmeric, and a tiny crack of black pepper.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-juice-rice-bran-orange-ginger-turmeric-press.webp",
+      "image_alt": "A clear glass holds bright golden orange and ginger juice with a thin foamy rim.",
       "ingredients": [
         "rice bran oil",
         "orange",
@@ -3665,6 +3757,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light Japanese-garden press uniting sweet cantaloupe, crisp celery stalk, and fresh shiso, finished with a subtle whisk of mild rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-juice-rice-bran-cantaloupe-celery-shiso-press.webp",
+      "image_alt": "A clear glass holds a smooth green cantaloupe, celery, and shiso cooler.",
       "ingredients": [
         "rice bran oil",
         "cantaloupe",
@@ -3735,6 +3829,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing antioxidant press blending fresh blueberries, sweet red grapes, and cooling spearmint, lightly emulsified with mild rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-juice-rice-bran-blueberry-grape-spearmint-press.webp",
+      "image_alt": "A clear glass holds smooth ruby-violet blueberry and grape juice with a thin foam line.",
       "ingredients": [
         "rice bran oil",
         "blueberry",
@@ -3804,6 +3900,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky iced black tea combined with strained dark cherry nectar, a whisper of cinnamon, and a gentle drop of neutral rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-juice-rice-bran-black-tea-cherry-cinnamon-press.webp",
+      "image_alt": "A clear glass holds chilled deep red black tea and dark cherry cooler.",
       "ingredients": [
         "rice bran oil",
         "black tea",
@@ -3873,6 +3971,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soothing coral press combining chilled strained barley water, fresh raspberries, and calming lemon balm emulsified with mild rice bran oil.",
+      "image": "rice-bran-oil/rice-bran-oil-syn-juice-rice-bran-barley-water-raspberry-lemon-balm.webp",
+      "image_alt": "A clear glass holds smooth coral raspberry and barley water tonic with a thin foamy line.",
       "ingredients": [
         "rice bran oil",
         "barley",
