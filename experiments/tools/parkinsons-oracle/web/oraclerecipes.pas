@@ -66,6 +66,7 @@ type
     procedure UpdateMainChipTheme;
     procedure KeepAddInputVisible;
     procedure SetAddInputFocused(AFocused: Boolean);
+    procedure PositionInVisualViewport;
     procedure BindVisualViewport;
     procedure UnbindVisualViewport;
     procedure UpdateAddSuggestions(const AQuery: String);
@@ -389,6 +390,23 @@ begin
     FModalHost.Element.removeAttribute('data-input-focused');
 end;
 
+procedure TOracleRecipesModal.PositionInVisualViewport;
+var
+  LDialog: TJSHTMLElement;
+begin
+  LDialog := FModalHost.Element;
+  asm
+    const viewport = window.visualViewport;
+    if (!viewport || viewport.width <= 0 || viewport.height <= 0) return;
+    LDialog.style.setProperty('--recipes-viewport-center-x',
+      (viewport.offsetLeft + viewport.width / 2) + 'px');
+    LDialog.style.setProperty('--recipes-viewport-center-y',
+      (viewport.offsetTop + viewport.height / 2) + 'px');
+    LDialog.style.setProperty('--recipes-viewport-width', viewport.width + 'px');
+    LDialog.style.setProperty('--recipes-viewport-height', (viewport.height * .92) + 'px');
+  end;
+end;
+
 procedure TOracleRecipesModal.BindVisualViewport;
 var
   LSelf: TOracleRecipesModal;
@@ -399,13 +417,15 @@ begin
   FViewportResize :=
     function(AEvent: TEventListenerEvent): Boolean
     begin
-      if LSelf.FAddFocused then
+      LSelf.PositionInVisualViewport;
+      if (AEvent._type = 'resize') and LSelf.FAddFocused then
         LSelf.KeepAddInputVisible;
       Result := True;
     end;
   asm
     if (window.visualViewport && typeof window.visualViewport.addEventListener === 'function') {
       window.visualViewport.addEventListener('resize', LSelf.FViewportResize);
+      window.visualViewport.addEventListener('scroll', LSelf.FViewportResize);
     }
   end;
 end;
@@ -421,6 +441,7 @@ begin
   asm
     if (window.visualViewport && typeof window.visualViewport.removeEventListener === 'function') {
       window.visualViewport.removeEventListener('resize', LHandler);
+      window.visualViewport.removeEventListener('scroll', LHandler);
     }
   end;
 end;
@@ -758,6 +779,7 @@ begin
     .MaximumHeight(820)
     .Sizing(nhfAvailableHeight));
   BindVisualViewport;
+  PositionInVisualViewport;
 
   EnsureCatalogLoaded;
   RunCollapse;

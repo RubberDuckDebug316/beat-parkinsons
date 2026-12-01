@@ -1793,6 +1793,15 @@ body {
 
 /* Nyx Recipes Modal (WFC-constrained recipe browser) */
 dialog[data-oracle-recipes-modal="true"] {
+  /* Override the host's layout-viewport placement without changing other Nyx dialogs. */
+  position: fixed;
+  inset: auto;
+  left: var(--recipes-viewport-center-x, 50%);
+  top: var(--recipes-viewport-center-y, 50%) !important;
+  margin: 0 !important;
+  translate: -50% -50%;
+  width: calc(var(--recipes-viewport-width, 100vw) * .92) !important;
+  max-height: var(--recipes-viewport-height, 100dvh) !important;
   font-family: Inter, system-ui, sans-serif;
   color: #1e3228;
   background: var(--paper);
@@ -2601,7 +2610,7 @@ dialog[data-oracle-recipes-modal="true"] [data-node="recipes-empty-clear"] {
 }
 @media (max-width: 780px) {
   dialog[data-oracle-recipes-modal="true"] {
-    width: 96vw !important;
+    width: calc(var(--recipes-viewport-width, 100vw) * .96) !important;
     border-radius: .8rem !important;
   }
   dialog[data-oracle-recipes-modal="true"] [data-node="recipes-modal-page"] {
