@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Luminous golden rolled oats infused with steeped saffron threads, cardamom, milk, honey, and toasted sliced almonds.",
+      "image": "saffron/saffron-breakfast-persian-cardamom-oats.webp",
+      "image_alt": "Sliced almonds and a gloss of honey top a stoneware bowl of golden saffron and cardamom oats.",
       "ingredients": [
         "saffron",
         "oats",
@@ -87,6 +89,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Spoon-soft pears simmered in golden saffron, honey, and orange zest syrup, served warm over cool plain Greek yogurt.",
+      "image": "saffron/saffron-breakfast-saffron-poached-pears-yogurt.webp",
+      "image_alt": "Golden poached pear halves nestle into white Greek yogurt with saffron syrup pooling around them.",
       "ingredients": [
         "saffron",
         "pear",
@@ -156,6 +160,8 @@
       "cook_minutes": 1,
       "servings": 1,
       "summary": "Plain Greek yogurt marbled with warm golden saffron-infused honey, topped with sweet berries, toasted rolled oats, and chopped pistachios or almonds.",
+      "image": "saffron/saffron-breakfast-golden-yogurt-honey-pistachio.webp",
+      "image_alt": "Marbled saffron honey, raspberries, toasted oats, and chopped pistachios top a bowl of white Greek yogurt.",
       "ingredients": [
         "saffron",
         "greek yogurt",
@@ -232,6 +238,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead silky sunlit chia pudding steeped with crushed saffron threads, almond milk, vanilla, maple syrup, and sweet diced mango.",
+      "image": "saffron/saffron-breakfast-overnight-mango-saffron-chia.webp",
+      "image_alt": "Finely diced mango tops a stoneware bowl of golden saffron chia pudding dotted with chia seeds.",
       "ingredients": [
         "saffron",
         "chia seed",
@@ -309,6 +317,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Warm toasted whole-grain bread spread with golden saffron-whipped ricotta, sweet navel orange segments, and chopped walnuts.",
+      "image": "saffron/saffron-breakfast-saffron-ricotta-orange-toast.webp",
+      "image_alt": "Orange segments and chopped walnuts top golden saffron ricotta spread thickly over a slice of whole-grain toast.",
       "ingredients": [
         "saffron",
         "whole grain bread",
@@ -387,6 +397,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Fragrant Provençal-style lunch soup simmering creamy white beans, sweet sliced fennel or onion, tomato, garlic, olive oil, and golden saffron.",
+      "image": "saffron/saffron-lunch-mediterranean-saffron-white-bean-soup.webp",
+      "image_alt": "White cannellini beans and softened tomatoes sit in an amber saffron broth in a stoneware bowl.",
       "ingredients": [
         "saffron",
         "cannellini beans",
@@ -473,6 +485,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Fluffy basmati rice crowned with glowing saffron-steeped rice, warm cumin chickpeas, diced cucumber, parsley, and cool plain yogurt.",
+      "image": "saffron/saffron-lunch-persian-golden-saffron-rice-chickpea-bowl.webp",
+      "image_alt": "White and golden saffron rice share a bowl with warm chickpeas, diced cucumber, chopped parsley, and Greek yogurt.",
       "ingredients": [
         "saffron",
         "rice",
@@ -558,6 +572,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Luminous pureed carrot and red lentil soup delicately infused with steeped saffron threads, sweet onion, olive oil, and fresh lemon.",
+      "image": "saffron/saffron-lunch-saffron-carrot-red-lentil-soup.webp",
+      "image_alt": "A plain stoneware bowl holds silky orange carrot and red lentil soup colored with saffron.",
       "ingredients": [
         "saffron",
         "carrot",
@@ -644,6 +660,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Fluffy quinoa simmered golden with saffron threads, tossed with shredded poached chicken, diced soft apricots, baby spinach, lemon, and olive oil.",
+      "image": "saffron/saffron-lunch-saffron-poached-chicken-quinoa-salad.webp",
+      "image_alt": "Shredded poached chicken, wilted baby spinach, and diced apricot are folded into fluffy golden saffron quinoa.",
       "ingredients": [
         "saffron",
         "quinoa",
@@ -728,6 +746,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Quick Italian Milanese-inspired one-pan orzo simmered golden in saffron vegetable broth with sweet green peas, olive oil, and Parmesan.",
+      "image": "saffron/saffron-lunch-saffron-lemon-orzo-pea-bowl.webp",
+      "image_alt": "Green peas dot a bowl of creamy golden saffron orzo flecked with fine lemon zest.",
       "ingredients": [
         "saffron",
         "orzo",
@@ -810,6 +830,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Vibrant one-pan Spanish rice simmered in golden saffron broth with sweet red bell pepper, crushed tomato, chickpeas, sweet peas, and smoked paprika.",
+      "image": "saffron/saffron-dinner-spanish-vegetable-chickpea-paella.webp",
+      "image_alt": "Golden saffron rice is mixed with chickpeas, peas, and sweet red bell pepper in a bowl of vegetable paella.",
       "ingredients": [
         "saffron",
         "rice",
@@ -894,6 +916,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Light weeknight bouillabaisse gently poaching flaky cod fillets and baby potatoes in fragrant saffron, garlic, orange zest, and tomato broth.",
+      "image": "saffron/saffron-dinner-french-bouillabaisse-style-cod.webp",
+      "image_alt": "Flaky cod and sliced yellow potatoes sit in golden saffron and tomato broth in a wide bowl.",
       "ingredients": [
         "saffron",
         "cod",
@@ -979,6 +1003,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Beloved Persian joojeh-style chicken thighs marinated briefly in plain Greek yogurt, fresh lemon juice, olive oil, and glowing steeped saffron.",
+      "image": "saffron/saffron-dinner-persian-joojeh-saffron-chicken.webp",
+      "image_alt": "Golden yogurt-marinated chicken thighs are served with blistered cherry tomatoes and pan juices on a stoneware plate.",
       "ingredients": [
         "saffron",
         "chicken",
@@ -1064,6 +1090,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Silky, tender salmon fillets gently poached in fragrant golden saffron vegetable broth with baby spinach, olive oil, and lemon.",
+      "image": "saffron/saffron-dinner-saffron-poached-salmon-spinach.webp",
+      "image_alt": "Poached salmon, wilted spinach, and softened garlic rest on couscous in a pool of golden saffron broth.",
       "ingredients": [
         "saffron",
         "salmon",
@@ -1148,6 +1176,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Whole-grain twist on Northern Italian risotto alla Milanese simmering quick pearl barley in golden saffron broth with sweet onion, olive oil, and Parmesan.",
+      "image": "saffron/saffron-dinner-milanese-barley-saffron-risotto.webp",
+      "image_alt": "Plump pearl barley grains sit in a creamy golden saffron and Parmesan risotto in a stoneware bowl.",
       "ingredients": [
         "saffron",
         "barley",
@@ -1225,6 +1255,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous silky smoothie blending steeped saffron water, frozen sweet mango, plain Greek yogurt, milk, and a whisper of cardamom.",
+      "image": "saffron/saffron-smoothie-persian-mango-cardamom.webp",
+      "image_alt": "A rounded clear glass holds a smooth, thick, golden mango smoothie blended with saffron and cardamom.",
       "ingredients": [
         "saffron",
         "mango",
@@ -1301,6 +1333,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Inspired by Indian kesar badam milk: creamy almond milk, almond butter, frozen banana, Medjool date, and honeyed steeped saffron.",
+      "image": "saffron/saffron-smoothie-golden-banana-almond-milk.webp",
+      "image_alt": "A clear tumbler holds a pale golden saffron, banana, and almond smoothie with a finely flecked surface.",
       "ingredients": [
         "saffron",
         "almond milk",
@@ -1370,6 +1404,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety dairy-free morning glass uniting frozen sweet peaches, rolled oats, oat milk, pure vanilla, and steeped golden saffron.",
+      "image": "saffron/saffron-smoothie-peach-vanilla-oat-saffron.webp",
+      "image_alt": "A clear tumbler holds a thick, golden peach and oat smoothie with a soft swirl on its surface.",
       "ingredients": [
         "saffron",
         "peach",
@@ -1440,6 +1476,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant yellow tropical smoothie combining frozen pineapple, banana, coconut milk beverage, lime juice, and aromatic steeped saffron.",
+      "image": "saffron/saffron-smoothie-pineapple-coconut-saffron.webp",
+      "image_alt": "Tiny bubbles cover the golden surface of a pineapple, coconut, and saffron smoothie in a clear tumbler.",
       "ingredients": [
         "saffron",
         "pineapple",
@@ -1509,6 +1547,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Delicate gut-friendly smoothie pairing sweet peeled pear, plain kefir, honey, ice, and luminous steeped saffron threads.",
+      "image": "saffron/saffron-smoothie-pear-kefir-saffron.webp",
+      "image_alt": "Fine bubbles top a pale golden pear, kefir, and saffron smoothie poured into a tall clear glass.",
       "ingredients": [
         "saffron",
         "pear",
@@ -1579,6 +1619,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Treasured Persian summer golden tonic blooming crushed saffron threads into bright honey-lemon chilled water served sparkling over ice.",
+      "image": "saffron/saffron-juice-persian-sharbat-zaferan.webp",
+      "image_alt": "Clear ice cubes float in a short glass of honey-sweetened golden saffron and lemon tonic.",
       "ingredients": [
         "saffron",
         "lemon",
@@ -1649,6 +1691,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Freshly squeezed sweet orange juice lifted with honeyed steeped golden saffron infusion and crisp chilled sparkling water.",
+      "image": "saffron/saffron-juice-orange-saffron-mediterranean-press.webp",
+      "image_alt": "A tall glass of sparkling saffron and orange juice glows golden around angular ice cubes.",
       "ingredients": [
         "saffron",
         "orange",
@@ -1718,6 +1762,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Mellow pure pear juice brightened with steeped golden saffron infusion, fresh lemon, and a gentle touch of ginger juice over ice.",
+      "image": "saffron/saffron-juice-pear-saffron-ginger-cooler.webp",
+      "image_alt": "A short tumbler holds pale golden pear, ginger, and saffron juice with clear cubes of ice.",
       "ingredients": [
         "saffron",
         "pear",
@@ -1794,6 +1840,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous yellow tropical press pairing pure pineapple juice, chilled water, fresh lime, and steeped saffron over ice.",
+      "image": "saffron/saffron-juice-pineapple-lime-saffron-cooler.webp",
+      "image_alt": "A bright yellow saffron, pineapple, and lime cooler fills a short clear glass with ice.",
       "ingredients": [
         "saffron",
         "pineapple",
@@ -1864,6 +1912,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-bright Persian celebration drink pairing 100% pomegranate juice, chilled water, honeyed steeped saffron, and fresh spearmint.",
+      "image": "saffron/saffron-juice-pomegranate-saffron-persian-press.webp",
+      "image_alt": "Fresh spearmint leaves and clear ice sit atop a ruby-red pomegranate and saffron tonic.",
       "ingredients": [
         "saffron",
         "pomegranate",
@@ -1941,6 +1991,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Radiant golden quick pearl barley infused with steeped saffron threads, fresh orange zest, quartered dark cherries, grated ginger, and walnut oil.",
+      "image": "saffron/saffron-syn-breakfast-saffron-orange-barley-cherry-porridge.webp",
+      "image_alt": "Soft quartered cherries are folded through a bowl of creamy golden saffron and orange pearl barley.",
       "ingredients": [
         "saffron",
         "barley",
@@ -2026,6 +2078,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Sunlit rolled oats gently simmered with bloomed saffron, mashed ripe banana, and warm cinnamon, topped with wild blueberries and flaxseed oil.",
+      "image": "saffron/saffron-syn-breakfast-saffron-banana-blueberry-cinnamon-oats.webp",
+      "image_alt": "Wild blueberries and a thin gloss of flaxseed oil top a bowl of creamy saffron banana oats.",
       "ingredients": [
         "saffron",
         "banana",
@@ -2110,6 +2164,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety whole-milk ricotta tinted sunny gold with saffron-steeped orange juice, topped with cantaloupe, fresh raspberries, and fruity olive oil.",
+      "image": "saffron/saffron-syn-breakfast-saffron-cantaloupe-raspberry-ricotta-bowl.webp",
+      "image_alt": "Cantaloupe cubes and raspberries top a bowl of whipped golden saffron ricotta with a glossy olive oil drizzle.",
       "ingredients": [
         "saffron",
         "orange",
@@ -2187,6 +2243,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Juicy halved red grapes softly simmered in golden saffron-steeped mild black tea with a pinch of clove, served over cottage cheese with pumpkin seed oil.",
+      "image": "saffron/saffron-syn-breakfast-saffron-black-tea-clove-grape-cottage-bowl.webp",
+      "image_alt": "Glossy poached red grape halves rest on cottage cheese surrounded by amber syrup and pumpkin seed oil.",
       "ingredients": [
         "saffron",
         "grape",
@@ -2263,6 +2321,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Silky golden scrambled eggs tinted with bloomed saffron, folded with softened celery stalk, flaky poached salmon, fresh thyme, and olive oil.",
+      "image": "saffron/saffron-syn-breakfast-saffron-salmon-celery-thyme-soft-scramble.webp",
+      "image_alt": "Flakes of cooked salmon and finely diced celery are folded into soft golden saffron scrambled eggs.",
       "ingredients": [
         "saffron",
         "salmon",
@@ -2341,6 +2401,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Classic Provençal-inspired coastal lunch gently poaching flaky white cod in luminous saffron broth with celery stalk, crushed fennel seed, orange zest, and olive oil.",
+      "image": "saffron/saffron-syn-lunch-saffron-cod-fennel-celery-coastal-soup.webp",
+      "image_alt": "Flaky white cod and slices of softened celery sit in golden saffron broth with fine orange zest.",
       "ingredients": [
         "saffron",
         "fennel seed",
@@ -2424,6 +2486,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Golden fragrant grain bowl warming cooked pearl barley and shredded chicken with bloomed saffron, ground cinnamon, finely diced celery stalk, cilantro, and olive oil.",
+      "image": "saffron/saffron-syn-lunch-saffron-chicken-barley-cinnamon-pilaf.webp",
+      "image_alt": "Shredded poached chicken and diced celery are folded into golden pearl barley pilaf topped with chopped cilantro.",
       "ingredients": [
         "saffron",
         "chicken",
@@ -2515,6 +2579,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Radiant chilled lunch dressing flaky poached salmon, orange segments, thinly sliced celery stalk, and fresh tarragon in saffron-infused orange-olive oil vinaigrette.",
+      "image": "saffron/saffron-syn-lunch-saffron-salmon-orange-tarragon-salad.webp",
+      "image_alt": "Flaked salmon, orange segments, and sliced celery glisten with saffron vinaigrette flecked with chopped tarragon.",
       "ingredients": [
         "saffron",
         "salmon",
@@ -2594,6 +2660,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Velvety golden squash puree layered with bloomed saffron, grated fresh ginger, a touch of turmeric, celery stalk, and fruity extra-virgin olive oil.",
+      "image": "saffron/saffron-syn-lunch-saffron-turmeric-butternut-ginger-veloute.webp",
+      "image_alt": "A ribbon of olive oil swirls over smooth saffron butternut squash soup in a stoneware bowl.",
       "ingredients": [
         "saffron",
         "celery stalk",
@@ -2685,6 +2753,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Plant-forward midday bowl tossing warm quinoa and soft chickpeas with bloomed saffron broth, finely diced celery stalk, fresh spearmint, sumac, and olive oil.",
+      "image": "saffron/saffron-syn-lunch-saffron-chickpea-sumac-spearmint-quinoa.webp",
+      "image_alt": "Chickpeas and diced celery are mixed into golden saffron quinoa topped with chopped spearmint and ruby sumac.",
       "ingredients": [
         "saffron",
         "celery stalk",
@@ -2769,6 +2839,8 @@
       "cook_minutes": 17,
       "servings": 2,
       "summary": "Creamy Milanese-inspired saffron pearl barley gently simmered with celery stalk, fresh thyme, and olive oil, crowned with flaky baked salmon.",
+      "image": "saffron/saffron-syn-dinner-saffron-salmon-barley-thyme-risotto.webp",
+      "image_alt": "A thyme-flecked baked salmon fillet rests on creamy golden saffron pearl barley risotto.",
       "ingredients": [
         "saffron",
         "barley",
@@ -2860,6 +2932,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender diced chicken simmered in golden saffron broth with halved dark cherries, cumin, cinnamon, celery stalk, cilantro, and olive oil.",
+      "image": "saffron/saffron-syn-dinner-saffron-chicken-cherry-cumin-braise.webp",
+      "image_alt": "Diced chicken and glossy dark cherry halves sit in golden saffron broth with chopped cilantro.",
       "ingredients": [
         "saffron",
         "chicken",
@@ -2959,6 +3033,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Velvety red lentils gently scented with bloomed saffron, finely minced rosemary, celery stalk, a touch of turmeric, black pepper, and cold-pressed walnut oil.",
+      "image": "saffron/saffron-syn-dinner-saffron-turmeric-red-lentil-rosemary-stew.webp",
+      "image_alt": "A light swirl of walnut oil tops thick saffron red lentil stew flecked with rosemary.",
       "ingredients": [
         "saffron",
         "rosemary",
@@ -3058,6 +3134,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky baked white cod bathed in golden saffron-orange broth surrounded by sweet halved red grapes, sweet basil, and extra-virgin olive oil.",
+      "image": "saffron/saffron-syn-dinner-saffron-cod-grape-basil-olive-bake.webp",
+      "image_alt": "Halved roasted red grapes and torn basil surround flaky baked cod in golden saffron pan juices.",
       "ingredients": [
         "saffron",
         "grape",
@@ -3135,6 +3213,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender ground turkey simmered in golden saffron broth with finely diced celery stalk, crushed fennel seed, a hint of anise seed, and rice bran oil.",
+      "image": "saffron/saffron-syn-dinner-saffron-turkey-fennel-anise-rice-skillet.webp",
+      "image_alt": "Finely crumbled turkey and soft celery in golden saffron broth rest on a bed of white rice.",
       "ingredients": [
         "saffron",
         "fennel seed",
@@ -3226,6 +3306,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Radiant Persian-inspired morning smoothie blending bloomed saffron milk, peeled sweet orange, frozen banana, cinnamon, and cold-pressed flaxseed oil.",
+      "image": "saffron/saffron-syn-smoothie-saffron-banana-orange-flax-smoothie.webp",
+      "image_alt": "A clear glass holds a creamy golden saffron, orange, and banana smoothie.",
       "ingredients": [
         "saffron",
         "orange",
@@ -3303,6 +3385,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy golden yogurt lassi uniting bloomed saffron, ripe cantaloupe, grated fresh ginger, Greek yogurt, and a smooth drop of mild olive oil.",
+      "image": "saffron/saffron-syn-smoothie-saffron-cantaloupe-ginger-yogurt-lassi.webp",
+      "image_alt": "A clear glass holds a pale golden cantaloupe and saffron lassi with fine froth.",
       "ingredients": [
         "saffron",
         "cantaloupe",
@@ -3380,6 +3464,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Indulgent ruby-gold blend uniting bloomed saffron milk, frozen dark cherries, finely chopped 70% dark chocolate, and cold-pressed walnut oil.",
+      "image": "saffron/saffron-syn-smoothie-saffron-cherry-dark-choc-walnut-smoothie.webp",
+      "image_alt": "A clear glass holds a thick dark cherry and cacao smoothie with a glossy swirl.",
       "ingredients": [
         "saffron",
         "cherry",
@@ -3451,6 +3537,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Calming whole-grain shake blending bloomed saffron, wild blueberries, fresh lemon balm leaves, soft chilled cooked barley, and pumpkin seed oil.",
+      "image": "saffron/saffron-syn-smoothie-saffron-blueberry-barley-lemon-balm-smoothie.webp",
+      "image_alt": "A clear glass holds a thick lavender blueberry and barley smoothie with a lightly foamed surface.",
       "ingredients": [
         "saffron",
         "blueberry",
@@ -3528,6 +3616,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright rose-gold smoothie combining bloomed saffron, frozen raspberries, sweet red grapes, cooling spearmint, yogurt, and sunflower oil.",
+      "image": "saffron/saffron-syn-smoothie-saffron-raspberry-spearmint-grape-smoothie.webp",
+      "image_alt": "A clear glass holds a creamy rose-pink raspberry, grape, and saffron smoothie.",
       "ingredients": [
         "saffron",
         "raspberry",
@@ -3612,6 +3702,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Traditional chilled golden sharbat uniting bloomed saffron infusion, fresh-squeezed orange juice, grated ginger, and a delicate whisper of cinnamon.",
+      "image": "saffron/saffron-syn-juice-saffron-orange-ginger-cinnamon-sharbat.webp",
+      "image_alt": "A clear glass holds a smooth vivid orange saffron and ginger sharbat.",
       "ingredients": [
         "saffron",
         "orange",
@@ -3675,6 +3767,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating amber melon press uniting chilled bloomed saffron water, ripe cantaloupe, cooling spearmint, and fragrant lemon balm leaves.",
+      "image": "saffron/saffron-syn-juice-saffron-cantaloupe-spearmint-lemon-balm-cooler.webp",
+      "image_alt": "A clear glass holds a golden cantaloupe and saffron press with a thin foam line.",
       "ingredients": [
         "saffron",
         "cantaloupe",
@@ -3738,6 +3832,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Ruby-amber iced Persian tea steeping mild black tea with saffron threads and anise seed, blended with strained sweet dark cherries.",
+      "image": "saffron/saffron-syn-juice-saffron-black-tea-cherry-anise-iced.webp",
+      "image_alt": "A clear glass holds a smooth translucent ruby black tea, dark cherry, and saffron press.",
       "ingredients": [
         "saffron",
         "black tea",
@@ -3809,6 +3905,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Antioxidant orchard press combining chilled saffron infusion, sweet red grapes, fresh blueberries, and tender sweet basil leaves.",
+      "image": "saffron/saffron-syn-juice-saffron-grape-blueberry-basil-tonic.webp",
+      "image_alt": "A clear glass holds deep garnet red grape, blueberry, and saffron juice.",
       "ingredients": [
         "saffron",
         "grape",
@@ -3872,6 +3970,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvet golden hydration press uniting chilled strained barley water, bloomed saffron, crisp celery stalk, orange juice, turmeric, and a tiny crack of black pepper.",
+      "image": "saffron/saffron-syn-juice-saffron-barley-water-turmeric-celery-press.webp",
+      "image_alt": "A clear glass holds a smooth yellow-gold saffron, barley water, and celery tonic.",
       "ingredients": [
         "saffron",
         "barley",

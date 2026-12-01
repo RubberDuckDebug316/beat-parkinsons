@@ -11,6 +11,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Classic Scandinavian open-faced whole-grain sourdough rye layered with lemon-avocado mash, flaky smoked salmon, thin cucumber ribbons, crushed dill seed, and black pepper.",
+      "image": "rye-bread/rye-bread-breakfast-nordic-smoked-salmon-dill-smorrebrod.webp",
+      "image_alt": "Four rye toast quarters are topped with mashed avocado, smoked salmon, thin cucumber, and cracked black pepper.",
       "ingredients": [
         "rye bread",
         "salmon",
@@ -100,6 +102,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Hearty toasted sourdough rye piled with golden olive-oil smashed turmeric chickpeas, creamy avocado, peppery baby arugula, lemon juice, and fresh cilantro.",
+      "image": "rye-bread/rye-bread-breakfast-warm-avocado-turmeric-chickpea-mash.webp",
+      "image_alt": "Warm mashed turmeric chickpeas sit over mashed avocado and baby arugula on a slice of rye toast.",
       "ingredients": [
         "rye bread",
         "chickpeas",
@@ -201,6 +205,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Lightly toasted whole-grain rye spread generously with silky almond butter and topped with warm skillet-burst blueberries, Ceylon cinnamon, and chia seeds.",
+      "image": "rye-bread/rye-bread-breakfast-almond-butter-blueberry-cinnamon-tartine.webp",
+      "image_alt": "Warm cinnamon blueberries and tiny chia seeds top a thick layer of almond butter on rye toast.",
       "ingredients": [
         "rye bread",
         "almond",
@@ -279,6 +285,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Earthy pan-browned button mushrooms sautéed with garlic, fresh thyme, black pepper, and olive oil heaped over warm rye slices brushed with creamy white bean puree.",
+      "image": "rye-bread/rye-bread-breakfast-sauteed-mushroom-thyme-garlic-toast.webp",
+      "image_alt": "Sautéed garlic thyme button mushrooms sit on fork mashed white beans over a slice of dark rye.",
       "ingredients": [
         "rye bread",
         "button mushroom",
@@ -366,6 +374,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Silky plant-based morning scramble of turmeric-spiced soft tofu, sweet bell pepper, fresh chives, and cracked black pepper piled onto warm caraway rye toast.",
+      "image": "rye-bread/rye-bread-breakfast-tofu-turmeric-scramble-chive-rye.webp",
+      "image_alt": "Golden turmeric tofu and red bell pepper scramble is spooned over warm rye and finished with chives.",
       "ingredients": [
         "rye bread",
         "tofu",
@@ -453,6 +463,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Lightly toasted rye spread with lemon-whipped cashew cream and crowned with skillet-warmed apricots, crushed pistachios, fresh spearmint, and almond oil.",
+      "image": "rye-bread/rye-bread-breakfast-cashew-cream-roasted-apricot-pistachio.webp",
+      "image_alt": "Two rye slices with whipped cashew spread are topped with warm apricots, chopped pistachios, and torn spearmint.",
       "ingredients": [
         "rye bread",
         "cashew",
@@ -541,6 +553,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Tuscan-inspired morning rye slices piled with rosemary-infused olive oil, warm fork-crushed white beans, grated lemon zest, baby spinach, and black pepper.",
+      "image": "rye-bread/rye-bread-breakfast-savory-white-bean-rosemary-bruschetta.webp",
+      "image_alt": "Warm crushed white beans and wilted spinach with rosemary and lemon zest sit on thick rye toast.",
       "ingredients": [
         "rye bread",
         "white beans",
@@ -635,6 +649,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Warm rye toast brushed with aromatic cold-pressed walnut oil and layered with soft ripe banana coins, snipped Medjool date, cinnamon, and omega-rich chia seeds.",
+      "image": "rye-bread/rye-bread-breakfast-banana-walnut-oil-date-rye-toast.webp",
+      "image_alt": "Rye toast with almond butter and sliced banana is topped with chopped date, cinnamon, and chia seeds.",
       "ingredients": [
         "rye bread",
         "banana",
@@ -722,6 +738,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Earthy sourdough rye layered with velvety lemon hummus, silky strips of roasted red bell pepper, tangy sumac, fresh cilantro, and fruity olive oil.",
+      "image": "rye-bread/rye-bread-breakfast-roasted-bell-pepper-hummus-sumac.webp",
+      "image_alt": "Rye toast with creamy hummus holds roasted red bell pepper, chopped cilantro, bright sumac, and sesame.",
       "ingredients": [
         "rye bread",
         "hummus",
@@ -808,6 +826,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Nordic-inspired breakfast tartine pairing tender flaked smoked or poached rainbow trout, mild horseradish-avocado cream, crisp celery leaf, and crushed fennel seed.",
+      "image": "rye-bread/rye-bread-breakfast-poached-trout-horseradish-fennel-rye.webp",
+      "image_alt": "Flaked rainbow trout and fresh celery leaves are piled on a dark rye slice with avocado spread.",
       "ingredients": [
         "rye bread",
         "trout",
@@ -896,6 +916,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Softly sautéed sweet apple slices glazed with fresh ginger and Ceylon cinnamon layered over warm rye bread smoothed with lemon-whipped tahini.",
+      "image": "rye-bread/rye-bread-breakfast-warm-apple-tahini-ginger-rye.webp",
+      "image_alt": "Sautéed cinnamon apple slices and toasted pumpkin seeds top creamy tahini spread over dark rye toast.",
       "ingredients": [
         "rye bread",
         "apple",
@@ -983,6 +1005,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Traditional Danish comfort breakfast simmering crumbled dark sourdough rye bread in oat milk with orange zest, Ceylon cinnamon, warm blackberries, and toasted almonds.",
+      "image": "rye-bread/rye-bread-breakfast-savory-rye-porridge-berry-almond.webp",
+      "image_alt": "Soft brown rye bread porridge is topped with blackberries, finely grated orange zest, and sliced toasted almonds.",
       "ingredients": [
         "rye bread",
         "oat milk",
@@ -1069,6 +1093,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Savory Mediterranean rye toast crowned with warmly sautéed chopped artichoke hearts, sweet basil, lemon zest, garlic, olive oil, and toasted pine or pumpkin seeds.",
+      "image": "rye-bread/rye-bread-breakfast-artichoke-olive-basil-warm-rye.webp",
+      "image_alt": "Warm artichoke hearts with sweet basil and toasted pumpkin seeds are spooned onto sourdough rye toast.",
       "ingredients": [
         "rye bread",
         "artichoke",
@@ -1156,6 +1182,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Velvety spiced butternut squash spread over warm sourdough rye and finished with olive-oil crisped sage leaves, toasted pumpkin seeds, and cracked black pepper.",
+      "image": "rye-bread/rye-bread-breakfast-butternut-sage-pumpkin-seed-tartine.webp",
+      "image_alt": "Spiced orange butternut squash purée covers rye toast under crisp sage leaves and toasted pumpkin seeds.",
       "ingredients": [
         "rye bread",
         "butternut squash",
@@ -1242,6 +1270,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Quick-simmered red lentil and crushed tomato mash warmed with cumin, coriander seed, olive oil, and fresh cilantro, spooned generously over hearty rye slices.",
+      "image": "rye-bread/rye-bread-breakfast-red-lentil-tomato-cumin-toast.webp",
+      "image_alt": "Warm cumin spiced red lentils and tomatoes are ladled over a slice of rye toast with cilantro.",
       "ingredients": [
         "rye bread",
         "red lentils",
@@ -1335,6 +1365,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Warm rye slices gently melted with antioxidant-rich 70% dark chocolate, topped with fork-mashed ruby raspberries, cold-pressed almond oil, and flaked almonds.",
+      "image": "rye-bread/rye-bread-breakfast-dark-chocolate-raspberry-almond-rye.webp",
+      "image_alt": "Mashed raspberries and sliced toasted almonds top a layer of melted dark chocolate on sourdough rye.",
       "ingredients": [
         "rye bread",
         "dark chocolate",
@@ -1416,6 +1448,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Vibrant Danish-style open-faced rye layered with hummus, thin slices of sweet roasted beetroot, baby arugula, chopped walnuts, dill seed, and walnut oil.",
+      "image": "rye-bread/rye-bread-lunch-danish-beetroot-walnut-dill-open-faced.webp",
+      "image_alt": "Roasted beetroot, arugula, and chopped walnuts top hummus spread on dark rye with crushed dill seed.",
       "ingredients": [
         "rye bread",
         "beetroot",
@@ -1510,6 +1544,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender shredded chicken folded with finely diced celery stalk, quartered sweet grapes, fresh tarragon, olive oil, and coconut yogurt piled onto soft whole-grain rye.",
+      "image": "rye-bread/rye-bread-lunch-herb-chicken-celery-tarragon-salad-rye.webp",
+      "image_alt": "Two rye sandwich halves show creamy poached shredded chicken, crisp celery, and red grapes in tarragon dressing.",
       "ingredients": [
         "rye bread",
         "chicken",
@@ -1603,6 +1639,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Fragrant warm open-faced rye loaded with olive-oil smashed chickpeas, sweet grated carrot, turmeric, cumin, fresh cilantro, and a drizzle of lemon tahini.",
+      "image": "rye-bread/rye-bread-lunch-smashed-chickpea-curried-carrot-melt.webp",
+      "image_alt": "Warm curried chickpeas and finely grated carrot are piled onto rye toast under lemon tahini and cilantro.",
       "ingredients": [
         "rye bread",
         "chickpeas",
@@ -1696,6 +1734,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Bright coastal open-faced rye combining flaky olive-oil-packed tuna, lightly crushed creamy white beans, lemon juice, briny capers, fresh parsley, and black pepper.",
+      "image": "rye-bread/rye-bread-lunch-mediterranean-tuna-white-bean-capers-rye.webp",
+      "image_alt": "Quartered rye tartine holds flaked tuna, cooked white beans, briny capers, and chopped fresh parsley.",
       "ingredients": [
         "rye bread",
         "tuna",
@@ -1791,6 +1831,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Spring-bright open-faced rye spread with garlicky lemon cashew cream and layered with tender olive-oil-roasted asparagus tips, fresh thyme, and cracked black pepper.",
+      "image": "rye-bread/rye-bread-lunch-roasted-asparagus-cashew-lemon-rye.webp",
+      "image_alt": "Warm roasted asparagus pieces sit over a layer of lemon cashew cream on sourdough rye toast.",
       "ingredients": [
         "rye bread",
         "asparagus",
@@ -1877,6 +1919,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Plant-based reimagining of a classic rye deli sandwich layering savory pan-seared tempeh strips, probiotic mild sauerkraut, creamy avocado, and caraway rye bread.",
+      "image": "rye-bread/rye-bread-lunch-grilled-tempeh-sauerkraut-caraway-reuben.webp",
+      "image_alt": "A closed griddled rye sandwich shows seared tempeh strips, mild sauerkraut, and mashed avocado at the edges.",
       "ingredients": [
         "rye bread",
         "tempeh",
@@ -1971,6 +2015,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Juicy Italian-meets-Nordic bread salad tossing toasted sourdough rye cubes with ripe tomatoes, crisp cucumber, fresh sweet basil, white beans, garlic, and olive oil.",
+      "image": "rye-bread/rye-bread-lunch-tomato-basil-garlic-rye-panzanella.webp",
+      "image_alt": "Toasted dark rye cubes are tossed with ripe tomatoes, diced cucumber, white beans, and torn basil.",
       "ingredients": [
         "rye bread",
         "tomato",
@@ -2068,6 +2114,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Savory autumn sandwich stacking tender roasted turkey breast, lightly simmered orange-cranberry compote, baby arugula, chopped sage, and mustard on soft rye bread.",
+      "image": "rye-bread/rye-bread-lunch-roasted-turkey-cranberry-sage-rye.webp",
+      "image_alt": "Two diagonal rye sandwich halves show sliced roast turkey, tart cranberry compote, and baby arugula.",
       "ingredients": [
         "rye bread",
         "turkey",
@@ -2153,6 +2201,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Classic Scandinavian shrimp smørrebrød updated with lime-mashed avocado, plump chopped poached shrimp, cucumber, fresh spearmint, and olive oil on dense rye.",
+      "image": "rye-bread/rye-bread-lunch-shrimp-avocado-spearmint-smorrebrod.webp",
+      "image_alt": "Four small rye toast quarters hold mashed avocado and chilled shrimp salad with cucumber and spearmint.",
       "ingredients": [
         "rye bread",
         "shrimp",
@@ -2249,6 +2299,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Sweet steam-braised baby broccoli florets infused with garlic and olive oil piled onto lemon-hummus sourdough rye toast and finished with toasted sesame seeds.",
+      "image": "rye-bread/rye-bread-lunch-braised-broccoli-garlic-hummus-rye.webp",
+      "image_alt": "Soft braised broccoli florets and toasted sesame seeds top a layer of lemon hummus on rye.",
       "ingredients": [
         "rye bread",
         "broccoli",
@@ -2335,6 +2387,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Deeply aromatic open-faced rye crostini topped with silky olive-oil-braised sliced shiitake mushrooms, sweet tender leeks, summer savory, and walnut oil.",
+      "image": "rye-bread/rye-bread-lunch-shiitake-leek-summer-savory-rye-crostini.webp",
+      "image_alt": "Two crisp rye rectangles hold warm braised shiitake mushrooms and tender leeks with a glossy finish.",
       "ingredients": [
         "rye bread",
         "shiitake mushroom",
@@ -2421,6 +2475,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Silky pureed sweet carrot, ginger, turmeric, and coconut milk soup crowned with crisp-tender olive-oil toasted whole-grain sourdough rye croutons.",
+      "image": "rye-bread/rye-bread-lunch-carrot-ginger-soup-toasted-rye-croutons.webp",
+      "image_alt": "A bowl of velvety orange carrot and ginger soup is topped with crisp dark rye croutons.",
       "ingredients": [
         "rye bread",
         "carrot",
@@ -2513,6 +2569,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Warm cumin-mashed black beans spread thickly on toasted sourdough rye with finely diced red bell pepper, creamy avocado, fresh cilantro, and bright lime juice.",
+      "image": "rye-bread/rye-bread-lunch-black-bean-bell-pepper-cilantro-rye-club.webp",
+      "image_alt": "Mashed black beans on thick rye toast are topped with diced red pepper, avocado cubes, and cilantro.",
       "ingredients": [
         "rye bread",
         "black beans",
@@ -2608,6 +2666,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Delicate tea-sandwich fingers pairing soft whole-grain rye with velvety lemon-dill whipped silken tofu, paper-thin cucumber, crisp radish slices, and chives.",
+      "image": "rye-bread/rye-bread-lunch-cucumber-radish-herbed-tofu-rye-fingers.webp",
+      "image_alt": "Slender closed rye finger sandwiches show thin cucumber, radish, and whipped herb tofu at the edges.",
       "ingredients": [
         "rye bread",
         "tofu",
@@ -2702,6 +2762,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Aromatic bowl of simmering button mushrooms, cooked pearl barley, fresh thyme, and celery stalk served alongside warm garlic-rubbed sourdough rye dippers.",
+      "image": "rye-bread/rye-bread-lunch-warm-barley-mushroom-broth-rye-dippers.webp",
+      "image_alt": "A bowl of pearl barley, mushroom, and celery broth is served alongside toasted garlic rye strips.",
       "ingredients": [
         "rye bread",
         "barley",
@@ -2795,6 +2857,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Crisp Nordic lunch tartine uniting tender smoked salmon, finely diced sweet apple, creamy coconut yogurt, crushed fennel seed, and celery leaf on warm dark rye.",
+      "image": "rye-bread/rye-bread-lunch-smoked-salmon-apple-fennel-rye-tartine.webp",
+      "image_alt": "Flaked smoked salmon and chopped celery leaves top dark rye spread with a creamy diced apple mixture.",
       "ingredients": [
         "rye bread",
         "salmon",
@@ -2882,6 +2946,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Coastal dinner bowl brimming with tender clams simmered in saffron, garlic, crushed tomato, and fennel seed broth poured over olive-toasted sourdough rye sops.",
+      "image": "rye-bread/rye-bread-dinner-garlic-herb-clams-broth-rye-sops.webp",
+      "image_alt": "Tender baby clams in golden red saffron tomato broth are ladled over rye toast with chopped parsley.",
       "ingredients": [
         "rye bread",
         "clams",
@@ -2976,6 +3042,8 @@
       "cook_minutes": 28,
       "servings": 4,
       "summary": "Central European comfort stew simmering lean beef strips, sweet carrots, onion, bay leaf, and toasted caraway seed into rich broth served with warm thick sourdough rye.",
+      "image": "rye-bread/rye-bread-dinner-slow-braised-beef-caraway-rye-stew.webp",
+      "image_alt": "Caraway beef stew with cooked carrot rounds fills a small bowl beside two thick slices of dark rye.",
       "ingredients": [
         "rye bread",
         "beef",
@@ -3078,6 +3146,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender oven-baked salmon fillets topped with golden coarse whole-grain rye breadcrumbs tossed with olive oil, crushed dill seed, parsley, and bright lemon zest.",
+      "image": "rye-bread/rye-bread-dinner-baked-salmon-rye-crumb-dill-crust.webp",
+      "image_alt": "A baked salmon fillet is covered with a crisp golden rye, dill seed, and lemon crumb crust.",
       "ingredients": [
         "rye bread",
         "salmon",
@@ -3170,6 +3240,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Rustic Tuscan soup-stew thickening sweet carrots, celery stalk, tender lacinato kale, creamy white beans, rosemary, and torn dark sourdough rye into velvet spoonfuls.",
+      "image": "rye-bread/rye-bread-dinner-tuscan-ribollita-kale-white-bean-rye.webp",
+      "image_alt": "Soft torn rye bread, white beans, kale, and diced carrot fill a bowl of thick Tuscan ribollita.",
       "ingredients": [
         "rye bread",
         "white beans",
@@ -3270,6 +3342,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Cozy autumn dinner salad tossing sheet-pan caramelized Brussels sprouts, sweet butternut squash, toasted sourdough rye cubes, pecans, sage, and warm walnut vinaigrette.",
+      "image": "rye-bread/rye-bread-dinner-roasted-brussels-sprouts-pecan-rye-panzanella.webp",
+      "image_alt": "Warm roasted Brussels sprouts, butternut squash, and toasted rye cubes are tossed with pecans and sage.",
       "ingredients": [
         "rye bread",
         "brussels sprouts",
@@ -3362,6 +3436,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Savory one-skillet dinner browning tender chicken strips with marinated artichoke hearts, garlic, rosemary, and lemon broth served over toasted whole-grain rye slices.",
+      "image": "rye-bread/rye-bread-dinner-chicken-rosemary-artichoke-skillet-rye.webp",
+      "image_alt": "Tender rosemary chicken and quartered artichoke hearts sit on rye toast in golden lemon pan juices.",
       "ingredients": [
         "rye bread",
         "chicken",
@@ -3457,6 +3533,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Comforting dairy-free French onion soup simmering sweet golden onions with fresh thyme, bay leaf, and savory broth topped with olive-brushed whole-grain rye rafts.",
+      "image": "rye-bread/rye-bread-dinner-french-onion-thyme-rye-gratin-bowl.webp",
+      "image_alt": "Toasted sourdough rye rafts float over soft caramelized onion ribbons in a warm thyme broth.",
       "ingredients": [
         "rye bread",
         "onion",
@@ -3552,6 +3630,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Cozy Scandinavian-style one-pan supper folding button mushrooms, pearl barley, creamy cashew sauce, and thyme topped with crisp golden olive-oil rye breadcrumbs.",
+      "image": "rye-bread/rye-bread-dinner-nordic-mushroom-barley-rye-crust-bake.webp",
+      "image_alt": "A bowl of creamy mushroom and pearl barley skillet is topped with toasted coarse rye crumbs.",
       "ingredients": [
         "rye bread",
         "barley",
@@ -3646,6 +3726,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Bright golden red lentil, turmeric, ginger, and baby spinach soup served steaming hot with tender garlic-olive-oil toasted sourdough rye soldiers.",
+      "image": "rye-bread/rye-bread-dinner-turmeric-lentil-spinach-soup-rye-soldiers.webp",
+      "image_alt": "Golden red lentil and spinach soup shares a plate with toasted garlic rye strips.",
       "ingredients": [
         "rye bread",
         "red lentils",
@@ -3747,6 +3829,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Sweet halved red bell peppers roasted tender and filled with juicy sage-seasoned ground turkey, diced tomato, and moist whole-grain rye crumbs for tender body.",
+      "image": "rye-bread/rye-bread-dinner-stuffed-bell-pepper-rye-crumb-turkey.webp",
+      "image_alt": "Two roasted red pepper halves are filled with ground turkey, tomatoes, and rye crumbs.",
       "ingredients": [
         "rye bread",
         "bell pepper",
@@ -3841,6 +3925,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Layered Levantine comfort bowl soaking toasted sourdough rye triangles with warm cumin-chickpea broth, sweet roasted red pepper, lemon-garlic tahini, and crimson sumac.",
+      "image": "rye-bread/rye-bread-dinner-warm-chickpea-bell-pepper-sumac-fattah.webp",
+      "image_alt": "Chickpeas and roasted pepper sit over rye triangles with tahini, sumac, and chopped parsley.",
       "ingredients": [
         "rye bread",
         "chickpeas",
@@ -3941,6 +4027,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Tapas-inspired sizzling skillet of tender shrimp poached in fruity olive oil, sweet garlic, smoked paprika, and lemon juice served with toasted rye slices for dipping.",
+      "image": "rye-bread/rye-bread-dinner-garlic-shrimp-paprika-skillet-rye.webp",
+      "image_alt": "Paprika shrimp and sliced garlic sit in golden oil with parsley and rye toast for dipping.",
       "ingredients": [
         "rye bread",
         "shrimp",
@@ -4034,6 +4122,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender pan-roasted rainbow trout fillets crowned with bright toasted whole-grain rye crumbs tossed with fresh parsley, capers, lemon zest, and olive oil.",
+      "image": "rye-bread/rye-bread-dinner-herb-trout-capers-rye-gremolata.webp",
+      "image_alt": "A pan-roasted trout fillet is topped with toasted rye crumbs, fresh parsley, capers, and lemon zest.",
       "ingredients": [
         "rye bread",
         "trout",
@@ -4127,6 +4217,8 @@
       "cook_minutes": 25,
       "servings": 4,
       "summary": "Eastern European ruby soup simmering sweet beetroot, carrot, onion, bay leaf, caraway, and apple cider vinegar served steaming alongside warm dark sourdough rye.",
+      "image": "rye-bread/rye-bread-dinner-beetroot-borscht-dill-rye-accompaniment.webp",
+      "image_alt": "A ceramic bowl of ruby beetroot and carrot borscht sits beside thick slices of dark rye.",
       "ingredients": [
         "rye bread",
         "beetroot",
@@ -4227,6 +4319,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Aromatic one-pan dinner braising tender chicken thighs with sweet orange juice, crushed coriander seed, garlic, rosemary, and sourdough rye croutons that absorb the citrus jus.",
+      "image": "rye-bread/rye-bread-dinner-braised-chicken-coriander-orange-rye-pan.webp",
+      "image_alt": "Braised chicken, wilted spinach, and softened rye croutons sit in orange and coriander pan juices.",
       "ingredients": [
         "rye bread",
         "chicken",
@@ -4320,6 +4414,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Golden cumin-roasted cauliflower florets and warm chickpeas layered over arugula with lemon tahini drizzle, ruby pomegranate seeds, and garlicky toasted rye crumbs.",
+      "image": "rye-bread/rye-bread-dinner-roasted-cauliflower-tahini-rye-bowl.webp",
+      "image_alt": "Roasted cauliflower and chickpeas top arugula with pomegranate arils, tahini, and crisp rye crumble.",
       "ingredients": [
         "rye bread",
         "cauliflower",
@@ -4413,6 +4509,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Alcohol-free plant-based bourguignon simmering seared tofu cubes, meaty shiitake mushrooms, sweet carrots, thyme, and pure grape juice served over warm sourdough rye.",
+      "image": "rye-bread/rye-bread-dinner-savory-tofu-mushroom-bourguignon-rye.webp",
+      "image_alt": "A glossy shiitake, tofu, and carrot stew is spooned over toasted sourdough rye slices.",
       "ingredients": [
         "rye bread",
         "tofu",
@@ -4513,6 +4611,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Warm Provencal-style salmon stew infusing crushed fennel seed, saffron threads, orange zest, tomatoes, and tender salmon chunks served beside warm olive-brushed rye.",
+      "image": "rye-bread/rye-bread-dinner-mediterranean-fish-fennel-stew-rye.webp",
+      "image_alt": "Poached salmon chunks sit in saffron tomato broth beside olive-brushed slices of sourdough rye.",
       "ingredients": [
         "rye bread",
         "salmon",

@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Light dairy-free oat-flour skillet cakes griddled smoke-free in mild high-oleic safflower oil with mashed ripe banana, wild blueberries, oat milk, and Ceylon cinnamon.",
+      "image": "safflower-oil/safflower-oil-breakfast-blueberry-oat-skillet-cakes.webp",
+      "image_alt": "Golden oat pancakes are studded with cooked wild blueberries on a ceramic plate.",
       "ingredients": [
         "safflower oil",
         "oats",
@@ -98,6 +100,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Crisp smoke-free breakfast hash sautéing finely diced sweet potato, red bell pepper, onion, fresh rosemary, and chickpeas in high-heat safflower oil.",
+      "image": "safflower-oil/safflower-oil-breakfast-crisp-sweet-potato-rosemary-hash.webp",
+      "image_alt": "Golden sweet potato cubes, red bell peppers, onions, and chickpeas are tossed with rosemary.",
       "ingredients": [
         "safflower oil",
         "sweet potato",
@@ -186,6 +190,8 @@
       "cook_minutes": 10,
       "servings": 4,
       "summary": "Fragrant stovetop granola toasting rolled oats, raw buckwheat groats, sliced almonds, pumpkin seeds, and Ceylon cinnamon in vitamin-E-rich safflower oil with Medjool date.",
+      "image": "safflower-oil/safflower-oil-breakfast-toasted-buckwheat-almond-granola.webp",
+      "image_alt": "Toasted oat and buckwheat granola with sliced almonds, pumpkin seeds, and dates sits in oat milk.",
       "ingredients": [
         "safflower oil",
         "buckwheat groats",
@@ -271,6 +277,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Savory golden skillet scramble warming crumbled tofu in mild high-oleic safflower oil with turmeric, cracked black pepper, baby spinach, and toasted sesame seeds.",
+      "image": "safflower-oil/safflower-oil-breakfast-golden-turmeric-tofu-spinach-scramble.webp",
+      "image_alt": "Golden turmeric tofu and wilted baby spinach are topped with toasted sesame seeds.",
       "ingredients": [
         "safflower oil",
         "tofu",
@@ -363,6 +371,8 @@
       "cook_minutes": 16,
       "servings": 4,
       "summary": "Moist vitamin-E-rich oat and banana breakfast muffins made tender with neutral safflower oil, toasted chopped pecans, grated fresh ginger, and warm cinnamon.",
+      "image": "safflower-oil/safflower-oil-breakfast-banana-pecan-buckwheat-muffin-cups.webp",
+      "image_alt": "A golden oat breakfast muffin flecked with chopped pecans sits on a plain ceramic plate.",
       "ingredients": [
         "safflower oil",
         "banana",
@@ -457,6 +467,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Warm chewy pearl barley topped with tender honeycrisp apples sautéed in high-oleic safflower oil with Ceylon cinnamon, ginger, toasted almonds, and oat milk.",
+      "image": "safflower-oil/safflower-oil-breakfast-sauteed-apple-barley-cinnamon-bowl.webp",
+      "image_alt": "Pearl barley porridge is topped with caramelized cinnamon apples and sliced toasted almonds.",
       "ingredients": [
         "safflower oil",
         "barley",
@@ -550,6 +562,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "French socca-inspired golden chickpea flatbread griddled cleanly in high-oleic safflower oil and folded around peppery baby arugula, diced avocado, chives, and black pepper.",
+      "image": "safflower-oil/safflower-oil-breakfast-savory-chickpea-flour-herb-crepe.webp",
+      "image_alt": "A golden chickpea and chive crêpe is folded around fresh arugula and avocado slices.",
       "ingredients": [
         "safflower oil",
         "chickpeas",
@@ -644,6 +658,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Smoke-free high-heat seared button mushrooms and tender thin asparagus tips tossed with fresh thyme and lemon over warm hummus-spread whole-grain toast.",
+      "image": "safflower-oil/safflower-oil-breakfast-pan-seared-mushroom-asparagus-toast.webp",
+      "image_alt": "Sautéed mushrooms and asparagus tips top hummus spread on a slice of whole grain toast.",
       "ingredients": [
         "safflower oil",
         "button mushroom",
@@ -737,6 +753,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Creamy cinnamon rolled oats swirled with delicate floral cold-pressed safflower oil and crowned with warm cardamom-spiced apricots, chia seeds, and sliced almonds.",
+      "image": "safflower-oil/safflower-oil-breakfast-apricot-chia-oat-parfait-drizzle.webp",
+      "image_alt": "Warm oats are topped with cardamom-spiced apricots, chia seeds, and sliced toasted almonds.",
       "ingredients": [
         "safflower oil",
         "oats",
@@ -829,6 +847,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Golden savory breakfast cakes binding cooked quinoa, finely grated carrot, chickpea flour, and fresh ginger crisped lightly in neutral high-oleic safflower oil.",
+      "image": "safflower-oil/safflower-oil-breakfast-carrot-ginger-quinoa-fritters.webp",
+      "image_alt": "A plate holds six crisp golden patties flecked with grated carrot and quinoa.",
       "ingredients": [
         "safflower oil",
         "quinoa",
@@ -920,6 +940,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Flaky chilled poached salmon arranged over peppery baby arugula, sweet orange segments, crisp cucumber, and toasted pistachios dressed with silky cold-pressed safflower citrus vinaigrette.",
+      "image": "safflower-oil/safflower-oil-lunch-citrus-safflower-arugula-salmon-salad.webp",
+      "image_alt": "Flaked poached salmon, orange segments, and pistachios top arugula and crisp cucumber.",
       "ingredients": [
         "safflower oil",
         "salmon",
@@ -1008,6 +1030,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Nutty brown rice topped with high-heat safflower-crisped cumin chickpeas, sweet roasted ruby beetroot, fresh cilantro, lemon juice, and baby spinach.",
+      "image": "safflower-oil/safflower-oil-lunch-crisp-roasted-chickpea-beetroot-bowl.webp",
+      "image_alt": "Cumin chickpeas, roasted beet cubes, and baby spinach sit over brown rice with chopped cilantro.",
       "ingredients": [
         "safflower oil",
         "chickpeas",
@@ -1101,6 +1125,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Japanese-inspired lunch salad tossing tender shredded chicken, ribboned cucumber, matchstick carrot, and aromatic fresh shiso in ginger-rice-vinegar cold-pressed safflower dressing.",
+      "image": "safflower-oil/safflower-oil-lunch-ginger-shiso-chicken-cucumber-salad.webp",
+      "image_alt": "Shredded chicken, cucumber, and matchstick carrots are tossed with shiso and toasted sesame seeds.",
       "ingredients": [
         "safflower oil",
         "chicken",
@@ -1193,6 +1219,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized sweet carrot coins roasted with crushed fennel seed in high-oleic safflower oil and tossed warm with chewy pearl barley, baby arugula, lemon, and toasted pecans.",
+      "image": "safflower-oil/safflower-oil-lunch-roasted-carrot-fennel-barley-pilaf.webp",
+      "image_alt": "Roasted carrot coins, arugula, and toasted pecans are tossed with warm pearl barley.",
       "ingredients": [
         "safflower oil",
         "carrot",
@@ -1285,6 +1313,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety plant-based lunch dip whipping cannellini beans, cold-pressed safflower oil, roasted garlic, fresh rosemary, and lemon served with crisp colorful vegetables.",
+      "image": "safflower-oil/safflower-oil-lunch-garlic-safflower-white-bean-dip-crudites.webp",
+      "image_alt": "A bowl of swirled white bean dip shares a plate with celery, pepper strips, and baby carrots.",
       "ingredients": [
         "safflower oil",
         "white beans",
@@ -1380,6 +1410,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Crisp golden tofu cubes pan-seared smoke-free in high-oleic safflower oil and tossed with tender steamed broccoli florets, ginger-tamari glaze, and warm brown rice.",
+      "image": "safflower-oil/safflower-oil-lunch-seared-tofu-broccoli-sesame-bowl.webp",
+      "image_alt": "Golden glazed tofu and broccoli sit over brown rice with scallions and toasted sesame seeds.",
       "ingredients": [
         "safflower oil",
         "tofu",
@@ -1472,6 +1504,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright French-inspired chilled lunch bowl tossing cooked buckwheat groats, quartered artichoke hearts, sweet green peas, fresh tarragon, and cold-pressed safflower lemon dressing.",
+      "image": "safflower-oil/safflower-oil-lunch-tarragon-safflower-artichoke-grain-salad.webp",
+      "image_alt": "Quartered artichoke hearts, sweet peas, and tarragon are tossed with cooked buckwheat groats.",
       "ingredients": [
         "safflower oil",
         "buckwheat groats",
@@ -1556,6 +1590,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Caramelized butternut squash cubes roasted with crimson sumac in high-oleic safflower oil served warm over baby arugula, French green lentils, and pumpkin seeds.",
+      "image": "safflower-oil/safflower-oil-lunch-sumac-roasted-squash-lentil-plate.webp",
+      "image_alt": "Sumac-roasted squash cubes sit over green lentils and arugula with toasted pumpkin seeds.",
       "ingredients": [
         "safflower oil",
         "butternut squash",
@@ -1640,6 +1676,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Bright summer lunch pairing quick safflower-seared lime shrimp with cool cantaloupe cubes, peeled cucumber, fresh spearmint, and delicate cold-pressed safflower dressing.",
+      "image": "safflower-oil/safflower-oil-lunch-herb-shrimp-cantaloupe-spearmint-bowl.webp",
+      "image_alt": "Seared shrimp top diced cantaloupe and cucumber tossed with thin spearmint ribbons.",
       "ingredients": [
         "safflower oil",
         "shrimp",
@@ -1725,6 +1763,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "South Indian-inspired warm lunch sautéing finely chopped cauliflower and chickpeas with aromatic curry leaves, turmeric, and cumin in high-oleic safflower oil, served in crisp greens.",
+      "image": "safflower-oil/safflower-oil-lunch-curry-leaf-cauliflower-chickpea-wrap.webp",
+      "image_alt": "Crisp lettuce leaves hold golden sautéed cauliflower and chickpeas with chopped cilantro.",
       "ingredients": [
         "safflower oil",
         "cauliflower",
@@ -1817,6 +1857,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Golden pan-seared salmon fillets cooked smoke-free in high-oleic safflower oil alongside blistered thin asparagus, crushed dill seed, bright lemon, and black pepper.",
+      "image": "safflower-oil/safflower-oil-dinner-crispy-skin-salmon-asparagus-lemon.webp",
+      "image_alt": "Seared salmon and blistered asparagus share a plate with lemon zest, dill seed, and cracked pepper.",
       "ingredients": [
         "safflower oil",
         "salmon",
@@ -1896,6 +1938,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Effortless weeknight sheet-pan supper roasting rosemary-garlic chicken tenders, halved Brussels sprouts, and sweet potato cubes glazed in high-heat safflower oil.",
+      "image": "safflower-oil/safflower-oil-dinner-rosemary-safflower-sheet-pan-chicken.webp",
+      "image_alt": "Roasted rosemary chicken tenders share a plate with Brussels sprouts and golden sweet potato cubes.",
       "ingredients": [
         "safflower oil",
         "chicken",
@@ -1989,6 +2033,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Wok-seared thin strips of lean beef, sweet red bell pepper, tender broccoli florets, grated fresh ginger, and tamari cooked cleanly in high-oleic safflower oil over brown rice.",
+      "image": "safflower-oil/safflower-oil-dinner-ginger-beef-bell-pepper-stir-fry.webp",
+      "image_alt": "Glossy beef strips, red bell pepper, and broccoli sit over a bowl of brown rice.",
       "ingredients": [
         "safflower oil",
         "beef",
@@ -2081,6 +2127,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Paella-inspired one-pan dinner gently infusing high-oleic safflower oil with sweet garlic, saffron, bell pepper, and baby clams folded into tender brown rice.",
+      "image": "safflower-oil/safflower-oil-dinner-saffron-clams-garlic-brown-rice.webp",
+      "image_alt": "Tender baby clams and diced yellow peppers are folded into golden saffron brown rice with parsley.",
       "ingredients": [
         "safflower oil",
         "clams",
@@ -2173,6 +2221,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Meaty sliced shiitake mushrooms seared golden in high-oleic safflower oil with shallots, fresh sage, cooked buckwheat groats, and wilted baby spinach.",
+      "image": "safflower-oil/safflower-oil-dinner-crispy-shiitake-buckwheat-sage-skillet.webp",
+      "image_alt": "Golden shiitake slices, wilted spinach, and shallots are tossed with cooked buckwheat groats.",
       "ingredients": [
         "safflower oil",
         "shiitake mushroom",
@@ -2263,6 +2313,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Delicate sheet-pan rainbow trout rubbed with golden safflower oil, crushed coriander seed, turmeric, black pepper, and sweet fennel bulb roasted until flaky.",
+      "image": "safflower-oil/safflower-oil-dinner-coriander-turmeric-trout-fennel-bake.webp",
+      "image_alt": "A golden coriander and turmeric trout fillet shares a plate with roasted fennel.",
       "ingredients": [
         "safflower oil",
         "trout",
@@ -2348,6 +2400,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Dry-fried Sichuan-inspired green beans and golden tempeh cubes cooked smoke-free in high-oleic safflower oil with ginger, garlic, mild Sichuan pepper, and brown rice.",
+      "image": "safflower-oil/safflower-oil-dinner-sichuan-pepper-tempeh-green-beans.webp",
+      "image_alt": "Blistered green beans and golden tempeh cubes sit over a bowl of brown rice.",
       "ingredients": [
         "safflower oil",
         "tempeh",
@@ -2441,6 +2495,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Cozy autumn skillet browning bite-size turkey tenderloin with golden butternut squash, fresh sage, and tart orange-simmered cranberries in clean high-oleic safflower oil.",
+      "image": "safflower-oil/safflower-oil-dinner-garlic-herb-turkey-butternut-skillet.webp",
+      "image_alt": "Turkey tenderloin pieces and butternut squash cubes sit in a glossy cranberry and sage glaze.",
       "ingredients": [
         "safflower oil",
         "turkey",
@@ -2533,6 +2589,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Moroccan-spiced dinner skillet warming sweet beetroot, chickpeas, plump apricots, cumin, Ceylon cinnamon, cilantro, and toasted almonds in golden safflower oil.",
+      "image": "safflower-oil/safflower-oil-dinner-cumin-roasted-beetroot-chickpea-tagine.webp",
+      "image_alt": "Beetroot, apricots, and chickpeas are topped with toasted almond slices and fresh cilantro.",
       "ingredients": [
         "safflower oil",
         "beetroot",
@@ -2640,6 +2698,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Fast Mediterranean dinner searing plump shrimp and tender zucchini coins in high-oleic safflower oil with sweet garlic, crushed tomatoes, lemon, and abundant fresh basil.",
+      "image": "safflower-oil/safflower-oil-dinner-blistered-shrimp-zucchini-basil-bowl.webp",
+      "image_alt": "Seared shrimp, tender zucchini, and torn basil sit in a chunky tomato sauce.",
       "ingredients": [
         "safflower oil",
         "shrimp",
@@ -2734,6 +2794,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Luminous carotenoid smoothie blending steamed baby carrots, sweet orange, oat milk, turmeric, black pepper, and 2 teaspoons cold-pressed safflower oil for silky vitamin-E absorption.",
+      "image": "safflower-oil/safflower-oil-smoothies-carrot-orange-turmeric-vitamin-e.webp",
+      "image_alt": "A clear glass holds a bright orange carrot and turmeric smoothie with a few bubbles.",
       "ingredients": [
         "safflower oil",
         "carrot",
@@ -2818,6 +2880,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Smooth purple breakfast smoothie uniting frozen wild blueberries, ripe banana, rolled oats, Ceylon cinnamon, oat milk, and cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-smoothies-blueberry-banana-oat-silky.webp",
+      "image_alt": "A clear glass holds thick purple blueberry and banana shake speckled with berry skins.",
       "ingredients": [
         "safflower oil",
         "blueberry",
@@ -2895,6 +2959,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing peach-gold smoothie combining chilled cantaloupe, soft apricots, grated fresh ginger, coconut yogurt, and cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-smoothies-cantaloupe-apricot-ginger-glow.webp",
+      "image_alt": "A clear glass holds a creamy peach-gold cantaloupe and apricot smoothie.",
       "ingredients": [
         "safflower oil",
         "cantaloupe",
@@ -2971,6 +3037,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-red smoothie blending tart raspberries, sweet steamed beetroot, ripe banana, chia seeds, oat milk, and cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-smoothies-raspberry-beetroot-chia-ruby.webp",
+      "image_alt": "A clear glass holds a thick ruby raspberry and beetroot smoothie with a gently swirled surface.",
       "ingredients": [
         "safflower oil",
         "raspberry",
@@ -3048,6 +3116,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety dark-berry cacao shake blending blackberries, unsweetened dark chocolate, Medjool date, almond milk, and silky cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-smoothies-blackberry-dark-chocolate-date.webp",
+      "image_alt": "A clear glass holds a dark blackberry and chocolate shake with a glossy swirl.",
       "ingredients": [
         "safflower oil",
         "blackberry",
@@ -3124,6 +3194,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright orchard-green smoothie pairing sweet honeycrisp apple, tender baby arugula, smooth almond butter, Ceylon cinnamon, oat milk, and cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-smoothies-apple-arugula-almond-cinnamon.webp",
+      "image_alt": "A clear glass holds a bright green apple and arugula smoothie with fine froth.",
       "ingredients": [
         "safflower oil",
         "apple",
@@ -3201,6 +3273,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soothing ruby twilight smoothie uniting pitted dark cherries, chilled brewed chamomile tea, soaked cashews, and cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-smoothies-cherry-chamomile-cashew-calm.webp",
+      "image_alt": "A clear glass holds a thick ruby dark cherry and chamomile smoothie with a soft swirl.",
       "ingredients": [
         "safflower oil",
         "cherry",
@@ -3279,6 +3353,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Golden tropical-autumn smoothie blending frozen mango, smooth cooked butternut squash, fresh ginger, oat milk, and cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-smoothies-mango-butternut-ginger-velvet.webp",
+      "image_alt": "A clear glass holds a thick golden mango and butternut squash smoothie with a soft swirl.",
       "ingredients": [
         "safflower oil",
         "mango",
@@ -3355,6 +3431,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp botanical smoothie blending frozen seedless green grapes, juicy pear, fragrant sweet basil, lime juice, cold water, and cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-smoothies-grape-basil-pear-emerald.webp",
+      "image_alt": "A clear glass holds a frosty lime-green grape, pear, and basil smoothie with fine froth.",
       "ingredients": [
         "safflower oil",
         "grape",
@@ -3432,6 +3510,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky iced coffee breakfast shake uniting mild cold-brew coffee, frozen banana, toasted buckwheat groats, Ceylon cinnamon, oat milk, and cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-smoothies-coffee-banana-cinnamon-buckwheat.webp",
+      "image_alt": "A tall clear glass holds a creamy tan coffee and banana smoothie with a soft swirl.",
       "ingredients": [
         "safflower oil",
         "coffee",
@@ -3508,6 +3588,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Clean golden-orange juice pressing sweet carrots, crisp honeycrisp apple, and fresh ginger, whisked briskly with cold-pressed safflower oil to aid beta-carotene uptake.",
+      "image": "safflower-oil/safflower-oil-juices-carrot-apple-ginger-carotenoid-press.webp",
+      "image_alt": "A clear glass holds vivid orange carrot, apple, and ginger juice with fine froth.",
       "ingredients": [
         "safflower oil",
         "carrot",
@@ -3587,6 +3669,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant morning citrus press uniting fresh orange juice, grated fresh ginger, golden turmeric, a tiny pinch of black pepper, and silky cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-juices-orange-turmeric-black-pepper-elixir.webp",
+      "image_alt": "A small clear glass holds smooth golden orange and turmeric juice.",
       "ingredients": [
         "safflower oil",
         "orange",
@@ -3657,6 +3741,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-red hydrating juice pressing sweet beetroot, crisp celery stalk, and fresh orange juice, finished with a brisk whisk of delicate cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-juices-beetroot-orange-celery-ruby-press.webp",
+      "image_alt": "A clear glass holds deep ruby beetroot and orange juice with a bright foamy rim.",
       "ingredients": [
         "safflower oil",
         "beetroot",
@@ -3730,6 +3816,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp melon-garden cooler pressing sweet cantaloupe, peeled cucumber, and fresh spearmint, gently emulsified with vitamin-E-rich cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-juices-cantaloupe-cucumber-spearmint-cooler.webp",
+      "image_alt": "A clear glass holds smooth pale golden cantaloupe and cucumber juice with fine froth.",
       "ingredients": [
         "safflower oil",
         "cantaloupe",
@@ -3801,6 +3889,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright savory gazpacho press blending sweet red bell pepper, low-sodium tomato juice, celery stalk, fresh sweet basil, cracked black pepper, and cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-juices-bell-pepper-tomato-basil-lycopene-press.webp",
+      "image_alt": "A clear glass holds smooth brick-red tomato and bell pepper juice with a narrow foam line.",
       "ingredients": [
         "safflower oil",
         "bell pepper",
@@ -3880,6 +3970,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep purple botanical juice blending fresh blueberries, sweet seedless purple grapes, and calming lemon balm, finished smoothly with cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-juices-blueberry-purple-grape-lemon-balm.webp",
+      "image_alt": "A clear glass holds deep purple blueberry and grape juice with bright berry froth.",
       "ingredients": [
         "safflower oil",
         "blueberry",
@@ -3950,6 +4042,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky ruby iced botanical press pairing lightly brewed mild black tea, sweet pitted dark cherries, aromatic fresh shiso, orange juice, and cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-juices-black-tea-cherry-shiso-iced-press.webp",
+      "image_alt": "A clear glass holds smooth ruby dark cherry and black tea press.",
       "ingredients": [
         "safflower oil",
         "black tea",
@@ -4020,6 +4114,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing jade-gold press uniting sweet pineapple chunks, crisp celery stalk, fresh cilantro, lime juice, and vitamin-E cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-juices-pineapple-celery-cilantro-emerald.webp",
+      "image_alt": "A clear glass holds bright green pineapple, celery, and cilantro juice with a fine foam line.",
       "ingredients": [
         "safflower oil",
         "pineapple",
@@ -4098,6 +4194,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp rosy autumn press combining honeycrisp apple, tart cranberries, sweet orange, a whisper of Ceylon cinnamon, and cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-juices-cranberry-apple-cinnamon-orchard.webp",
+      "image_alt": "A clear glass holds rosy cranberry and apple juice with a thin layer of froth.",
       "ingredients": [
         "safflower oil",
         "cranberry",
@@ -4176,6 +4274,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvet rosy cooler pairing chilled strained barley water, fresh raspberries, sweet orange juice, a tiny pinch of culinary lavender, and cold-pressed safflower oil.",
+      "image": "safflower-oil/safflower-oil-juices-barley-water-raspberry-lavender-press.webp",
+      "image_alt": "A clear glass holds smooth rosy raspberry and barley water tonic.",
       "ingredients": [
         "safflower oil",
         "barley",

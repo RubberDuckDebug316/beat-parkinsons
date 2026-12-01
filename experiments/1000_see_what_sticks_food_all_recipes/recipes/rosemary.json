@@ -11,6 +11,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Golden tender diced baby potatoes infused with finely minced fresh rosemary and olive oil, topped with softly set skillet-steamed eggs.",
+      "image": "rosemary/rosemary-breakfast-potato-egg-skillet.webp",
+      "image_alt": "Two soft eggs nestle among golden diced potatoes flecked with rosemary and black pepper.",
       "ingredients": [
         "rosemary",
         "potato",
@@ -88,6 +90,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Toasted whole-grain bread layered with creamy ricotta, sweet ripe pear slices, and a warm 2-minute fresh rosemary-infused honey drizzle.",
+      "image": "rosemary/rosemary-breakfast-olive-oil-ricotta-honey-toast.webp",
+      "image_alt": "Thin pear slices and a glossy honey drizzle top whipped ricotta on a slice of whole-grain toast.",
       "ingredients": [
         "rosemary",
         "whole grain bread",
@@ -167,6 +171,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Creamy cannellini beans gently simmered with a sprig of fresh rosemary, garlic, olive oil, and lemon, spooned warm onto toast.",
+      "image": "rosemary/rosemary-breakfast-savory-white-bean-toast.webp",
+      "image_alt": "Whole and lightly mashed white beans with tiny rosemary flecks mound on golden whole-grain toast.",
       "ingredients": [
         "rosemary",
         "cannellini beans",
@@ -247,6 +253,8 @@
       "cook_minutes": 10,
       "servings": 1,
       "summary": "Comforting broth-cooked rolled oats crowned with golden rosemary-scented mushrooms, olive oil, and grated Parmesan.",
+      "image": "rosemary/rosemary-breakfast-savory-parmesan-oats.webp",
+      "image_alt": "Golden sliced mushrooms and finely grated Parmesan sit over creamy savory oats in a stoneware bowl.",
       "ingredients": [
         "rosemary",
         "oats",
@@ -323,6 +331,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Bright Mediterranean yogurt bowl layering thick plain Greek yogurt, sweet navel orange segments, rolled oats, and delicate rosemary honey.",
+      "image": "rosemary/rosemary-breakfast-orange-yogurt-oats.webp",
+      "image_alt": "Orange segments, toasted oats, walnut pieces, and honey top thick white yogurt in a stoneware bowl.",
       "ingredients": [
         "rosemary",
         "greek yogurt",
@@ -401,6 +411,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Velvety, aromatic Italian soup simmering cannellini beans, carrots, celery, garlic, and a whole fresh rosemary sprig until rich and soothing.",
+      "image": "rosemary/rosemary-lunch-tuscan-white-bean-soup.webp",
+      "image_alt": "Whole white beans and pieces of carrot sit in a creamy golden soup with a sheen of olive oil.",
       "ingredients": [
         "rosemary",
         "cannellini beans",
@@ -488,6 +500,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Sweet rosemary-roasted carrots plated warm with earthy cooked lentils, steamed beets, baby spinach, and bright lemon-olive oil vinaigrette.",
+      "image": "rosemary/rosemary-lunch-roasted-carrot-lentil-bowl.webp",
+      "image_alt": "Rosemary roasted carrot slices top a bowl of lentils, dark red beet cubes, and fresh spinach.",
       "ingredients": [
         "rosemary",
         "carrot",
@@ -574,6 +588,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Nutty cooked farro and chickpeas tossed in gently warmed fresh rosemary olive oil, lemon juice, cherry tomatoes, and fresh parsley.",
+      "image": "rosemary/rosemary-lunch-lemon-chickpea-farro-salad.webp",
+      "image_alt": "Cooked farro, chickpeas, halved cherry tomatoes, and chopped parsley fill a shallow stoneware bowl.",
       "ingredients": [
         "rosemary",
         "farro",
@@ -658,6 +674,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Delicate mayo-free poached chicken salad folded with plain Greek yogurt, halved sweet red grapes, diced celery, lemon, and tiny minced rosemary tips.",
+      "image": "rosemary/rosemary-lunch-poached-chicken-grape-salad.webp",
+      "image_alt": "Creamy diced chicken, halved red grapes, and celery are spooned over tender green butter lettuce leaves.",
       "ingredients": [
         "rosemary",
         "chicken",
@@ -742,6 +760,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Velvety dairy-free potato and sweet leek soup infused gently with a sprig of fresh rosemary and finished with fruity olive oil.",
+      "image": "rosemary/rosemary-lunch-creamy-potato-leek-rosemary-soup.webp",
+      "image_alt": "A swirl of olive oil floats on smooth pale yellow potato and leek soup in a stoneware bowl.",
       "ingredients": [
         "rosemary",
         "potato",
@@ -821,6 +841,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Juicy oven-roasted chicken thighs and baby potatoes perfumed with fresh rosemary, garlic, lemon, and olive oil alongside tender green beans.",
+      "image": "rosemary/rosemary-dinner-sheet-pan-chicken-potatoes.webp",
+      "image_alt": "A golden roasted chicken portion is plated with browned baby potatoes and whole green beans.",
       "ingredients": [
         "rosemary",
         "chicken",
@@ -906,6 +928,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist flaky salmon fillets baked gently over fragrant sweet orange slices and whole fresh rosemary sprigs with extra-virgin olive oil.",
+      "image": "rosemary/rosemary-dinner-citrus-rosemary-baked-salmon.webp",
+      "image_alt": "A single golden baked salmon fillet with a few black pepper specks rests on a plain stoneware plate.",
       "ingredients": [
         "rosemary",
         "salmon",
@@ -983,6 +1007,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Hearty plant-based supper simmering sweet squash cubes, chickpeas, crushed tomatoes, garlic, and fresh rosemary into a glossy stew.",
+      "image": "rosemary/rosemary-dinner-braised-rosemary-chickpeas-squash.webp",
+      "image_alt": "Butternut squash cubes, chickpeas, and wilted spinach fill a bowl of chunky red tomato stew.",
       "ingredients": [
         "rosemary",
         "butternut squash",
@@ -1067,6 +1093,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Tender pork tenderloin medallions pan-cooked with thinly sliced sweet apples, apple cider, olive oil, and aromatic fresh rosemary.",
+      "image": "rosemary/rosemary-dinner-seared-pork-apple-rosemary.webp",
+      "image_alt": "Golden pork medallions are plated with tender apple wedges and soft onion in a light pan sauce.",
       "ingredients": [
         "rosemary",
         "pork tenderloin",
@@ -1145,6 +1173,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Savory risotto-style quick pearl barley simmered with browned mushrooms, garlic, broth, fresh rosemary, and baby spinach.",
+      "image": "rosemary/rosemary-dinner-mushroom-barley-rosemary-pot.webp",
+      "image_alt": "Sliced mushrooms and wilted baby spinach are folded through tender pearl barley in a shallow stoneware bowl.",
       "ingredients": [
         "rosemary",
         "barley",
@@ -1228,6 +1258,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Fragrant botanical berry smoothie blending frozen blueberries, Greek yogurt, milk, banana, and chilled brewed fresh rosemary tea.",
+      "image": "rosemary/rosemary-smoothie-blueberry-rosemary-yogurt.webp",
+      "image_alt": "Deep violet blueberry and Greek yogurt smoothie fills a clear glass with fine berry specks throughout.",
       "ingredients": [
         "rosemary",
         "blueberry",
@@ -1305,6 +1337,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Sunny dairy-free blend of frozen peaches, fresh orange juice, oat milk, and lightly steeped fresh rosemary tea.",
+      "image": "rosemary/rosemary-smoothie-peach-orange-botanical.webp",
+      "image_alt": "A velvety golden peach and orange smoothie fills a clear glass with a faint swirl on top.",
       "ingredients": [
         "rosemary",
         "peach",
@@ -1375,6 +1409,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Creamy autumn breakfast smoothie blending sweet ripe pear, rolled oats, almond milk, cinnamon, and warm rosemary-infused honey.",
+      "image": "rosemary/rosemary-smoothie-pear-oat-honey.webp",
+      "image_alt": "A creamy beige pear and oat smoothie fills a tall glass with a fine layer of froth.",
       "ingredients": [
         "rosemary",
         "pear",
@@ -1453,6 +1489,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Deep purple gut-friendly smoothie combining plain kefir, frozen blackberries, banana, lemon zest, and steeped fresh rosemary infusion.",
+      "image": "rosemary/rosemary-smoothie-blackberry-lemon-kefir.webp",
+      "image_alt": "A deep blackberry purple kefir smoothie with a lightly frothy surface fills a rounded clear glass.",
       "ingredients": [
         "rosemary",
         "blackberry",
@@ -1523,6 +1561,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Refreshing green smoothie pairing chilled brewed fresh rosemary tea, crisp apple, baby spinach, banana, and fresh lemon juice.",
+      "image": "rosemary/rosemary-smoothie-apple-spinach-citrus.webp",
+      "image_alt": "A clear glass holds bright green apple and spinach smoothie with a lively frothy surface.",
       "ingredients": [
         "rosemary",
         "apple",
@@ -1601,6 +1641,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Classic Mediterranean patio refresher infusing fresh rosemary sprigs into light honey water, finished with fresh lemon juice and sparkling water.",
+      "image": "rosemary/rosemary-juice-italian-lemonade-cooler.webp",
+      "image_alt": "Pale sparkling lemonade with small bubbles and ice fills a tall clear glass.",
       "ingredients": [
         "rosemary",
         "lemon",
@@ -1677,6 +1719,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Vibrant freshly squeezed sweet orange juice lifted with a crisp chilled fresh rosemary infusion and a splash of cool water.",
+      "image": "rosemary/rosemary-juice-blood-orange-tonic.webp",
+      "image_alt": "Bright orange citrus juice fills a tall clear glass with ice floating at the surface.",
       "ingredients": [
         "rosemary",
         "orange",
@@ -1746,6 +1790,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Orchard-fresh unfiltered apple cider gently steeped with a sprig of fresh rosemary and fresh lemon juice, served over ice or warm.",
+      "image": "rosemary/rosemary-juice-spiced-apple-orchard.webp",
+      "image_alt": "Golden apple cider with ice at the top fills a tall clear glass.",
       "ingredients": [
         "rosemary",
         "apple",
@@ -1815,6 +1861,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Mellow pure pear juice shaken over ice with a fragrant steeped rosemary infusion, bright lemon, and a tiny spark of ginger.",
+      "image": "rosemary/rosemary-juice-pear-ginger-botanical.webp",
+      "image_alt": "Cloudy golden pear and ginger juice fills a tall glass with ice cubes at the top.",
       "ingredients": [
         "rosemary",
         "pear",
@@ -1891,6 +1939,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Jewel-toned non-alcoholic aperitif combining unsweetened tart cherry juice, steeped rosemary infusion, honey, and bubbly sparkling water.",
+      "image": "rosemary/rosemary-juice-tart-cherry-rosemary-spritz.webp",
+      "image_alt": "A rounded clear glass holds deep red tart cherry tonic with ice cubes and fine bubbles.",
       "ingredients": [
         "rosemary",
         "cherry",
@@ -1967,6 +2017,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Sweet red grapes gently blistered with finely minced rosemary, orange juice, and extra-virgin olive oil, spooned warm over whipped ricotta.",
+      "image": "rosemary/rosemary-syn-breakfast-rosemary-grape-olive-oil-ricotta-bowl.webp",
+      "image_alt": "Glossy roasted red grapes and their pan juices top a bowl of ricotta flecked with orange zest.",
       "ingredients": [
         "rosemary",
         "grape",
@@ -2044,6 +2096,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Nourishing savory morning grain bowl uniting warm cooked barley, finely diced celery stalk, flaky poached salmon, minced rosemary, thyme, and olive oil.",
+      "image": "rosemary/rosemary-syn-breakfast-rosemary-salmon-celery-barley-breakfast-bowl.webp",
+      "image_alt": "Flakes of pink salmon and pieces of celery are folded through warm pearl barley in a stoneware bowl.",
       "ingredients": [
         "rosemary",
         "barley",
@@ -2127,6 +2181,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Creamy rolled oats steeped gently with a sprig of fresh rosemary, bright orange zest, sweet blueberries, mashed banana, and cold-pressed walnut oil.",
+      "image": "rosemary/rosemary-syn-breakfast-rosemary-orange-blueberry-polenta-oats.webp",
+      "image_alt": "Dark blueberries and bright orange zest are folded through a creamy bowl of rolled oats.",
       "ingredients": [
         "rosemary",
         "orange",
@@ -2211,6 +2267,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Custard-tender covered skillet frittata filled with softened celery stalk, shredded poached chicken, minced rosemary, sage, black pepper, and sunflower oil.",
+      "image": "rosemary/rosemary-syn-breakfast-rosemary-chicken-sage-sunflower-frittata.webp",
+      "image_alt": "A slice of golden frittata shows shredded chicken, pieces of celery, and tiny herb flecks.",
       "ingredients": [
         "rosemary",
         "chicken",
@@ -2296,6 +2354,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Sweet dark cherries briefly simmered with a sprig of rosemary and orange juice, spooned warm over Greek yogurt with shaved 70% dark chocolate and olive oil.",
+      "image": "rosemary/rosemary-syn-breakfast-rosemary-cherry-dark-choc-yogurt-bowl.webp",
+      "image_alt": "Dark cherries, red syrup, and fine dark chocolate shavings cover a mound of thick white yogurt.",
       "ingredients": [
         "rosemary",
         "cherry",
@@ -2374,6 +2434,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Tuscan midday lunch gently infusing extra-virgin olive oil with rosemary, tossed over tender white beans, thinly sliced celery stalk, orange, and flaky salmon.",
+      "image": "rosemary/rosemary-syn-lunch-rosemary-salmon-white-bean-celery-salad.webp",
+      "image_alt": "Flaked pink salmon tops a salad of white beans, thin celery slices, and sweet orange segments.",
       "ingredients": [
         "rosemary",
         "salmon",
@@ -2458,6 +2520,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Soothing golden herb soup simmering tender diced chicken, pearl barley, finely diced celery stalk, rosemary, thyme, black pepper, and olive oil.",
+      "image": "rosemary/rosemary-syn-lunch-rosemary-chicken-barley-thyme-broth-soup.webp",
+      "image_alt": "Shredded chicken, pearl barley, and celery fill a stoneware bowl of golden broth flecked with herbs.",
       "ingredients": [
         "rosemary",
         "chicken",
@@ -2548,6 +2612,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Savory-sweet plant lunch gently simmering chickpeas with finely minced rosemary, halved red grapes, diced celery stalk, ruby sumac, and cold-pressed walnut oil.",
+      "image": "rosemary/rosemary-syn-lunch-rosemary-grape-sumac-walnut-oil-chickpeas.webp",
+      "image_alt": "Warm chickpeas and softened red grape halves are dusted with brick red sumac in a shallow bowl.",
       "ingredients": [
         "rosemary",
         "grape",
@@ -2632,6 +2698,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Silky golden puree uniting yellow potato, celery stalk, finely minced rosemary, turmeric, black pepper, and fruity extra-virgin olive oil.",
+      "image": "rosemary/rosemary-syn-lunch-rosemary-turmeric-potato-celery-veloute.webp",
+      "image_alt": "Smooth golden turmeric soup fills a stoneware bowl with a light swirl of olive oil.",
       "ingredients": [
         "rosemary",
         "celery stalk",
@@ -2715,6 +2783,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Cool aromatic chicken salad tossing shredded poached chicken, sweet cantaloupe, celery stalk, and fresh tarragon in rosemary-infused sunflower oil.",
+      "image": "rosemary/rosemary-syn-lunch-rosemary-tarragon-chicken-cantaloupe-salad.webp",
+      "image_alt": "Shredded chicken, diced green celery, and orange cantaloupe cubes are tossed together in a shallow bowl.",
       "ingredients": [
         "rosemary",
         "chicken",
@@ -2798,6 +2868,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky baked salmon fillets roasted over halved dark cherries, minced rosemary, thyme, fresh orange juice, black pepper, and extra-virgin olive oil.",
+      "image": "rosemary/rosemary-syn-dinner-rosemary-salmon-cherry-orange-roast.webp",
+      "image_alt": "A roasted salmon fillet is served with glossy dark cherries, cherry pan sauce, and bright orange zest.",
       "ingredients": [
         "rosemary",
         "salmon",
@@ -2881,6 +2953,8 @@
       "cook_minutes": 17,
       "servings": 2,
       "summary": "Tender braised chicken and pearl barley gently simmered with diced celery stalk, rosemary, summer savory, black pepper, and olive oil.",
+      "image": "rosemary/rosemary-syn-dinner-rosemary-chicken-barley-summer-savory-braise.webp",
+      "image_alt": "Diced chicken, pearl barley, and tender celery sit in shallow herbed pan juices on a stoneware plate.",
       "ingredients": [
         "rosemary",
         "chicken",
@@ -2971,6 +3045,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Delicate white cod gently poached in saffron broth perfumed with rosemary, crushed fennel seed, thinly sliced celery stalk, and olive oil.",
+      "image": "rosemary/rosemary-syn-dinner-rosemary-fennel-cod-celery-skillet.webp",
+      "image_alt": "A flaky white cod fillet rests in golden saffron broth with softened celery and fine saffron threads.",
       "ingredients": [
         "rosemary",
         "fennel seed",
@@ -3054,6 +3130,8 @@
       "cook_minutes": 17,
       "servings": 3,
       "summary": "Comforting plant-forward stew simmering red lentils and small-diced butternut squash with finely minced rosemary, sage, black pepper, and walnut oil.",
+      "image": "rosemary/rosemary-syn-dinner-rosemary-sage-lentil-butternut-bowl.webp",
+      "image_alt": "A velvety red lentil stew holds tender butternut squash cubes, fine herb flecks, and a swirl of oil.",
       "ingredients": [
         "rosemary",
         "sage",
@@ -3145,6 +3223,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender ground turkey simmered with creamy cannellini beans, celery stalk, finely minced rosemary, a gentle hint of cinnamon, black pepper, and olive oil.",
+      "image": "rosemary/rosemary-syn-dinner-rosemary-turkey-cinnamon-white-bean-braise.webp",
+      "image_alt": "Crumbled turkey, whole white beans, and tender celery fill a shallow bowl with a little golden broth.",
       "ingredients": [
         "rosemary",
         "celery stalk",
@@ -3235,6 +3315,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Velvety purple smoothie infused with chilled rosemary tea, wild blueberries, frozen banana, orange zest, and cold-pressed flaxseed oil.",
+      "image": "rosemary/rosemary-syn-smoothie-rosemary-blueberry-banana-flax-smoothie.webp",
+      "image_alt": "A thick purple blueberry and banana smoothie fills a clear glass with fine berry specks.",
       "ingredients": [
         "rosemary",
         "blueberry",
@@ -3312,6 +3394,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Sunlit Mediterranean smoothie uniting chilled rosemary tea, sweet orange, ripe cantaloupe, Greek yogurt, and fruity extra-virgin olive oil.",
+      "image": "rosemary/rosemary-syn-smoothie-rosemary-orange-cantaloupe-olive-smoothie.webp",
+      "image_alt": "A smooth orange and cantaloupe smoothie fills a rounded clear glass with a lightly frothy surface.",
       "ingredients": [
         "rosemary",
         "orange",
@@ -3382,6 +3466,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Deep ruby botanical shake blending chilled rosemary infusion, frozen purple grapes, dark cherries, soft barley, and cold-pressed walnut oil.",
+      "image": "rosemary/rosemary-syn-smoothie-rosemary-grape-cherry-walnut-smoothie.webp",
+      "image_alt": "A dark burgundy grape and cherry smoothie fills a tall glass, with tiny bubbles on top.",
       "ingredients": [
         "rosemary",
         "grape",
@@ -3459,6 +3545,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Refreshing ruby herb smoothie combining chilled rosemary-lemon balm tea, frozen raspberries, spearmint, yogurt, and mild sunflower oil.",
+      "image": "rosemary/rosemary-syn-smoothie-rosemary-raspberry-lemon-balm-spearmint-smoothie.webp",
+      "image_alt": "A bright raspberry pink smoothie with a smooth, lightly foamy surface fills a clear tumbler.",
       "ingredients": [
         "rosemary",
         "raspberry",
@@ -3536,6 +3624,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Aromatic dark-cacao smoothie uniting mild black tea gently steeped with rosemary, frozen banana, 70% dark chocolate, oat milk, and olive oil.",
+      "image": "rosemary/rosemary-syn-smoothie-rosemary-dark-choc-banana-black-tea-smoothie.webp",
+      "image_alt": "A creamy brown chocolate and banana smoothie with tiny bubbles fills a rounded clear glass.",
       "ingredients": [
         "rosemary",
         "black tea",
@@ -3614,6 +3704,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Bright sunlit botanical tonic blending chilled rosemary infusion with fresh orange juice, grated ginger, turmeric, and a tiny crack of black pepper.",
+      "image": "rosemary/rosemary-syn-juice-rosemary-orange-ginger-turmeric-press.webp",
+      "image_alt": "Bright orange juice fills a short clear tumbler, with a few fine specks on the surface.",
       "ingredients": [
         "rosemary",
         "orange",
@@ -3684,6 +3776,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Jewel-purple orchard juice uniting chilled rosemary tea, pressed red grapes, fresh blueberries, and cooling spearmint leaves.",
+      "image": "rosemary/rosemary-syn-juice-rosemary-grape-blueberry-spearmint-spritz.webp",
+      "image_alt": "A deep ruby grape and blueberry tonic fills a clear tumbler with a thin ring of bubbles.",
       "ingredients": [
         "rosemary",
         "grape",
@@ -3747,6 +3841,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Hydrating Mediterranean garden press blending mild chilled rosemary tea with ripe cantaloupe, celery stalk, and sweet basil.",
+      "image": "rosemary/rosemary-syn-juice-rosemary-celery-cantaloupe-basil-cooler.webp",
+      "image_alt": "A muted golden green celery and cantaloupe press fills a clear glass with fine foam at the edge.",
       "ingredients": [
         "rosemary",
         "celery stalk",
@@ -3811,6 +3907,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Ruby iced botanical tea infusing mild black tea with rosemary and cinnamon, blended with strained sweet dark cherry nectar.",
+      "image": "rosemary/rosemary-syn-juice-rosemary-cherry-black-tea-cinnamon-iced.webp",
+      "image_alt": "Deep red cherry black tea fills a rounded tumbler with light condensation on the outside.",
       "ingredients": [
         "rosemary",
         "black tea",
@@ -3881,6 +3979,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Silky coral-pink press pairing chilled barley water, light rosemary tea, strained fresh raspberries, and calming lemon balm.",
+      "image": "rosemary/rosemary-syn-juice-rosemary-barley-water-raspberry-lemon-balm.webp",
+      "image_alt": "A clear tumbler holds coral red raspberry and barley water with a fine ring of foam.",
       "ingredients": [
         "rosemary",
         "barley",
