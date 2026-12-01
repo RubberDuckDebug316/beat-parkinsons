@@ -11,6 +11,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Velvety morning brown-rice porridge simmered in aromatic broth with thoroughly browned shiitake caps, grated fresh ginger, scallion, and toasted sesame oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-ginger-sesame-brown-rice-congee.webp",
+      "image_alt": "Seared shiitake slices and green scallion rings top a stoneware bowl of creamy ginger-simmered brown rice congee.",
       "ingredients": [
         "shiitake mushroom",
         "brown rice",
@@ -97,6 +99,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Cloud-soft morning crumble of turmeric-tinted medium-soft tofu folded with deeply seared shiitake caps, fresh thyme, garlic, olive oil, and cracked black pepper.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-turmeric-tofu-thyme-shiitake-scramble.webp",
+      "image_alt": "Soft turmeric-yellow tofu curds are scrambled with deeply browned chopped shiitakes, thyme, and cracked black pepper.",
       "ingredients": [
         "shiitake mushroom",
         "tofu",
@@ -184,6 +188,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Creamy broth-simmered rolled oats crowned with thoroughly seared shiitake caps, fragrant fresh sage, garlic, cracked black pepper, and fruity olive oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-savory-oats-roasted-shiitake-sage.webp",
+      "image_alt": "Browned shiitake slices and finely minced walnuts top creamy savory oats with cooked sage and cracked black pepper.",
       "ingredients": [
         "shiitake mushroom",
         "oats",
@@ -273,6 +279,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Lightly toasted rye bread spread with lemon-mashed avocado and piled high with thoroughly browned garlic-olive oil shiitake caps, snipped chives, and black pepper.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-avocado-garlic-shiitake-rye-toast.webp",
+      "image_alt": "Seeded rye toast is spread with mashed avocado and topped with browned shiitake slices and snipped chives.",
       "ingredients": [
         "shiitake mushroom",
         "rye bread",
@@ -369,6 +377,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Nutty cooked buckwheat groats folded with deeply browned shiitake mushrooms, fragrant celery leaves, onion, walnut oil, and freshly cracked black pepper.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-buckwheat-shiitake-celery-leaf-bowl.webp",
+      "image_alt": "Cooked buckwheat groats are tossed with diced shiitakes, softened onion, chopped celery leaves, and cracked black pepper.",
       "ingredients": [
         "shiitake mushroom",
         "buckwheat groats",
@@ -457,6 +467,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Savory egg-free Mediterranean chickpea flatbread pan-cooked golden and folded around thoroughly braised shiitake caps, minced rosemary, garlic, and olive oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-chickpea-socca-braised-shiitake-rosemary.webp",
+      "image_alt": "A golden chickpea-flour crepe folds around browned shiitake slices with the filling visible along the open edge.",
       "ingredients": [
         "shiitake mushroom",
         "chickpeas",
@@ -545,6 +557,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Spoon-soft morning cornmeal polenta enriched with olive oil and topped with a glossy broth-braised shiitake, shallot, and fresh thyme ragout.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-velvet-polenta-shiitake-thyme-ragout.webp",
+      "image_alt": "A glossy ragout of braised shiitake slices and shallot sits over soft golden polenta with chopped parsley.",
       "ingredients": [
         "shiitake mushroom",
         "cornmeal",
@@ -633,6 +647,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Nourishing Japanese-style breakfast pairing warm brown rice with ginger-tamari simmered shiitake caps, silky wilted baby spinach, sesame seeds, and scallions.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-japanese-simmered-shiitake-spinach-rice.webp",
+      "image_alt": "Simmered shiitake slices and wilted spinach sit over brown rice with toasted sesame seeds and sliced scallions.",
       "ingredients": [
         "shiitake mushroom",
         "brown rice",
@@ -725,6 +741,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Vibrant morning skillet combining steam-softened pre-cubed sweet potato, deeply browned shiitake caps, sweet red bell pepper, onion, and smoked paprika.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-sweet-potato-shiitake-bell-pepper-hash.webp",
+      "image_alt": "Golden sweet potato cubes, browned shiitake pieces, and softened red bell pepper fill a warm breakfast hash.",
       "ingredients": [
         "shiitake mushroom",
         "sweet potato",
@@ -811,6 +829,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Warm seeded rye toast layered with velvety lemon-garlic smashed cannellini beans, thoroughly seared shiitake caps, baby arugula, and olive oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-white-bean-shiitake-arugula-rye-toast.webp",
+      "image_alt": "Browned shiitake slices and baby arugula sit on seeded rye toast thickly spread with whipped cannellini beans.",
       "ingredients": [
         "shiitake mushroom",
         "cannellini beans",
@@ -907,6 +927,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Cozy whole-grain breakfast warming pre-cooked pearl barley with fennel-seed-scented browned shiitake caps, diced celery, parsley, lemon, and olive oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-barley-shiitake-fennel-seed-pilaf.webp",
+      "image_alt": "Plump pearl barley is tossed with diced browned shiitakes, tender celery, and chopped parsley in a warm bowl.",
       "ingredients": [
         "shiitake mushroom",
         "barley",
@@ -994,6 +1016,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Nutrient-dense green-and-umami skillet pairing thoroughly seared shiitake caps with ribboned baby kale, garlic, toasted walnuts, lemon zest, and olive oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-kale-walnut-shiitake-skillet-medley.webp",
+      "image_alt": "Braised baby kale, browned shiitake slices, and finely minced toasted walnuts are served with a slice of toast.",
       "ingredients": [
         "shiitake mushroom",
         "kale",
@@ -1083,6 +1107,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Fragrant Middle Eastern morning skillet simmering thoroughly browned shiitake caps with tender chickpeas, cumin, coriander seed, tomato, and fresh cilantro.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-cumin-chickpea-shiitake-pan-fry.webp",
+      "image_alt": "Tender chickpeas, diced shiitakes, and soft tomatoes sit in a lightly saucy skillet dish topped with chopped cilantro.",
       "ingredients": [
         "shiitake mushroom",
         "chickpeas",
@@ -1177,6 +1203,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Warm, deeply hydrating golden mug broth simmering sliced dried shiitake mushrooms with fresh ginger, turmeric, cracked black pepper, celery stalk, and sesame oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-ginger-turmeric-shiitake-sipping-broth.webp",
+      "image_alt": "A wide ceramic mug holds golden shiitake and turmeric broth with tender sliced mushrooms and scallion rounds.",
       "ingredients": [
         "shiitake mushroom",
         "ginger",
@@ -1272,6 +1300,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Velvety warmed mashed butternut squash swirled with olive oil and topped with deeply seared shiitake caps, fresh sage, garlic, and toasted pumpkin seeds.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-butternut-squash-shiitake-sage-mash.webp",
+      "image_alt": "Browned shiitake slices and chopped pumpkin seeds sit in the center of smooth orange butternut squash mash.",
       "ingredients": [
         "shiitake mushroom",
         "butternut squash",
@@ -1361,6 +1391,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Bistro-style morning skillet marrying thoroughly braised shiitake caps and tender artichoke hearts with soft crumbled tofu, fresh tarragon, lemon, and olive oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-breakfast-tarragon-shiitake-artichoke-tofu-bowl.webp",
+      "image_alt": "Crumbled soft tofu, browned shiitake slices, and chopped artichokes fill a warm bowl flecked with tarragon.",
       "ingredients": [
         "shiitake mushroom",
         "artichoke",
@@ -1457,6 +1489,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Deeply aromatic dairy-free cream of shiitake soup blending thoroughly browned shiitake caps with sweet onion, garlic, fresh thyme, oat milk, and olive oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-velvet-roasted-shiitake-thyme-oat-soup.webp",
+      "image_alt": "A few reserved browned shiitake slices sit in the center of a bowl of smooth, creamy mushroom soup.",
       "ingredients": [
         "shiitake mushroom",
         "onion",
@@ -1551,6 +1585,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Steaming noodle bowl simmering dried or fresh shiitake slices with fresh ginger, baby bok choy, 100% buckwheat soba noodles, scallions, and toasted sesame oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-ginger-bok-choy-shiitake-soba-soup.webp",
+      "image_alt": "Buckwheat soba, sliced shiitakes, tender bok choy, and scallion rings fill a bowl of clear ginger broth.",
       "ingredients": [
         "shiitake mushroom",
         "buckwheat groats",
@@ -1638,6 +1674,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Hearty midday grain bowl combining warm pearl barley, olive-oil-seared shiitake caps, tender baby arugula, finely chopped walnuts, and bright lemon-olive dressing.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-warm-barley-shiitake-arugula-lemon-bowl.webp",
+      "image_alt": "Pearl barley, browned shiitake slices, softened arugula, and finely chopped walnuts fill a warm grain bowl.",
       "ingredients": [
         "shiitake mushroom",
         "barley",
@@ -1734,6 +1772,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Cozy tomato-herb braise simmering seared shiitake caps and tender chickpeas with crushed tomatoes, garlic, oregano, olive oil, and fresh basil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-mediterranean-shiitake-chickpea-tomato-stew.webp",
+      "image_alt": "Quartered shiitakes, tender chickpeas, and torn basil sit in a thick red stew of crushed tomatoes.",
       "ingredients": [
         "shiitake mushroom",
         "chickpeas",
@@ -1829,6 +1869,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Ultra-gentle comfort bowl spooning warm ginger-tamari braised shiitake caps and savory broth over custard-soft warmed silken tofu and steamed brown rice.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-japanese-braised-shiitake-silken-tofu-bowl.webp",
+      "image_alt": "Soft slabs of silken tofu and braised shiitake slices sit on brown rice in a scallion-topped broth.",
       "ingredients": [
         "shiitake mushroom",
         "tofu",
@@ -1916,6 +1958,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Rich earthy spread pulsing thoroughly browned shiitake caps with toasted walnuts, sautéed shallot, fresh sage, lemon, and olive oil beside soft rye bread and cucumber.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-cooked-shiitake-walnut-sage-pate-rye-plate.webp",
+      "image_alt": "A mound of smooth shiitake and walnut pâté sits beside peeled cucumber rounds and soft rye strips.",
       "ingredients": [
         "shiitake mushroom",
         "walnut",
@@ -2013,6 +2057,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Silky rice noodles tossed with thoroughly cooked shiitake caps, steamed broccoli florets, ribboned sweet carrot, fresh ginger, tamari, and toasted sesame oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-broccoli-carrot-shiitake-sesame-rice-noodles.webp",
+      "image_alt": "Flat rice noodles glisten with browned shiitake slices, tender broccoli florets, and thin ribbons of carrot.",
       "ingredients": [
         "shiitake mushroom",
         "rice noodles",
@@ -2106,6 +2152,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Restorative European soup simmering thoroughly browned shiitake caps with brown lentils, diced carrot, celery stalk, fresh rosemary, garlic, and fruity olive oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-lentil-shiitake-rosemary-rustic-soup.webp",
+      "image_alt": "Brown lentils, diced shiitakes, carrots, and celery fill a brothy soup with a light olive oil sheen.",
       "ingredients": [
         "shiitake mushroom",
         "lentils",
@@ -2202,6 +2250,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Eastern European-inspired warm grain salad uniting cooked buckwheat groats, thoroughly seared shiitake caps, diced pre-cooked beetroot, fresh dill, and walnut oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-beetroot-shiitake-buckwheat-dill-salad.webp",
+      "image_alt": "Diced red beetroot and browned shiitake slices mingle with warm buckwheat groats and finely chopped dill.",
       "ingredients": [
         "shiitake mushroom",
         "buckwheat groats",
@@ -2297,6 +2347,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Creamy ripe avocado halves piled high with warm cumin-and-garlic seared shiitake caps, tender black beans, diced bell pepper, cilantro, and fresh lime.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-avocado-halves-cumin-shiitake-black-beans.webp",
+      "image_alt": "Two avocado halves cradle warm black beans, finely diced shiitakes and peppers, and a scattering of chopped cilantro.",
       "ingredients": [
         "shiitake mushroom",
         "avocado",
@@ -2393,6 +2445,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Savory one-pan Italian lunch combining thoroughly browned shiitake caps, quartered artichoke hearts, creamy cannellini beans, garlic, fresh basil, and lemon.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-artichoke-shiitake-white-bean-basil-skillet.webp",
+      "image_alt": "Quartered artichoke hearts, cannellini beans, and browned shiitake slices sit in a glossy broth with wilted basil.",
       "ingredients": [
         "shiitake mushroom",
         "artichoke",
@@ -2489,6 +2543,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Aromatic golden soup simmering pre-cubed sweet potato and thoroughly browned shiitake caps with fresh ginger, turmeric, curry leaves, coriander seed, and oat milk.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-curry-leaf-turmeric-shiitake-sweet-potato-soup.webp",
+      "image_alt": "Browned shiitake slices top a smooth golden sweet potato and turmeric soup in a ceramic bowl.",
       "ingredients": [
         "shiitake mushroom",
         "sweet potato",
@@ -2588,6 +2644,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Spring-fresh lunch bowl tossing warm pearl barley with thoroughly browned shiitake caps, tender 1-inch asparagus bites, fresh tarragon, lemon zest, and olive oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-asparagus-shiitake-tarragon-warm-barley.webp",
+      "image_alt": "Tender asparagus pieces and browned shiitake slices are tossed through warm pearl barley flecked with chopped tarragon.",
       "ingredients": [
         "shiitake mushroom",
         "asparagus",
@@ -2676,6 +2734,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Crisp tender romaine leaves filled with smoky cumin-and-paprika browned shiitake caps, softened red bell pepper strips, mashed avocado, and fresh lime.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-cumin-shiitake-bell-pepper-romaine-cups.webp",
+      "image_alt": "Crisp romaine leaves cradle creamy avocado, softened red pepper, and seared shiitake slices.",
       "ingredients": [
         "shiitake mushroom",
         "bell pepper",
@@ -2770,6 +2830,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Light restorative lunch simmering sliced shiitake caps, tender sweet carrots, peeled celery, fresh sage, garlic, and brown rice in clear savory broth.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-braised-shiitake-celery-carrot-sage-broth.webp",
+      "image_alt": "Sliced shiitakes, carrot rounds, tender celery, and brown rice fill a bowl of clear golden broth.",
       "ingredients": [
         "shiitake mushroom",
         "carrot",
@@ -2865,6 +2927,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant citrusy Sichuan-pepper-scented shiitake caps braised thoroughly with grated ginger, cucumber ribbons, tamari, and toasted sesame oil over warm brown rice.",
+      "image": "shiitake-mushroom/shiitake-mushroom-lunch-sichuan-pepper-ginger-shiitake-rice-bowl.webp",
+      "image_alt": "Pale cucumber slices and glossy ginger-braised shiitakes are arranged next to warm brown rice in a stoneware bowl.",
       "ingredients": [
         "shiitake mushroom",
         "brown rice",
@@ -2957,6 +3021,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Silky poached wild salmon fillets bathed in a delicate broth of thoroughly simmered shiitake caps, fresh ginger, scallions, and toasted sesame oil over brown rice.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-ginger-braised-shiitake-poached-salmon.webp",
+      "image_alt": "Flaky poached salmon and braised shiitake slices sit over brown rice with broth and sliced scallions.",
       "ingredients": [
         "shiitake mushroom",
         "salmon",
@@ -3044,6 +3110,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Cozy northern Italian-style pearl barley simmered with thoroughly browned shiitake caps, shallot, fresh sage, lemon zest, and extra-virgin olive oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-creamy-shiitake-sage-barley-risotto.webp",
+      "image_alt": "Creamy pearl barley risotto is studded with browned shiitake slices and flecked with finely chopped sage.",
       "ingredients": [
         "shiitake mushroom",
         "barley",
@@ -3142,6 +3210,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Tender bite-size chicken thigh pieces braised in savory thyme-rosemary broth with thoroughly browned shiitake caps, sweet carrots, and extra-virgin olive oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-rosemary-garlic-braised-shiitake-chicken.webp",
+      "image_alt": "Braised chicken, shiitake slices, and tender carrots with glossy pan juices are spooned over orange sweet potato mash.",
       "ingredients": [
         "shiitake mushroom",
         "chicken",
@@ -3237,6 +3307,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Velvety plant-based ragout simmering finely minced thoroughly cooked shiitake caps and brown lentils with crushed tomatoes, fennel seed, basil, and buckwheat soba.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-umami-shiitake-lentil-ragout-soba.webp",
+      "image_alt": "Dark soba noodles are tossed with thick tomato, brown lentil, and minced shiitake ragout and topped with basil.",
       "ingredients": [
         "shiitake mushroom",
         "lentils",
@@ -3331,6 +3403,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Glossy weeknight stir-braise uniting thoroughly browned shiitake caps, golden cubed tofu, tender-steamed broccoli florets, grated ginger, and toasted sesame oil over brown rice.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-ginger-tamari-shiitake-tofu-broccoli-bowl.webp",
+      "image_alt": "Seared tofu cubes, tender broccoli, and glossy browned shiitakes are served over warm brown rice.",
       "ingredients": [
         "shiitake mushroom",
         "tofu",
@@ -3432,6 +3506,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Fragrant sweet-savory North African stew simmering browned shiitake caps, tender chickpeas, plump dried apricots, cinnamon, ginger, and coriander seed over warm barley.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-moroccan-shiitake-chickpea-apricot-tagine.webp",
+      "image_alt": "Chickpeas, plump apricot pieces, and quartered shiitakes in glossy tagine sauce are spooned over warm pearl barley.",
       "ingredients": [
         "shiitake mushroom",
         "chickpeas",
@@ -3534,6 +3610,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Autumn buckwheat noodle bowl uniting deeply browned shiitake caps, silky steamed butternut squash cubes, fresh sage, toasted walnuts, and roasted walnut oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-caramelized-shiitake-butternut-walnut-pasta.webp",
+      "image_alt": "Dark buckwheat soba is tossed with seared shiitake slices, tender butternut squash cubes, and finely minced walnuts.",
       "ingredients": [
         "shiitake mushroom",
         "butternut squash",
@@ -3628,6 +3706,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Golden comforting curry simmering browned shiitake caps and bite-size cauliflower florets with ginger, turmeric, coriander seed, oat milk, and brown rice.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-turmeric-coriander-shiitake-cauliflower-curry.webp",
+      "image_alt": "Tender cauliflower and quartered shiitake caps in a creamy golden turmeric curry sit over brown rice.",
       "ingredients": [
         "shiitake mushroom",
         "cauliflower",
@@ -3727,6 +3807,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Caramelized autumn skillet combining thoroughly seared shiitake caps, silky braised shaved Brussels sprouts, fresh thyme, minced walnuts, and lemon over warm barley.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-shaved-brussels-shiitake-walnut-thyme-skillet.webp",
+      "image_alt": "Seared shiitakes and shaved Brussels sprouts sit over warm pearl barley with finely minced walnuts.",
       "ingredients": [
         "shiitake mushroom",
         "brussels sprouts",
@@ -3821,6 +3903,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Korean bibimbap-inspired warm brown rice bowl arranged with thoroughly braised ginger-tamari shiitake caps, softened carrot ribbons, wilted spinach, and creamy avocado.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-sesame-shiitake-spinach-carrot-rice-bowl.webp",
+      "image_alt": "Braised shiitakes, tender carrots, wilted spinach, and avocado slices sit over warm brown rice.",
       "ingredients": [
         "shiitake mushroom",
         "brown rice",
@@ -3914,6 +3998,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "Juicy baked bell pepper halves filled with thoroughly browned shiitake caps, nutty pearl barley, crushed tomatoes, garlic, fresh basil, and fruity olive oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-shiitake-barley-tomato-stuffed-peppers.webp",
+      "image_alt": "Two baked red bell pepper halves hold browned shiitakes, pearl barley, and crushed tomatoes.",
       "ingredients": [
         "shiitake mushroom",
         "bell pepper",
@@ -4009,6 +4095,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Rich one-skillet Tuscan supper simmering thoroughly browned shiitake caps with creamy white beans, rosemary, garlic, baby kale, and fruity extra-virgin olive oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-tuscan-shiitake-cannellini-rosemary-skillet.webp",
+      "image_alt": "Browned shiitakes, cannellini beans, and wilted kale sit together in a shallow bowl.",
       "ingredients": [
         "shiitake mushroom",
         "cannellini beans",
@@ -4106,6 +4194,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Paella-inspired golden skillet uniting steeped saffron threads, thoroughly seared shiitake caps, quartered artichoke hearts, sweet red bell pepper, smoked paprika, and brown rice.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-saffron-shiitake-artichoke-spanish-rice.webp",
+      "image_alt": "Golden saffron rice is tossed with browned shiitakes, artichoke hearts, and diced red bell pepper.",
       "ingredients": [
         "shiitake mushroom",
         "artichoke",
@@ -4209,6 +4299,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Restorative brothy supper pairing tender poached chicken bites, thoroughly simmered shiitake caps, silky baby bok choy, fresh ginger, and flat rice noodles.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-ginger-shiitake-bok-choy-chicken-noodles.webp",
+      "image_alt": "Chicken, shiitakes, and baby bok choy sit over flat rice noodles in scallion-topped ginger broth.",
       "ingredients": [
         "shiitake mushroom",
         "chicken",
@@ -4304,6 +4396,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Cozy crimson-gold stew simmering thoroughly browned shiitake caps, pre-cubed sweet potato, red bell pepper, caraway seed, sweet paprika, and velvety oat milk.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-paprika-shiitake-sweet-potato-goulash.webp",
+      "image_alt": "Braised shiitakes, sweet potato cubes, and red bell pepper sit in a velvety paprika stew.",
       "ingredients": [
         "shiitake mushroom",
         "sweet potato",
@@ -4398,6 +4492,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Fragrant Southeast Asian-inspired stir-braise tossing thoroughly seared shiitake caps with soft zucchini half-moons, sweet basil, ginger, garlic, and sesame oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-sweet-basil-ginger-shiitake-zucchini-bowl.webp",
+      "image_alt": "Braised shiitakes and zucchini half-moons are tossed with wilted basil over brown rice.",
       "ingredients": [
         "shiitake mushroom",
         "zucchini",
@@ -4499,6 +4595,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Alcohol-free French-inspired braise simmering deeply browned shiitake caps, carrots, brown lentils, thyme, and pure concord grape juice served over whipped sweet potato.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-red-grape-shiitake-lentil-bourguignon-mash.webp",
+      "image_alt": "A glossy shiitake, carrot, and lentil braise is ladled over mashed sweet potato.",
       "ingredients": [
         "shiitake mushroom",
         "lentils",
@@ -4591,6 +4689,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Cozy whole-grain skillet pairing fluffy toasted buckwheat kasha with thoroughly seared shiitake caps, tender broccoli florets, scallions, ginger, and toasted sesame oil.",
+      "image": "shiitake-mushroom/shiitake-mushroom-dinner-sesame-shiitake-roasted-broccoli-kasha.webp",
+      "image_alt": "Seared shiitakes, broccoli florets, and sliced scallions are folded into toasted buckwheat kasha.",
       "ingredients": [
         "shiitake mushroom",
         "buckwheat groats",

@@ -11,6 +11,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender skillet-roasted sweet potato cubes and crisp sweet apple sautéed in olive oil with fragrant rubbed dried or fresh sage.",
+      "image": "sage/sage-breakfast-sweet-potato-apple-hash.webp",
+      "image_alt": "A soft egg with a flowing yolk tops browned cubes of sweet potato and apple.",
       "ingredients": ["sage", "sweet potato", "apple", "onion", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.75, "unit": "tsp", "item": "rubbed dried sage (or 1 tbsp finely chopped fresh sage)" },
@@ -42,6 +44,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Velvety savory morning oatmeal simmered in broth with pure pumpkin puree, earthy sage, olive oil, and grated Parmesan.",
+      "image": "sage/sage-breakfast-soft-pumpkin-sage-oats.webp",
+      "image_alt": "Creamy orange pumpkin oats fill a stoneware bowl, with cracked black pepper scattered on top.",
       "ingredients": ["sage", "oats", "pumpkin", "vegetable broth", "olive oil", "parmesan"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.5, "unit": "tsp", "item": "rubbed dried sage (or 1.5 tsp finely minced fresh)" },
@@ -73,6 +77,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Homemade mild breakfast sausage flavor using lean ground turkey seasoned with rubbed sage and thyme, folded into soft scrambled eggs.",
+      "image": "sage/sage-breakfast-turkey-sage-skillet-eggs.webp",
+      "image_alt": "Soft scrambled egg curds are folded with crumbled ground turkey and dark green wilted spinach.",
       "ingredients": ["sage", "ground turkey", "egg", "thyme", "olive oil", "spinach"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.75, "unit": "tsp", "item": "rubbed dried sage" },
@@ -104,6 +110,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Earthy mushrooms and creamy cannellini beans gently sautéed with fresh or dried sage, garlic, and olive oil over toasted whole-grain bread.",
+      "image": "sage/sage-breakfast-mushroom-white-bean-toast.webp",
+      "image_alt": "Sliced mushrooms and creamy white beans are spooned over a slice of golden whole-grain toast.",
       "ingredients": ["sage", "mushroom", "cannellini beans", "whole grain bread", "garlic", "olive oil"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.75, "unit": "tsp", "item": "rubbed dried sage (or 1 tbsp chopped fresh)" },
@@ -135,6 +143,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Tender diced pears gently simmered with honey, cinnamon, and a couple of fresh sage leaves, spooned warm over cool plain Greek yogurt.",
+      "image": "sage/sage-breakfast-pear-sage-yogurt-bowl.webp",
+      "image_alt": "Warm diced pears in golden syrup and chopped walnuts top a bowl of thick Greek yogurt.",
       "ingredients": ["sage", "pear", "greek yogurt", "honey", "cinnamon", "walnut"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/4 tsp rubbed dried sage)" },
@@ -166,6 +176,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Silky golden squash and sweet apple soup gently infused with rubbed dried or fresh sage, onion, olive oil, and low-sodium broth.",
+      "image": "sage/sage-lunch-butternut-sage-velvet-soup.webp",
+      "image_alt": "Silky golden butternut squash and apple soup with fine sage flecks fills a plain stoneware bowl.",
       "ingredients": ["sage", "butternut squash", "apple", "onion", "vegetable broth", "olive oil"],
       "ingredient_details": [
         { "key": "sage", "amount": 1, "unit": "tsp", "item": "rubbed dried sage (or 5 fresh leaves)" },
@@ -197,6 +209,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Classic Italian fagioli all'uccelletto: creamy cannellini beans simmered quickly in olive oil, garlic, crushed tomatoes, and fragrant sage.",
+      "image": "sage/sage-lunch-white-bean-sage-tomato-stew.webp",
+      "image_alt": "White beans and wilted spinach sit in a chunky tomato stew in a shallow stoneware bowl.",
       "ingredients": ["sage", "cannellini beans", "tomato", "garlic", "olive oil", "spinach"],
       "ingredient_details": [
         { "key": "sage", "amount": 1, "unit": "tsp", "item": "rubbed dried sage (or 6 fresh leaves)" },
@@ -228,6 +242,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Chewy cooked farro folded with soft squash cubes, diced apple, toasted pecans, spinach, and warm sage-infused olive oil vinaigrette.",
+      "image": "sage/sage-lunch-warm-farro-roasted-squash-bowl.webp",
+      "image_alt": "Farro, golden butternut squash cubes, pale diced apple, and wilted spinach fill a stoneware bowl.",
       "ingredients": ["sage", "farro", "butternut squash", "apple", "olive oil", "apple cider vinegar", "spinach"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.75, "unit": "tsp", "item": "rubbed dried sage (or 1 tbsp finely minced fresh)" },
@@ -260,6 +276,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Cozy homestyle midday soup warming cooked wild-rice blend, carrots, celery, shredded poached chicken, and fragrant sage in light broth.",
+      "image": "sage/sage-lunch-poached-chicken-sage-rice-soup.webp",
+      "image_alt": "Shredded chicken, wild rice, diced carrots, and celery fill a bowl of light golden broth.",
       "ingredients": ["sage", "chicken", "rice", "carrot", "celery stalk", "chicken broth", "olive oil"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.75, "unit": "tsp", "item": "rubbed dried sage" },
@@ -292,6 +310,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Savory French lentils tossed hot with garlic-sage sautéed mushrooms, baby greens, olive oil, and a bright squeeze of lemon.",
+      "image": "sage/sage-lunch-creamy-lentil-sage-mushroom-bowl.webp",
+      "image_alt": "Brown lentils, sautéed sliced mushrooms, and wilted spinach fill a shallow stoneware bowl.",
       "ingredients": ["sage", "lentils", "mushroom", "garlic", "olive oil", "lemon", "spinach"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.75, "unit": "tsp", "item": "rubbed dried sage (or 1 tbsp chopped fresh)" },
@@ -324,6 +344,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Butter-free twist on Italian sage gnocchi bathing pillowy potato gnocchi in silky olive-oil, broth, sage, pumpkin puree, and Parmesan.",
+      "image": "sage/sage-dinner-olive-oil-sage-squash-gnocchi.webp",
+      "image_alt": "Pillowy ridged potato gnocchi sit in glossy orange pumpkin sauce dotted with tiny sage flecks.",
       "ingredients": ["sage", "gnocchi", "pumpkin", "olive oil", "vegetable broth", "garlic", "parmesan"],
       "ingredient_details": [
         { "key": "sage", "amount": 1, "unit": "tsp", "item": "rubbed dried sage (or 8 fresh leaves, finely sliced)" },
@@ -356,6 +378,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Inspired by Roman saltimbocca without heavy butter: tender chicken thighs gently simmered in lemon-garlic broth with fragrant sage leaves.",
+      "image": "sage/sage-dinner-italian-sage-lemon-chicken.webp",
+      "image_alt": "Golden chicken thighs sit among wilted spinach and sliced garlic in a light lemon pan sauce.",
       "ingredients": ["sage", "chicken", "chicken broth", "lemon", "garlic", "olive oil", "spinach"],
       "ingredient_details": [
         { "key": "sage", "amount": 10, "unit": "leaves", "item": "fresh sage leaves (or 1 tsp rubbed dried)" },
@@ -388,6 +412,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Lean pork tenderloin rubbed with dried sage, olive oil, and garlic roasted beside cubed sweet potatoes and sweet sliced pears.",
+      "image": "sage/sage-dinner-roast-pork-sweet-potato-sage.webp",
+      "image_alt": "Sliced pork tenderloin is plated with browned sweet potato cubes and soft roasted pear wedges.",
       "ingredients": ["sage", "pork tenderloin", "sweet potato", "pear", "olive oil", "garlic", "black pepper"],
       "ingredient_details": [
         { "key": "sage", "amount": 1.5, "unit": "tsp", "item": "rubbed dried sage" },
@@ -420,6 +446,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky white fish fillets baked gently atop a warm skillet bed of sage-infused cannellini beans, garlic, cherry tomatoes, and olive oil.",
+      "image": "sage/sage-dinner-baked-cod-sage-cannellini.webp",
+      "image_alt": "A flaky baked cod fillet sits among creamy white beans and halved cherry tomatoes.",
       "ingredients": ["sage", "cod", "cannellini beans", "tomato", "garlic", "olive oil", "lemon"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.75, "unit": "tsp", "item": "rubbed dried sage (or 6 fresh leaves, minced)" },
@@ -452,6 +480,8 @@
       "cook_minutes": 20,
       "servings": 4,
       "summary": "Soothing autumn stew simmering lean ground turkey, creamy white beans, diced squash, onion, and aromatic rubbed sage in rich broth.",
+      "image": "sage/sage-dinner-sage-turkey-white-bean-chili.webp",
+      "image_alt": "Crumbled turkey, white beans, and orange butternut squash cubes fill a bowl of light golden stew.",
       "ingredients": ["sage", "ground turkey", "cannellini beans", "butternut squash", "onion", "chicken broth", "olive oil"],
       "ingredient_details": [
         { "key": "sage", "amount": 1.5, "unit": "tsp", "item": "rubbed dried sage" },
@@ -484,6 +514,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Silky orchard smoothie using chilled freshly steeped sage tea blended with sweet pear, diced apple, oat milk, cinnamon, and honey.",
+      "image": "sage/sage-smoothie-apple-pear-sage-infusion.webp",
+      "image_alt": "A creamy beige apple and pear smoothie fills a clear glass with a lightly frothy surface.",
       "ingredients": ["sage", "pear", "apple", "oat milk", "cinnamon", "honey"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried)", "note": "steeped in 1/3 cup hot water 4 minutes and strained" },
@@ -515,6 +547,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Deep ruby-violet smoothie blending chilled brewed sage tea, frozen blackberries, ripe banana, Greek yogurt, and vanilla.",
+      "image": "sage/sage-smoothie-blackberry-banana-sage.webp",
+      "image_alt": "A dark burgundy blackberry and banana smoothie with fine berry specks fills a clear glass.",
       "ingredients": ["sage", "blackberry", "banana", "greek yogurt", "milk", "vanilla"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried)", "note": "steeped in 1/3 cup hot water 4 minutes and strained" },
@@ -546,6 +580,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Inspired by fragrant pineapple-sage herbs: bright frozen pineapple, banana, ginger, lime, and chilled brewed sage tea.",
+      "image": "sage/sage-smoothie-pineapple-ginger-sage.webp",
+      "image_alt": "A thick golden pineapple and ginger smoothie fills a clear tumbler with a lightly frothy swirl.",
       "ingredients": ["sage", "pineapple", "banana", "ginger", "lime", "water"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried)", "note": "steeped in 3/4 cup hot water 4 minutes and strained" },
@@ -577,6 +613,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Cozy harvest glass blending pure pumpkin puree, rolled oats, frozen banana, oat milk, maple syrup, and cooled brewed sage tea.",
+      "image": "sage/sage-smoothie-pumpkin-oat-spice.webp",
+      "image_alt": "A thick golden orange pumpkin and oat smoothie fills a clear tumbler with a faint surface swirl.",
       "ingredients": ["sage", "pumpkin", "oats", "banana", "oat milk", "maple syrup"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried)", "note": "steeped in 1/3 cup hot water 4 minutes and strained" },
@@ -608,6 +646,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Smooth cultured probiotic glass uniting chilled brewed sage tea, plain kefir, frozen blueberries, banana, and a touch of honey.",
+      "image": "sage/sage-smoothie-blueberry-honey-kefir.webp",
+      "image_alt": "A tall clear glass holds a vivid purple blueberry and kefir smoothie with fine bubbles.",
       "ingredients": ["sage", "blueberry", "kefir", "banana", "honey"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried)", "note": "steeped in 1/3 cup hot water 4 minutes and strained" },
@@ -638,6 +678,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Crisp unfiltered pressed apple cider infused briefly with aromatic sage leaves and brightened with fresh lemon juice over ice.",
+      "image": "sage/sage-juice-apple-cider-sage-press.webp",
+      "image_alt": "A clear tumbler holds golden apple cider and lemon over several large ice cubes.",
       "ingredients": ["sage", "apple", "lemon", "ginger", "ice"],
       "ingredient_details": [
         { "key": "sage", "amount": 4, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried)" },
@@ -668,6 +710,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Bright botanical mocktail blending pure pineapple juice, freshly brewed sage tea, lime juice, and bubbly sparkling water over ice.",
+      "image": "sage/sage-juice-pineapple-lime-sage-spritz.webp",
+      "image_alt": "Golden pineapple and lime spritz fills a tall clear glass with ice and fine bubbles.",
       "ingredients": ["sage", "pineapple", "lime", "water", "sparkling water", "ice"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried)" },
@@ -699,6 +743,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Traditional European soothing sage tea brightened with freshly squeezed lemon juice and a spoonful of honey, poured crisp over ice.",
+      "image": "sage/sage-juice-lemon-honey-sage-tonic.webp",
+      "image_alt": "A tall clear glass holds pale golden lemon and honey tea with ice at the surface.",
       "ingredients": ["sage", "lemon", "honey", "water", "ice"],
       "ingredient_details": [
         { "key": "sage", "amount": 4, "unit": "leaves", "item": "fresh sage leaves (or 0.75 tsp dried)" },
@@ -729,6 +775,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Delicate pure pear juice layered with a cool steeped sage infusion and a refreshing lift of lemon juice over ice.",
+      "image": "sage/sage-juice-pear-lemon-sage-cooler.webp",
+      "image_alt": "Pale golden pear and lemon juice fills a tall clear glass with ice cubes at the top.",
       "ingredients": ["sage", "pear", "water", "lemon", "ice"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried)" },
@@ -759,6 +807,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp jewel-red harvest refresher uniting freshly squeezed orange juice, pure cranberry juice, brewed sage tea, and sparkling water.",
+      "image": "sage/sage-juice-orange-cranberry-harvest-tonic.webp",
+      "image_alt": "Ruby cranberry and orange spritz bubbles over ice cubes in a clear tumbler.",
       "ingredients": ["sage", "orange", "cranberry", "water", "sparkling water", "ice"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried)" },
@@ -790,6 +840,8 @@
       "cook_minutes": 10,
       "servings": 1,
       "summary": "Comforting savory breakfast bowl of pre-cooked pearl barley simmered with tender diced celery stalk, fragrant sage, thyme, black pepper, and a finishing drizzle of emerald pumpkin seed oil.",
+      "image": "sage/sage-syn-breakfast-barley-celery-pumpkin-oil.webp",
+      "image_alt": "A soft egg rests on creamy barley porridge with diced celery and a drizzle of pumpkin seed oil.",
       "ingredients": ["sage", "barley", "celery stalk", "pumpkin seed oil", "thyme", "black pepper", "vegetable broth", "egg"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.5, "unit": "tsp", "item": "rubbed dried sage (or 1.5 tsp finely minced fresh sage)" },
@@ -823,6 +875,8 @@
       "cook_minutes": 6,
       "servings": 1,
       "summary": "Crisp whole-grain toast spread with cool ricotta and topped with jammy warm cherries gently sautéed with sage, fresh orange zest, cinnamon, and fragrant walnut oil.",
+      "image": "sage/sage-syn-breakfast-cherry-walnut-oil-toast.webp",
+      "image_alt": "Glossy dark cherry halves and orange zest top whipped ricotta on golden whole-grain toast.",
       "ingredients": ["sage", "cherry", "walnut oil", "orange", "cinnamon", "ricotta", "whole grain bread"],
       "ingredient_details": [
         { "key": "sage", "amount": 4, "unit": "leaves", "item": "fresh sage leaves, finely ribboned (or 1/2 tsp rubbed dried)" },
@@ -855,6 +909,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Silky low-heat scrambled eggs folded with tender flaked salmon, finely diced celery stalk, olive oil, minced rosemary, aromatic sage, and cracked black pepper.",
+      "image": "sage/sage-syn-breakfast-salmon-rosemary-scramble.webp",
+      "image_alt": "Pink salmon flakes and tiny herb flecks are folded through soft scrambled eggs on a ceramic plate.",
       "ingredients": ["sage", "salmon", "rosemary", "olive oil", "celery stalk", "black pepper", "egg"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.5, "unit": "tsp", "item": "rubbed dried sage (or 1 tbsp finely minced fresh)" },
@@ -887,6 +943,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Tender flourless banana-oat breakfast cakes delicately perfumed with finely minced sage, sweet orange zest, and ground cinnamon, pan-cooked golden in light sunflower oil.",
+      "image": "sage/sage-syn-breakfast-banana-cinnamon-oat-cakes.webp",
+      "image_alt": "Three small golden oat cakes with crisp mottled surfaces sit on a plain ceramic plate.",
       "ingredients": ["sage", "banana", "orange", "cinnamon", "sunflower oil", "oats", "egg"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.5, "unit": "tsp", "item": "very finely minced fresh sage (or 1/4 tsp rubbed dried)" },
@@ -919,6 +977,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Bright sweet-and-savory breakfast skillet combining shredded cooked chicken, juicy halved red grapes, baby spinach, rubbed sage, thyme, olive oil, and black pepper.",
+      "image": "sage/sage-syn-breakfast-chicken-grape-morning-hash.webp",
+      "image_alt": "Shredded chicken, blistered red grape halves, and wilted spinach fill a shallow stoneware bowl.",
       "ingredients": ["sage", "chicken", "grape", "olive oil", "thyme", "black pepper", "spinach"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.75, "unit": "tsp", "item": "rubbed dried sage (or 1 tbsp chopped fresh)" },
@@ -951,6 +1011,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Restorative midday stew simmering tender pearl barley, sliced celery stalk, shredded chicken, rosemary, and earthy sage in golden olive-oil broth with cracked black pepper.",
+      "image": "sage/sage-syn-lunch-barley-celery-chicken-stew.webp",
+      "image_alt": "A bowl of pearl barley stew holds shredded chicken, tender celery, and fine herb flecks.",
       "ingredients": ["sage", "barley", "celery stalk", "chicken", "rosemary", "olive oil", "black pepper", "chicken broth"],
       "ingredient_details": [
         { "key": "sage", "amount": 1, "unit": "tsp", "item": "rubbed dried sage (or 6 fresh leaves, torn)" },
@@ -984,6 +1046,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Nourishing warm-grain salad tossing tender cooked pearl barley, flaked salmon, halved seedless grapes, crisp celery stalk, snipped sage, and nutty walnut oil.",
+      "image": "sage/sage-syn-lunch-salmon-grape-walnut-oil-salad.webp",
+      "image_alt": "Flaked pink salmon tops warm pearl barley tossed with diced celery and red grape halves.",
       "ingredients": ["sage", "salmon", "grape", "walnut oil", "barley", "celery stalk", "lemon"],
       "ingredient_details": [
         { "key": "sage", "amount": 1, "unit": "tbsp", "item": "fresh sage leaves, finely snipped (or 1/2 tsp rubbed dried)" },
@@ -1016,6 +1080,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Smooth golden midday velouté of tender celery stalks and Yukon potato simmered with sage, turmeric, olive oil, and black pepper, swirled with Styrian pumpkin seed oil.",
+      "image": "sage/sage-syn-lunch-celery-turmeric-pumpkin-oil-soup.webp",
+      "image_alt": "A dark green swirl of pumpkin seed oil tops silky golden celery and turmeric soup.",
       "ingredients": ["sage", "celery stalk", "turmeric", "pumpkin seed oil", "olive oil", "black pepper", "potato", "vegetable broth"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.75, "unit": "tsp", "item": "rubbed dried sage (or 5 fresh leaves)" },
@@ -1049,6 +1115,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Sunlit warm lunch bowl pairing shredded chicken, juicy orange segments, lightly crushed fennel seed, thyme, and sage tossed in olive oil over tender couscous.",
+      "image": "sage/sage-syn-lunch-orange-fennel-chicken-bowl.webp",
+      "image_alt": "Sweet orange segments and orange zest top a mound of shredded chicken over whole-wheat couscous.",
       "ingredients": ["sage", "orange", "fennel seed", "chicken", "thyme", "olive oil", "couscous"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.5, "unit": "tsp", "item": "rubbed dried sage (or 1 tbsp chopped fresh)" },
@@ -1081,6 +1149,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Earthy cooked green lentils warmed with finely diced celery stalk, rosemary, rubbed sage, and black pepper, finished with sweet halved cherries and toasted walnut oil.",
+      "image": "sage/sage-syn-lunch-cherry-walnut-oil-lentil-plate.webp",
+      "image_alt": "Brown lentils, halved dark cherries, and diced celery glisten with walnut oil on a shallow plate.",
       "ingredients": ["sage", "cherry", "walnut oil", "celery stalk", "rosemary", "black pepper", "lentils"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.75, "unit": "tsp", "item": "rubbed dried sage" },
@@ -1113,6 +1183,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky oven-baked salmon fillets brushed with extra-virgin olive oil, fresh orange juice, fragrant sage, minced rosemary, and cracked black pepper alongside tender zucchini.",
+      "image": "sage/sage-syn-dinner-sheetpan-salmon-orange-rosemary.webp",
+      "image_alt": "A roasted salmon fillet topped with thin baked orange slices sits beside herbed zucchini.",
       "ingredients": ["sage", "salmon", "orange", "rosemary", "olive oil", "black pepper", "zucchini"],
       "ingredient_details": [
         { "key": "sage", "amount": 6, "unit": "leaves", "item": "fresh sage leaves, finely chopped (or 3/4 tsp rubbed dried)" },
@@ -1145,6 +1217,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender skillet chicken cutlets simmered in a ruby pan reduction of pitted cherries, broth, rubbed sage, thyme, olive oil, and freshly cracked black pepper.",
+      "image": "sage/sage-syn-dinner-skillet-chicken-cherry-thyme.webp",
+      "image_alt": "Golden chicken cutlets are spooned with dark cherries and ruby pan juices on a ceramic plate.",
       "ingredients": ["sage", "chicken", "cherry", "thyme", "olive oil", "black pepper", "chicken broth"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.75, "unit": "tsp", "item": "rubbed dried sage (or 6 fresh leaves)" },
@@ -1177,6 +1251,8 @@
       "cook_minutes": 28,
       "servings": 3,
       "summary": "Silky Northern Italian-style barley orzotto cooked with finely diced celery stalk, sliced mushrooms, sage, thyme, olive oil, and black pepper, finished with emerald pumpkin seed oil.",
+      "image": "sage/sage-syn-dinner-barley-orzotto-pumpkin-seed-oil.webp",
+      "image_alt": "Creamy pearl barley holds sliced mushrooms and diced celery with a sheen of green pumpkin seed oil.",
       "ingredients": ["sage", "barley", "celery stalk", "pumpkin seed oil", "olive oil", "thyme", "black pepper", "mushroom", "vegetable broth"],
       "ingredient_details": [
         { "key": "sage", "amount": 1, "unit": "tsp", "item": "rubbed dried sage (or 1.5 tbsp chopped fresh)" },
@@ -1211,6 +1287,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Juicy oven-baked chicken nestled beside bursting seedless red grapes, fresh sage leaves, rosemary, and black pepper, finished straight from the oven with fragrant walnut oil.",
+      "image": "sage/sage-syn-dinner-grape-walnut-oil-roast-chicken.webp",
+      "image_alt": "Golden roasted chicken sits in a shallow bowl with softened red grapes and their pan juices.",
       "ingredients": ["sage", "chicken", "grape", "walnut oil", "rosemary", "black pepper", "olive oil"],
       "ingredient_details": [
         { "key": "sage", "amount": 8, "unit": "leaves", "item": "fresh sage leaves (or 1 tsp rubbed dried)" },
@@ -1243,6 +1321,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Warming golden pearl barley scented with sage, turmeric, finely diced celery stalk, and black pepper, crowned with olive-oil baked salmon fillets.",
+      "image": "sage/sage-syn-dinner-turmeric-barley-salmon-bowl.webp",
+      "image_alt": "Pink salmon flakes crown a bowl of golden turmeric barley with diced celery and fine herbs.",
       "ingredients": ["sage", "salmon", "barley", "turmeric", "celery stalk", "olive oil", "black pepper", "vegetable broth"],
       "ingredient_details": [
         { "key": "sage", "amount": 0.75, "unit": "tsp", "item": "rubbed dried sage (or 1 tbsp chopped fresh)" },
@@ -1276,6 +1356,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Creamy antioxidant berry smoothie blending chilled brewed sage tea, wild blueberries, ripe banana, warm cinnamon, Greek yogurt, and silky flaxseed oil.",
+      "image": "sage/sage-syn-smoothie-blueberry-banana-cinnamon.webp",
+      "image_alt": "A tall clear glass holds a velvety violet blueberry and banana smoothie with a soft swirl.",
       "ingredients": ["sage", "blueberry", "banana", "cinnamon", "flaxseed oil", "greek yogurt", "water"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried sage)", "note": "steeped and strained" },
@@ -1308,6 +1390,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Hydrating coral-orange smoothie pairing ripe sweet cantaloupe, freshly squeezed orange juice, chilled sage tea, mild fresh ginger, and cold-pressed flaxseed oil.",
+      "image": "sage/sage-syn-smoothie-cantaloupe-ginger-flaxseed.webp",
+      "image_alt": "A frothy pale orange cantaloupe and ginger smoothie fills a tall clear glass.",
       "ingredients": ["sage", "cantaloupe", "ginger", "orange", "flaxseed oil", "water", "ice"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried)" },
@@ -1340,6 +1424,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Indulgent yet gentle dark-cherry and banana smoothie enriched with finely grated dark chocolate, warm cinnamon, oat milk, and aromatic chilled sage tea.",
+      "image": "sage/sage-syn-smoothie-cherry-dark-chocolate-cinnamon.webp",
+      "image_alt": "A velvety dark cherry and chocolate smoothie fills a clear glass, with fine dark flecks throughout.",
       "ingredients": ["sage", "cherry", "dark chocolate", "banana", "cinnamon", "oat milk", "water"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried)" },
@@ -1372,6 +1458,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Vibrant jewel-pink smoothie swirling frozen raspberries, sweet orange juice, banana, fresh ginger, kefir, flaxseed oil, and chilled steeped sage tea.",
+      "image": "sage/sage-syn-smoothie-raspberry-orange-ginger.webp",
+      "image_alt": "A bright pink raspberry and orange smoothie fills a clear tumbler with a fine layer of foam.",
       "ingredients": ["sage", "raspberry", "orange", "ginger", "banana", "flaxseed oil", "kefir", "water"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried)" },
@@ -1405,6 +1493,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Calming twin-herb orchard smoothie blending chilled sage and lemon balm tea with sweet frozen purple grapes, wild blueberries, ripe banana, and flaxseed oil.",
+      "image": "sage/sage-syn-smoothie-grape-blueberry-lemon-balm.webp",
+      "image_alt": "A smooth deep purple grape and blueberry smoothie fills a clear glass with a faint surface swirl.",
       "ingredients": ["sage", "grape", "blueberry", "lemon balm", "banana", "flaxseed oil", "water"],
       "ingredient_details": [
         { "key": "sage", "amount": 2, "unit": "leaves", "item": "fresh sage leaves (or 1/4 tsp dried)" },
@@ -1437,6 +1527,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Jewel-toned cold tonic uniting steeped sage infusion, freshly squeezed orange juice, pure red grape juice, and a brisk splash of fresh ginger over ice.",
+      "image": "sage/sage-syn-juice-orange-grape-ginger.webp",
+      "image_alt": "Ruby orange and red grape juice fills a tall glass with several ice cubes at the surface.",
       "ingredients": ["sage", "orange", "grape", "ginger", "water", "ice"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried)" },
@@ -1468,6 +1560,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Lightly sweet strained garden press blending crisp celery stalk and juicy cantaloupe with a cooling herbal infusion of sage and spearmint leaves.",
+      "image": "sage/sage-syn-juice-celery-cantaloupe-spearmint.webp",
+      "image_alt": "Golden cantaloupe and celery cooler fills a clear glass with ice at the surface.",
       "ingredients": ["sage", "celery stalk", "cantaloupe", "spearmint", "water", "ice"],
       "ingredient_details": [
         { "key": "sage", "amount": 2, "unit": "leaves", "item": "fresh sage leaves (or 1/4 tsp dried)" },
@@ -1499,6 +1593,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Aromatic autumn refresher steeping sage with a single whole clove and cinnamon stick, served chilled over ice with ruby tart cherry juice and sweet orange juice.",
+      "image": "sage/sage-syn-juice-cherry-orange-clove.webp",
+      "image_alt": "A bright red tart cherry and orange drink fills a clear tumbler over large ice cubes.",
       "ingredients": ["sage", "cherry", "orange", "clove", "cinnamon", "water", "ice"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried)" },
@@ -1531,6 +1627,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Sparkling ruby herbal spritz pairing muddled fresh raspberries, crisp white grape juice, and a fragrant steeped infusion of sage and lemon balm.",
+      "image": "sage/sage-syn-juice-raspberry-grape-lemon-balm.webp",
+      "image_alt": "A rounded glass holds sparkling ruby raspberry and white grape spritz with ice and tiny bubbles.",
       "ingredients": ["sage", "raspberry", "grape", "lemon balm", "water", "sparkling water", "ice"],
       "ingredient_details": [
         { "key": "sage", "amount": 2, "unit": "leaves", "item": "fresh sage leaves (or 1/4 tsp dried)" },
@@ -1563,6 +1661,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Crisp iced orchard tea uniting brisk brewed black tea, aromatic sage, fresh ginger coins, cinnamon, and freshly squeezed sweet orange juice.",
+      "image": "sage/sage-syn-juice-black-tea-orange-ginger.webp",
+      "image_alt": "Amber orange and black tea fills a tall glass with ice cubes down its length.",
       "ingredients": ["sage", "black tea", "orange", "ginger", "cinnamon", "water", "ice"],
       "ingredient_details": [
         { "key": "sage", "amount": 3, "unit": "leaves", "item": "fresh sage leaves (or 1/2 tsp dried)" },

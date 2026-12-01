@@ -11,6 +11,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Cozy broth-simmered rolled oats crowned with a soft egg, sliced scallions, soy sauce, and a fragrant swirl of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-breakfast-savory-oats-scallion-egg.webp",
+      "image_alt": "Savory oats and wilted spinach are topped with a soft egg, scallions, and toasted sesame oil.",
       "ingredients": [
         "sesame oil",
         "oats",
@@ -95,6 +97,8 @@
       "cook_minutes": 9,
       "servings": 1,
       "summary": "Cloud-soft savory egg custard gently steamed with warm broth and finished with scallions and aromatic toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-breakfast-steamed-egg-custard.webp",
+      "image_alt": "Silky steamed egg custard is topped with scallions, sesame seeds, and toasted sesame oil.",
       "ingredients": [
         "sesame oil",
         "egg",
@@ -164,6 +168,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp whole-grain toast topped with creamy mashed avocado, a few drops of soy sauce, grated ginger, and nutty toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-breakfast-avocado-tamari-toast.webp",
+      "image_alt": "Mashed avocado tops a slice of whole grain toast with scallions and a toasted sesame oil drizzle.",
       "ingredients": [
         "sesame oil",
         "avocado",
@@ -241,6 +247,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Classic comforting rice porridge simmered with shredded ginger and finished generously with nutty toasted sesame oil and scallions.",
+      "image": "sesame-oil/sesame-oil-breakfast-ginger-congee.webp",
+      "image_alt": "Creamy rice congee is topped with sliced scallions and a glossy swirl of toasted sesame oil.",
       "ingredients": [
         "sesame oil",
         "rice",
@@ -318,6 +326,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Creamy rolled oats sweetened with ripe banana and pure maple syrup, given warm roasted-halva depth from a delicate drizzle of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-breakfast-banana-maple-oats.webp",
+      "image_alt": "Sliced banana tops creamy oatmeal with a glossy drizzle of maple syrup and toasted sesame oil.",
       "ingredients": [
         "sesame oil",
         "oats",
@@ -394,6 +404,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Nutty buckwheat soba noodles tossed with crisp cucumber ribbons, shelled edamame, rice vinegar, soy sauce, and fragrant toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-lunch-chilled-sesame-soba-noodles.webp",
+      "image_alt": "Chilled soba noodles are tossed with cucumber ribbons, shelled edamame, and sliced scallions.",
       "ingredients": [
         "sesame oil",
         "soba noodles",
@@ -478,6 +490,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Chinese-inspired cucumber salad paired with tender chickpeas, garlic, rice vinegar, and deeply aromatic toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-lunch-smashed-cucumber-chickpea-salad.webp",
+      "image_alt": "Smashed cucumber pieces and chickpeas are tossed with cilantro in a toasted sesame oil dressing.",
       "ingredients": [
         "sesame oil",
         "cucumber",
@@ -563,6 +577,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Soothing savory miso broth brimming with soft silken tofu cubes, baby spinach, ginger, and a warming finish of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-lunch-miso-ginger-tofu-soup.webp",
+      "image_alt": "Cubed silken tofu, wilted spinach, and sliced scallions sit in a bowl of miso soup.",
       "ingredients": [
         "sesame oil",
         "miso",
@@ -648,6 +664,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Gentle bibimbap-style lunch bowl pairing steamed spinach and carrots dressed in garlic and toasted sesame oil over warm rice with a soft egg.",
+      "image": "sesame-oil/sesame-oil-lunch-korean-spinach-rice-bowl.webp",
+      "image_alt": "A softly fried egg tops warm rice with wilted spinach and shredded carrots.",
       "ingredients": [
         "sesame oil",
         "spinach",
@@ -733,6 +751,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender shredded chicken, finely sliced mild Napa cabbage, mandarin orange segments, and ginger tossed in toasted sesame oil vinaigrette.",
+      "image": "sesame-oil/sesame-oil-lunch-sesame-chicken-cabbage-bowl.webp",
+      "image_alt": "Shredded poached chicken, Napa cabbage, and mandarin segments are tossed in toasted sesame oil vinaigrette.",
       "ingredients": [
         "sesame oil",
         "chicken",
@@ -816,6 +836,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Melt-in-your-mouth steamed salmon fillets finished in classic Cantonese fashion with soy sauce, ginger, scallions, and aromatic toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-dinner-steamed-salmon-ginger-scallion.webp",
+      "image_alt": "Steamed salmon and baby bok choy sit in soy and sesame oil with ginger and scallions.",
       "ingredients": [
         "sesame oil",
         "salmon",
@@ -894,6 +916,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Tender skillet chicken pieces and crisp-tender green beans tossed off the heat with garlic, light soy-honey glaze, and fragrant toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-dinner-sesame-glazed-chicken-green-beans.webp",
+      "image_alt": "Skillet chicken pieces and green beans are coated in a glossy honey and soy glaze.",
       "ingredients": [
         "sesame oil",
         "chicken",
@@ -981,6 +1005,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Comforting homestyle Chinese vegetable and tofu braise in light savory broth finished with fragrant cold-pressed toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-dinner-shiitake-broccoli-tofu.webp",
+      "image_alt": "Soft tofu, mushrooms, and broccoli sit over warm rice in a light sesame broth.",
       "ingredients": [
         "sesame oil",
         "tofu",
@@ -1065,6 +1091,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Tender oven-roasted sweet potato wedges tossed warm with shelled edamame, ginger, lime juice, and aromatic toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-dinner-roasted-sweet-potato-edamame.webp",
+      "image_alt": "Roasted sweet potato cubes and edamame are tossed with scallions in sesame and ginger dressing.",
       "ingredients": [
         "sesame oil",
         "sweet potato",
@@ -1152,6 +1180,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Fast one-skillet supper of lean ground turkey, soft shredded cabbage, carrots, and noodles finished with soy sauce and toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-dinner-turkey-rice-noodle-bowl.webp",
+      "image_alt": "Rice noodles, ground turkey, shredded cabbage, and carrots are tossed in toasted sesame oil.",
       "ingredients": [
         "sesame oil",
         "ground turkey",
@@ -1236,6 +1266,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety Middle Eastern-inspired smoothie pairing frozen banana, Medjool date, oat milk, cinnamon, and a fragrant teaspoon of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-smoothie-banana-date-halva.webp",
+      "image_alt": "A clear glass holds a creamy tan banana and date smoothie with fine flecks.",
       "ingredients": [
         "sesame oil",
         "banana",
@@ -1312,6 +1344,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich bakery-style chocolate-sesame smoothie blending cocoa powder, rolled oats, milk, banana, and a nutty whisper of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-smoothie-dark-chocolate-oat.webp",
+      "image_alt": "A clear glass holds a creamy cocoa and oat shake with a gently swirled surface.",
       "ingredients": [
         "sesame oil",
         "cocoa powder",
@@ -1387,6 +1421,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant golden mango and yogurt smoothie brightened with ginger and lime, rounded with a delicate nutty teaspoon of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-smoothie-mango-ginger-lime.webp",
+      "image_alt": "A clear glass holds a thick golden mango and ginger smoothie with a gentle swirl.",
       "ingredients": [
         "sesame oil",
         "mango",
@@ -1462,6 +1498,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Mediterranean-meets-Asian berry smoothie pairing frozen blueberries, plain Greek yogurt, milk, honey, and subtle toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-smoothie-blueberry-fig-yogurt.webp",
+      "image_alt": "A clear glass holds a creamy purple blueberry yogurt smoothie with tiny berry speckles.",
       "ingredients": [
         "sesame oil",
         "blueberry",
@@ -1537,6 +1575,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Inspired by Korean sweet potato lattes: soft cooked sweet potato blended creamy with oat milk, banana, cinnamon, and toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-smoothie-sweet-potato-cinnamon.webp",
+      "image_alt": "A clear glass holds a smooth orange sweet potato smoothie with a creamy surface.",
       "ingredients": [
         "sesame oil",
         "sweet potato",
@@ -1612,6 +1652,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ultra-clean East Asian spa press shaking fresh cucumber juice, lime, ginger, and a delicate fragrant drop of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-juice-cucumber-ginger-lime.webp",
+      "image_alt": "A clear glass holds bright green cucumber, lime, and ginger juice poured over ice.",
       "ingredients": [
         "sesame oil",
         "cucumber",
@@ -1680,6 +1722,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sweet pressed carrot and orange juice shaken briskly with zesty ginger and a fragrant half-teaspoon of cold-pressed toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-juice-carrot-orange-ginger.webp",
+      "image_alt": "A clear glass holds vivid orange carrot, mandarin, and ginger juice with visible ice.",
       "ingredients": [
         "sesame oil",
         "carrot",
@@ -1748,6 +1792,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp chilled tomato and celery juice seasoned with rice vinegar, a drop of soy sauce, and nutty toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-juice-savory-tomato-celery.webp",
+      "image_alt": "A clear glass holds savory red tomato and celery juice poured over visible ice.",
       "ingredients": [
         "sesame oil",
         "tomato",
@@ -1816,6 +1862,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp, delicate pear juice shaken with a warm spark of fresh ginger, lemon, and a gentle aromatic whisper of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-juice-pear-ginger-cooler.webp",
+      "image_alt": "A clear glass holds pale golden Asian pear and ginger juice poured over ice.",
       "ingredients": [
         "sesame oil",
         "pear",
@@ -1884,6 +1932,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sweet golden pineapple and apple juice brightened with lime and spearmint, rounded softly with a half-teaspoon of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-juice-pineapple-apple-mint.webp",
+      "image_alt": "A clear glass holds golden pineapple and apple juice with ice and fresh spearmint leaves.",
       "ingredients": [
         "sesame oil",
         "pineapple",
@@ -1952,6 +2002,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Soothing Asian-style breakfast congee simmering quick pearl barley with finely diced celery stalk, grated ginger, cilantro, and fragrant toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-breakfast-sesame-oil-barley-ginger-celery-congee.webp",
+      "image_alt": "Creamy barley congee with finely diced celery is topped with cilantro and toasted sesame oil.",
       "ingredients": [
         "sesame oil",
         "barley",
@@ -2036,6 +2088,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Cloud-soft morning eggs gently folded with flaked cooked salmon, grated ginger, fresh shiso ribbons, black pepper, and aromatic toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-breakfast-sesame-oil-salmon-shiso-soft-scramble.webp",
+      "image_alt": "Soft scrambled eggs are folded with flaked salmon and topped with fresh shiso ribbons.",
       "ingredients": [
         "sesame oil",
         "salmon",
@@ -2121,6 +2175,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Inspired by sweet sesame halva—creamy rolled oats simmered with mashed banana and cinnamon, topped with melted 70% dark chocolate and toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-breakfast-sesame-oil-banana-cinnamon-dark-choc-oats.webp",
+      "image_alt": "A bowl of creamy chocolate and banana oats is finished with a glossy toasted sesame oil drizzle.",
       "ingredients": [
         "sesame oil",
         "banana",
@@ -2198,6 +2254,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy Greek yogurt accented with sweet orange segments, fresh blueberries, a whisper of grated ginger, and a delicate drizzle of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-breakfast-sesame-oil-orange-blueberry-yogurt-bowl.webp",
+      "image_alt": "Orange segments and fresh blueberries top Greek yogurt with a delicate thread of toasted sesame oil.",
       "ingredients": [
         "sesame oil",
         "orange",
@@ -2267,6 +2325,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Warm comforting morning rice topped with tender poached chicken, softened celery stalk, golden turmeric, black pepper, cilantro, and toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-breakfast-sesame-oil-chicken-turmeric-soft-rice-bowl.webp",
+      "image_alt": "Shredded turmeric chicken and celery top white rice with chopped cilantro and toasted sesame oil.",
       "ingredients": [
         "sesame oil",
         "chicken",
@@ -2350,6 +2410,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Silky cooled soba noodles dressed in toasted sesame oil, fresh orange juice, and grated ginger, tossed with poached chicken, shaved celery, and shiso.",
+      "image": "sesame-oil/sesame-oil-syn-lunch-sesame-oil-chicken-celery-ginger-shiso-soba.webp",
+      "image_alt": "Chilled soba is tossed with shredded chicken, shaved celery, and green shiso ribbons.",
       "ingredients": [
         "sesame oil",
         "chicken",
@@ -2435,6 +2497,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook omega-3 lunch layering flaky poached salmon, cooled pearl barley, sweet orange segments, grated ginger, cilantro, and toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-lunch-sesame-oil-salmon-orange-cilantro-barley-bowl.webp",
+      "image_alt": "Flaked poached salmon and orange segments top a pearl barley bowl with chopped cilantro.",
       "ingredients": [
         "sesame oil",
         "salmon",
@@ -2511,6 +2575,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic soothing chilled silken tofu spooned with toasted sesame oil, grated ginger, a delicate floral pinch of Sichuan pepper, celery, and cilantro.",
+      "image": "sesame-oil/sesame-oil-syn-lunch-sesame-oil-silken-tofu-sichuan-ginger-plate.webp",
+      "image_alt": "Silken tofu is topped with minced celery, chopped cilantro, and a glistening sesame oil dressing.",
       "ingredients": [
         "sesame oil",
         "ginger",
@@ -2587,6 +2653,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lively fusion midday salad pairing soft chickpeas, sweet cantaloupe, halved red grapes, torn spearmint, grated ginger, and toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-lunch-sesame-oil-cantaloupe-grape-spearmint-chickpea.webp",
+      "image_alt": "Cantaloupe, halved red grapes, and chickpeas are tossed with torn spearmint.",
       "ingredients": [
         "sesame oil",
         "cantaloupe",
@@ -2671,6 +2739,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Comforting hot tea-over-rice bowl combining soft rice, shredded poached chicken, grated ginger, ribboned shiso, mild black tea, and toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-lunch-sesame-oil-black-tea-ochazuke-chicken-rice.webp",
+      "image_alt": "Shredded chicken and rice sit in amber black tea with grated ginger and shiso ribbons.",
       "ingredients": [
         "sesame oil",
         "black tea",
@@ -2747,6 +2817,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Delicate skillet-steamed salmon topped with thinly sliced celery stalk, grated ginger, orange zest, ribboned shiso, and fragrant toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-dinner-sesame-oil-salmon-shiso-ginger-steamed-bowl.webp",
+      "image_alt": "Steamed salmon rests on sliced celery with grated ginger, orange zest, and thin shiso ribbons.",
       "ingredients": [
         "sesame oil",
         "salmon",
@@ -2824,6 +2896,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender braised chicken and celery stalk seasoned with grated ginger, a floral whisper of Sichuan pepper, and cilantro over pearl barley with toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-dinner-sesame-oil-chicken-sichuan-barley-ginger-bowl.webp",
+      "image_alt": "Braised chicken and celery sit over pearled barley with fresh cilantro and toasted sesame oil.",
       "ingredients": [
         "sesame oil",
         "chicken",
@@ -2923,6 +2997,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Silky coastal-Asian fusion broth poaching flaky cod with grated ginger, fresh orange juice, crushed fennel seed, cilantro, and toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-dinner-sesame-oil-cod-orange-fennel-broth.webp",
+      "image_alt": "Poached cod sits in golden ginger-orange broth with cilantro and toasted sesame oil.",
       "ingredients": [
         "sesame oil",
         "ginger",
@@ -3005,6 +3081,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Velvety pan-steamed sweet potato and soft tofu warmed with golden turmeric, cumin, black pepper, toasted nigella seed, and fragrant toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-dinner-sesame-oil-turmeric-nigella-sweet-potato-tofu.webp",
+      "image_alt": "Soft tofu and sweet potato cubes are topped with chopped cilantro and black nigella seeds.",
       "ingredients": [
         "sesame oil",
         "turmeric",
@@ -3095,6 +3173,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Savory-sweet weeknight turkey skillet gently simmered with halved dark cherries, grated ginger, crushed anise seed, celery stalk, and toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-dinner-sesame-oil-cherry-anise-turkey-rice-bowl.webp",
+      "image_alt": "Ground turkey, halved dark cherries, and diced celery sit over soft rice with toasted sesame oil.",
       "ingredients": [
         "sesame oil",
         "cherry",
@@ -3179,6 +3259,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy nutty smoothie inspired by chocolate sesame halva—blending frozen banana, finely chopped 70% dark chocolate, cinnamon, oat milk, and toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-smoothie-sesame-oil-banana-dark-choc-cinnamon-smoothie.webp",
+      "image_alt": "A clear glass holds a creamy cocoa-brown banana and dark chocolate smoothie with fine bubbles.",
       "ingredients": [
         "sesame oil",
         "banana",
@@ -3248,6 +3330,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety stone-fruit grain shake uniting frozen dark cherries, chilled soft cooked barley, grated fresh ginger, milk, and a delicate spoon of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-smoothie-sesame-oil-cherry-ginger-barley-smoothie.webp",
+      "image_alt": "A clear glass holds a thick purple dark cherry and barley smoothie with a soft swirl.",
       "ingredients": [
         "sesame oil",
         "cherry",
@@ -3316,6 +3400,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing Japanese-inspired citrus-melon smoothie pairing peeled orange, sweet cantaloupe, fresh shiso leaves, yogurt, and a hint of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-smoothie-sesame-oil-orange-cantaloupe-shiso-smoothie.webp",
+      "image_alt": "A clear glass holds a creamy peach-orange cantaloupe and shiso smoothie with fine bubbles.",
       "ingredients": [
         "sesame oil",
         "orange",
@@ -3384,6 +3470,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Aromatic violet tea smoothie blending chilled mild black tea, wild blueberries, frozen banana, a pinch of clove, oat milk, and toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-smoothie-sesame-oil-blueberry-black-tea-clove-smoothie.webp",
+      "image_alt": "A clear glass holds a thick violet blueberry and black tea smoothie speckled with berry skins.",
       "ingredients": [
         "sesame oil",
         "black tea",
@@ -3459,6 +3547,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Warm cafe-style shake blending chilled coffee, frozen banana, golden turmeric, a tiny pinch of black pepper, oat milk, and a teaspoon of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-smoothie-sesame-oil-coffee-turmeric-banana-smoothie.webp",
+      "image_alt": "A clear glass holds a creamy golden-brown coffee and turmeric shake with fine froth.",
       "ingredients": [
         "sesame oil",
         "coffee",
@@ -3534,6 +3624,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp Japanese-citrus press combining strained fresh orange juice, grated ginger, and fresh shiso whisked gently with a few drops of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-juice-sesame-oil-orange-ginger-shiso-tonic.webp",
+      "image_alt": "A clear glass holds smooth golden orange, ginger, and shiso juice.",
       "ingredients": [
         "sesame oil",
         "orange",
@@ -3596,6 +3688,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cooling melon-garden press combining sweet cantaloupe, crisp celery stalk, and spearmint with a tiny whisk of fragrant toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-juice-sesame-oil-cantaloupe-celery-spearmint-press.webp",
+      "image_alt": "A clear glass holds golden cantaloupe, celery, and spearmint juice with a fine foam line.",
       "ingredients": [
         "sesame oil",
         "cantaloupe",
@@ -3666,6 +3760,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Roasted-grain inspired refresher uniting chilled strained barley water, grated ginger, cinnamon, orange juice, and a light whisk of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-juice-sesame-oil-barley-water-ginger-cinnamon-tonic.webp",
+      "image_alt": "A clear glass holds smooth golden barley water, ginger, cinnamon, and orange press.",
       "ingredients": [
         "sesame oil",
         "barley",
@@ -3735,6 +3831,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright pressed botanical tea blending red grapes, mild black tea, turmeric, and a pinch of black pepper with a whisper of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-juice-sesame-oil-grape-black-tea-turmeric-press.webp",
+      "image_alt": "A clear glass holds ruby red grape and black tea cooler with a narrow golden rim.",
       "ingredients": [
         "sesame oil",
         "grape",
@@ -3804,6 +3902,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant strained crimson juice blending dark cherries, raspberries, and calming lemon balm, finished with a delicate whisk of toasted sesame oil.",
+      "image": "sesame-oil/sesame-oil-syn-juice-sesame-oil-cherry-raspberry-lemon-balm-press.webp",
+      "image_alt": "A clear glass holds deep crimson dark cherry and raspberry juice with bright foam.",
       "ingredients": [
         "sesame oil",
         "cherry",

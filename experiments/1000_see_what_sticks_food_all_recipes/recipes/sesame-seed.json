@@ -11,6 +11,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Plush stovetop rolled oats swirled with silky roasted sesame tahini, diced Medjool dates, Ceylon cinnamon, bursting wild blueberries, chia seeds, and flaxseed oil.",
+      "image": "sesame-seed/sesame-seed-breakfast-levantine-tahini-date-cinnamon-blueberry-oats.webp",
+      "image_alt": "Creamy date and tahini oats are topped with dark wild blueberries and toasted sesame in a stoneware bowl.",
       "ingredients": [
         "sesame seed",
         "oats",
@@ -104,6 +106,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Aromatic slate-velvet morning porridge simmering tender buckwheat groats in oat milk with ripe mashed banana, fresh ginger, cinnamon, and lush ground black sesame paste.",
+      "image": "sesame-seed/sesame-seed-breakfast-japanese-black-sesame-banana-ginger-buckwheat.webp",
+      "image_alt": "Thick gray buckwheat porridge marbled with black sesame glistens in a shallow stoneware bowl.",
       "ingredients": [
         "sesame seed",
         "buckwheat groats",
@@ -192,6 +196,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead dessert-like morning pudding whisking smooth sesame tahini, oat milk, Medjool date sweetness, Ceylon cinnamon, chia seeds, and fine 70% dark chocolate curls.",
+      "image": "sesame-seed/sesame-seed-breakfast-halva-tahini-dark-chocolate-chia-pudding.webp",
+      "image_alt": "Fresh red raspberries and finely grated dark chocolate top creamy tahini chia pudding in a stoneware bowl.",
       "ingredients": [
         "sesame seed",
         "chia seed",
@@ -278,6 +284,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Egg-free, nut-free silver-dollar pancakes whisked from silky sesame tahini, mashed ripe banana, oat flour, soaked chia binder, cinnamon, and lightly crushed fresh raspberries.",
+      "image": "sesame-seed/sesame-seed-breakfast-tahini-banana-cinnamon-raspberry-pancakes.webp",
+      "image_alt": "Crushed red raspberries and toasted sesame seeds top small golden tahini pancakes on a stoneware plate.",
       "ingredients": [
         "sesame seed",
         "oats",
@@ -376,6 +384,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Soothing Japanese-inspired savory breakfast porridge simmering cooked brown rice in broth with finely chopped broccoli florets, fresh ginger, toasted sesame oil, and crushed sesame gomashio.",
+      "image": "sesame-seed/sesame-seed-breakfast-savory-brown-rice-broccoli-ginger-gomashio-congee.webp",
+      "image_alt": "Creamy rice congee dotted with broccoli is topped with crushed black and white sesame seeds.",
       "ingredients": [
         "sesame seed",
         "brown rice",
@@ -462,6 +472,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Lightly toasted soft whole-grain bread spread with cinnamon tahini-date cream and crowned with quick-steamed soft apple slices, flaxseed oil, and lightly toasted sesame seeds.",
+      "image": "sesame-seed/sesame-seed-breakfast-soft-toast-tahini-date-butter-apple-sesame.webp",
+      "image_alt": "Soft golden apple slices and toasted sesame top a thick slice of toast spread with tahini date cream.",
       "ingredients": [
         "sesame seed",
         "date",
@@ -551,6 +563,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Comforting Middle Eastern-inspired breakfast simmering cooked pearl barley in oat milk with soft diced apricots, Ceylon cinnamon, clove, orange zest, and creamy tahini.",
+      "image": "sesame-seed/sesame-seed-breakfast-warm-apricot-clove-tahini-pearl-barley-bowl.webp",
+      "image_alt": "Warm pearl barley porridge holds softened apricot pieces and smooth tahini under toasted white sesame seeds.",
       "ingredients": [
         "sesame seed",
         "barley",
@@ -637,6 +651,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Protein-balanced savory morning bowl layering warm fork-smashed cumin chickpeas and wilted baby arugula beneath silky whisked lemon-garlic sesame tahini and diced cucumber.",
+      "image": "sesame-seed/sesame-seed-breakfast-savory-chickpea-arugula-lemon-tahini-mash.webp",
+      "image_alt": "Smashed chickpeas, diced cucumber and wilted arugula sit beneath creamy tahini, sumac and toasted sesame seeds.",
       "ingredients": [
         "sesame seed",
         "chickpeas",
@@ -731,6 +747,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Striking gold-and-ebony morning oats simmering rolled oats with mashed sweet butternut squash, fresh ginger, cinnamon, chia seeds, and swirled roasted black sesame paste.",
+      "image": "sesame-seed/sesame-seed-breakfast-butternut-ginger-black-sesame-cream-oatmeal.webp",
+      "image_alt": "Black sesame paste swirls across golden butternut oatmeal under a light scattering of white sesame seeds.",
       "ingredients": [
         "sesame seed",
         "oats",
@@ -824,6 +842,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright no-cook morning parfait layering whipped sweet tahini-oat milk chia cream with juicy blackberries, segmented sweet navel orange, cinnamon, and toasted sesame.",
+      "image": "sesame-seed/sesame-seed-breakfast-chilled-blackberry-orange-whipped-tahini-parfait.webp",
+      "image_alt": "Layers of creamy tahini chia pudding, blackberries and orange pieces fill a clear glass topped with toasted sesame.",
       "ingredients": [
         "sesame seed",
         "oat milk",
@@ -912,6 +932,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ultra-whipped homemade chickpea and roasted sesame tahini hummus drizzled with extra-virgin olive oil and cumin, served with soft steamed carrot sticks, peeled cucumber, and warm flatbread.",
+      "image": "sesame-seed/sesame-seed-lunch-classic-levantine-chickpea-lemon-tahini-hummus-bowl.webp",
+      "image_alt": "Sesame and olive oil top a swirl of creamy hummus surrounded by carrot coins, peeled cucumber and flatbread.",
       "ingredients": [
         "sesame seed",
         "chickpeas",
@@ -1013,6 +1035,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing cold grain bowl tossing cooked chilled buckwheat groats, crisp peeled cucumber, grated carrot, and fresh shiso leaves in a velvety whisked tahini-ginger-lime dressing.",
+      "image": "sesame-seed/sesame-seed-lunch-chilled-japanese-sesame-ginger-buckwheat-shiso-salad.webp",
+      "image_alt": "Chilled buckwheat groats with diced cucumber, grated carrot and shiso are tossed in sesame dressing and topped with toasted sesame.",
       "ingredients": [
         "sesame seed",
         "buckwheat groats",
@@ -1108,6 +1132,8 @@
       "cook_minutes": 17,
       "servings": 2,
       "summary": "Silky golden-orange midday soup simmering sweet carrots, onion, fresh ginger, ground coriander, and turmeric in broth, blended smooth with creamy roasted sesame tahini.",
+      "image": "sesame-seed/sesame-seed-lunch-velvet-roasted-carrot-coriander-tahini-bisque.webp",
+      "image_alt": "Pale tahini and fresh cilantro finish a bowl of smooth, bright orange carrot bisque.",
       "ingredients": [
         "sesame seed",
         "carrot",
@@ -1211,6 +1237,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Vibrant Middle Eastern lunch bowl pairing warm cooked pearl barley, tender diced ruby beetroot, and baby arugula with tangy lemon-tahini dressing, crimson sumac, and toasted sesame.",
+      "image": "sesame-seed/sesame-seed-lunch-warm-beetroot-arugula-sumac-lemon-tahini-barley-bowl.webp",
+      "image_alt": "Diced beets and baby arugula dot warm pearl barley dressed with creamy tahini, ruby sumac and toasted sesame.",
       "ingredients": [
         "sesame seed",
         "beetroot",
@@ -1304,6 +1332,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Deeply savory umami soup simmering golden thyme-kissed button mushrooms and garlic in vegetable broth, enriched off-heat with silky whisked white sesame tahini and toasted sesame oil.",
+      "image": "sesame-seed/sesame-seed-lunch-creamy-button-mushroom-garlic-white-sesame-soup.webp",
+      "image_alt": "A scattering of white sesame seeds tops a bowl of smooth beige mushroom and tahini soup.",
       "ingredients": [
         "sesame seed",
         "button mushroom",
@@ -1398,6 +1428,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Quick weeknight-style lunch bowl layering fork-tender steamed broccoli and sweet red bell pepper over warm brown rice coated in velvety ginger-lime sesame tahini sauce.",
+      "image": "sesame-seed/sesame-seed-lunch-steamed-broccoli-bell-pepper-sesame-ginger-rice-bowl.webp",
+      "image_alt": "Steamed broccoli and red bell pepper strips sit over brown rice with creamy sesame dressing.",
       "ingredients": [
         "sesame seed",
         "broccoli",
@@ -1492,6 +1524,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fresh no-cook Mediterranean lunch tossing finely chopped artichoke hearts, peeled diced celery, baby arugula, and chickpeas with bright dill-lemon sesame tahini crema.",
+      "image": "sesame-seed/sesame-seed-lunch-mediterranean-artichoke-celery-herb-tahini-salad.webp",
+      "image_alt": "Chopped artichokes, chickpeas, celery and leafy arugula are coated in creamy herb tahini and sprinkled with sesame.",
       "ingredients": [
         "sesame seed",
         "artichoke",
@@ -1587,6 +1621,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Caramelized autumn vegetable lunch tossing fork-tender shaved Brussels sprouts and small cubed butternut squash with olive oil, fresh thyme, creamy lemon-tahini, and toasted sesame.",
+      "image": "sesame-seed/sesame-seed-lunch-roasted-brussels-squash-thyme-tahini-drizzle.webp",
+      "image_alt": "Tender butternut cubes and shaved Brussels sprouts are drizzled with thyme tahini and scattered with toasted sesame.",
       "ingredients": [
         "sesame seed",
         "butternut squash",
@@ -1673,6 +1709,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Surprisingly refreshing no-cook chilled summer soup blending peeled cucumber, ripe cantaloupe, fresh spearmint, smooth white sesame tahini, lemon juice, and olive oil until velvet-smooth.",
+      "image": "sesame-seed/sesame-seed-lunch-cooling-cucumber-cantaloupe-spearmint-tahini-gazpacho.webp",
+      "image_alt": "A stoneware bowl holds velvety pale peach cantaloupe, cucumber and tahini gazpacho with a smooth surface.",
       "ingredients": [
         "sesame seed",
         "cucumber",
@@ -1757,6 +1795,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Hearty Levantine-inspired soup simmering chickpeas, carrot, cumin, coriander seed, and garlic in broth, half-blended with creamy tahini and brightened with lemon and fresh cilantro.",
+      "image": "sesame-seed/sesame-seed-lunch-spiced-cumin-chickpea-toasted-sesame-cilantro-soup.webp",
+      "image_alt": "Fresh cilantro and toasted sesame are scattered across a smooth golden chickpea and tahini soup.",
       "ingredients": [
         "sesame seed",
         "chickpeas",
@@ -1865,6 +1905,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky oven-baked salmon brushed with grated ginger, toasted sesame oil, garlic, and lime, pressed lightly with white and black sesame seeds and roasted alongside thin asparagus.",
+      "image": "sesame-seed/sesame-seed-dinner-ginger-sesame-glazed-baked-salmon-asparagus.webp",
+      "image_alt": "A black and white sesame crust covers baked salmon over brown rice beside tender asparagus spears.",
       "ingredients": [
         "sesame seed",
         "salmon",
@@ -1961,6 +2003,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender thin-cut chicken strips and soft broccoli florets gently simmered in a velvety ginger-garlic white sesame tahini sauce served over warm steamed brown rice.",
+      "image": "sesame-seed/sesame-seed-dinner-japanese-goma-braised-chicken-broccoli.webp",
+      "image_alt": "Tender chicken strips and broccoli are coated with creamy sesame sauce and served over brown rice.",
       "ingredients": [
         "sesame seed",
         "chicken",
@@ -2063,6 +2107,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Fragrant warming dinner simmering chickpeas, sweet carrots, Medjool dates, Ceylon cinnamon, cumin, and coriander in broth, finished with ribbons of silky lemon-tahini crema.",
+      "image": "sesame-seed/sesame-seed-dinner-levantine-chickpea-carrot-cinnamon-tahini-stew.webp",
+      "image_alt": "A lemon tahini swirl, cilantro and toasted sesame finish chickpea stew with sliced carrots and chopped dates.",
       "ingredients": [
         "sesame seed",
         "chickpeas",
@@ -2172,6 +2218,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender strips of lean beef sautéed gently with sweet red bell pepper, onion, fresh ginger, garlic, toasted sesame oil, and broth over warm pearl barley crowned with toasted sesame seeds.",
+      "image": "sesame-seed/sesame-seed-dinner-savory-beef-bell-pepper-ginger-sesame-barley.webp",
+      "image_alt": "Braised beef strips, red peppers and onions top pearl barley beneath a scatter of two colors of sesame seeds.",
       "ingredients": [
         "sesame seed",
         "beef",
@@ -2275,6 +2323,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Fragrant mild dan-dan-inspired bowl folding golden sautéed button mushrooms, baby arugula, garlic, ginger, and a tingle of citrusy Sichuan pepper into buckwheat groats coated in velvety tahini sauce.",
+      "image": "sesame-seed/sesame-seed-dinner-sichuan-pepper-mushroom-creamy-sesame-buckwheat.webp",
+      "image_alt": "Finely chopped mushrooms and wilted arugula are mixed through creamy buckwheat groats finished with toasted sesame.",
       "ingredients": [
         "sesame seed",
         "buckwheat groats",
@@ -2377,6 +2427,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Aromatic coastal Asian bowl gently simmering tender chopped clams in ginger-garlic vegetable broth finished with toasted sesame oil, fresh ribboned shiso, lime, and toasted sesame seeds.",
+      "image": "sesame-seed/sesame-seed-dinner-steamed-clams-ginger-shiso-toasted-sesame-broth.webp",
+      "image_alt": "Ginger broth pools around brown rice and chopped clams under ribbons of green shiso and crushed toasted sesame.",
       "ingredients": [
         "sesame seed",
         "clams",
@@ -2480,6 +2532,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Comforting golden plant-based curry simmering sweet cubed butternut squash, broccoli florets, ginger, turmeric, coriander, and black pepper in broth finished with velvety sesame tahini.",
+      "image": "sesame-seed/sesame-seed-dinner-golden-turmeric-butternut-silky-tahini-curry.webp",
+      "image_alt": "Tender butternut squash and broccoli in golden tahini curry sit over brown rice topped with toasted sesame.",
       "ingredients": [
         "sesame seed",
         "butternut squash",
@@ -2581,6 +2635,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Restaurant-style warm plant platter arranging tender rosemary-roasted Brussels sprouts, asparagus, and artichoke hearts atop cloud-whipped garlic-lemon sesame tahini.",
+      "image": "sesame-seed/sesame-seed-dinner-herb-roasted-asparagus-artichoke-whipped-tahini.webp",
+      "image_alt": "Roasted asparagus pieces, artichoke hearts and Brussels sprouts are piled over pale whipped tahini with sesame seeds.",
       "ingredients": [
         "sesame seed",
         "asparagus",
@@ -2678,6 +2734,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Fragrant savory-sweet dinner bowl warming chickpeas, diced sweet apricots, cumin, cinnamon, baby arugula, and cooked brown rice with lemony sumac, tahini drizzle, and toasted sesame seeds.",
+      "image": "sesame-seed/sesame-seed-dinner-moroccan-chickpea-apricot-sumac-sesame-grain-bowl.webp",
+      "image_alt": "Chickpeas, wilted arugula and sliced apricots top brown rice with tahini, sumac and toasted sesame.",
       "ingredients": [
         "sesame seed",
         "chickpeas",
@@ -2785,6 +2843,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Jewel-magenta risotto simmering pre-cooked pearl barley with finely grated beetroot, onion, minced rosemary, and vegetable broth, swirled velvety with lemon and roasted sesame tahini.",
+      "image": "sesame-seed/sesame-seed-dinner-roasted-beetroot-rosemary-creamy-tahini-barley-risotto.webp",
+      "image_alt": "Toasted white sesame seeds scatter across creamy ruby beetroot and pearl barley risotto in a stoneware bowl.",
       "ingredients": [
         "sesame seed",
         "beetroot",
@@ -2880,6 +2940,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Iconic Tokyo-café-style slate-grey velvet smoothie blending roasted black sesame paste, frozen ripe banana, fresh grated ginger, Medjool date, cinnamon, and cold oat milk.",
+      "image": "sesame-seed/sesame-seed-smoothies-japanese-black-sesame-banana-ginger-shake.webp",
+      "image_alt": "A clear short glass holds a thick charcoal gray black sesame and banana smoothie with a softly swirled top.",
       "ingredients": [
         "sesame seed",
         "banana",
@@ -2957,6 +3019,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush Middle Eastern dessert shake blending roasted sesame tahini, sweet Medjool dates, finely chopped 70% dark chocolate, Ceylon cinnamon, frozen banana, and cold oat milk.",
+      "image": "sesame-seed/sesame-seed-smoothies-halva-tahini-date-cinnamon-dark-chocolate-shake.webp",
+      "image_alt": "A smooth brown tahini, date and cinnamon smoothie fills a clear glass on pale stone.",
       "ingredients": [
         "sesame seed",
         "date",
@@ -3035,6 +3099,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Polyphenol-rich purple smoothie blending frozen wild blueberries, smooth white tahini, pre-hydrated chia seeds, calming fresh lemon balm leaves, banana, and oat milk.",
+      "image": "sesame-seed/sesame-seed-smoothies-wild-blueberry-tahini-chia-lemon-balm-smoothie.webp",
+      "image_alt": "A thick purple blueberry and tahini smoothie fills a short clear tumbler with a softly swirled surface.",
       "ingredients": [
         "sesame seed",
         "blueberry",
@@ -3113,6 +3179,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Café-smooth morning shake uniting low-acid cold-brew coffee with roasted sesame tahini, frozen ripe banana, rolled oats, Ceylon cinnamon, and oat milk.",
+      "image": "sesame-seed/sesame-seed-smoothies-cold-brew-coffee-tahini-banana-cinnamon-latte.webp",
+      "image_alt": "Light foam caps a tan cold brew and tahini smoothie in a tall chilled glass.",
       "ingredients": [
         "sesame seed",
         "coffee",
@@ -3189,6 +3257,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep garnet recovery smoothie blending frozen pitted tart cherries, cooked sweet beetroot, roasted black sesame paste, fresh ginger, frozen banana, and cold water.",
+      "image": "sesame-seed/sesame-seed-smoothies-tart-cherry-black-sesame-beetroot-ginger-shake.webp",
+      "image_alt": "A clear tumbler holds a thick, deep ruby smoothie made with tart cherry, beet and black sesame.",
       "ingredients": [
         "sesame seed",
         "cherry",
@@ -3266,6 +3336,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous citrus-golden smoothie combining steamed chilled carrot, sweet orange segments, smooth white tahini, turmeric, ginger, cracked black pepper, and cold oat milk.",
+      "image": "sesame-seed/sesame-seed-smoothies-golden-carrot-orange-turmeric-tahini-smoothie.webp",
+      "image_alt": "A bright golden orange carrot, turmeric and tahini smoothie fills a clear tumbler in soft light.",
       "ingredients": [
         "sesame seed",
         "carrot",
@@ -3350,6 +3422,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cozy orchard shake blending peeled sweet apple, rolled oats, smooth roasted sesame tahini, Medjool date, Ceylon cinnamon, a pinch of clove, and cold oat milk.",
+      "image": "sesame-seed/sesame-seed-smoothies-spiced-apple-oats-tahini-clove-autumn-smoothie.webp",
+      "image_alt": "A tan apple and oat smoothie with tahini has a softly whipped surface in a clear glass.",
       "ingredients": [
         "sesame seed",
         "apple",
@@ -3435,6 +3509,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Gentle caffeine-free evening smoothie blending chilled brewed chamomile tea with smooth light white sesame tahini, ripe apricots, frozen banana, cinnamon, and oat milk.",
+      "image": "sesame-seed/sesame-seed-smoothies-chamomile-apricot-white-sesame-evening-smoothie.webp",
+      "image_alt": "A creamy pale golden apricot, chamomile and white tahini smoothie fills a clear glass.",
       "ingredients": [
         "sesame seed",
         "chamomile",
@@ -3512,6 +3588,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant berry-cocoa shake combining tangy raspberries, smooth roasted tahini, finely chopped 70% dark chocolate, frozen banana, cold-pressed flaxseed oil, and oat milk.",
+      "image": "sesame-seed/sesame-seed-smoothies-raspberry-tahini-dark-chocolate-flax-shake.webp",
+      "image_alt": "A rich berry colored raspberry, dark chocolate and tahini shake has a smooth whirl across the top.",
       "ingredients": [
         "sesame seed",
         "raspberry",
@@ -3589,6 +3667,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Aromatic digestive chai shake blending chilled brewed black tea with smooth roasted sesame tahini, ground fennel seed, fresh ginger, Medjool date, frozen banana, and oat milk.",
+      "image": "sesame-seed/sesame-seed-smoothies-spiced-black-tea-chai-tahini-fennel-smoothie.webp",
+      "image_alt": "A tan black tea chai and tahini smoothie fills a tall clear glass with a fine frothy top.",
       "ingredients": [
         "sesame seed",
         "black tea",
@@ -3673,6 +3753,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky traditional horchata de ajonjolí blending soaked lightly toasted white sesame seeds with sweet Medjool dates, Ceylon cinnamon, bright orange zest, and cold filtered water before fine-straining.",
+      "image": "sesame-seed/sesame-seed-juices-traditional-strained-white-sesame-date-horchata.webp",
+      "image_alt": "A clear glass holds creamy tan toasted sesame and date horchata poured over ice.",
       "ingredients": [
         "sesame seed",
         "date",
@@ -3746,6 +3828,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Refined iced tea cooler pairing chilled mild black tea with freshly strained roasted black sesame, sliced fresh ginger, and Medjool date velvet milk.",
+      "image": "sesame-seed/sesame-seed-juices-japanese-black-sesame-ginger-iced-black-tea-cooler.webp",
+      "image_alt": "Slate-gray black sesame milk swirls through amber black tea and ice in a tall glass.",
       "ingredients": [
         "sesame seed",
         "black tea",
@@ -3826,6 +3910,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant pressed carrot and fresh sweet orange juice whisked silky with a spoonful of mild white sesame tahini, fresh ginger juice, golden turmeric, and a tiny pinch of black pepper.",
+      "image": "sesame-seed/sesame-seed-juices-golden-carrot-orange-ginger-tahini-swirl-elixir.webp",
+      "image_alt": "A clear glass holds bright orange carrot and tahini juice with visible ice.",
       "ingredients": [
         "sesame seed",
         "carrot",
@@ -3910,6 +3996,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-red pressed tonic blending cooked chilled beetroot, crisp sweet apple, fresh ginger, and soaked hulled white sesame seeds, strained smooth and brightened with lemon.",
+      "image": "sesame-seed/sesame-seed-juices-ruby-beetroot-apple-strained-sesame-ginger-tonic.webp",
+      "image_alt": "A clear glass holds jewel-red beet, apple, and sesame juice with a frothy rim and ice.",
       "ingredients": [
         "sesame seed",
         "beetroot",
@@ -3991,6 +4079,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp jade botanical cooler blending peeled cucumber, celery stalks, aromatic shiso leaves, fresh ginger, and soaked hulled white sesame seeds, strained crystal-smooth.",
+      "image": "sesame-seed/sesame-seed-juices-cucumber-celery-shiso-strained-white-sesame-juice.webp",
+      "image_alt": "A clear glass holds pale jade cucumber, shiso, and sesame juice with visible ice.",
       "ingredients": [
         "sesame seed",
         "cucumber",
@@ -4079,6 +4169,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Tranquil caffeine-free evening tonic blending chilled chamomile infusion with soaked hulled white sesame seeds, ripe sweet apricots, Medjool dates, and a hint of ginger before fine-straining.",
+      "image": "sesame-seed/sesame-seed-juices-chamomile-apricot-strained-white-sesame-silk-tonic.webp",
+      "image_alt": "A clear glass holds a smooth golden apricot, chamomile, and sesame tonic with fine froth.",
       "ingredients": [
         "sesame seed",
         "chamomile",
@@ -4160,6 +4252,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Striking deep-berry cooler pairing unsweetened tart cherry juice and lemony Middle Eastern sumac with freshly strained date-sweetened roasted black sesame milk.",
+      "image": "sesame-seed/sesame-seed-juices-tart-cherry-sumac-strained-black-sesame-cooler.webp",
+      "image_alt": "A clear glass holds smooth deep ruby tart cherry and black sesame cooler over ice.",
       "ingredients": [
         "sesame seed",
         "cherry",
@@ -4232,6 +4326,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Autumn-spiced silky horchata blending soaked lightly toasted white sesame seeds, cored sweet crisp apples, Ceylon cinnamon, a pinch of ground clove, and cold water, strained clear.",
+      "image": "sesame-seed/sesame-seed-juices-sweet-apple-cinnamon-clove-strained-sesame-horchata.webp",
+      "image_alt": "A clear glass holds creamy pale tan apple and sesame horchata over visible ice.",
       "ingredients": [
         "sesame seed",
         "apple",
@@ -4312,6 +4408,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing pale-peach summer agua fresca blending soaked hulled white sesame seeds, ripe cantaloupe cubes, fresh spearmint leaves, lime juice, and cold water before straining smooth.",
+      "image": "sesame-seed/sesame-seed-juices-cantaloupe-spearmint-lime-strained-sesame-agua-fresca.webp",
+      "image_alt": "A clear glass holds pale peach cantaloupe and sesame agua fresca poured over ice.",
       "ingredients": [
         "sesame seed",
         "cantaloupe",
@@ -4391,6 +4489,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Smooth coffeehouse iced latte pouring chilled low-acid cold-brew coffee over freshly strained roasted white sesame, Medjool date, and Ceylon cinnamon milk.",
+      "image": "sesame-seed/sesame-seed-juices-iced-cold-brew-coffee-strained-sesame-date-cooler.webp",
+      "image_alt": "Pale roasted sesame cream swirls through dark cold-brew coffee and ice in a tall glass.",
       "ingredients": [
         "sesame seed",
         "coffee",
