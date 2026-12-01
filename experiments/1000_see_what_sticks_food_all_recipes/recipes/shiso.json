@@ -11,6 +11,8 @@
       "cook_minutes": 6,
       "servings": 1,
       "summary": "Beloved Japanese morning comfort bowl tossing steaming rice with fragrant dried red shiso flakes or fresh shredded shiso, a soft egg, and sesame seeds.",
+      "image": "shiso/shiso-breakfast-japanese-rice-soft-egg.webp",
+      "image_alt": "A soft egg with flowing yolk sits on rice flecked with purple shiso, sesame, and green scallions.",
       "ingredients": ["shiso", "rice", "egg", "sesame oil", "sesame seed", "scallion"],
       "ingredient_details": [
         { "key": "shiso", "amount": 1, "unit": "tsp", "item": "dried shiso flakes (yukari) or 4 fresh shredded shiso leaves" },
@@ -42,6 +44,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Velvety warm rice porridge simmered with fresh ginger and broth, finished with fragrant strips of fresh green shiso or dried shiso flakes.",
+      "image": "shiso/shiso-breakfast-ginger-shiso-congee.webp",
+      "image_alt": "Creamy ginger congee fills a stoneware bowl with thin green shiso ribbons, scallions, and sesame oil.",
       "ingredients": ["shiso", "rice", "vegetable broth", "ginger", "sesame oil", "scallion"],
       "ingredient_details": [
         { "key": "shiso", "amount": 1.5, "unit": "tsp", "item": "dried shiso leaves (or 6 fresh shiso leaves, thinly sliced)" },
@@ -73,6 +77,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Toasted whole-grain bread layered with lemon-mashed avocado, fragrant shredded shiso leaves, sesame seeds, and a drop of olive oil.",
+      "image": "shiso/shiso-breakfast-avocado-shiso-toast.webp",
+      "image_alt": "Mashed avocado covers a slice of golden toast with snipped shiso and toasted sesame seeds.",
       "ingredients": ["shiso", "avocado", "whole grain bread", "lemon", "olive oil", "sesame seed"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh green or red shiso leaves (or 1/2 tsp dried flakes)", "note": "finely snipped" },
@@ -104,6 +110,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Silky low-heat folded omelet scented with finely sliced fresh shiso or dried shiso flakes, scallions, and light rice bran oil.",
+      "image": "shiso/shiso-breakfast-shiso-herb-omelet.webp",
+      "image_alt": "A tender folded golden omelet shows green shiso ribbons and scallions between its layers.",
       "ingredients": ["shiso", "egg", "scallion", "rice bran oil", "soy sauce"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh shiso leaves, finely snipped (or 3/4 tsp dried)" },
@@ -134,6 +142,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Cool plain Greek yogurt topped with ripe sliced plum or berries, toasted oats, and a rosy drizzle of honey steeped with red shiso.",
+      "image": "shiso/shiso-breakfast-plum-yogurt-shiso-bowl.webp",
+      "image_alt": "Sliced red plum, toasted oats, and a rosy shiso syrup top a bowl of Greek yogurt.",
       "ingredients": ["shiso", "greek yogurt", "plum", "honey", "oats", "lemon"],
       "ingredient_details": [
         { "key": "shiso", "amount": 1, "unit": "tsp", "item": "dried red shiso leaves (or 3 fresh leaves)" },
@@ -165,6 +175,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Classic cooling Japanese lunch pairing tender buckwheat soba noodles, crisp cucumber, shelled edamame, light soy-vinegar dressing, and bright shiso.",
+      "image": "shiso/shiso-lunch-chilled-soba-cucumber-shiso.webp",
+      "image_alt": "Buckwheat soba noodles are tossed with cucumber slices, edamame, and thin green shiso ribbons.",
       "ingredients": ["shiso", "soba noodles", "cucumber", "edamame", "soy sauce", "rice vinegar", "sesame oil"],
       "ingredient_details": [
         { "key": "shiso", "amount": 8, "unit": "leaves", "item": "fresh shiso leaves, finely sliced (or 1.5 tsp dried)" },
@@ -197,6 +209,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic Japanese no-cook protein lunch plating pillowy chilled silken tofu over cucumber and rice, crowned with fresh ginger, scallions, soy sauce, and shiso.",
+      "image": "shiso/shiso-lunch-silken-tofu-ginger-shiso-bowl.webp",
+      "image_alt": "Thick chilled tofu slices sit beside cucumber rounds and are topped with grated ginger, scallions, and shiso.",
       "ingredients": ["shiso", "tofu", "ginger", "scallion", "soy sauce", "sesame oil", "cucumber"],
       "ingredient_details": [
         { "key": "shiso", "amount": 6, "unit": "leaves", "item": "fresh shiso leaves, thinly sliced (or 1 tsp dried)" },
@@ -229,6 +243,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fresh chirashi-inspired lunch bowl layering lightly vinegared rice, tender flaked poached salmon, avocado, cucumber, and fragrant shiso.",
+      "image": "shiso/shiso-lunch-poached-salmon-shiso-rice-bowl.webp",
+      "image_alt": "Flaked poached salmon, diced cucumber, and avocado top rice with green shiso ribbons and sesame seeds.",
       "ingredients": ["shiso", "salmon", "rice", "avocado", "cucumber", "rice vinegar", "sesame seed"],
       "ingredient_details": [
         { "key": "shiso", "amount": 6, "unit": "leaves", "item": "fresh shiso leaves, thinly sliced (or 1.5 tsp dried yukari)" },
@@ -261,6 +277,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Restorative clear miso broth simmering tender mushrooms, soft tofu, and spinach, lifted right at serving with aromatic shredded shiso.",
+      "image": "shiso/shiso-lunch-shiso-miso-broth-udon.webp",
+      "image_alt": "Miso broth holds soft tofu cubes, sliced mushrooms, and wilted spinach under thin green shiso ribbons.",
       "ingredients": ["shiso", "miso", "mushroom", "tofu", "spinach", "ginger", "water"],
       "ingredient_details": [
         { "key": "shiso", "amount": 6, "unit": "leaves", "item": "fresh shiso leaves, thinly sliced (or 1.5 tsp dried)" },
@@ -293,6 +311,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender shredded poached chicken, sweet diced pear, and cucumber dressed in light lime-sesame vinaigrette with fragrant shiso inside tender lettuce leaves.",
+      "image": "shiso/shiso-lunch-shiso-chicken-salad-wraps.webp",
+      "image_alt": "Three butter lettuce cups cradle shredded chicken, finely diced pear and cucumber, and snipped shiso.",
       "ingredients": ["shiso", "chicken", "pear", "cucumber", "lime", "sesame oil", "lettuce"],
       "ingredient_details": [
         { "key": "shiso", "amount": 8, "unit": "leaves", "item": "fresh shiso leaves (or 1.5 tsp dried flakes)" },
@@ -325,6 +345,8 @@
       "cook_minutes": 12,
       "servings": 3,
       "summary": "Juicy, pillow-soft ground chicken patties mixed with finely shredded shiso, grated ginger, and scallions, glazed gently with light soy-honey sauce.",
+      "image": "shiso/shiso-dinner-japanese-chicken-shiso-patties.webp",
+      "image_alt": "Three glossy golden chicken patties with green shiso flecks rest on steamed white rice.",
       "ingredients": ["shiso", "ground chicken", "ginger", "scallion", "soy sauce", "honey", "rice bran oil"],
       "ingredient_details": [
         { "key": "shiso", "amount": 8, "unit": "leaves", "item": "fresh shiso leaves, finely chopped (or 2 tsp dried)" },
@@ -357,6 +379,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist parchment-steamed Japanese salmon packets layered with thinly sliced mushrooms, lemon, light soy sauce, and fragrant shiso leaves.",
+      "image": "shiso/shiso-dinner-steamed-salmon-shiso-ginger.webp",
+      "image_alt": "A steamed salmon fillet with mushrooms, shiso ribbons, and a lemon slice rests in opened parchment.",
       "ingredients": ["shiso", "salmon", "mushroom", "lemon", "soy sauce", "olive oil"],
       "ingredient_details": [
         { "key": "shiso", "amount": 6, "unit": "leaves", "item": "fresh shiso leaves (or 1.5 tsp dried flakes)" },
@@ -388,6 +412,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tokyo-style wafu short pasta tossed with sweet cherry tomatoes, shelled edamame, garlic olive oil, a splash of soy sauce, and bright shiso.",
+      "image": "shiso/shiso-dinner-shiso-pesto-pasta-edamame.webp",
+      "image_alt": "Fusilli, halved cherry tomatoes, and edamame are tossed with thin green shiso ribbons in a shallow bowl.",
       "ingredients": ["shiso", "pasta", "edamame", "tomato", "garlic", "olive oil", "soy sauce"],
       "ingredient_details": [
         { "key": "shiso", "amount": 10, "unit": "leaves", "item": "fresh shiso leaves, thinly shredded (or 2 tsp dried)" },
@@ -420,6 +446,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Custard-soft roasted Japanese eggplant and golden tofu glazed with sweet white miso and finished with bright ribbons of fresh shiso.",
+      "image": "shiso/shiso-dinner-roasted-eggplant-miso-shiso.webp",
+      "image_alt": "Golden tofu and roasted eggplant cubes sit over warm rice under thin green shiso ribbons.",
       "ingredients": ["shiso", "eggplant", "tofu", "miso", "rice bran oil", "rice", "ginger"],
       "ingredient_details": [
         { "key": "shiso", "amount": 8, "unit": "leaves", "item": "fresh shiso leaves, thinly sliced (or 1.5 tsp dried)" },
@@ -452,6 +480,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Clean, delicate white fish fillets and baby bok choy poached in ginger-soy broth and finished generously with aromatic shiso leaves.",
+      "image": "shiso/shiso-dinner-poached-cod-shiso-ginger-broth.webp",
+      "image_alt": "A white poached cod fillet and baby bok choy sit in ginger broth under green shiso ribbons.",
       "ingredients": ["shiso", "cod", "bok choy", "ginger", "vegetable broth", "soy sauce", "sesame oil"],
       "ingredient_details": [
         { "key": "shiso", "amount": 6, "unit": "leaves", "item": "fresh shiso leaves, thinly sliced (or 1.5 tsp dried)" },
@@ -484,6 +514,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Antioxidant-rich berry smoothie uniting frozen blueberries, raspberries, Greek yogurt, milk, and fragrant shiso leaves.",
+      "image": "shiso/shiso-smoothie-berry-shiso-yogurt.webp",
+      "image_alt": "A deep magenta raspberry and blueberry smoothie fills a clear tumbler with fine berry specks.",
       "ingredients": ["shiso", "blueberry", "raspberry", "greek yogurt", "milk", "honey"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh red or green shiso leaves (or 1/2 tsp dried)" },
@@ -515,6 +547,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety dairy-free smoothie pairing sweet frozen peaches, oat milk, fresh ginger, lemon, and delicate aromatic shiso.",
+      "image": "shiso/shiso-smoothie-peach-ginger-shiso.webp",
+      "image_alt": "A creamy pale golden peach and ginger smoothie fills a clear glass with a lightly frothy surface.",
       "ingredients": ["shiso", "peach", "oat milk", "ginger", "lemon"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh shiso leaves (or 1/2 tsp dried)" },
@@ -545,6 +579,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing Japanese garden green smoothie blending juicy ripe pear, baby spinach, banana, shiso, lemon, and cold water.",
+      "image": "shiso/shiso-smoothie-pear-spinach-shiso-green.webp",
+      "image_alt": "A tall clear glass holds bright green pear and spinach smoothie with a frothy surface.",
       "ingredients": ["shiso", "pear", "spinach", "banana", "lemon", "water"],
       "ingredient_details": [
         { "key": "shiso", "amount": 5, "unit": "leaves", "item": "fresh green shiso leaves (or 1/2 tsp dried)" },
@@ -576,6 +612,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rosy everyday smoothie blending frozen strawberries, banana, almond milk, plain yogurt, and bright aromatic shiso.",
+      "image": "shiso/shiso-smoothie-strawberry-banana-shiso.webp",
+      "image_alt": "A pale pink strawberry and banana smoothie with a lightly frothy top fills a clear glass.",
       "ingredients": ["shiso", "strawberry", "banana", "almond milk", "greek yogurt"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh shiso leaves (or 1/2 tsp dried)" },
@@ -606,6 +644,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny tropical smoothie uniting frozen mango, pineapple, coconut water, lime juice, and fragrant shiso.",
+      "image": "shiso/shiso-smoothie-mango-pineapple-shiso.webp",
+      "image_alt": "A golden mango and pineapple smoothie fills a clear glass with fine green shiso flecks throughout.",
       "ingredients": ["shiso", "mango", "pineapple", "coconut water", "lime"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh shiso leaves (or 1/2 tsp dried)" },
@@ -636,6 +676,8 @@
       "cook_minutes": 8,
       "servings": 4,
       "summary": "Iconic Japanese summer tonic gently simmering red or green shiso leaves, then brightening with fresh lemon juice and honey until jewel-bright over ice.",
+      "image": "shiso/shiso-juice-traditional-ruby-shiso-juusu.webp",
+      "image_alt": "A tall clear glass holds bright ruby shiso and lemon juice over large ice cubes.",
       "ingredients": ["shiso", "lemon", "honey", "water", "ice"],
       "ingredient_details": [
         { "key": "shiso", "amount": 1, "unit": "cup", "item": "packed fresh red or green shiso leaves (or 2 tbsp dried shiso)" },
@@ -666,6 +708,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cooling garden press blending chopped cucumber, cold water, bright lime juice, and shiso leaves, strained silky smooth over ice.",
+      "image": "shiso/shiso-juice-cucumber-lime-shiso-press.webp",
+      "image_alt": "A clear glass holds chilled green cucumber and lime juice over several ice cubes.",
       "ingredients": ["shiso", "cucumber", "lime", "water", "honey", "ice"],
       "ingredient_details": [
         { "key": "shiso", "amount": 5, "unit": "leaves", "item": "fresh green shiso leaves (or 3/4 tsp dried)" },
@@ -697,6 +741,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp pressed apple juice layered with chilled steeped shiso tea, fresh ginger juice, and bright lemon over ice.",
+      "image": "shiso/shiso-juice-apple-ginger-shiso-tonic.webp",
+      "image_alt": "A rounded clear tumbler holds rosy amber apple and ginger tonic with ice at the top.",
       "ingredients": ["shiso", "apple", "ginger", "lemon", "water", "ice"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh shiso leaves (or 1 tsp dried)" },
@@ -728,6 +774,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-red seedless watermelon juice blended briefly with fragrant shiso leaves and fresh lime, strained crystal smooth.",
+      "image": "shiso/shiso-juice-watermelon-shiso-agua-fresca.webp",
+      "image_alt": "A clear glass holds bright red watermelon and lime juice with several large ice cubes.",
       "ingredients": ["shiso", "watermelon", "lime", "water", "ice"],
       "ingredient_details": [
         { "key": "shiso", "amount": 6, "unit": "leaves", "item": "fresh red or green shiso leaves (or 1 tsp dried)" },
@@ -758,6 +806,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Light sparkling mocktail pairing chilled brewed shiso tea, pure pear juice, lemon-lime juice, and bubbly water.",
+      "image": "shiso/shiso-juice-pear-yuzu-sparkling-shiso.webp",
+      "image_alt": "A pale peach pear and citrus spritz fills a clear glass with ice and tiny bubbles.",
       "ingredients": ["shiso", "pear", "lemon", "lime", "sparkling water", "water"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh shiso leaves (or 1 tsp dried)" },
@@ -789,6 +839,8 @@
       "cook_minutes": 6,
       "servings": 1,
       "summary": "Nourishing Japanese-style breakfast grain bowl folding steaming pearl barley with flaked salmon, finely diced celery stalk, grated ginger, fresh shredded shiso, and toasted sesame oil.",
+      "image": "shiso/shiso-syn-breakfast-barley-salmon-sesame-bowl.webp",
+      "image_alt": "Pink salmon flakes and diced celery sit among warm barley grains under thin green shiso ribbons.",
       "ingredients": ["shiso", "barley", "salmon", "sesame oil", "ginger", "celery stalk", "soy sauce"],
       "ingredient_details": [
         { "key": "shiso", "amount": 5, "unit": "leaves", "item": "fresh green or red shiso leaves, thinly sliced (or 1 tsp dried yukari)" },
@@ -821,6 +873,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Cloud-soft low-heat scrambled eggs cooked in neutral rice bran oil with tender shredded chicken, grated ginger, cracked black pepper, fresh cilantro, and bright shiso ribbons.",
+      "image": "shiso/shiso-syn-breakfast-chicken-ginger-cilantro-scramble.webp",
+      "image_alt": "Soft scrambled eggs are folded with shredded chicken, green shiso ribbons, and cilantro on a ceramic plate.",
       "ingredients": ["shiso", "chicken", "ginger", "cilantro", "rice bran oil", "black pepper", "egg"],
       "ingredient_details": [
         { "key": "shiso", "amount": 6, "unit": "leaves", "item": "fresh green shiso leaves, finely snipped (or 1 tsp dried)" },
@@ -853,6 +907,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Cool creamy Greek yogurt layered with wild blueberries, sliced banana, sweet orange segments, smooth flaxseed oil, and a lightly steeped ruby shiso drizzle.",
+      "image": "shiso/shiso-syn-breakfast-orange-blueberry-flax-parfait.webp",
+      "image_alt": "Banana slices, orange pieces, and blueberries sit over Greek yogurt streaked with a ruby shiso infusion.",
       "ingredients": ["shiso", "orange", "blueberry", "banana", "flaxseed oil", "greek yogurt", "water"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh red or green shiso leaves (or 1 tsp dried shiso)" },
@@ -885,6 +941,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Soothing savory morning porridge simmering cooked pearl barley with finely diced celery stalk, fresh ginger, golden turmeric, and black pepper, crowned with shredded shiso and toasted sesame oil.",
+      "image": "shiso/shiso-syn-breakfast-barley-ginger-turmeric-porridge.webp",
+      "image_alt": "Golden turmeric barley porridge with finely diced celery is topped with green shiso ribbons.",
       "ingredients": ["shiso", "barley", "ginger", "celery stalk", "sesame oil", "turmeric", "black pepper", "vegetable broth"],
       "ingredient_details": [
         { "key": "shiso", "amount": 6, "unit": "leaves", "item": "fresh shiso leaves, thinly sliced (or 1 tsp dried shiso)" },
@@ -918,6 +976,8 @@
       "cook_minutes": 6,
       "servings": 1,
       "summary": "Golden pan-warmed tofu cubes sautéed in rice bran oil with mild floral Sichuan pepper, sweet orange zest, cilantro, toasted sesame oil, and fresh shiso over whole-grain toast.",
+      "image": "shiso/shiso-syn-breakfast-sichuan-tofu-orange-toast.webp",
+      "image_alt": "Crumbled golden tofu with cilantro and thin shiso ribbons sits on a slice of whole-grain toast.",
       "ingredients": ["shiso", "sichuan pepper", "rice bran oil", "sesame oil", "orange", "cilantro", "tofu", "whole grain bread"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh green shiso leaves, thinly sliced" },
@@ -951,6 +1011,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Comforting Japanese tea-broth grain bowl pouring light brewed black tea over warm pearl barley, tender flaked salmon, fresh ginger threads, toasted sesame oil, and torn shiso.",
+      "image": "shiso/shiso-syn-lunch-salmon-barley-black-tea-ochazuke.webp",
+      "image_alt": "Flaked salmon, thin ginger strips, and green shiso top warm barley in a bowl of amber black tea.",
       "ingredients": ["shiso", "salmon", "barley", "black tea", "ginger", "sesame oil", "water"],
       "ingredient_details": [
         { "key": "shiso", "amount": 5, "unit": "leaves", "item": "fresh green or red shiso leaves, shredded (or 1 tsp dried yukari)" },
@@ -983,6 +1045,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Cool refreshing buckwheat soba noodles tossed with shredded chicken, crisp finely sliced celery stalk, fresh cilantro, green shiso ribbons, and an orange-ginger sesame oil dressing.",
+      "image": "shiso/shiso-syn-lunch-chicken-celery-cilantro-soba.webp",
+      "image_alt": "Chilled soba is tossed with shredded chicken, sliced celery, cilantro leaves, and thin green shiso ribbons.",
       "ingredients": ["shiso", "chicken", "celery stalk", "cilantro", "sesame oil", "ginger", "orange", "soba noodles"],
       "ingredient_details": [
         { "key": "shiso", "amount": 8, "unit": "leaves", "item": "fresh green shiso leaves, finely ribboned" },
@@ -1016,6 +1080,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Warm lunchtime rice bowl folding flaked salmon and crisp diced celery stalk gently warmed in rice bran oil with mild floral Sichuan pepper, fresh ginger, and shredded shiso.",
+      "image": "shiso/shiso-syn-lunch-sichuan-salmon-celery-rice-bowl.webp",
+      "image_alt": "Flaked salmon, diced celery, and thin shiso ribbons fill a bowl of warm white rice.",
       "ingredients": ["shiso", "salmon", "sichuan pepper", "celery stalk", "rice bran oil", "ginger", "rice"],
       "ingredient_details": [
         { "key": "shiso", "amount": 6, "unit": "leaves", "item": "fresh shiso leaves, finely sliced (or 1 tsp dried yukari)" },
@@ -1048,6 +1114,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool no-cook summer lunch combining tender poached chicken, sweet cantaloupe cubes, halved seedless grapes, torn fresh shiso, spearmint, and toasted sesame oil.",
+      "image": "shiso/shiso-syn-lunch-cantaloupe-grape-chicken-salad.webp",
+      "image_alt": "Diced chicken, cantaloupe cubes, halved red grapes, and torn shiso and mint fill a shallow bowl.",
       "ingredients": ["shiso", "chicken", "cantaloupe", "grape", "sesame oil", "spearmint", "lime"],
       "ingredient_details": [
         { "key": "shiso", "amount": 6, "unit": "leaves", "item": "fresh green or red shiso leaves, torn" },
@@ -1080,6 +1148,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Herb-packed plant-based grain bowl layering warm pearl barley, tender edamame, diced celery stalk, ribbons of green shiso and sweet basil, grated ginger, rice bran oil, and sesame oil.",
+      "image": "shiso/shiso-syn-lunch-barley-basil-celery-edamame-bowl.webp",
+      "image_alt": "Warm pearled barley is tossed with shelled edamame, diced celery, torn basil, and green shiso ribbons.",
       "ingredients": ["shiso", "barley", "basil", "celery stalk", "rice bran oil", "sesame oil", "ginger", "edamame"],
       "ingredient_details": [
         { "key": "shiso", "amount": 6, "unit": "leaves", "item": "fresh green shiso leaves, ribboned" },
@@ -1113,6 +1183,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender salmon fillets lightly seared in rice bran oil and spooned with a bright pan glaze of fresh orange juice, grated ginger, cracked black pepper, and toasted sesame oil under shredded shiso.",
+      "image": "shiso/shiso-syn-dinner-orange-ginger-rice-bran-salmon.webp",
+      "image_alt": "Golden seared salmon fillets are plated in a glossy orange ginger sauce and topped with green shiso ribbons.",
       "ingredients": ["shiso", "salmon", "orange", "ginger", "rice bran oil", "sesame oil", "black pepper"],
       "ingredient_details": [
         { "key": "shiso", "amount": 8, "unit": "leaves", "item": "fresh green or red shiso leaves, thinly ribboned" },
@@ -1145,6 +1217,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Quick stovetop stir-braise of tender diced chicken and diagonal-sliced celery stalk scented with mild citrusy Sichuan pepper, ginger, rice bran oil, cilantro, and fresh shiso.",
+      "image": "shiso/shiso-syn-dinner-sichuan-chicken-celery-skillet.webp",
+      "image_alt": "Bite-sized chicken strips and sliced celery are tossed with torn shiso and cilantro in a shallow bowl.",
       "ingredients": ["shiso", "chicken", "sichuan pepper", "celery stalk", "ginger", "rice bran oil", "cilantro", "chicken broth"],
       "ingredient_details": [
         { "key": "shiso", "amount": 8, "unit": "leaves", "item": "fresh green shiso leaves, coarsely torn" },
@@ -1178,6 +1252,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Soothing one-pot dinner simmering pearl barley, finely sliced celery stalk, fresh ginger, golden turmeric, and black pepper in broth, gently poaching salmon chunks right on top before scattering shiso.",
+      "image": "shiso/shiso-syn-dinner-barley-turmeric-salmon-pot.webp",
+      "image_alt": "Poached salmon chunks and thin shiso ribbons top a bowl of golden turmeric barley with sliced celery.",
       "ingredients": ["shiso", "salmon", "barley", "turmeric", "ginger", "celery stalk", "black pepper", "vegetable broth"],
       "ingredient_details": [
         { "key": "shiso", "amount": 8, "unit": "leaves", "item": "fresh green or red shiso leaves, thinly shredded" },
@@ -1211,6 +1287,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Juicy skillet chicken cutlets seared in rice bran oil and simmered briefly with halved sweet cherries, fresh ginger, and toasted sesame oil, topped with fragrant shiso leaves.",
+      "image": "shiso/shiso-syn-dinner-cherry-ginger-sesame-chicken.webp",
+      "image_alt": "Golden chicken cutlets sit in a glossy cherry and ginger sauce under thin shiso ribbons.",
       "ingredients": ["shiso", "chicken", "cherry", "ginger", "sesame oil", "rice bran oil", "chicken broth"],
       "ingredient_details": [
         { "key": "shiso", "amount": 6, "unit": "leaves", "item": "fresh red or green shiso leaves, ribboned" },
@@ -1243,6 +1321,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Tender braised tofu cubes simmered in light ginger-broth with a whisper of Sichuan pepper and toasted sesame oil, showered with fresh shiso, cilantro, and sweet basil over warm pearl barley.",
+      "image": "shiso/shiso-syn-dinner-cilantro-basil-tofu-barley.webp",
+      "image_alt": "Cubes of braised tofu and torn green herbs sit over pearl barley in a shallow bowl of broth.",
       "ingredients": ["shiso", "barley", "cilantro", "basil", "sesame oil", "ginger", "sichuan pepper", "tofu", "vegetable broth"],
       "ingredient_details": [
         { "key": "shiso", "amount": 6, "unit": "leaves", "item": "fresh green shiso leaves, torn" },
@@ -1277,6 +1357,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant jewel-pink smoothie blending fresh shiso leaves, frozen raspberries, ripe banana, freshly squeezed orange juice, oat milk, and cold-pressed flaxseed oil.",
+      "image": "shiso/shiso-syn-smoothie-raspberry-orange-flaxseed.webp",
+      "image_alt": "A silky jewel pink raspberry and banana smoothie fills a clear glass with a smooth surface.",
       "ingredients": ["shiso", "raspberry", "banana", "orange", "flaxseed oil", "oat milk"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh red or green shiso leaves (rinsed and stemmed)" },
@@ -1308,6 +1390,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep antioxidant smoothie combining fresh shiso, wild blueberries, pitted dark sweet cherries, ripe banana, grated ginger, Greek yogurt, and cold-pressed flaxseed oil.",
+      "image": "shiso/shiso-syn-smoothie-blueberry-cherry-ginger.webp",
+      "image_alt": "A smooth dark violet blueberry and cherry smoothie fills a clear glass with fine berry specks.",
       "ingredients": ["shiso", "blueberry", "cherry", "ginger", "banana", "flaxseed oil", "greek yogurt", "water"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh red or green shiso leaves" },
@@ -1341,6 +1425,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cooling coral-orange smoothie blending chilled sweet cantaloupe, fresh orange juice, tender shiso leaves, fresh spearmint, and mild grated ginger over ice.",
+      "image": "shiso/shiso-syn-smoothie-cantaloupe-orange-spearmint.webp",
+      "image_alt": "A frothy golden orange cantaloupe and orange smoothie fills a tall clear tumbler.",
       "ingredients": ["shiso", "cantaloupe", "orange", "spearmint", "ginger", "ice"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh green shiso leaves" },
@@ -1372,6 +1458,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Rich yet light afternoon treat uniting steeped red shiso infusion, frozen sweet cherries, ripe banana, finely chopped dark chocolate, warm cinnamon, and creamy milk.",
+      "image": "shiso/shiso-syn-smoothie-cherry-dark-chocolate-banana.webp",
+      "image_alt": "A pale burgundy cherry and dark chocolate smoothie fills a clear glass with fine blended specks.",
       "ingredients": ["shiso", "cherry", "dark chocolate", "banana", "cinnamon", "milk", "water"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh red shiso leaves (or 1 tsp dried red shiso)" },
@@ -1404,6 +1492,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Refreshing violet frost smoothie pairing chilled shiso and lemon balm tea with frozen purple grapes, wild blueberries, ripe banana, and silky flaxseed oil.",
+      "image": "shiso/shiso-syn-smoothie-grape-blueberry-lemon-balm.webp",
+      "image_alt": "A dark purple grape and blueberry smoothie with a lightly frothy surface fills a clear glass.",
       "ingredients": ["shiso", "grape", "blueberry", "lemon balm", "banana", "flaxseed oil", "water"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh green or red shiso leaves" },
@@ -1436,6 +1526,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Brilliant ruby Japanese-inspired refresher layering steeped shiso, fresh ginger, and spearmint with freshly squeezed sweet orange juice and strained crushed raspberries.",
+      "image": "shiso/shiso-syn-juice-raspberry-orange-ginger.webp",
+      "image_alt": "Ruby red raspberry and orange juice fills a tall clear glass over several ice cubes.",
       "ingredients": ["shiso", "raspberry", "orange", "ginger", "spearmint", "water", "ice"],
       "ingredient_details": [
         { "key": "shiso", "amount": 5, "unit": "leaves", "item": "fresh red or green shiso leaves (or 1 tsp dried)" },
@@ -1468,6 +1560,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Ultra-clean emerald press blending crisp celery stalk, fresh green shiso leaves, spearmint, mild fresh ginger, and chilled white grape juice, strained crystal-smooth over ice.",
+      "image": "shiso/shiso-syn-juice-celery-grape-spearmint.webp",
+      "image_alt": "An emerald celery and white grape press fills a clear tumbler with ice cubes at the surface.",
       "ingredients": ["shiso", "celery stalk", "grape", "spearmint", "ginger", "water", "ice"],
       "ingredient_details": [
         { "key": "shiso", "amount": 5, "unit": "leaves", "item": "fresh green shiso leaves" },
@@ -1500,6 +1594,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Silky coral-ruby cooler pairing freshly blended and strained cantaloupe juice with pure tart cherry juice and a chilled steep of shiso and lemon balm leaves.",
+      "image": "shiso/shiso-syn-juice-cherry-cantaloupe-lemon-balm.webp",
+      "image_alt": "A clear tumbler holds red tart cherry and cantaloupe juice with several ice cubes.",
       "ingredients": ["shiso", "cherry", "cantaloupe", "lemon balm", "water", "ice"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh red or green shiso leaves" },
@@ -1531,6 +1627,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Crisp iced herbal black tea steeped briefly with shiso leaves, spearmint, and fresh ginger coins, finished over ice with sweet orange juice and sparkling water.",
+      "image": "shiso/shiso-syn-juice-black-tea-orange-spearmint.webp",
+      "image_alt": "Amber black tea and orange spritz bubbles over ice in a clear glass.",
       "ingredients": ["shiso", "black tea", "orange", "spearmint", "ginger", "water", "sparkling water", "ice"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh shiso leaves" },
@@ -1564,6 +1662,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Jewel-violet botanical cooler pairing lightly muddled blueberries and chilled purple grape juice with a crisp steeped infusion of fresh shiso and sweet basil leaves.",
+      "image": "shiso/shiso-syn-juice-grape-blueberry-basil.webp",
+      "image_alt": "A clear tumbler holds deep violet grape and blueberry juice over several ice cubes.",
       "ingredients": ["shiso", "grape", "blueberry", "basil", "water", "ice"],
       "ingredient_details": [
         { "key": "shiso", "amount": 4, "unit": "leaves", "item": "fresh red or green shiso leaves" },

@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Fragrant warm rolled oats simmered in freshly steeped dried spearmint herbal tea and milk, topped with sweet diced dates and orange zest.",
+      "image": "spearmint/spearmint-breakfast-moroccan-tea-oats.webp",
+      "image_alt": "Chopped walnuts and fine orange zest top a warm bowl of creamy date and spearmint tea oats.",
       "ingredients": ["spearmint", "oats", "milk", "date", "orange", "walnut"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.75, "unit": "cup", "item": "freshly brewed spearmint tea", "note": "1.5 tsp dried spearmint steeped 5 minutes and strained" },
@@ -42,6 +44,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool plain Greek yogurt topped with sweet strawberries, blueberries, toasted oats, honey, and a delicate crumble of dried or fresh spearmint.",
+      "image": "spearmint/spearmint-breakfast-turkish-yogurt-honey-berry.webp",
+      "image_alt": "Sliced strawberries, blueberries, toasted oats and honey cover thick Greek yogurt dusted with crumbled spearmint.",
       "ingredients": ["spearmint", "greek yogurt", "strawberry", "blueberry", "oats", "honey"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.5, "unit": "tsp", "item": "crumbled dried spearmint (or 1 tbsp fresh snipped)" },
@@ -73,6 +77,8 @@
       "cook_minutes": 6,
       "servings": 1,
       "summary": "Traditional Turkish breakfast layering room-temperature garlicky Greek yogurt, soft poached eggs, warm olive oil, sweet paprika, and dried spearmint.",
+      "image": "spearmint/spearmint-breakfast-turkish-egg-yogurt-bowl.webp",
+      "image_alt": "Two poached eggs nestle in thick Greek yogurt streaked with red paprika oil and flecked with dried spearmint.",
       "ingredients": ["spearmint", "egg", "greek yogurt", "olive oil", "garlic", "paprika"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.75, "unit": "tsp", "item": "crumbled dried spearmint (nane)" },
@@ -104,6 +110,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Bright spring whole-grain toast spread with tender mashed sweet green peas, lemon juice, olive oil, feta, and sweet spearmint.",
+      "image": "spearmint/spearmint-breakfast-pea-feta-avocado-toast.webp",
+      "image_alt": "Roughly mashed green peas and crumbled white feta cover a thick slice of golden whole grain toast.",
       "ingredients": ["spearmint", "peas", "whole grain bread", "feta", "lemon", "olive oil"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.75, "unit": "tsp", "item": "dried spearmint (or 1.5 tbsp fresh chopped)" },
@@ -135,6 +143,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cooling make-ahead oats soaked overnight in brewed spearmint tea, oat milk, chia seeds, and vanilla, served with sweet cantaloupe cubes.",
+      "image": "spearmint/spearmint-breakfast-overnight-melon-mint-oats.webp",
+      "image_alt": "Diced orange cantaloupe tops a clear jar of chilled overnight oats flecked with chia seeds.",
       "ingredients": ["spearmint", "oats", "oat milk", "chia seed", "cantaloupe", "vanilla"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.75, "unit": "cup", "item": "brewed spearmint tea", "note": "1.5 tsp dried spearmint steeped 5 minutes, strained and cooled" },
@@ -166,6 +176,8 @@
       "cook_minutes": 18,
       "servings": 4,
       "summary": "Beloved Anatolian pantry soup simmering red lentils, tomato, onion, and olive oil, finished with classic fragrant dried spearmint and lemon.",
+      "image": "spearmint/spearmint-lunch-turkish-red-lentil-mint-soup.webp",
+      "image_alt": "Rust orange red lentil and tomato soup fills a stoneware bowl, with fine spearmint flecks visible.",
       "ingredients": ["spearmint", "red lentils", "onion", "tomato", "olive oil", "vegetable broth", "lemon"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1.5, "unit": "tsp", "item": "dried spearmint leaves" },
@@ -198,6 +210,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cooling Turkish yogurt-and-cucumber midday bowl enriched with protein-rich chickpeas, olive oil, lemon, garlic, and fragrant dried spearmint.",
+      "image": "spearmint/spearmint-lunch-cucumber-yogurt-cacik-bowl.webp",
+      "image_alt": "Chickpeas and finely diced cucumber sit in creamy Greek yogurt topped with olive oil and crumbled dried spearmint.",
       "ingredients": ["spearmint", "greek yogurt", "cucumber", "chickpea", "olive oil", "garlic", "lemon"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1, "unit": "tsp", "item": "crumbled dried spearmint" },
@@ -230,6 +244,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Levantine-inspired gluten-free tabbouleh combining fluffy quinoa, diced cucumber, ripe tomatoes, fresh parsley, lemon, olive oil, and spearmint.",
+      "image": "spearmint/spearmint-lunch-quinoa-tabbouleh-spearmint.webp",
+      "image_alt": "A stoneware bowl holds quinoa tabbouleh tossed with finely chopped parsley, diced tomato, cucumber and spearmint.",
       "ingredients": ["spearmint", "quinoa", "parsley", "tomato", "cucumber", "lemon", "olive oil"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1.5, "unit": "tsp", "item": "dried spearmint (or 3 tbsp fresh chopped)" },
@@ -262,6 +278,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Vibrant emerald green soup simmering frozen sweet peas, mild onion, vegetable broth, and aromatic spearmint into a silky dairy-free puree.",
+      "image": "spearmint/spearmint-lunch-sweet-pea-spearmint-soup.webp",
+      "image_alt": "A pale stoneware bowl holds vivid green sweet pea and spearmint soup with a smooth, velvety surface.",
       "ingredients": ["spearmint", "peas", "onion", "vegetable broth", "olive oil", "lemon"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1, "unit": "tsp", "item": "dried spearmint (or 2 tbsp fresh leaves)" },
@@ -293,6 +311,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating sweet-savory midday bowl combining juicy watermelon cubes, tender chickpeas, cucumber, feta, lime, olive oil, and spearmint.",
+      "image": "spearmint/spearmint-lunch-watermelon-chickpea-mint-salad.webp",
+      "image_alt": "Watermelon cubes, diced cucumber and chickpeas are tossed with spearmint and topped with crumbled feta.",
       "ingredients": ["spearmint", "watermelon", "chickpea", "cucumber", "feta", "lime", "olive oil"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1, "unit": "tsp", "item": "dried spearmint (or 2 tbsp fresh leaves)" },
@@ -325,6 +345,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Fragrant North African skillet stew gently simmering chicken thighs with soft dried apricots, chickpeas, cinnamon, lemon, and spearmint over couscous.",
+      "image": "spearmint/spearmint-dinner-moroccan-chicken-apricot-mint.webp",
+      "image_alt": "Tender poached chicken, softened apricot halves and chickpeas sit over fluffy couscous flecked with spearmint.",
       "ingredients": ["spearmint", "chicken", "apricot", "chickpea", "cinnamon", "chicken broth", "lemon"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1.5, "unit": "tsp", "item": "dried spearmint (or 3 tbsp fresh chopped)" },
@@ -357,6 +379,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Juicy baked lean turkey meatballs scented with Greek dried spearmint, garlic, and lemon zest, served over soft spinach orzo with yogurt sauce.",
+      "image": "spearmint/spearmint-dinner-greek-turkey-mint-meatballs.webp",
+      "image_alt": "Golden baked turkey meatballs sit on a bed of whole wheat orzo beside a spoonful of plain yogurt.",
       "ingredients": ["spearmint", "ground turkey", "oats", "egg", "garlic", "lemon", "orzo"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1.5, "unit": "tsp", "item": "dried spearmint leaves" },
@@ -389,6 +413,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky baked salmon fillets plated over bright green sweet-pea and Yukon Gold potato mash perfumed with sweet spearmint and olive oil.",
+      "image": "spearmint/spearmint-dinner-salmon-pea-spearmint-mash.webp",
+      "image_alt": "A flaky baked salmon fillet rests on a mound of bright green pea and potato mash blended with spearmint.",
       "ingredients": ["spearmint", "salmon", "potato", "peas", "olive oil", "lemon"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1, "unit": "tsp", "item": "dried spearmint (or 2 tbsp fresh chopped)" },
@@ -420,6 +446,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Tender halved zucchini roasted soft and filled with savory rice, chickpeas, diced tomatoes, olive oil, garlic, and fragrant dried spearmint.",
+      "image": "spearmint/spearmint-dinner-mediterranean-stuffed-zucchini.webp",
+      "image_alt": "Two tender baked zucchini boats are filled with cooked rice, lightly smashed chickpeas and diced tomato.",
       "ingredients": ["spearmint", "zucchini", "chickpea", "rice", "tomato", "garlic", "olive oil"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1.5, "unit": "tsp", "item": "dried spearmint leaves" },
@@ -452,6 +480,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Meltingly soft diced eggplant and green lentils braised in tomato, garlic, olive oil, and abundant fragrant dried spearmint.",
+      "image": "spearmint/spearmint-dinner-braised-eggplant-lentil-spearmint.webp",
+      "image_alt": "Soft diced eggplant, lentils and cooked tomatoes spooned over tender white rice fill a shallow bowl.",
       "ingredients": ["spearmint", "eggplant", "lentils", "tomato", "garlic", "olive oil", "onion"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1.5, "unit": "tsp", "item": "dried spearmint leaves" },
@@ -484,6 +514,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Wholesome mint-chocolate shake blending chilled brewed spearmint tea, oat milk, creamy avocado, frozen banana, and cocoa powder.",
+      "image": "spearmint/spearmint-smoothie-chocolate-mint-avocado.webp",
+      "image_alt": "A thick, dark cocoa avocado smoothie with strained spearmint tea fills a clear glass on pale stone.",
       "ingredients": ["spearmint", "banana", "avocado", "cocoa powder", "oat milk"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.5, "unit": "cup", "item": "chilled strong brewed spearmint tea", "note": "1.5 tsp dried spearmint steeped 5 minutes and strained" },
@@ -514,6 +546,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Refreshing pink smoothie uniting chilled brewed spearmint tea, Greek yogurt, frozen strawberries, banana, and a drop of honey.",
+      "image": "spearmint/spearmint-smoothie-strawberry-mint-yogurt.webp",
+      "image_alt": "A clear glass holds a thick pink strawberry and Greek yogurt smoothie faintly speckled with strawberry seeds.",
       "ingredients": ["spearmint", "strawberry", "greek yogurt", "banana", "honey"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.75, "unit": "cup", "item": "chilled brewed spearmint tea", "note": "1.5 tsp dried spearmint steeped 5 minutes and strained" },
@@ -544,6 +578,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp green refresher blending chilled brewed spearmint tea, frozen pineapple, cucumber, baby spinach, and lime juice.",
+      "image": "spearmint/spearmint-smoothie-pineapple-cucumber-green.webp",
+      "image_alt": "A clear glass holds an emerald green smoothie blended from pineapple, cucumber, spinach and spearmint tea.",
       "ingredients": ["spearmint", "pineapple", "cucumber", "spinach", "lime"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.75, "unit": "cup", "item": "chilled brewed spearmint tea" },
@@ -574,6 +610,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant antioxidant blend combining chilled brewed spearmint tea, oat milk, frozen blueberries, frozen peaches, and vanilla.",
+      "image": "spearmint/spearmint-smoothie-blueberry-peach-mint.webp",
+      "image_alt": "A clear tumbler holds a deep berry violet blueberry and peach smoothie with a lightly frothed surface.",
       "ingredients": ["spearmint", "blueberry", "peach", "oat milk", "vanilla"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.5, "unit": "cup", "item": "chilled brewed spearmint tea" },
@@ -604,6 +642,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Light, gut-friendly pink smoothie uniting frozen watermelon cubes, plain kefir, lime juice, and chilled brewed spearmint tea.",
+      "image": "spearmint/spearmint-smoothie-watermelon-yogurt-frost.webp",
+      "image_alt": "A clear glass holds an airy coral watermelon and kefir smoothie with a lightly foamy surface.",
       "ingredients": ["spearmint", "watermelon", "kefir", "lime"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.33, "unit": "cup", "item": "chilled strong brewed spearmint tea" },
@@ -633,6 +673,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Caffeine-free Moroccan-inspired patio cooler pouring freshly steeped dried spearmint tea over ice with orange juice, lemon juice, and honey.",
+      "image": "spearmint/spearmint-juice-moroccan-iced-mint-lemon.webp",
+      "image_alt": "Golden orange spearmint and citrus tea fills a tall clear glass with ice cubes.",
       "ingredients": ["spearmint", "orange", "lemon", "honey", "water", "ice"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 2, "unit": "tsp", "item": "dried spearmint leaves" },
@@ -664,6 +706,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crystal-smooth strained watermelon juice brightened with chilled brewed spearmint tea and fresh lime juice over ice.",
+      "image": "spearmint/spearmint-juice-watermelon-mint-lime-cooler.webp",
+      "image_alt": "Clear ice cubes sit in a rosy red strained watermelon and spearmint cooler on pale stone.",
       "ingredients": ["spearmint", "watermelon", "lime", "ice"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.5, "unit": "cup", "item": "chilled strong brewed spearmint tea" },
@@ -693,6 +737,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp bubbly refresher uniting pure pineapple juice, chilled brewed spearmint tea, fresh ginger juice, and plain sparkling water.",
+      "image": "spearmint/spearmint-juice-pineapple-ginger-mint-spritz.webp",
+      "image_alt": "Fine bubbles rise through a tall glass of golden sparkling pineapple, ginger and spearmint tea over ice.",
       "ingredients": ["spearmint", "pineapple", "ginger", "sparkling water", "ice"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.5, "unit": "cup", "item": "chilled brewed spearmint tea" },
@@ -723,6 +769,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean green juice pairing chilled brewed spearmint tea with fresh cucumber juice, unsweetened apple juice, and bright lemon.",
+      "image": "spearmint/spearmint-juice-cucumber-apple-spearmint.webp",
+      "image_alt": "A short clear glass holds cloudy yellow green cucumber, apple and spearmint juice over ice.",
       "ingredients": ["spearmint", "cucumber", "apple", "lemon", "ice"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.5, "unit": "cup", "item": "chilled brewed spearmint tea" },
@@ -753,6 +801,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Soothing caffeine-free evening cooler blending unsweetened tart cherry juice, chilled brewed spearmint tea, and a light squeeze of lime.",
+      "image": "spearmint/spearmint-juice-tart-cherry-spearmint-cooler.webp",
+      "image_alt": "A clear tumbler holds dark ruby tart cherry and spearmint juice poured over visible ice.",
       "ingredients": ["spearmint", "cherry", "lime", "honey", "ice"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.66, "unit": "cup", "item": "chilled brewed spearmint tea" },
@@ -783,6 +833,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp whole-grain toast spread with cool thick labneh, sweet halved grapes, tangy ruby sumac, toasted nigella seeds, cracked black pepper, rubbed spearmint, and extra-virgin olive oil.",
+      "image": "spearmint/spearmint-syn-breakfast-sumac-grape-labneh-toast.webp",
+      "image_alt": "Halved red grapes, ruby sumac, nigella and dried spearmint top thick labneh spread over whole grain toast.",
       "ingredients": ["spearmint", "sumac", "olive oil", "grape", "nigella seed", "black pepper", "greek yogurt", "whole grain bread"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.5, "unit": "tsp", "item": "crumbled dried spearmint (or 1 tbsp fresh chopped)" },
@@ -816,6 +868,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Savory Mediterranean grain breakfast warming cooked pearl barley and finely diced celery stalk in olive oil with toasted cumin, black pepper, fresh cilantro, sweet spearmint, and a soft egg.",
+      "image": "spearmint/spearmint-syn-breakfast-cumin-barley-celery-bowl.webp",
+      "image_alt": "A softly poached egg with a runny yolk crowns barley tossed with diced celery, spearmint and cilantro.",
       "ingredients": ["spearmint", "barley", "cumin", "celery stalk", "cilantro", "olive oil", "black pepper", "egg"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1, "unit": "tbsp", "item": "fresh chopped spearmint (or 1/2 tsp dried)" },
@@ -849,6 +903,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hydrating no-cook fruit-and-protein bowl pairing ripe cantaloupe cubes, juicy sweet orange segments, fresh blueberries, cottage cheese, cinnamon, flaxseed oil, and bright spearmint.",
+      "image": "spearmint/spearmint-syn-breakfast-cantaloupe-orange-flax-bowl.webp",
+      "image_alt": "Cottage cheese sits beside orange segments, cantaloupe and blueberries with a dusting of cinnamon and torn spearmint.",
       "ingredients": ["spearmint", "cantaloupe", "orange", "blueberry", "cinnamon", "flaxseed oil", "cottage cheese"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1, "unit": "tbsp", "item": "fresh spearmint leaves, finely torn (or 1/2 tsp dried)" },
@@ -881,6 +937,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Tender low-heat olive-oil omelet filled with warm flaked cooked salmon, lemony ruby sumac, cracked black pepper, fresh cilantro, and aromatic spearmint.",
+      "image": "spearmint/spearmint-syn-breakfast-salmon-sumac-cilantro-omelet.webp",
+      "image_alt": "A golden folded omelet flecked with herbs reveals pink salmon flakes and dark ruby sumac.",
       "ingredients": ["spearmint", "salmon", "sumac", "cilantro", "olive oil", "black pepper", "egg"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1, "unit": "tbsp", "item": "finely chopped fresh spearmint (or 1/2 tsp dried)" },
@@ -913,6 +971,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Cozy rolled oats simmered in freshly steeped spearmint herbal tea with creamy mashed banana, sweet halved cherries, warm cinnamon, and a silky melt of dark chocolate.",
+      "image": "spearmint/spearmint-syn-breakfast-cherry-banana-chocolate-oats.webp",
+      "image_alt": "Halved dark cherries and melting shreds of dark chocolate dot a bowl of warm creamy banana oats.",
       "ingredients": ["spearmint", "cherry", "banana", "dark chocolate", "cinnamon", "oats", "water"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1, "unit": "tsp", "item": "dried spearmint leaves (or 1 spearmint tea bag)" },
@@ -945,6 +1005,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hearty Levant-inspired tabbouleh bowl combining tender cooked pearl barley, shredded poached chicken, crisp diced celery stalk, fresh cilantro, generous spearmint, tangy sumac, and olive oil.",
+      "image": "spearmint/spearmint-syn-lunch-barley-sumac-chicken-tabbouleh.webp",
+      "image_alt": "Shredded poached chicken, diced celery and chopped herbs are tossed through a pearl barley salad with sumac dressing.",
       "ingredients": ["spearmint", "barley", "sumac", "chicken", "celery stalk", "cilantro", "olive oil", "lemon"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.25, "unit": "cup", "item": "fresh spearmint leaves, chopped (or 1.5 tsp dried)" },
@@ -978,6 +1040,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Inspired by classic Moroccan orange salads, pairing warm cumin-kissed flaked salmon over sweet orange slices, crisp celery stalk, black pepper, extra-virgin olive oil, and torn spearmint.",
+      "image": "spearmint/spearmint-syn-lunch-cumin-salmon-orange-celery-salad.webp",
+      "image_alt": "Flakes of cumin salmon and torn spearmint cover thin orange rounds and sliced celery in a stoneware platter.",
       "ingredients": ["spearmint", "salmon", "cumin", "orange", "celery stalk", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 3, "unit": "tbsp", "item": "fresh spearmint leaves, torn" },
@@ -1010,6 +1074,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp no-cook summer lunch tossing tender chickpeas, sweet cantaloupe cubes, halved grapes, finely diced celery stalk, tangy sumac, fresh spearmint, and fragrant walnut oil.",
+      "image": "spearmint/spearmint-syn-lunch-cantaloupe-grape-walnut-chickpea.webp",
+      "image_alt": "Cantaloupe cubes, chickpeas and halved red grapes are tossed with celery and finely chopped spearmint.",
       "ingredients": ["spearmint", "cantaloupe", "grape", "walnut oil", "sumac", "celery stalk", "chickpeas", "lemon"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 3, "unit": "tbsp", "item": "fresh spearmint leaves, finely chopped" },
@@ -1043,6 +1109,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Restorative Anatolian-inspired soup simmering shredded chicken and sliced celery stalks in golden olive-oil broth with cumin, turmeric, and black pepper, crowned with dried spearmint.",
+      "image": "spearmint/spearmint-syn-lunch-turmeric-cumin-celery-chicken-soup.webp",
+      "image_alt": "Shredded chicken and thin celery crescents sit in golden turmeric broth dotted with dried spearmint and olive oil.",
       "ingredients": ["spearmint", "chicken", "cumin", "turmeric", "celery stalk", "olive oil", "black pepper", "chicken broth"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1, "unit": "tsp", "item": "crumbled dried spearmint (nane)" },
@@ -1076,6 +1144,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Earthy Middle Eastern plant-based plate combining warm pearl barley and tender green lentils tossed with cumin, toasted nigella seeds, olive oil, fresh cilantro, and aromatic spearmint.",
+      "image": "spearmint/spearmint-syn-lunch-barley-cilantro-nigella-lentil.webp",
+      "image_alt": "Warm pearl barley and lentils are tossed with cilantro, dried spearmint and tiny black nigella seeds.",
       "ingredients": ["spearmint", "barley", "cilantro", "nigella seed", "cumin", "olive oil", "lentils"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1, "unit": "tsp", "item": "crumbled dried spearmint (or 2 tbsp fresh chopped)" },
@@ -1108,6 +1178,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Juicy oven-roasted chicken nestled beside sweet bursting red grapes dusted with tangy sumac, warm cumin, olive oil, and black pepper, showered with fresh spearmint leaves.",
+      "image": "spearmint/spearmint-syn-dinner-sumac-grape-roast-chicken.webp",
+      "image_alt": "Sumac roasted chicken is surrounded by burst red grapes and rosy pan juices under a scattering of torn spearmint.",
       "ingredients": ["spearmint", "chicken", "sumac", "grape", "olive oil", "cumin", "black pepper"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 3, "unit": "tbsp", "item": "fresh spearmint leaves, torn" },
@@ -1140,6 +1212,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Golden saffron-infused pearl barley tossed with sweet orange zest, fresh cilantro, and bright spearmint, crowned with tender olive-oil baked salmon fillets.",
+      "image": "spearmint/spearmint-syn-dinner-saffron-barley-baked-salmon.webp",
+      "image_alt": "A flaky baked salmon fillet rests on golden saffron pearl barley flecked with finely chopped spearmint and cilantro.",
       "ingredients": ["spearmint", "salmon", "saffron", "barley", "olive oil", "orange", "cilantro", "water"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 3, "unit": "tbsp", "item": "fresh spearmint leaves, finely chopped" },
@@ -1173,6 +1247,8 @@
       "cook_minutes": 26,
       "servings": 3,
       "summary": "Savory one-pot supper simmering pearl barley, tender diced chicken, sliced celery stalk, warm cumin, olive oil, and black pepper in broth, finished with fragrant chopped spearmint.",
+      "image": "spearmint/spearmint-syn-dinner-cumin-chicken-celery-barley-pilaf.webp",
+      "image_alt": "Tender diced chicken and finely diced celery are folded through warm pearl barley pilaf flecked with chopped spearmint.",
       "ingredients": ["spearmint", "chicken", "cumin", "celery stalk", "barley", "olive oil", "black pepper", "chicken broth"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.25, "unit": "cup", "item": "fresh chopped spearmint (or 1.5 tsp dried)" },
@@ -1206,6 +1282,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Flaky skillet-cooked salmon topped with a luminous 3-minute Persian-inspired relish of warm halved cherries, ruby sumac, extra-virgin olive oil, black pepper, and fresh spearmint.",
+      "image": "spearmint/spearmint-syn-dinner-cherry-sumac-salmon-skillet.webp",
+      "image_alt": "Glossy halved cherries and thin ribbons of spearmint are spooned over a seared salmon fillet.",
       "ingredients": ["spearmint", "salmon", "cherry", "sumac", "olive oil", "black pepper"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 3, "unit": "tbsp", "item": "fresh spearmint leaves, finely ribboned" },
@@ -1237,6 +1315,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Gentle plant-based Mediterranean stew simmering tender chickpeas and sliced celery stalk in olive oil with golden turmeric, cumin, and black pepper, topped with cilantro and warm spearmint oil.",
+      "image": "spearmint/spearmint-syn-dinner-turmeric-cumin-chickpea-stew.webp",
+      "image_alt": "Golden chickpea and celery stew is topped with a glistening drizzle of olive oil and dried spearmint.",
       "ingredients": ["spearmint", "turmeric", "cumin", "celery stalk", "olive oil", "cilantro", "black pepper", "chickpeas", "vegetable broth"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1, "unit": "tsp", "item": "crumbled dried spearmint (plus 1 tbsp fresh if on hand)" },
@@ -1271,6 +1351,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool creamy mint-berry chocolate smoothie blending fresh spearmint leaves, frozen raspberries, ripe banana, finely chopped dark chocolate, flaxseed oil, and oat milk.",
+      "image": "spearmint/spearmint-syn-smoothie-raspberry-banana-dark-chocolate.webp",
+      "image_alt": "A clear glass holds a rosy-brown raspberry and mint smoothie flecked with dark chocolate.",
       "ingredients": ["spearmint", "raspberry", "banana", "dark chocolate", "flaxseed oil", "oat milk"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 8, "unit": "leaves", "item": "fresh sweet spearmint leaves" },
@@ -1302,6 +1384,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cooling coral-orange smoothie blending chilled cantaloupe cubes, freshly squeezed orange juice, mild grated ginger, sweet spearmint leaves, and cold-pressed flaxseed oil.",
+      "image": "spearmint/spearmint-syn-smoothie-cantaloupe-orange-ginger-flax.webp",
+      "image_alt": "A clear glass holds a frosty bright orange cantaloupe and spearmint smoothie with a soft swirl.",
       "ingredients": ["spearmint", "cantaloupe", "orange", "ginger", "flaxseed oil", "ice"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 8, "unit": "leaves", "item": "fresh spearmint leaves" },
@@ -1333,6 +1417,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing violet probiotic smoothie whirling wild blueberries, ripe banana, fresh spearmint leaves, grated ginger, flaxseed oil, and tangy plain kefir.",
+      "image": "spearmint/spearmint-syn-smoothie-blueberry-banana-ginger-kefir.webp",
+      "image_alt": "A clear glass holds a deep violet blueberry and spearmint smoothie with a frothy top.",
       "ingredients": ["spearmint", "blueberry", "banana", "ginger", "flaxseed oil", "kefir"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 8, "unit": "leaves", "item": "fresh spearmint leaves" },
@@ -1364,6 +1450,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool coffeehouse-style morning blend combining chilled brewed coffee, frozen dark sweet cherries, ripe banana, shaved dark chocolate, milk, and fresh sweet spearmint.",
+      "image": "spearmint/spearmint-syn-smoothie-cherry-dark-chocolate-coffee.webp",
+      "image_alt": "A clear glass holds a creamy mocha and cherry smoothie dotted with fine dark chocolate flecks.",
       "ingredients": ["spearmint", "cherry", "coffee", "dark chocolate", "banana", "milk"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 6, "unit": "leaves", "item": "fresh spearmint leaves" },
@@ -1395,6 +1483,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Calming twin-herb berry frost uniting chilled spearmint and lemon balm herbal tea with frozen purple grapes, tangy raspberries, and creamy ripe banana.",
+      "image": "spearmint/spearmint-syn-smoothie-grape-raspberry-lemon-balm.webp",
+      "image_alt": "A clear glass holds a thick deep ruby grape, raspberry, and spearmint smoothie.",
       "ingredients": ["spearmint", "grape", "raspberry", "lemon balm", "banana", "water"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 1, "unit": "tsp", "item": "dried spearmint leaves (or 6 fresh leaves)" },
@@ -1426,6 +1516,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp spa-style garden press blending sweet cantaloupe, crisp celery stalk, fresh spearmint leaves, mild ginger, and sweet orange juice, strained crystal-smooth over ice.",
+      "image": "spearmint/spearmint-syn-juice-celery-cantaloupe-ginger.webp",
+      "image_alt": "A clear glass holds golden cantaloupe, celery, and spearmint juice poured over ice.",
       "ingredients": ["spearmint", "celery stalk", "cantaloupe", "ginger", "orange", "ice"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 8, "unit": "leaves", "item": "fresh spearmint leaves" },
@@ -1457,6 +1549,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "North African-inspired chilled iced tea steeping mild black tea with abundant spearmint and calming lemon balm, poured over ice with freshly squeezed sweet orange juice.",
+      "image": "spearmint/spearmint-syn-juice-black-tea-orange-lemon-balm.webp",
+      "image_alt": "A tall clear glass holds amber spearmint and black tea with orange juice and ice.",
       "ingredients": ["spearmint", "black tea", "orange", "lemon balm", "water", "ice"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 10, "unit": "leaves", "item": "fresh spearmint leaves (or 1 tsp dried)" },
@@ -1488,6 +1582,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sparkling emerald botanical press blending crisp celery stalk, sweet basil, and fresh spearmint with chilled white grape juice, strained cleanly and topped with bubbles.",
+      "image": "spearmint/spearmint-syn-juice-grape-celery-basil.webp",
+      "image_alt": "A tall clear glass holds an emerald grape and spearmint spritz with ice and fine bubbles.",
       "ingredients": ["spearmint", "grape", "celery stalk", "basil", "sparkling water", "ice"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 6, "unit": "leaves", "item": "fresh spearmint leaves" },
@@ -1519,6 +1615,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Jewel-red refresher layering strained crushed raspberries and freshly squeezed orange juice with a lively chilled infusion of spearmint leaves and fresh ginger coins.",
+      "image": "spearmint/spearmint-syn-juice-raspberry-orange-ginger.webp",
+      "image_alt": "A clear glass holds bright ruby raspberry and orange spearmint juice poured over ice.",
       "ingredients": ["spearmint", "raspberry", "orange", "ginger", "water", "ice"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 8, "unit": "leaves", "item": "fresh spearmint leaves (or 1 tsp dried)" },
@@ -1550,6 +1648,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Soothing twilight tonic uniting pure tart cherry juice and sweet red grape juice with a fragrant chilled steep of dried spearmint and calming lemon balm.",
+      "image": "spearmint/spearmint-syn-juice-cherry-grape-lemon-balm.webp",
+      "image_alt": "A clear glass holds a dark ruby tart cherry and spearmint tonic over ice.",
       "ingredients": ["spearmint", "cherry", "grape", "lemon balm", "water", "ice"],
       "ingredient_details": [
         { "key": "spearmint", "amount": 0.75, "unit": "tsp", "item": "dried spearmint (or 6 fresh leaves)" },

@@ -11,6 +11,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Cloud-soft scrambled eggs scented delicately with scallions, light rice bran oil, toasted sesame oil, and a bright citrusy pinch of toasted ground Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-breakfast-scallion-egg-scramble.webp",
+      "image_alt": "Soft scrambled eggs are topped with sliced scallions, toasted sesame oil, and finely ground Sichuan pepper.",
       "ingredients": [
         "sichuan pepper",
         "egg",
@@ -79,6 +81,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Soothing silky rice porridge simmered in savory broth with fresh ginger, topped with scallions, sesame oil, and citrusy toasted ground Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-breakfast-ginger-congee.webp",
+      "image_alt": "Silky rice congee is topped with sliced scallions and finely ground Sichuan pepper.",
       "ingredients": [
         "sichuan pepper",
         "rice",
@@ -156,6 +160,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Pastry-chef inspired soft diced pears gently simmered with honey, orange zest, and a subtle floral pinch of toasted ground Sichuan pepper over yogurt.",
+      "image": "sichuan-pepper/sichuan-pepper-breakfast-poached-pear-honey-yogurt.webp",
+      "image_alt": "Soft stewed pears and their golden orange juices are spooned over Greek yogurt.",
       "ingredients": [
         "sichuan pepper",
         "pear",
@@ -226,6 +232,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Warm whole-grain toast spread with cool mashed avocado, fresh lime juice, toasted sesame seeds, and a floral citrus pinch of Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-breakfast-avocado-citrus-toast.webp",
+      "image_alt": "Mashed avocado covers a slice of whole grain toast with toasted sesame seeds and ground Sichuan pepper.",
       "ingredients": [
         "sichuan pepper",
         "avocado",
@@ -303,6 +311,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp whole-grain toast layered with cool ricotta, sweet sliced strawberries, and honey whisked with a tiny lemon-floral pinch of toasted Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-breakfast-strawberry-ricotta-toast.webp",
+      "image_alt": "Sliced strawberries sit on whipped ricotta toast with a glossy drizzle of pepper-infused honey.",
       "ingredients": [
         "sichuan pepper",
         "whole grain bread",
@@ -373,6 +383,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Nutty chilled buckwheat noodles tossed with crisp cucumber, shelled edamame, sesame-soy-vinegar dressing, and aromatic toasted ground Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-lunch-chilled-sesame-soba-noodles.webp",
+      "image_alt": "Chilled buckwheat soba is tossed with sliced cucumber and shelled edamame in a glossy sesame dressing.",
       "ingredients": [
         "sichuan pepper",
         "soba noodles",
@@ -456,6 +468,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool custard-soft silken tofu and diced cucumber plated over warm rice with ginger, soy sauce, rice vinegar, sesame oil, and toasted Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-lunch-smashed-cucumber-tofu-bowl.webp",
+      "image_alt": "Silken tofu and diced cucumber sit over warm rice with a glossy Sichuan pepper dressing.",
       "ingredients": [
         "sichuan pepper",
         "tofu",
@@ -539,6 +553,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Shredded poached chicken, tender shredded Napa cabbage, and sweet mandarin segments tossed in sesame-lime dressing scented with toasted Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-lunch-poached-chicken-ginger-salad.webp",
+      "image_alt": "Poached chicken, shredded Napa cabbage, and mandarin segments are tossed in sesame dressing.",
       "ingredients": [
         "sichuan pepper",
         "chicken",
@@ -621,6 +637,8 @@
       "cook_minutes": 11,
       "servings": 2,
       "summary": "Clear, soothing plant-based broth simmering shiitake mushrooms, baby bok choy, ginger, thin rice noodles, and fragrant toasted Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-lunch-mushroom-bok-choy-broth.webp",
+      "image_alt": "Thin rice noodles, shiitake mushrooms, and baby bok choy sit in a clear golden broth.",
       "ingredients": [
         "sichuan pepper",
         "mushroom",
@@ -703,6 +721,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Caramelized sweet carrots roasted with olive oil, honey, and toasted ground Sichuan pepper over fluffy quinoa, chickpeas, and baby spinach.",
+      "image": "sichuan-pepper/sichuan-pepper-lunch-roasted-carrot-citrus-quinoa.webp",
+      "image_alt": "Glazed roasted carrots sit over quinoa, chickpeas, and baby spinach in a shallow bowl.",
       "ingredients": [
         "sichuan pepper",
         "carrot",
@@ -788,6 +808,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist baked salmon fillets glazed with sweet orange juice, soy sauce, honey, grated ginger, and floral toasted ground Sichuan pepper alongside broccoli.",
+      "image": "sichuan-pepper/sichuan-pepper-dinner-honey-citrus-baked-salmon.webp",
+      "image_alt": "Orange and ginger glazed baked salmon shares a plate with tender broccoli florets.",
       "ingredients": [
         "sichuan pepper",
         "salmon",
@@ -873,6 +895,8 @@
       "cook_minutes": 14,
       "servings": 3,
       "summary": "Gentle twist on classic Sichuan green beans and chicken—using aromatic toasted ground Sichuan pepper, garlic, ginger, and light soy glaze without hot chiles.",
+      "image": "sichuan-pepper/sichuan-pepper-dinner-mild-chicken-green-bean-skillet.webp",
+      "image_alt": "Chicken pieces and green beans are tossed in a glossy ginger and soy-honey sauce.",
       "ingredients": [
         "sichuan pepper",
         "chicken",
@@ -959,6 +983,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Comforting chile-free homage to Sichuan braised tofu: silky soft tofu and finely diced mushrooms simmered in savory ginger-miso-soy broth scented with toasted Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-dinner-gentle-mushroom-tofu-braise.webp",
+      "image_alt": "Soft tofu and finely diced mushrooms sit over rice with scallions and ground Sichuan pepper.",
       "ingredients": [
         "sichuan pepper",
         "tofu",
@@ -1043,6 +1069,8 @@
       "cook_minutes": 12,
       "servings": 3,
       "summary": "Tender thin-sliced pork tenderloin, baby bok choy, and springy rice noodles tossed in a bright mild soy-sesame sauce finished with toasted Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-dinner-seared-pork-bok-choy-noodles.webp",
+      "image_alt": "Thin slices of pork tenderloin and baby bok choy are tossed with glossy rice noodles.",
       "ingredients": [
         "sichuan pepper",
         "pork tenderloin",
@@ -1129,6 +1157,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Melt-in-your-mouth cod fillets poached gently in light ginger-orange broth with baby spinach and a sparkling finish of toasted ground Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-dinner-poached-cod-citrus-sichuan.webp",
+      "image_alt": "Flaky cod rests over rice and wilted spinach in golden ginger-orange broth with ground Sichuan pepper.",
       "ingredients": [
         "sichuan pepper",
         "cod",
@@ -1212,6 +1242,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny citrus-floral smoothie blending frozen sweet mango, fresh orange juice, plain Greek yogurt, banana, and a tiny toasted pinch of Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-smoothie-mango-citrus-tingle.webp",
+      "image_alt": "A clear glass holds a thick golden mango and orange smoothie with a gentle swirl.",
       "ingredients": [
         "sichuan pepper",
         "mango",
@@ -1280,6 +1312,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Artisan patisserie-inspired berry shake combining frozen strawberries, plain Greek yogurt, milk, vanilla, honey, and a delicate citrus-floral pinch of Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-smoothie-strawberry-floral-yogurt.webp",
+      "image_alt": "A clear glass holds a pale pink strawberry and vanilla yogurt smoothie with fine froth.",
       "ingredients": [
         "sichuan pepper",
         "strawberry",
@@ -1355,6 +1389,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp dairy-free tropical refresher blending frozen pineapple, banana, coconut water, fresh lime, ginger, and a tiny floral pinch of toasted Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-smoothie-pineapple-ginger-lime.webp",
+      "image_alt": "A clear glass holds bright yellow pineapple and ginger smoothie with a lightly foamed top.",
       "ingredients": [
         "sichuan pepper",
         "pineapple",
@@ -1430,6 +1466,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety dairy-free orchard smoothie combining peeled ripe pear, rolled oats, oat milk, lemon zest, honey, and a delicate pinch of toasted Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-smoothie-pear-oat-citrus.webp",
+      "image_alt": "A clear glass holds a creamy pale beige pear and oat smoothie with fine bubbles.",
       "ingredients": [
         "sichuan pepper",
         "pear",
@@ -1506,6 +1544,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Chocolatier-inspired smoothie blending frozen banana, unsweetened cocoa powder, oat milk, fresh orange zest, and a subtle whisper of toasted Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-smoothie-dark-cocoa-orange-shake.webp",
+      "image_alt": "A clear glass holds a thick cocoa and orange shake with a glossy swirled surface.",
       "ingredients": [
         "sichuan pepper",
         "cocoa powder",
@@ -1575,6 +1615,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp citrus mocktail layering freshly squeezed sweet orange juice, a clear strained toasted Sichuan pepper infusion, and plain sparkling water.",
+      "image": "sichuan-pepper/sichuan-pepper-juice-sparkling-orange-botanical.webp",
+      "image_alt": "A clear glass holds sparkling orange juice and Sichuan pepper infusion over visible ice.",
       "ingredients": [
         "sichuan pepper",
         "orange",
@@ -1644,6 +1686,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Ultra-clean garden refresher combining fresh pressed cucumber juice, bright lime, honey, and chilled strained toasted Sichuan pepper infusion.",
+      "image": "sichuan-pepper/sichuan-pepper-juice-cucumber-lime-botanical.webp",
+      "image_alt": "A clear glass holds pale green cucumber and lime juice with visible ice.",
       "ingredients": [
         "sichuan pepper",
         "cucumber",
@@ -1720,6 +1764,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Lively golden press uniting 100% pure pineapple juice, freshly squeezed ginger juice, lime, and a chilled clear toasted Sichuan pepper infusion.",
+      "image": "sichuan-pepper/sichuan-pepper-juice-pineapple-ginger-sichuan.webp",
+      "image_alt": "A clear glass holds golden pineapple and ginger juice poured over visible ice.",
       "ingredients": [
         "sichuan pepper",
         "pineapple",
@@ -1796,6 +1842,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Gentle pure pear juice brightened with fresh lemon and a clear strained infusion of lightly toasted Sichuan peppercorn husks.",
+      "image": "sichuan-pepper/sichuan-pepper-juice-pear-lemon-sichuan-press.webp",
+      "image_alt": "A clear glass holds pale golden pear and lemon juice over visible ice.",
       "ingredients": [
         "sichuan pepper",
         "pear",
@@ -1865,6 +1913,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Jewel-red alcohol-free aperitif uniting 100% tart cherry juice, a clear strained toasted Sichuan pepper infusion, honey, and bubbly sparkling water.",
+      "image": "sichuan-pepper/sichuan-pepper-juice-tart-cherry-citrus-spritz.webp",
+      "image_alt": "A clear glass holds a sparkling ruby tart cherry tonic with ice and rising bubbles.",
       "ingredients": [
         "sichuan pepper",
         "cherry",
@@ -1941,6 +1991,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Soothing morning congee simmering quick pearl barley and finely diced celery stalk with grated ginger, a mild floral pinch of toasted Sichuan pepper, cilantro, and sesame oil.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-breakfast-sichuan-barley-ginger-celery-savory-congee.webp",
+      "image_alt": "Creamy barley congee and diced celery are topped with cilantro and a toasted sesame oil drizzle.",
       "ingredients": [
         "sichuan pepper",
         "barley",
@@ -2025,6 +2077,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Custard-soft morning eggs gently cooked in rice bran oil with flaky salmon, grated ginger, ribboned fresh shiso, and a floral dusting of toasted Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-breakfast-sichuan-salmon-shiso-rice-bran-soft-eggs.webp",
+      "image_alt": "Soft scrambled eggs are folded with flaked salmon and shiso and dusted with Sichuan pepper.",
       "ingredients": [
         "sichuan pepper",
         "salmon",
@@ -2102,6 +2156,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Velvety rolled oats simmered with mashed banana and orange zest, swirled with 70% dark chocolate, a subtle floral pinch of Sichuan pepper, and walnut oil.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-breakfast-sichuan-orange-dark-choc-banana-oats.webp",
+      "image_alt": "A bowl of creamy chocolate banana oats is finished with a thin golden walnut oil drizzle.",
       "ingredients": [
         "sichuan pepper",
         "dark chocolate",
@@ -2186,6 +2242,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Thick creamy Greek yogurt topped with quartered dark cherries, ground cinnamon, a tiny floral whisper of toasted Sichuan pepper, and fruity olive oil.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-breakfast-sichuan-cherry-cinnamon-yogurt-bowl.webp",
+      "image_alt": "Quartered dark cherries top Greek yogurt with orange zest, cinnamon, and a fine drizzle of olive oil.",
       "ingredients": [
         "sichuan pepper",
         "cherry",
@@ -2262,6 +2320,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Gentle savory morning rice bowl warming shredded poached chicken and finely diced celery stalk in broth with grated ginger, mild Sichuan pepper, cilantro, and sesame oil.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-breakfast-sichuan-chicken-celery-cilantro-rice-bowl.webp",
+      "image_alt": "Shredded chicken and finely diced celery top soft rice with fresh cilantro and toasted sesame oil.",
       "ingredients": [
         "sichuan pepper",
         "chicken",
@@ -2345,6 +2405,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Silky cooled soba noodles dressed in toasted sesame oil, fresh orange juice, grated ginger, and floral toasted Sichuan pepper with chicken, celery, and cilantro.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-lunch-sichuan-chicken-celery-sesame-soba-bowl.webp",
+      "image_alt": "Chilled soba is tossed with shredded poached chicken, shaved celery, and fresh cilantro.",
       "ingredients": [
         "sichuan pepper",
         "chicken",
@@ -2436,6 +2498,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvet chilled silken tofu spooned with a gentle aromatic dressing of toasted sesame oil, grated fresh ginger, finely ground Sichuan pepper, celery, and fresh shiso.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-lunch-sichuan-silken-tofu-ginger-shiso-plate.webp",
+      "image_alt": "Chilled silken tofu is topped with finely minced celery, shiso ribbons, and sesame dressing.",
       "ingredients": [
         "sichuan pepper",
         "ginger",
@@ -2513,6 +2577,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Moist baked salmon gently perfumed with finely ground Sichuan pepper, crushed fennel seed, fresh orange juice, and rice bran oil over thinly sliced celery.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-lunch-sichuan-salmon-orange-fennel-rice-bran-plate.webp",
+      "image_alt": "Baked salmon with a fine spice crust rests over sliced celery and sweet orange segments.",
       "ingredients": [
         "sichuan pepper",
         "salmon",
@@ -2590,6 +2656,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright summer-style lunch tossing soft chickpeas, sweet cantaloupe, raspberries, fresh spearmint, and sunflower oil with a tiny floral pinch of Sichuan pepper.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-lunch-sichuan-cantaloupe-raspberry-spearmint-salad.webp",
+      "image_alt": "Cantaloupe cubes, raspberries, and chickpeas are tossed with fresh spearmint.",
       "ingredients": [
         "sichuan pepper",
         "cantaloupe",
@@ -2673,6 +2741,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Cozy grain lunch simmering small-diced butternut squash with ground cumin, grated ginger, and mild Sichuan pepper folded into warm barley with cilantro and olive oil.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-lunch-sichuan-barley-cumin-butternut-warm-bowl.webp",
+      "image_alt": "Diced butternut squash is folded into warm pearl barley with chopped cilantro.",
       "ingredients": [
         "sichuan pepper",
         "barley",
@@ -2762,6 +2832,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender diced chicken gently simmered in fresh orange juice with grated ginger, a floral pinch of Sichuan pepper, thinly sliced celery stalk, cilantro, and rice bran oil.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-dinner-sichuan-chicken-orange-ginger-rice-bran-skillet.webp",
+      "image_alt": "Citrus-glazed chicken and sliced celery sit over rice with fresh orange zest and cilantro.",
       "ingredients": [
         "sichuan pepper",
         "chicken",
@@ -2852,6 +2924,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Moist salmon fillets gently poached in mild black tea infused with grated ginger, a gentle pinch of Sichuan pepper, celery stalk, shiso, and toasted sesame oil.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-dinner-sichuan-salmon-black-tea-shiso-poach.webp",
+      "image_alt": "Poached salmon sits in amber black tea broth with tender celery and thin shiso ribbons.",
       "ingredients": [
         "sichuan pepper",
         "salmon",
@@ -2936,6 +3010,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender ground turkey simmered with halved dark cherries, cinnamon, a touch of 70% dark chocolate, a subtle floral pinch of Sichuan pepper, and sunflower oil.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-dinner-sichuan-turkey-dark-choc-cherry-skillet.webp",
+      "image_alt": "Ground turkey and dark cherries in a glossy cacao sauce sit over warm barley.",
       "ingredients": [
         "sichuan pepper",
         "cherry",
@@ -3020,6 +3096,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Flaky white cod gently poached in light broth perfumed with crushed fennel seed, a hint of anise seed, grated ginger, mild Sichuan pepper, and sesame oil.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-dinner-sichuan-cod-fennel-anise-broth.webp",
+      "image_alt": "A flaky ivory cod fillet sits in golden fennel and anise broth with toasted sesame oil.",
       "ingredients": [
         "sichuan pepper",
         "fennel seed",
@@ -3102,6 +3180,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Smooth comforting red lentils and soft cubed tofu gently spiced with golden turmeric, grated ginger, a floral whisper of Sichuan pepper, celery stalk, cilantro, and rice bran oil.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-dinner-sichuan-tofu-celery-turmeric-lentils.webp",
+      "image_alt": "Soft tofu cubes and diced celery sit in golden red lentils topped with cilantro.",
       "ingredients": [
         "sichuan pepper",
         "turmeric",
@@ -3201,6 +3281,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright silky smoothie blending peeled sweet orange, frozen banana, grated ginger, a tiny floral pinch of toasted Sichuan pepper, oat milk, and flaxseed oil.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-smoothie-sichuan-orange-banana-ginger-flax-smoothie.webp",
+      "image_alt": "A clear glass holds a silky golden orange and banana smoothie with tiny spice flecks.",
       "ingredients": [
         "sichuan pepper",
         "orange",
@@ -3276,6 +3358,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety confectioner-style shake blending frozen raspberries, finely chopped 70% dark chocolate, a subtle floral pinch of Sichuan pepper, milk, and walnut oil.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-smoothie-sichuan-dark-choc-raspberry-walnut-smoothie.webp",
+      "image_alt": "A clear glass holds a rich red raspberry and dark chocolate smoothie with fine froth.",
       "ingredients": [
         "sichuan pepper",
         "dark chocolate",
@@ -3346,6 +3430,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Smooth violet shake pairing wild blueberries, fragrant fresh shiso leaves, chilled soft cooked barley, a tiny whisper of Sichuan pepper, and rice bran oil.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-smoothie-sichuan-blueberry-shiso-barley-smoothie.webp",
+      "image_alt": "A clear glass holds a thick violet blueberry and barley smoothie with fine berry flecks.",
       "ingredients": [
         "sichuan pepper",
         "blueberry",
@@ -3421,6 +3507,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing golden melon shake blending ripe cantaloupe, cooling spearmint, Greek yogurt, a tiny citrusy pinch of Sichuan pepper, and mild olive oil.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-smoothie-sichuan-cantaloupe-spearmint-yogurt-smoothie.webp",
+      "image_alt": "A clear glass holds a creamy golden cantaloupe and spearmint smoothie with tiny green flecks.",
       "ingredients": [
         "sichuan pepper",
         "cantaloupe",
@@ -3496,6 +3584,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety chilled mocha-cherry blend uniting cooled coffee, frozen dark cherries, cinnamon, a tiny floral pinch of Sichuan pepper, and pumpkin seed oil.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-smoothie-sichuan-cherry-coffee-cinnamon-smoothie.webp",
+      "image_alt": "A clear glass holds a thick cocoa-red dark cherry and coffee shake with fine bubbles.",
       "ingredients": [
         "sichuan pepper",
         "cherry",
@@ -3571,6 +3661,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Crisp golden citrus tonic steeping a few whole Sichuan peppercorns gently in hot water, chilled and blended with fresh orange juice, ginger, and shiso.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-juice-sichuan-orange-ginger-shiso-press.webp",
+      "image_alt": "A clear glass holds smooth golden orange, ginger, and shiso juice.",
       "ingredients": [
         "sichuan pepper",
         "orange",
@@ -3634,6 +3726,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Lively ruby pressed juice combining mild chilled Sichuan pepper infusion with fresh raspberries, sweet red grapes, and cooling spearmint.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-juice-sichuan-raspberry-grape-spearmint-press.webp",
+      "image_alt": "A clear glass holds smooth ruby raspberry and red grape juice with a thin foamy rim.",
       "ingredients": [
         "sichuan pepper",
         "raspberry",
@@ -3697,6 +3791,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Hydrating pale-gold cooler combining light chilled Sichuan pepper tea, ripe cantaloupe, celery stalk, and fresh sweet basil leaves.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-juice-sichuan-cantaloupe-celery-basil-cooler.webp",
+      "image_alt": "A clear glass holds silky pale gold cantaloupe and celery press with fine froth.",
       "ingredients": [
         "sichuan pepper",
         "cantaloupe",
@@ -3761,6 +3857,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Fragrant ruby iced tea infusing mild black tea with whole Sichuan peppercorns and cinnamon, mixed with strained sweet dark cherries.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-juice-sichuan-black-tea-cherry-cinnamon-iced.webp",
+      "image_alt": "A clear glass holds smooth ruby dark cherry and spiced black tea press.",
       "ingredients": [
         "sichuan pepper",
         "black tea",
@@ -3831,6 +3929,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Velvet purple press uniting chilled strained barley water, mild Sichuan pepper infusion, fresh blueberries, and calming lemon balm leaves.",
+      "image": "sichuan-pepper/sichuan-pepper-syn-juice-sichuan-barley-water-blueberry-lemon-balm.webp",
+      "image_alt": "A clear glass holds a deep purple blueberry and barley water press with fine froth.",
       "ingredients": [
         "sichuan pepper",
         "barley",

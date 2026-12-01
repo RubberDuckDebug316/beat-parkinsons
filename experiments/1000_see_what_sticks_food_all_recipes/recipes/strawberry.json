@@ -11,6 +11,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Velvety stovetop rolled oats crowned with lemon-macerated strawberries, smooth almond butter ribbons, chia seeds, and cold-pressed flaxseed oil.",
+      "image": "strawberry/strawberry-breakfast-macerated-almond-butter-oats.webp",
+      "image_alt": "Lemon-macerated strawberry slices and a swirl of almond butter top creamy rolled oats flecked with chia seeds.",
       "ingredients": [
         "strawberry",
         "oats",
@@ -104,6 +106,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Nutty buckwheat groats simmered soft in oat milk and swirled with jammy warm strawberries, Ceylon cinnamon, chopped dates, and toasted walnuts.",
+      "image": "strawberry/strawberry-breakfast-buckwheat-cinnamon-walnut-porridge.webp",
+      "image_alt": "Jammy strawberry halves nestle into warm buckwheat porridge topped with finely crushed toasted walnuts.",
       "ingredients": [
         "strawberry",
         "buckwheat groats",
@@ -192,6 +196,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Layers of cool unsweetened probiotic yogurt, sweet strawberries ribboned with garden basil, toasted oats, crushed pistachios, and a bright orange zest lift.",
+      "image": "strawberry/strawberry-breakfast-basil-pistachio-yogurt-parfait.webp",
+      "image_alt": "Quartered strawberries, snipped basil, toasted oats, and chopped pistachios are layered with creamy yogurt in a stoneware bowl.",
       "ingredients": [
         "strawberry",
         "yogurt",
@@ -280,6 +286,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Hearty toasted rye bread spread thick with lemony avocado, layered with sweet sliced strawberries, toasted pumpkin seeds, and aromatic black pepper.",
+      "image": "strawberry/strawberry-breakfast-rye-avocado-strawberry-toast.webp",
+      "image_alt": "Avocado mash and shingled strawberry slices top rye toast scattered with pepitas, snipped mint, and black pepper.",
       "ingredients": [
         "strawberry",
         "rye bread",
@@ -374,6 +382,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Tender, naturally egg-free oat and mashed banana griddle cakes topped with a quick five-minute skillet compote of strawberries, fresh ginger, and chia seeds.",
+      "image": "strawberry/strawberry-breakfast-banana-oat-ginger-compote-cakes.webp",
+      "image_alt": "Glossy ginger-strawberry compote is spooned over a stack of small golden banana-oat griddle cakes.",
       "ingredients": [
         "strawberry",
         "oats",
@@ -471,6 +481,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Make-ahead creamy chia pudding steeped with caffeine-free red rooibos tea, folded with crushed strawberries, sweet banana, and crunchy toasted pecans.",
+      "image": "strawberry/strawberry-breakfast-rooibos-chia-pecan-pudding.webp",
+      "image_alt": "Diced strawberries and finely chopped pecans top a glass jar of pink, rooibos-infused strawberry chia pudding.",
       "ingredients": [
         "strawberry",
         "rooibos",
@@ -559,6 +571,8 @@
       "cook_minutes": 25,
       "servings": 2,
       "summary": "Chewy-tender simmered barley finished with sweet oven-roasted strawberries, bright orange zest, fennel seed whisper, and fragrant walnut oil.",
+      "image": "strawberry/strawberry-breakfast-barley-orange-walnut-oil-bowl.webp",
+      "image_alt": "Syrupy roasted strawberry halves top warm pearl barley with sliced toasted almonds and fine strands of orange zest.",
       "ingredients": [
         "strawberry",
         "barley",
@@ -647,6 +661,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Spoon-thick chilled breakfast mousse blending soaked oats, dark chocolate, Medjool dates, and oat milk under a bright ruby crown of fresh strawberries.",
+      "image": "strawberry/strawberry-breakfast-dark-chocolate-date-oat-mousse.webp",
+      "image_alt": "Diced strawberries, grated dark chocolate, and minced walnuts top a bowl of thick chilled chocolate oat mousse.",
       "ingredients": [
         "strawberry",
         "dark chocolate",
@@ -735,6 +751,8 @@
       "cook_minutes": 35,
       "servings": 2,
       "summary": "Caramelized baked sweet potato halves split open and filled with cool cinnamon plain yogurt, diced strawberries, toasted sesame seeds, and pumpkin seeds.",
+      "image": "strawberry/strawberry-breakfast-sweet-potato-cinnamon-strawberry-boats.webp",
+      "image_alt": "A split baked sweet potato holds strawberry cinnamon yogurt with more diced berries, sesame seeds, and pepitas.",
       "ingredients": [
         "strawberry",
         "sweet potato",
@@ -821,6 +839,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Warm cinnamon-sauteed apple and strawberry compote scattered with crunchy toasted buckwheat groats, toasted almonds, and cold-pressed flaxseed oil.",
+      "image": "strawberry/strawberry-breakfast-apple-strawberry-buckwheat-bowl.webp",
+      "image_alt": "Soft apple slices and glossy strawberry halves are scattered with toasted buckwheat groats and sliced almonds.",
       "ingredients": [
         "strawberry",
         "apple",
@@ -915,6 +935,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp wild arugula tossed with sweet sliced strawberries, creamy avocado cubes, toasted walnuts, lemon-olive oil vinaigrette, and cracked black pepper.",
+      "image": "strawberry/strawberry-lunch-arugula-walnut-avocado-salad.webp",
+      "image_alt": "Baby arugula is topped with sliced strawberries, avocado cubes, and broken toasted walnuts in a lemon vinaigrette.",
       "ingredients": [
         "strawberry",
         "arugula",
@@ -1003,6 +1025,8 @@
       "cook_minutes": 0,
       "servings": 3,
       "summary": "Silky chilled summer soup blending sun-ripened strawberries, sweet tomatoes, crisp cucumber, red bell pepper, fresh basil, and rich extra-virgin olive oil.",
+      "image": "strawberry/strawberry-lunch-chilled-strawberry-tomato-gazpacho.webp",
+      "image_alt": "Torn basil and a swirl of olive oil top a bowl of smooth coral strawberry and tomato gazpacho.",
       "ingredients": [
         "strawberry",
         "tomato",
@@ -1100,6 +1124,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Earth-meets-ruby lunch bowl pairing warm cooked barley, cumin-scented chickpeas, tender vacuum-packed beetroot, fresh strawberries, and lemon-olive oil.",
+      "image": "strawberry/strawberry-lunch-chickpea-beetroot-barley-bowl.webp",
+      "image_alt": "Warm pearl barley sits beside spiced chickpeas and diced beetroot topped with strawberry quarters and snipped cilantro.",
       "ingredients": [
         "strawberry",
         "chickpeas",
@@ -1196,6 +1222,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crunchy hearts of romaine tossed with fresh strawberries, jewel-like pomegranate arils, toasted sliced almonds, garden spearmint, and nutty walnut oil.",
+      "image": "strawberry/strawberry-lunch-romaine-almond-mint-pomegranate-salad.webp",
+      "image_alt": "Crisp chopped romaine is topped with strawberry slices, pomegranate arils, and toasted almonds, with snipped spearmint throughout.",
       "ingredients": [
         "strawberry",
         "romaine lettuce",
@@ -1290,6 +1318,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Savory-bright open-faced lunches on hearty rye bread layered with creamy olive-oil chickpea smash, fresh thyme, sweet strawberries, and arugula.",
+      "image": "strawberry/strawberry-lunch-rye-chickpea-thyme-tartines.webp",
+      "image_alt": "Two rye tartines hold a thick lemon-thyme chickpea spread, baby arugula, and shingled strawberry slices.",
       "ingredients": [
         "strawberry",
         "rye bread",
@@ -1384,6 +1414,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Nourishing grain bowl combining roasted sweet potato cubes, tender olive-oil-massaged kale, warm brown rice, fresh strawberries, and ginger-sesame drizzle.",
+      "image": "strawberry/strawberry-lunch-sweet-potato-kale-brown-rice-bowl.webp",
+      "image_alt": "Warm brown rice, massaged kale, roasted sweet potato cubes, and strawberry halves share a bowl scattered with sesame seeds.",
       "ingredients": [
         "strawberry",
         "sweet potato",
@@ -1478,6 +1510,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant no-cook salad of shaved sweet carrots, crisp cucumber coins, juicy strawberries, aromatic crushed fennel seed, roasted pistachios, and orange-olive vinaigrette.",
+      "image": "strawberry/strawberry-lunch-carrot-cucumber-pistachio-crunch-salad.webp",
+      "image_alt": "Carrot ribbons, cucumber rounds, and strawberry quarters fill a salad bowl topped with chopped pistachios and torn basil.",
       "ingredients": [
         "strawberry",
         "carrot",
@@ -1576,6 +1610,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Tender warm herb-seared chicken strips layered over crisp arugula, cool cucumber, sweet strawberries, pumpkin seeds, and oregano-kissed olive oil.",
+      "image": "strawberry/strawberry-lunch-chicken-arugula-cucumber-bowl.webp",
+      "image_alt": "Herb-seared chicken strips and toasted pepitas top baby arugula with diced cucumber and sliced strawberries.",
       "ingredients": [
         "strawberry",
         "chicken",
@@ -1669,6 +1705,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Zesty chopped strawberry, creamy avocado, sweet red bell pepper, and fresh cilantro spooned warm-meets-cool over fluffy cumin-scented buckwheat groats.",
+      "image": "strawberry/strawberry-lunch-avocado-cilantro-bell-pepper-buckwheat.webp",
+      "image_alt": "A salsa of diced strawberries, avocado, red bell pepper, and cilantro tops a bowl of warm buckwheat groats.",
       "ingredients": [
         "strawberry",
         "buckwheat groats",
@@ -1764,6 +1802,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Caramelized rosemary-roasted broccoli florets tossed warm with sweet strawberries, toasted pecans, lemon juice, and extra-virgin olive oil.",
+      "image": "strawberry/strawberry-lunch-roasted-broccoli-pecan-rosemary-salad.webp",
+      "image_alt": "Rosemary-roasted broccoli florets are tossed with glossy strawberry halves, pieces of toasted pecan, and thinly sliced garlic.",
       "ingredients": [
         "strawberry",
         "broccoli",
@@ -1861,6 +1901,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Crisp-skinned omega-3-rich salmon fillets crowned with a jewel-bright relish of diced strawberries, creamy avocado, cilantro, red onion, and lemon.",
+      "image": "strawberry/strawberry-dinner-seared-salmon-avocado-relish.webp",
+      "image_alt": "A pan-seared salmon fillet is topped with a fresh relish of diced strawberries, avocado, red onion, and cilantro.",
       "ingredients": [
         "strawberry",
         "salmon",
@@ -1957,6 +1999,8 @@
       "cook_minutes": 28,
       "servings": 2,
       "summary": "One-pan savory dinner where juicy roasted strawberries melt into a ruby pan glaze around rosemary chicken thighs, sweet potato wedges, and caramelized onion.",
+      "image": "strawberry/strawberry-dinner-rosemary-chicken-roasted-strawberry-traybake.webp",
+      "image_alt": "Roasted chicken is plated with sweet potato cubes, red onion wedges, and glossy roasted strawberry halves.",
       "ingredients": [
         "strawberry",
         "chicken",
@@ -2053,6 +2097,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Cozy Mediterranean skillet of olive-oil-braised chickpeas, sweet golden onions, fresh thyme, and blistered strawberries served over tender warm barley.",
+      "image": "strawberry/strawberry-dinner-braised-chickpeas-thyme-barley.webp",
+      "image_alt": "Tender chickpeas, caramelized onion, and softened strawberry halves in a rosy pan sauce sit over warm pearl barley.",
       "ingredients": [
         "strawberry",
         "chickpeas",
@@ -2149,6 +2195,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Autumn-meets-spring dinner pilaf folding sweet roasted butternut squash, fragrant olive-oil-crisped sage leaves, toasted walnuts, and fresh strawberries into warm brown rice.",
+      "image": "strawberry/strawberry-dinner-butternut-squash-sage-walnut-pilaf.webp",
+      "image_alt": "Roasted butternut squash cubes, strawberry quarters, toasted walnuts, and crisp sage are folded through a brown rice pilaf.",
       "ingredients": [
         "strawberry",
         "butternut squash",
@@ -2243,6 +2291,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Umami-packed seared shiitake mushrooms and tender broccoli over brown rice, brightened with a crisp ginger-cilantro fresh strawberry topping.",
+      "image": "strawberry/strawberry-dinner-shiitake-broccoli-sesame-bowl.webp",
+      "image_alt": "Finely diced strawberry relish tops browned shiitake slices and tender broccoli florets served over warm brown rice.",
       "ingredients": [
         "strawberry",
         "shiitake mushroom",
@@ -2338,6 +2388,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender thyme-and-lemon baked salmon nestled over warm buckwheat groats tossed with wilted baby arugula, blistered strawberries, and walnut oil.",
+      "image": "strawberry/strawberry-dinner-herb-salmon-buckwheat-arugula.webp",
+      "image_alt": "A thyme-flecked baked salmon fillet rests on warm buckwheat with wilted arugula and glossy blistered strawberry halves.",
       "ingredients": [
         "strawberry",
         "salmon",
@@ -2431,6 +2483,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Aromatic one-skillet stew of tender chicken, sweet carrot coins, cumin, Ceylon cinnamon, and simmered strawberries finished with toasted almonds and cilantro.",
+      "image": "strawberry/strawberry-dinner-moroccan-chicken-carrot-almond-skillet.webp",
+      "image_alt": "Tender chicken, carrot coins, and softened strawberries sit in a ruby sauce topped with sliced almonds and cilantro.",
       "ingredients": [
         "strawberry",
         "chicken",
@@ -2534,6 +2588,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Jewel-toned plant-based dinner platter of warm cumin-roasted chickpeas, tender beets, and sweet red bell pepper finished with a tangy crushed strawberry-sumac olive oil drizzle.",
+      "image": "strawberry/strawberry-dinner-beetroot-chickpea-bell-pepper-sumac.webp",
+      "image_alt": "Roasted beet wedges, red pepper, and chickpeas share a platter with strawberry quarters, pistachios, and a ruby sumac dressing.",
       "ingredients": [
         "strawberry",
         "beetroot",
@@ -2629,6 +2685,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Tender skillet chicken glazed in a glossy fresh strawberry, cracked black pepper, and basil reduction spooned over velvety olive-oil sweet potato mash.",
+      "image": "strawberry/strawberry-dinner-chicken-black-pepper-basil-sweet-potato.webp",
+      "image_alt": "A seared chicken cutlet rests on orange sweet potato mash under a glossy strawberry and basil pan sauce.",
       "ingredients": [
         "strawberry",
         "chicken",
@@ -2723,6 +2781,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Warm anti-inflammatory turmeric, coriander, and black-pepper chickpea-broccoli skillet paired with a quick sweet-tart strawberry-ginger chutney over brown rice.",
+      "image": "strawberry/strawberry-dinner-broccoli-chickpea-turmeric-brown-rice.webp",
+      "image_alt": "Golden turmeric chickpeas and broccoli sit on warm brown rice beside a spoonful of strawberry ginger chutney.",
       "ingredients": [
         "strawberry",
         "chickpeas",
@@ -2823,6 +2883,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Creamy ruby breakfast or afternoon smoothie blending sweet strawberries, frozen banana, silky oat milk, chia seeds, cinnamon, and cold-pressed flaxseed oil.",
+      "image": "strawberry/strawberry-smoothies-banana-oat-milk-flax-classic.webp",
+      "image_alt": "A clear tumbler holds a creamy pale pink strawberry and banana smoothie flecked with blended chia.",
       "ingredients": [
         "strawberry",
         "banana",
@@ -2900,6 +2962,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep magenta polyphenol powerhouse pairing strawberries, wild blueberries, smooth almond butter, chia seeds, lemon zest, and oat milk.",
+      "image": "strawberry/strawberry-smoothies-blueberry-chia-cinnamon-blend.webp",
+      "image_alt": "Fine yellow lemon zest brightens a thick deep magenta strawberry and wild blueberry smoothie in a clear glass.",
       "ingredients": [
         "strawberry",
         "blueberry",
@@ -2986,6 +3050,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Dessert-worthy yet wholesome blend of sweet strawberries, melted 70% dark chocolate, Medjool dates, roasted almond butter, and oat milk.",
+      "image": "strawberry/strawberry-smoothies-dark-chocolate-almond-date.webp",
+      "image_alt": "A clear tumbler holds a creamy cocoa-colored strawberry and dark chocolate smoothie with a soft surface swirl.",
       "ingredients": [
         "strawberry",
         "dark chocolate",
@@ -3065,6 +3131,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ultra-silky chilled smoothie where buttery avocado creates a lush milkshake body brightened by strawberries, garden spearmint, cucumber, and fresh lemon.",
+      "image": "strawberry/strawberry-smoothies-avocado-spearmint-lemon-velvet.webp",
+      "image_alt": "A clear glass holds a thick pale pink strawberry and avocado smoothie with a silky surface.",
       "ingredients": [
         "strawberry",
         "avocado",
@@ -3151,6 +3219,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Electric-ruby smoothie blending sweet strawberries, pre-steamed beetroot, whole peeled orange segments, zingy ginger, and walnut oil.",
+      "image": "strawberry/strawberry-smoothies-beetroot-ginger-orange-ruby.webp",
+      "image_alt": "A short clear glass holds a thick, vivid ruby strawberry and beetroot smoothie with a glossy surface.",
       "ingredients": [
         "strawberry",
         "beetroot",
@@ -3236,6 +3306,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hearty drinkable breakfast blending strawberries, live-culture plain yogurt, rolled oats, walnuts, cinnamon, and banana into a tangy berry lassi-style shake.",
+      "image": "strawberry/strawberry-smoothies-yogurt-oats-walnut-morning.webp",
+      "image_alt": "Fine froth tops a pale pink strawberry, yogurt, and oat smoothie in a tall clear glass.",
       "ingredients": [
         "strawberry",
         "yogurt",
@@ -3319,6 +3391,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-colored, caffeine-free evening recovery smoothie combining strawberries, dark sweet cherries, pomegranate arils, cooled rooibos tea, and chia seeds.",
+      "image": "strawberry/strawberry-smoothies-cherry-pomegranate-rooibos.webp",
+      "image_alt": "A clear tumbler holds a thick ruby-red smoothie blended with strawberries, dark cherries, pomegranate, and rooibos.",
       "ingredients": [
         "strawberry",
         "cherry",
@@ -3402,6 +3476,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Surprisingly luscious coral smoothie pairing cold leftover baked sweet potato with strawberries, oat milk, turmeric, black pepper, ginger, and pecan.",
+      "image": "strawberry/strawberry-smoothies-sweet-potato-turmeric-pepper.webp",
+      "image_alt": "A clear glass holds a smooth coral-orange strawberry and sweet potato smoothie with a slight surface swirl.",
       "ingredients": [
         "strawberry",
         "sweet potato",
@@ -3487,6 +3563,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing botanical smoothie uniting crisp cucumber, fragrant sweet basil, strawberries, buttery roasted pistachios, and chilled oat milk.",
+      "image": "strawberry/strawberry-smoothies-cucumber-basil-pistachio-garden.webp",
+      "image_alt": "A tall glass holds a muted rosy strawberry and cucumber smoothie with fine speckles from the blended ingredients.",
       "ingredients": [
         "strawberry",
         "cucumber",
@@ -3572,6 +3650,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Orchard-meets-berry smoothie combining sweet crisp apple, strawberries, toasted pepitas, rolled oats, Ceylon cinnamon, and oat milk.",
+      "image": "strawberry/strawberry-smoothies-apple-cinnamon-pumpkin-seed.webp",
+      "image_alt": "A clear tumbler holds a thick pink strawberry, apple, and oat smoothie with a softly swirled surface.",
       "ingredients": [
         "strawberry",
         "apple",
@@ -3657,6 +3737,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sparkling-clean ruby morning press pairing sweet strawberries and orchard apples with warming ginger root, bright lemon, and a gentle mint note.",
+      "image": "strawberry/strawberry-juices-apple-ginger-lemon-ruby.webp",
+      "image_alt": "A clear glass holds ruby strawberry, apple, and ginger juice poured over ice.",
       "ingredients": [
         "strawberry",
         "apple",
@@ -3730,6 +3812,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp, thirst-quenching garden juice balancing sweet strawberries with cool cucumber, mineral-rich celery stalks, spearmint, and fresh lemon.",
+      "image": "strawberry/strawberry-juices-cucumber-spearmint-celery-hydrating.webp",
+      "image_alt": "A clear glass holds coral strawberry, cucumber, and celery juice with a light foam line.",
       "ingredients": [
         "strawberry",
         "cucumber",
@@ -3804,6 +3888,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep crimson-orange press combining antioxidant strawberries, earthy raw beetroot, beta-carotene carrots, juicy navel orange, and a whisper of ginger.",
+      "image": "strawberry/strawberry-juices-beetroot-carrot-orange-sunset.webp",
+      "image_alt": "A clear glass holds vivid crimson strawberry and beetroot juice with orange-red froth.",
       "ingredients": [
         "strawberry",
         "beetroot",
@@ -3879,6 +3965,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sophisticated ruby mocktail-juice pressing fresh strawberries, pomegranate arils, sweet apple, aromatic basil leaves, lemon, and a delicate crack of black pepper.",
+      "image": "strawberry/strawberry-juices-pomegranate-basil-pepper-press.webp",
+      "image_alt": "A clear tumbler holds bright ruby strawberry and pomegranate juice with a thin foam line.",
       "ingredients": [
         "strawberry",
         "pomegranate arils",
@@ -3957,6 +4045,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vitamin-C powerhouse pressing sweet strawberries, crisp red bell pepper, carrot, fresh turmeric, lemon, and a pinch of black pepper.",
+      "image": "strawberry/strawberry-juices-bell-pepper-turmeric-lemon-tonic.webp",
+      "image_alt": "A clear glass holds red-orange strawberry and bell pepper juice with visible ice.",
       "ingredients": [
         "strawberry",
         "bell pepper",
@@ -4039,6 +4129,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-juicer-needed botanical cooler blending and straining fresh strawberries with chilled red rooibos tea, squeezed orange juice, and a hint of cinnamon.",
+      "image": "strawberry/strawberry-juices-rooibos-orange-cinnamon-cooler.webp",
+      "image_alt": "A clear glass holds amber-red strawberry and rooibos cooler poured over ice.",
       "ingredients": [
         "strawberry",
         "rooibos",
@@ -4112,6 +4204,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky, naturally sweet coral juice uniting melon-soft cantaloupe, juicy strawberries, cool cucumber, garden peppermint, and bright lime-like lemon.",
+      "image": "strawberry/strawberry-juices-cantaloupe-cucumber-peppermint-elixir.webp",
+      "image_alt": "A clear glass holds coral strawberry, cantaloupe, and cucumber juice with visible ice.",
       "ingredients": [
         "strawberry",
         "cantaloupe",
@@ -4184,6 +4278,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Balanced green-meets-berry vegetable juice softening crisp romaine lettuce and fresh cilantro with sweet strawberries, apple, and lemon.",
+      "image": "strawberry/strawberry-juices-romaine-apple-cilantro-press.webp",
+      "image_alt": "A clear glass holds muted red-green strawberry and romaine juice with a fine foam cap.",
       "ingredients": [
         "strawberry",
         "romaine lettuce",
@@ -4264,6 +4360,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Aromatic deep-ruby sipping juice pairing pressed strawberries and cherries with a light fennel-seed infusion, fresh ginger, and crisp apple.",
+      "image": "strawberry/strawberry-juices-cherry-fennel-ginger-sipper.webp",
+      "image_alt": "A clear glass holds smooth deep ruby strawberry, cherry, and fennel juice.",
       "ingredients": [
         "strawberry",
         "cherry",
@@ -4345,6 +4443,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Delicate sunset-colored cooler marrying floral chilled chamomile tea with strained fresh strawberry, juicy ripe plum, and bright lemon.",
+      "image": "strawberry/strawberry-juices-chamomile-plum-lemon-calming.webp",
+      "image_alt": "A clear glass holds a pale ruby strawberry, plum, and chamomile cooler over ice.",
       "ingredients": [
         "strawberry",
         "plum",
