@@ -11,6 +11,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Creamy stovetop rolled oats infused with pure vanilla bean paste and Ceylon cinnamon, crowned with warm burst blueberries, chopped walnuts, and cold-pressed flaxseed oil.",
+      "image": "vanilla/vanilla-breakfast-speckled-blueberry-oat-porridge.webp",
+      "image_alt": "Blueberries streak creamy rolled oats purple, with whole berries and chopped walnuts scattered on top.",
       "ingredients": [
         "vanilla",
         "oats",
@@ -95,6 +97,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Nutty toasted buckwheat groats simmered tenderly in oat milk with ground vanilla bean, topped with pan-softened diced apple, fresh ginger, and crunchy pecans.",
+      "image": "vanilla/vanilla-breakfast-toasted-buckwheat-apple-compote.webp",
+      "image_alt": "Glossy diced apple compote and chopped toasted pecans top a warm bowl of buckwheat groats.",
       "ingredients": [
         "vanilla",
         "buckwheat groats",
@@ -181,6 +185,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Spoon-soft ripe pear halves gently poached with pure vanilla bean paste, sweet orange juice, and a pinch of saffron, nestled over cool yogurt with pistachios and pomegranate arils.",
+      "image": "vanilla/vanilla-breakfast-poached-pear-pistachio-yogurt.webp",
+      "image_alt": "Golden poached pear halves top yogurt with chopped pistachios and ruby pomegranate arils.",
       "ingredients": [
         "vanilla",
         "pear",
@@ -269,6 +275,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky caffeine-free overnight chia pudding whisked with chilled red rooibos tea, oat milk, pure vanilla extract, and cinnamon, layered with soft sliced plums and almonds.",
+      "image": "vanilla/vanilla-breakfast-rooibos-chia-plum-parfait.webp",
+      "image_alt": "A clear jar holds rooibos chia pudding layered with sliced plums and topped with toasted almonds.",
       "ingredients": [
         "vanilla",
         "rooibos",
@@ -355,6 +363,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Plump cooked pearl barley gently simmered in almond milk with ground vanilla bean, juicy dark cherries, sweet snipped Medjool dates, pumpkin seeds, and cold-pressed walnut oil.",
+      "image": "vanilla/vanilla-breakfast-barley-cherry-date-porridge.webp",
+      "image_alt": "Creamy pearl barley with dark cherries and chopped dates is topped with toasted pumpkin seeds.",
       "ingredients": [
         "vanilla",
         "barley",
@@ -440,6 +450,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Velvety mashed cooked sweet potato warmed with oat milk, pure vanilla bean paste, and cinnamon, crowned with smooth almond butter, sliced banana, and toasted sesame seeds.",
+      "image": "vanilla/vanilla-breakfast-sweet-potato-cinnamon-mash.webp",
+      "image_alt": "Sweet potato mash is swirled with almond butter and topped with banana slices and sesame seeds.",
       "ingredients": [
         "vanilla",
         "sweet potato",
@@ -526,6 +538,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Hearty toasted rye bread spread thick with creamy plain yogurt folded with pure vanilla bean paste and honey, finished with ripe strawberries, chopped pistachios, and fresh peppermint.",
+      "image": "vanilla/vanilla-breakfast-vanilla-yogurt-strawberry-rye-toast.webp",
+      "image_alt": "Sliced strawberries, chopped pistachios, and torn peppermint top vanilla yogurt on toasted rye bread.",
       "ingredients": [
         "vanilla",
         "rye bread",
@@ -613,6 +627,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Comforting custard-free breakfast pudding simmering cooked brown rice in oat milk with pure vanilla bean paste, fragrant cardamom, chopped dried apricots, and toasted almonds.",
+      "image": "vanilla/vanilla-breakfast-brown-rice-cardamom-pudding.webp",
+      "image_alt": "Creamy brown rice pudding with soft apricot pieces is topped with toasted slivered almonds.",
       "ingredients": [
         "vanilla",
         "brown rice",
@@ -698,6 +714,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Velvety yellow polenta whisked with almond milk and pure vanilla bean paste, marbled with melted dark chocolate and finished with bright raspberries and toasted pecans.",
+      "image": "vanilla/vanilla-breakfast-dark-chocolate-raspberry-polenta.webp",
+      "image_alt": "Raspberries, toasted pecans, and melting dark chocolate sit on a bowl of creamy polenta.",
       "ingredients": [
         "vanilla",
         "polenta",
@@ -783,6 +801,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Caramelized ripe banana coins gently warmed in olive oil, pure vanilla extract, orange zest, and cinnamon, spooned over crisp pan-toasted oat-almond crumble and cool yogurt.",
+      "image": "vanilla/vanilla-breakfast-skillet-banana-almond-oat-crumble.webp",
+      "image_alt": "Golden banana coins sit over cool yogurt and toasted oat and almond crumble.",
       "ingredients": [
         "vanilla",
         "banana",
@@ -884,6 +904,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Caramelized carrots roasted in extra-virgin olive oil and ground coriander, blended velvety smooth with fresh ginger and a whisper of vanilla bean paste, topped with crisp chickpeas and pumpkin seeds.",
+      "image": "vanilla/vanilla-lunch-roasted-carrot-ginger-veloute.webp",
+      "image_alt": "Roasted chickpeas and toasted pumpkin seeds top smooth carrot and ginger soup in a stoneware bowl.",
       "ingredients": [
         "vanilla",
         "carrot",
@@ -987,6 +1009,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Peppery baby arugula and crisp romaine dressed in a silky vanilla-infused olive oil vinaigrette with tender skillet-warmed pear slices, toasted walnuts, and jewel-bright pomegranate arils.",
+      "image": "vanilla/vanilla-lunch-poached-pear-arugula-walnut-salad.webp",
+      "image_alt": "Warm pear wedges, broken walnuts, and pomegranate arils top a salad of arugula and romaine.",
       "ingredients": [
         "vanilla",
         "arugula",
@@ -1088,6 +1112,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Golden roasted butternut squash tossed in olive oil, ground vanilla bean, fresh thyme, and crisp sage leaves over warm nutty pearl barley, baby arugula, and toasted pecans.",
+      "image": "vanilla/vanilla-lunch-butternut-squash-sage-barley-bowl.webp",
+      "image_alt": "Roasted butternut squash, crisp sage, and toasted pecans top pearl barley and baby arugula.",
       "ingredients": [
         "vanilla",
         "butternut squash",
@@ -1188,6 +1214,8 @@
       "cook_minutes": 15,
       "servings": 3,
       "summary": "Creamy cannellini white beans gently braised with sweet onion, celery stalk, garlic, toasted fennel seed, fresh thyme, extra-virgin olive oil, and a savory whisper of steeped vanilla.",
+      "image": "vanilla/vanilla-lunch-white-bean-fennel-vanilla-stew.webp",
+      "image_alt": "Creamy white beans and diced celery fill a shallow bowl topped with lemon zest and black pepper.",
       "ingredients": [
         "vanilla",
         "white bean",
@@ -1292,6 +1320,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Ruby pre-cooked beetroot wedges and ripe plum slices tossed in freshly squeezed orange juice, cold-pressed walnut oil, and pure vanilla bean paste over crisp romaine and pistachios.",
+      "image": "vanilla/vanilla-lunch-roasted-beetroot-plum-pistachio-salad.webp",
+      "image_alt": "Beetroot wedges and plum slices are arranged over chopped romaine with chopped pistachios.",
       "ingredients": [
         "vanilla",
         "beetroot",
@@ -1388,6 +1418,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender diced sweet potato and protein-rich chickpeas sauteed with olive oil, cumin, coriander seed, and a pinch of ground vanilla bean over baby arugula with lemon-sesame drizzle.",
+      "image": "vanilla/vanilla-lunch-spiced-chickpea-sweet-potato-bowl.webp",
+      "image_alt": "Warm sweet potato cubes and chickpeas sit over baby arugula under a generous tahini drizzle.",
       "ingredients": [
         "vanilla",
         "sweet potato",
@@ -1488,6 +1520,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Velvety ivory bisque simmering sweet parsnips, crisp diced apple, yellow onion, garlic, and fresh thyme in olive oil and broth, finished off-heat with pure vanilla bean paste and pumpkin seeds.",
+      "image": "vanilla/vanilla-lunch-parsnip-apple-thyme-soup.webp",
+      "image_alt": "Smooth pale parsnip and apple bisque is topped with toasted pumpkin seeds and cracked black pepper.",
       "ingredients": [
         "vanilla",
         "parsnip",
@@ -1590,6 +1624,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender shredded poached chicken folded into a creamy yogurt, olive oil, fresh tarragon, finely diced celery, halved red grapes, and toasted almonds salad with a subtle drop of vanilla, served in romaine cups.",
+      "image": "vanilla/vanilla-lunch-vanilla-tarragon-chicken-romaine-cups.webp",
+      "image_alt": "Crisp romaine boats hold creamy shredded chicken, halved red grapes, celery, and toasted sliced almonds.",
       "ingredients": [
         "vanilla",
         "chicken",
@@ -1691,6 +1727,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Inspired by classic French tomato-vanilla pairings: ripe tomatoes simmered with onion, garlic, extra-virgin olive oil, fresh basil, and a gentle touch of vanilla bean paste that mellows tomato acidity.",
+      "image": "vanilla/vanilla-lunch-tomato-vanilla-basil-bisque.webp",
+      "image_alt": "A bowl of smooth tomato bisque sits on a ceramic plate beside a slice of rye toast.",
       "ingredients": [
         "vanilla",
         "tomato",
@@ -1786,6 +1824,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Fluffy cooked buckwheat groats tossed with tender-crisp roasted broccoli florets, shredded carrot, toasted almonds, and a lively extra-virgin olive oil, sweet orange, ginger, and pure vanilla dressing.",
+      "image": "vanilla/vanilla-lunch-buckwheat-roasted-broccoli-orange-salad.webp",
+      "image_alt": "Buckwheat groats, roasted broccoli florets, and shredded carrot are topped with toasted almond slices.",
       "ingredients": [
         "vanilla",
         "buckwheat groats",
@@ -1879,6 +1919,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist omega-3 salmon fillets glazed with extra-virgin olive oil, freshly squeezed orange juice, grated ginger, pure vanilla bean paste, and cracked black pepper alongside roasted broccoli.",
+      "image": "vanilla/vanilla-dinner-ginger-orange-glazed-salmon.webp",
+      "image_alt": "A glossy orange glazed salmon fillet topped with sesame seeds sits beside roasted broccoli florets.",
       "ingredients": [
         "vanilla",
         "salmon",
@@ -1974,6 +2016,8 @@
       "cook_minutes": 28,
       "servings": 3,
       "summary": "Aromatic jewel-toned pilaf simmering pearl barley with sweet onion, garlic, steeped saffron threads, ground vanilla bean, coriander seed, and tender chickpeas, finished with pistachios and pomegranate.",
+      "image": "vanilla/vanilla-dinner-saffron-vanilla-barley-pilaf-chickpeas.webp",
+      "image_alt": "Golden saffron pearl barley and chickpeas are topped with chopped pistachios and ruby pomegranate arils.",
       "ingredients": [
         "vanilla",
         "barley",
@@ -2085,6 +2129,8 @@
       "cook_minutes": 26,
       "servings": 3,
       "summary": "Inspired by Madagascar's beloved poulet a la vanille: boneless chicken thighs braised tender with sweet onion, carrots, garlic, olive oil, fresh thyme, lemon, and pure vanilla bean paste over brown rice.",
+      "image": "vanilla/vanilla-dinner-malagasy-vanilla-thyme-braised-chicken.webp",
+      "image_alt": "Braised chicken pieces, carrot coins, and tender onion are spooned over brown rice in a shallow bowl.",
       "ingredients": [
         "vanilla",
         "chicken",
@@ -2188,6 +2234,8 @@
       "cook_minutes": 26,
       "servings": 3,
       "summary": "Sheet-pan carrots and sweet potato wedges roasted with olive oil, ground vanilla bean, and fresh rosemary, spooned over warm garlic-scented cannellini beans and baby arugula.",
+      "image": "vanilla/vanilla-dinner-olive-oil-roasted-carrots-sweet-potato-beans.webp",
+      "image_alt": "Roasted carrots and sweet potato sit with warm white beans over baby arugula.",
       "ingredients": [
         "vanilla",
         "carrot",
@@ -2290,6 +2338,8 @@
       "cook_minutes": 24,
       "servings": 4,
       "summary": "Moroccan-inspired plant-based stew gently simmering cubed butternut squash, chickpeas, quartered sweet plums, ginger, cinnamon, coriander seed, and pure vanilla bean paste over brown rice.",
+      "image": "vanilla/vanilla-dinner-butternut-chickpea-plum-tagine.webp",
+      "image_alt": "Butternut squash cubes, chickpeas, and softened plum quarters are ladled over warm brown rice.",
       "ingredients": [
         "vanilla",
         "butternut squash",
@@ -2399,6 +2449,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Polynesian-French coastal favorite: tender shrimp quickly sauteed in olive oil with garlic, grated ginger, sweet tomatoes, fresh basil, lime, and a silky drop of pure vanilla bean paste over brown rice.",
+      "image": "vanilla/vanilla-dinner-tahitian-vanilla-garlic-shrimp-rice.webp",
+      "image_alt": "Curled shrimp, cherry tomato halves, and torn basil are spooned over brown rice in a glossy glaze.",
       "ingredients": [
         "vanilla",
         "shrimp",
@@ -2501,6 +2553,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Delicate omega-3 rainbow trout fillets seared gently in safflower oil and finished with a silky pan drizzle of finely sliced celery stalk, toasted fennel seed, orange juice, olive oil, and pure vanilla extract.",
+      "image": "vanilla/vanilla-dinner-seared-trout-vanilla-fennel-sauce.webp",
+      "image_alt": "Seared rainbow trout is topped with a celery and orange pan drizzle beside steamed sweet potato cubes.",
       "ingredients": [
         "vanilla",
         "trout",
@@ -2595,6 +2649,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Golden pan-seared firm tofu cubes and meaty shiitake mushrooms tossed in a savory-aromatic glaze of toasted sesame oil, fresh ginger, garlic, maple, black pepper, and a whisper of vanilla over brown rice and broccoli.",
+      "image": "vanilla/vanilla-dinner-sesame-ginger-shiitake-tofu-bowls.webp",
+      "image_alt": "Golden glazed tofu cubes, sliced shiitake mushrooms, and broccoli florets sit over brown rice.",
       "ingredients": [
         "vanilla",
         "tofu",
@@ -2703,6 +2759,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Cozy one-pan supper browning lean ground turkey with finely diced sweet apple, onion, celery stalk, fresh sage, extra-virgin olive oil, black pepper, and a savory hint of ground vanilla bean over buckwheat groats.",
+      "image": "vanilla/vanilla-dinner-spiced-turkey-apple-sage-skillet.webp",
+      "image_alt": "Crumbled ground turkey, diced apple, and buckwheat groats fill a shallow bowl flecked with sage.",
       "ingredients": [
         "vanilla",
         "turkey",
@@ -2804,6 +2862,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Hearty cooked brown lentils and sweet pre-cooked beetroot glazed gently in extra-virgin olive oil, balsamic vinegar, fresh rosemary, garlic, and pure vanilla bean paste, topped with walnuts and baby arugula.",
+      "image": "vanilla/vanilla-dinner-roasted-beet-lentil-rosemary-walnut-skillet.webp",
+      "image_alt": "Roasted beetroot cubes, lentils, and wilted arugula are topped with chopped toasted walnuts.",
       "ingredients": [
         "vanilla",
         "beetroot",
@@ -2905,6 +2965,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety violet breakfast smoothie blending frozen blueberries, ripe banana, rolled oats, oat milk, pure vanilla bean paste, Ceylon cinnamon, and cold-pressed flaxseed oil.",
+      "image": "vanilla/vanilla-smoothies-blueberry-banana-flax-oat.webp",
+      "image_alt": "A tall clear glass holds a creamy purple blueberry and banana smoothie with fine berry specks.",
       "ingredients": [
         "vanilla",
         "blueberry",
@@ -2989,6 +3051,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush dessert-inspired yet nourishing smoothie blending frozen dark cherries, finely chopped 70% dark chocolate, smooth almond butter, chia seeds, oat milk, and pure vanilla extract.",
+      "image": "vanilla/vanilla-smoothies-tart-cherry-dark-chocolate-almond.webp",
+      "image_alt": "A dark cherry and chocolate smoothie fills a clear glass with fine specks and a frothy surface.",
       "ingredients": [
         "vanilla",
         "cherry",
@@ -3073,6 +3137,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunlit nostalgic creamsicle smoothie uniting peeled sweet orange, tender cooked carrot, frozen banana, plain yogurt, ground turmeric, black pepper, and pure vanilla bean paste.",
+      "image": "vanilla/vanilla-smoothies-orange-creamsicle-carrot-turmeric.webp",
+      "image_alt": "A bright golden carrot and orange smoothie fills a tall clear glass with a smooth surface.",
       "ingredients": [
         "vanilla",
         "orange",
@@ -3165,6 +3231,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Caffeine-free afternoon refresher blending strong chilled red rooibos tea, ripe sweet plums, frozen banana, plain yogurt, Ceylon cinnamon, pure vanilla extract, and cold-pressed walnut oil.",
+      "image": "vanilla/vanilla-smoothies-rooibos-plum-cinnamon-walnut.webp",
+      "image_alt": "A muted rosy plum and rooibos smoothie fills a clear glass with fine bubbles on top.",
       "ingredients": [
         "vanilla",
         "rooibos",
@@ -3250,6 +3318,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright rosy smoothie blending frozen strawberries, creamy plain yogurt, unsweetened oat milk, rolled oats, chia seeds, and pure vanilla bean paste.",
+      "image": "vanilla/vanilla-smoothies-strawberry-yogurt-chia-shortcake.webp",
+      "image_alt": "A creamy pink strawberry and yogurt smoothie fills a tall clear glass with fine chia flecks.",
       "ingredients": [
         "vanilla",
         "strawberry",
@@ -3333,6 +3403,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Autumn-inspired glass uniting cooled cooked sweet potato, unsweetened oat milk, pitted Medjool date, toasted pecans, fresh ginger, Ceylon cinnamon, and ground vanilla bean powder.",
+      "image": "vanilla/vanilla-smoothies-roasted-sweet-potato-pecan-ginger.webp",
+      "image_alt": "A thick golden brown sweet potato and pecan smoothie fills a clear glass with a faint swirl.",
       "ingredients": [
         "vanilla",
         "sweet potato",
@@ -3424,6 +3496,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Mint-chocolate chip inspired green smoothie blending crisp romaine lettuce, frozen banana, fresh peppermint leaves, finely chopped 70% dark chocolate, almond butter, oat milk, and pure vanilla extract.",
+      "image": "vanilla/vanilla-smoothies-peppermint-dark-chocolate-romaine-banana.webp",
+      "image_alt": "A tall clear glass holds a green peppermint and banana smoothie speckled with fine dark chocolate.",
       "ingredients": [
         "vanilla",
         "peppermint",
@@ -3509,6 +3583,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety cafe-style shake combining chilled brewed coffee (or decaf), oat milk, raw cashews, sweet Medjool date, frozen banana, Ceylon cinnamon, and pure vanilla bean paste.",
+      "image": "vanilla/vanilla-smoothies-cold-brew-date-cashew-vanilla-latte.webp",
+      "image_alt": "A rounded clear glass holds a creamy tan coffee and cashew shake over several ice cubes.",
       "ingredients": [
         "vanilla",
         "coffee",
@@ -3594,6 +3670,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-bright antioxidant smoothie blending tender cooked beetroot, frozen raspberries, pomegranate arils, creamy plain yogurt, oat milk, pure vanilla bean paste, and sweet almond oil.",
+      "image": "vanilla/vanilla-smoothies-beetroot-raspberry-pomegranate-vanilla.webp",
+      "image_alt": "A tall clear glass holds a vivid magenta beetroot and raspberry smoothie with a smooth surface.",
       "ingredients": [
         "vanilla",
         "beetroot",
@@ -3679,6 +3757,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Gentle caffeine-free evening smoothie uniting chilled brewed chamomile tea, ripe apricots, ripe banana, plain yogurt, ground vanilla bean powder, and crushed pistachios.",
+      "image": "vanilla/vanilla-smoothies-chamomile-apricot-pistachio-evening.webp",
+      "image_alt": "A pale golden apricot and pistachio smoothie fills a clear glass with fine blended specks.",
       "ingredients": [
         "vanilla",
         "chamomile",
@@ -3765,6 +3845,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp orchard press blending sweet apple, fresh grated ginger, lemon juice, Ceylon cinnamon, and pure vanilla bean paste with chilled water, strained crystal-smooth over ice.",
+      "image": "vanilla/vanilla-juices-spiced-apple-ginger-cinnamon-press.webp",
+      "image_alt": "A tall clear glass holds golden apple and ginger juice over several ice cubes.",
       "ingredients": [
         "vanilla",
         "apple",
@@ -3850,6 +3932,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Glowing citrus-root press combining sweet carrots, freshly squeezed orange juice, fresh ginger, ground turmeric, a tiny crack of black pepper, and alcohol-free pure vanilla extract, strained silky clear.",
+      "image": "vanilla/vanilla-juices-carrot-orange-turmeric-vanilla-elixir.webp",
+      "image_alt": "A clear glass holds vivid orange carrot and turmeric juice with several ice cubes.",
       "ingredients": [
         "vanilla",
         "carrot",
@@ -3935,6 +4019,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Jewel-toned caffeine-free refresher pairing 100% tart cherry juice and pressed pomegranate arils with freshly brewed red rooibos steeped with pure vanilla bean paste and orange peel.",
+      "image": "vanilla/vanilla-juices-pomegranate-tart-cherry-rooibos-cooler.webp",
+      "image_alt": "A tall clear glass holds deep ruby pomegranate and tart cherry rooibos over ice.",
       "ingredients": [
         "vanilla",
         "rooibos",
@@ -4015,6 +4101,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Unexpectedly refreshing spa-style green tonic blending peeled cucumber, crisp celery stalk, fresh peppermint leaves, lime juice, and a delicate hint of pure vanilla extract, strained clear over ice.",
+      "image": "vanilla/vanilla-juices-cucumber-celery-peppermint-vanilla-tonic.webp",
+      "image_alt": "A tall clear glass holds light green cucumber and celery tonic over large ice cubes.",
       "ingredients": [
         "vanilla",
         "cucumber",
@@ -4101,6 +4189,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Mexican-inspired strained fruit refresher blending juicy strawberries, fresh sweet basil leaves, lemon juice, cold water, and pure vanilla bean paste until fragrant and strained seed-free over ice.",
+      "image": "vanilla/vanilla-juices-strawberry-basil-lemon-vanilla-agua-fresca.webp",
+      "image_alt": "A clear glass holds bright coral strawberry and lemon agua fresca over large ice cubes.",
       "ingredients": [
         "vanilla",
         "strawberry",
@@ -4187,6 +4277,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich violet botanical press blending tender cooked beetroot, ripe blackberries, crisp sweet apple, fresh grated ginger, lemon juice, and pure vanilla extract, strained seed-free over ice.",
+      "image": "vanilla/vanilla-juices-beetroot-blackberry-ginger-vanilla-press.webp",
+      "image_alt": "A clear glass holds deep ruby beetroot and blackberry tonic over several large ice cubes.",
       "ingredients": [
         "vanilla",
         "beetroot",
@@ -4280,6 +4372,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Bright orchard iced press steeping black tea with calming fresh lemon balm and ground vanilla bean, strained clean over ice and blended with pressed ripe sweet plum juice.",
+      "image": "vanilla/vanilla-juices-iced-black-tea-plum-lemon-balm-press.webp",
+      "image_alt": "A tall clear glass holds amber red plum and black tea with ice cubes at the surface.",
       "ingredients": [
         "vanilla",
         "black tea",
@@ -4360,6 +4454,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Hydrating sunlit cooler uniting chilled ripe cantaloupe and sweet orange juice with a cleanly filtered warm infusion of crushed fennel seed and pure vanilla bean paste over ice.",
+      "image": "vanilla/vanilla-juices-cantaloupe-orange-fennel-vanilla-cooler.webp",
+      "image_alt": "A clear tumbler holds golden orange cantaloupe and orange juice over several ice cubes.",
       "ingredients": [
         "vanilla",
         "cantaloupe",
@@ -4439,6 +4535,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Soothing caffeine-free evening press steeping chamomile and a tiny pinch of culinary lavender with pure vanilla bean paste, blended with blueberries and strained smooth over ice.",
+      "image": "vanilla/vanilla-juices-blueberry-chamomile-lavender-vanilla-tonic.webp",
+      "image_alt": "A clear glass holds vivid purple blueberry and chamomile cooler with ice cubes at the top.",
       "ingredients": [
         "vanilla",
         "blueberry",
@@ -4518,6 +4616,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Alcohol-free mulled fruit cooler pairing 100% purple grape juice and fresh sweet orange juice with a paper-filtered warm infusion of ground vanilla bean, Ceylon cinnamon, clove, and fresh ginger.",
+      "image": "vanilla/vanilla-juices-grape-clove-cinnamon-vanilla-mulled-press.webp",
+      "image_alt": "A tall clear glass holds deep ruby purple grape and orange cooler over several ice cubes.",
       "ingredients": [
         "vanilla",
         "grape",

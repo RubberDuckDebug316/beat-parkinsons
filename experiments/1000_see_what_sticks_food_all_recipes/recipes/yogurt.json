@@ -11,6 +11,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead creamy rolled oats soaked in live-culture plain yogurt and oat milk, layered with wild blueberries, chia seeds, Ceylon cinnamon, and toasted walnuts.",
+      "image": "yogurt/yogurt-breakfast-blueberry-chia-cinnamon-overnight-oats.webp",
+      "image_alt": "A middle layer of wild blueberries separates creamy yogurt oats in a glass jar topped with chopped toasted walnuts.",
       "ingredients": [
         "yogurt",
         "oats",
@@ -95,6 +97,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Cool, tangy live-culture yogurt crowned with warm skillet-softened apple wedges, fresh ginger, Ceylon cinnamon, toasted walnuts, and cold-pressed flaxseed oil.",
+      "image": "yogurt/yogurt-breakfast-warm-spiced-apple-walnut-flax-bowl.webp",
+      "image_alt": "Warm spiced apple slices and crushed walnuts fill the center of a bowl of thick white yogurt.",
       "ingredients": [
         "yogurt",
         "apple",
@@ -182,6 +186,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Egg-free savory Mediterranean breakfast swirling cool live-culture yogurt with olive-oil-blistered cherry tomatoes, toasted pumpkin seeds, fresh thyme, and rye soldiers.",
+      "image": "yogurt/yogurt-breakfast-turkish-savory-tomato-olive-oil-rye.webp",
+      "image_alt": "Blistered cherry tomatoes and toasted pepitas sit over cool garlic yogurt beside two toasted rye strips.",
       "ingredients": [
         "yogurt",
         "tomato",
@@ -276,6 +282,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Jammy oven-softened red plums swirled into thick unsweetened yogurt with crunchy toasted buckwheat groats, crushed pistachios, orange zest, and cinnamon.",
+      "image": "yogurt/yogurt-breakfast-roasted-plum-pistachio-buckwheat-swirl.webp",
+      "image_alt": "Syrupy roasted plum halves top orange-swirled yogurt with toasted buckwheat groats and chopped pistachios.",
       "ingredients": [
         "yogurt",
         "plum",
@@ -356,6 +364,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Indulgent-tasting morning bowl pairing live-culture plain yogurt with plump dark cherries, smooth roasted almond butter, shaved 70% dark chocolate, and chia seeds.",
+      "image": "yogurt/yogurt-breakfast-cherry-dark-chocolate-almond-bowl.webp",
+      "image_alt": "Dark sweet cherries and shaved chocolate top chia-flecked yogurt swirled with ribbons of almond butter.",
       "ingredients": [
         "yogurt",
         "cherry",
@@ -435,6 +445,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sunlit morning yogurt bowl tinted with ground turmeric, black pepper whisper, grated ginger, sweet ripe banana, chia seeds, and roasted sesame seeds.",
+      "image": "yogurt/yogurt-breakfast-golden-turmeric-ginger-banana-chia.webp",
+      "image_alt": "Thin banana slices and toasted sesame seeds top a bowl of golden turmeric and ginger chia yogurt.",
       "ingredients": [
         "yogurt",
         "banana",
@@ -527,6 +539,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Cozy whole-grain porridge of tender simmered buckwheat topped off-heat with cool tangy plain yogurt, minced Medjool dates, toasted pecans, and cinnamon.",
+      "image": "yogurt/yogurt-breakfast-date-pecan-buckwheat-yogurt-bowl.webp",
+      "image_alt": "A cool yogurt dollop and finely chopped pecans top a warm bowl of buckwheat groats with softened dates.",
       "ingredients": [
         "yogurt",
         "buckwheat groats",
@@ -607,6 +621,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Middle-Eastern-inspired yogurt bowl glittering with ruby pomegranate arils, juicy navel orange segments, fresh spearmint, toasted sesame, and olive oil.",
+      "image": "yogurt/yogurt-breakfast-pomegranate-orange-mint-sesame-bowl.webp",
+      "image_alt": "Diced orange, pomegranate arils, snipped mint, and toasted almond slices cover a bowl of thick white yogurt.",
       "ingredients": [
         "yogurt",
         "pomegranate arils",
@@ -693,6 +709,8 @@
       "cook_minutes": 35,
       "servings": 2,
       "summary": "Naturally sweet caramelized sweet potatoes split open and crowned with cool cinnamon-swirled plain yogurt, finely chopped walnuts, toasted pepitas, and blueberries.",
+      "image": "yogurt/yogurt-breakfast-roasted-sweet-potato-cinnamon-yogurt.webp",
+      "image_alt": "A split baked sweet potato is filled with cinnamon yogurt, wild blueberries, chopped toasted walnuts, and pepitas.",
       "ingredients": [
         "yogurt",
         "sweet potato",
@@ -772,6 +790,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Tangy live-culture yogurt layered with macerated sweet strawberries, snipped basil, and a quick 4-minute skillet crumble of rolled oats, pecans, and cinnamon.",
+      "image": "yogurt/yogurt-breakfast-strawberry-basil-oat-crumble-parfait.webp",
+      "image_alt": "Diced strawberries and snipped basil are layered with plain yogurt beneath a toasted oat and finely chopped pecan crumble.",
       "ingredients": [
         "yogurt",
         "strawberry",
@@ -866,6 +886,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-mayo midday sandwich spread smashing chickpeas with tangy plain yogurt, buttery avocado, crisp diced celery, lemon, and cilantro over toasted rye bread.",
+      "image": "yogurt/yogurt-lunch-creamy-avocado-cilantro-chickpea-rye.webp",
+      "image_alt": "Two rye toasts are heaped with a creamy chickpea, avocado, and yogurt spread flecked with snipped cilantro.",
       "ingredients": [
         "yogurt",
         "chickpeas",
@@ -962,6 +984,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Cool cucumber, spearmint, garlic, and olive-oil yogurt tzatziki swirled under warm cumin-toasted chickpeas, sweet cherry tomatoes, and crisp romaine.",
+      "image": "yogurt/yogurt-lunch-greek-tzatziki-roasted-chickpea-romaine-bowl.webp",
+      "image_alt": "Warm cumin chickpeas, halved cherry tomatoes, and chopped romaine sit over a swirl of creamy cucumber tzatziki.",
       "ingredients": [
         "yogurt",
         "cucumber",
@@ -1066,6 +1090,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Jewel-colored warm salad of roasted sweet carrot coins and tender beetroot piled over velvety lemon-cumin plain yogurt with toasted walnuts and arugula.",
+      "image": "yogurt/yogurt-lunch-spiced-carrot-beetroot-walnut-whipped-yogurt.webp",
+      "image_alt": "Roasted carrots, beetroot wedges, baby arugula, and broken toasted walnuts sit on a spread of whipped cumin yogurt.",
       "ingredients": [
         "yogurt",
         "carrot",
@@ -1160,6 +1186,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Caramelized broccoli florets and sweet red bell pepper strips layered over warm brown rice with a generous swoosh of garlicky lemon-sumac live-culture yogurt.",
+      "image": "yogurt/yogurt-lunch-roasted-broccoli-bell-pepper-sumac-yogurt-bowl.webp",
+      "image_alt": "Roasted broccoli and red pepper strips sit on brown rice under a dollop of garlic yogurt dusted with sumac.",
       "ingredients": [
         "yogurt",
         "broccoli",
@@ -1253,6 +1281,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic cooling Persian chilled yogurt soup brimming with crisp finely diced cucumber, fresh spearmint, chopped walnuts, sweet minced dates, and olive oil.",
+      "image": "yogurt/yogurt-lunch-persian-mast-o-khiar-chilled-cucumber-soup.webp",
+      "image_alt": "Finely diced cucumber, dates, and walnuts dot a chilled yogurt soup topped with spearmint and a swirl of olive oil.",
       "ingredients": [
         "yogurt",
         "cucumber",
@@ -1348,6 +1378,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Comforting autumn grain bowl marrying tender pearl barley, sweet roasted butternut squash, olive-oil-crisped sage, pumpkin seeds, and cool lemon-yogurt drizzle.",
+      "image": "yogurt/yogurt-lunch-warm-barley-butternut-squash-sage-yogurt.webp",
+      "image_alt": "Roasted butternut squash and crisp sage sit on warm pearl barley drizzled with lemon yogurt and scattered with pepitas.",
       "ingredients": [
         "yogurt",
         "barley",
@@ -1441,6 +1473,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Crisp toasted rye smeared with cool cilantro-lime-style lemon yogurt and crowned with skillet-warmed cumin tomatoes and chickpeas.",
+      "image": "yogurt/yogurt-lunch-smoky-tomato-chickpea-rye-yogurt-tartine.webp",
+      "image_alt": "Rye tartines spread with cool cilantro yogurt hold warm spiced chickpeas, softened cherry tomatoes, and snipped cilantro.",
       "ingredients": [
         "yogurt",
         "rye bread",
@@ -1536,6 +1570,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Warm tandoori-style spiced carrots and chickpeas tucked into crisp romaine boats and finished with cooling cucumber-spearmint live-culture yogurt sauce.",
+      "image": "yogurt/yogurt-lunch-tandoori-spiced-carrot-chickpea-lettuce-wraps.webp",
+      "image_alt": "Crisp romaine boats hold warm spiced carrots and chickpeas under a ribbon of cucumber and spearmint yogurt.",
       "ingredients": [
         "yogurt",
         "carrot",
@@ -1645,6 +1681,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-cook protein-and-omega-3 lunch tossing flaked cooked salmon, crisp cucumber, celery, and baby arugula with velvety lemon-thyme yogurt dressing.",
+      "image": "yogurt/yogurt-lunch-mediterranean-salmon-arugula-yogurt-lemon-bowl.webp",
+      "image_alt": "Flaked salmon and creamy lemon-thyme yogurt dressing top arugula, cucumber rounds, and thin celery slices.",
       "ingredients": [
         "yogurt",
         "salmon",
@@ -1746,6 +1784,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvety magenta chilled Eastern-European-inspired soup blending pre-steamed beetroot, crisp apple, cucumber, crushed fennel seed, and live-culture plain yogurt.",
+      "image": "yogurt/yogurt-lunch-chilled-beetroot-apple-fennel-yogurt-borscht.webp",
+      "image_alt": "Finely diced cucumber and a white yogurt swirl top a bowl of vivid magenta chilled beetroot soup.",
       "ingredients": [
         "yogurt",
         "beetroot",
@@ -1841,6 +1881,8 @@
       "cook_minutes": 26,
       "servings": 2,
       "summary": "Incredibly tender chicken thighs marinated in spiced turmeric, ginger, cumin, and live-culture yogurt, sheet-pan roasted alongside carrots and served over brown rice.",
+      "image": "yogurt/yogurt-dinner-turmeric-ginger-yogurt-roasted-chicken-carrots.webp",
+      "image_alt": "Golden yogurt-marinated chicken and roasted carrots sit on brown rice with a cool yogurt dollop and snipped cilantro.",
       "ingredients": [
         "yogurt",
         "chicken",
@@ -1942,6 +1984,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Succulent oven-baked omega-3 salmon coated in a thin lemon-thyme yogurt blanket beside roasted broccoli florets, finished with cool yogurt and olive oil.",
+      "image": "yogurt/yogurt-dinner-lemon-garlic-yogurt-thyme-baked-salmon.webp",
+      "image_alt": "A yogurt-glazed salmon fillet shares a plate with roasted broccoli and a dollop of cool plain yogurt.",
       "ingredients": [
         "yogurt",
         "salmon",
@@ -2037,6 +2081,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Aromatic skillet chickpeas and tender kale gently simmered with onion and golden saffron, finished off-heat with silky spearmint live-culture yogurt over brown rice.",
+      "image": "yogurt/yogurt-dinner-persian-saffron-mint-yogurt-chickpea-kale.webp",
+      "image_alt": "Golden saffron yogurt swirls over braised chickpeas and wilted kale served on warm brown rice.",
       "ingredients": [
         "yogurt",
         "chickpeas",
@@ -2132,6 +2178,8 @@
       "cook_minutes": 24,
       "servings": 2,
       "summary": "Caramelized roasted sweet potatoes, sweet red bell pepper, and red onion piled warmly over a plush swoop of garlicky rosemary plain yogurt and crushed pistachios.",
+      "image": "yogurt/yogurt-dinner-roasted-sweet-potato-bell-pepper-rosemary-yogurt.webp",
+      "image_alt": "Roasted sweet potato cubes, red pepper strips, and red onion wedges sit over rosemary yogurt with chopped pistachios.",
       "ingredients": [
         "yogurt",
         "sweet potato",
@@ -2236,6 +2284,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Comforting one-pot tomato, sweet carrot, and chickpea stew perfumed with cumin and coriander seed, finished off-heat with cool live-culture yogurt and cilantro.",
+      "image": "yogurt/yogurt-dinner-cumin-coriander-chickpea-stew-cool-yogurt.webp",
+      "image_alt": "Swirls of white yogurt and snipped cilantro top a bowl of tomato, chickpea, and diced carrot stew.",
       "ingredients": [
         "yogurt",
         "chickpeas",
@@ -2330,6 +2380,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Sweet roasted butternut squash and deeply browned shiitake mushrooms arranged over velvety toasted-sesame plain yogurt, sparkling with pomegranate arils and cilantro.",
+      "image": "yogurt/yogurt-dinner-moroccan-butternut-shiitake-sesame-yogurt.webp",
+      "image_alt": "Roasted butternut squash and seared shiitakes sit over creamy sesame yogurt with pomegranate arils, sesame seeds, and cilantro.",
       "ingredients": [
         "yogurt",
         "butternut squash",
@@ -2430,6 +2482,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Vibrant Anatolian dinner piling olive-oil-softened red bell pepper, blistered cherry tomatoes, and toasted walnuts over cool garlicky yogurt with warm rye bread.",
+      "image": "yogurt/yogurt-dinner-turkish-blistered-bell-pepper-tomato-garlic-yogurt.webp",
+      "image_alt": "Soft bell pepper strips and jammy cherry tomatoes top garlic yogurt with chopped walnuts and rye toast alongside.",
       "ingredients": [
         "yogurt",
         "bell pepper",
@@ -2526,6 +2580,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender skillet chicken and warm pearl barley served with a bright French-inspired sauce of live-culture yogurt, finely diced cucumber, fresh tarragon, and lemon.",
+      "image": "yogurt/yogurt-dinner-herb-chicken-barley-pilaf-cucumber-tarragon-yogurt.webp",
+      "image_alt": "Seared chicken strips top warm pearl barley alongside a creamy yogurt sauce flecked with cucumber and tarragon.",
       "ingredients": [
         "yogurt",
         "chicken",
@@ -2620,6 +2676,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Earthy-bright vegetarian dinner layering warm fennel-roasted beetroot wedges, chickpeas, and toasted walnuts over thick yogurt whipped with orange zest and fresh thyme.",
+      "image": "yogurt/yogurt-dinner-roasted-beetroot-fennel-orange-thyme-yogurt.webp",
+      "image_alt": "Roasted beetroot wedges and chickpeas sit over creamy orange-thyme yogurt scattered with toasted walnut pieces.",
       "ingredients": [
         "yogurt",
         "beetroot",
@@ -2716,6 +2774,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Aromatic gluten-free dinner skillet of browned shiitake mushrooms, ginger, turmeric, and fluffy buckwheat groats cooled with a generous dollop of lemon-cilantro yogurt.",
+      "image": "yogurt/yogurt-dinner-ginger-turmeric-buckwheat-shiitake-cilantro-yogurt.webp",
+      "image_alt": "A dollop of cilantro-flecked yogurt tops golden buckwheat groats tossed with browned shiitake slices.",
       "ingredients": [
         "yogurt",
         "buckwheat groats",
@@ -2816,6 +2876,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky ruby probiotic smoothie blending live-culture plain yogurt, sweet frozen strawberries, ripe banana, chia seeds, and chilled oat milk.",
+      "image": "yogurt/yogurt-smoothies-classic-strawberry-banana-chia-probiotic.webp",
+      "image_alt": "A clear glass holds a creamy pink strawberry, banana, and yogurt smoothie with fine chia flecks.",
       "ingredients": [
         "yogurt",
         "strawberry",
@@ -2893,6 +2955,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep violet spoon-velvety smoothie combining live-culture yogurt, wild blueberries, rolled oats, walnuts, Ceylon cinnamon, and cold water.",
+      "image": "yogurt/yogurt-smoothies-wild-blueberry-oats-cinnamon-velvet.webp",
+      "image_alt": "A clear glass holds deep violet blueberry and oat yogurt smoothie with a frothy cap.",
       "ingredients": [
         "yogurt",
         "blueberry",
@@ -2976,6 +3040,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lush Black-Forest-inspired evening recovery smoothie uniting plain live-culture yogurt, frozen pitted dark cherries, dark chocolate, almond butter, and oat milk.",
+      "image": "yogurt/yogurt-smoothies-tart-cherry-dark-chocolate-almond-evening.webp",
+      "image_alt": "A clear glass holds a thick dark cherry and chocolate yogurt smoothie with a glossy swirl.",
       "ingredients": [
         "yogurt",
         "cherry",
@@ -3054,6 +3120,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Radiant saffron-gold smoothie inspired by mango lassi, blending live-culture plain yogurt, shredded carrot, orange segments, turmeric, black pepper, and ginger.",
+      "image": "yogurt/yogurt-smoothies-golden-turmeric-ginger-carrot-sunshine.webp",
+      "image_alt": "A clear glass holds golden carrot and turmeric yogurt lassi with tiny spice flecks.",
       "ingredients": [
         "yogurt",
         "carrot",
@@ -3145,6 +3213,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cozy autumn-pie-in-a-glass smoothie blending plain live-culture yogurt, crisp cored apple, toasted pecans, Medjool dates, rolled oats, and Ceylon cinnamon.",
+      "image": "yogurt/yogurt-smoothies-spiced-apple-date-pecan-cinnamon.webp",
+      "image_alt": "A clear glass holds a pale creamy apple and yogurt smoothie with a light cinnamon dusting.",
       "ingredients": [
         "yogurt",
         "apple",
@@ -3231,6 +3301,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Electric-magenta probiotic blend uniting plain live-culture yogurt, pre-cooked beetroot, frozen strawberries, warming fresh ginger, and chia seeds.",
+      "image": "yogurt/yogurt-smoothies-beetroot-strawberry-ginger-ruby.webp",
+      "image_alt": "A clear glass holds a vivid magenta beetroot and strawberry yogurt smoothie.",
       "ingredients": [
         "yogurt",
         "beetroot",
@@ -3308,6 +3380,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Dreamy nostalgic creamsicle blend pairing live-culture plain yogurt, fresh navel orange segments, oat milk, shredded carrot, vanilla-like cinnamon, and flaxseed oil.",
+      "image": "yogurt/yogurt-smoothies-orange-creamsicle-carrot-flax.webp",
+      "image_alt": "A clear glass holds peach-orange orange and carrot yogurt smoothie with a fine foamy top.",
       "ingredients": [
         "yogurt",
         "orange",
@@ -3393,6 +3467,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool jade-green probiotic smoothie harmonizing creamy avocado, crisp English cucumber, sweet apple, fresh spearmint, lemon, and plain live-culture yogurt.",
+      "image": "yogurt/yogurt-smoothies-avocado-cucumber-spearmint-apple-green.webp",
+      "image_alt": "A clear glass holds a creamy green avocado and cucumber yogurt smoothie over visible ice.",
       "ingredients": [
         "yogurt",
         "avocado",
@@ -3479,6 +3555,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sophisticated mauve smoothie blending juicy ripe plums, chilled caffeine-free rooibos tea, live-culture plain yogurt, walnuts, and Ceylon cinnamon.",
+      "image": "yogurt/yogurt-smoothies-plum-walnut-rooibos-spiced-velvet.webp",
+      "image_alt": "A clear glass holds a muted mauve plum, rooibos, and yogurt smoothie with fine froth.",
       "ingredients": [
         "yogurt",
         "plum",
@@ -3556,6 +3634,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Blush-rose creamy probiotic blend pairing live-culture plain yogurt, sweet frozen banana, pomegranate arils, roasted pistachios, and chilled oat milk.",
+      "image": "yogurt/yogurt-smoothies-pomegranate-banana-pistachio-antioxidant.webp",
+      "image_alt": "A clear glass holds a blush-pink pomegranate, banana, and pistachio yogurt smoothie with fine bubbles.",
       "ingredients": [
         "yogurt",
         "pomegranate arils",
@@ -3633,6 +3713,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light, ultra-refreshing salted Indian chaas thinning live-culture plain yogurt with pressed cucumber juice, fresh ginger, toasted cumin, and cilantro over ice.",
+      "image": "yogurt/yogurt-juices-indian-spiced-cumin-cucumber-chaas.webp",
+      "image_alt": "A tall clear glass holds pale green cucumber chaas over ice with finely snipped cilantro.",
       "ingredients": [
         "yogurt",
         "cucumber",
@@ -3727,6 +3809,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Sparkling-clean kefir-style ruby cooler uniting strained dark cherry juice, chilled caffeine-free rooibos tea, thinned live-culture yogurt, and bright lemon.",
+      "image": "yogurt/yogurt-juices-tart-cherry-rooibos-tangy-yogurt-elixir.webp",
+      "image_alt": "A clear glass holds ruby-pink dark cherry, rooibos, and yogurt cooler over ice.",
       "ingredients": [
         "yogurt",
         "cherry",
@@ -3799,6 +3883,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp jade probiotic cooler whisking fresh-pressed cucumber, celery stalk, and spearmint juice with chilled thinned live-culture yogurt and lemon.",
+      "image": "yogurt/yogurt-juices-kefir-style-cucumber-spearmint-celery-elixir.webp",
+      "image_alt": "A clear glass holds frothy pale green cucumber and celery yogurt cooler over ice.",
       "ingredients": [
         "yogurt",
         "cucumber",
@@ -3878,6 +3964,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Radiant chilled lassi-juice pressing sweet carrots and juicy navel oranges with anti-inflammatory turmeric, black pepper, and silky thinned live-culture yogurt.",
+      "image": "yogurt/yogurt-juices-golden-orange-carrot-turmeric-lassi-cooler.webp",
+      "image_alt": "A clear glass holds bright golden carrot and orange yogurt lassi with visible ice.",
       "ingredients": [
         "yogurt",
         "orange",
@@ -3957,6 +4045,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing coral-pink probiotic juice blending and straining ripe strawberries and sweet basil into light, tangy kefir-style thinned plain yogurt over ice.",
+      "image": "yogurt/yogurt-juices-kefir-style-strawberry-basil-lemon-cooler.webp",
+      "image_alt": "Coral strawberry juice swirls through pale yogurt and ice in a clear glass.",
       "ingredients": [
         "yogurt",
         "strawberry",
@@ -4029,6 +4119,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant fuchsia probiotic tonic balancing fresh-pressed raw beetroot, crisp apple, and ginger root juice with cool, thinned live-culture plain yogurt.",
+      "image": "yogurt/yogurt-juices-pressed-beetroot-apple-ginger-crimson-tonic.webp",
+      "image_alt": "A clear glass holds vivid fuchsia beet, apple, and yogurt cooler with visible ice.",
       "ingredients": [
         "yogurt",
         "beetroot",
@@ -4109,6 +4201,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Traditional Persian doogh-inspired probiotic thirst-quencher thinning plain live-culture yogurt with chilled chamomile-fennel infusion, cucumber juice, and fresh spearmint.",
+      "image": "yogurt/yogurt-juices-persian-doogh-mint-chamomile-fennel-cooler.webp",
+      "image_alt": "A clear glass holds frothy pale yogurt cooler over ice with finely snipped spearmint.",
       "ingredients": [
         "yogurt",
         "chamomile",
@@ -4189,6 +4283,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep garnet probiotic elixir whisking strained pomegranate-blueberry juice and a whisper of Ceylon cinnamon into light, chilled live-culture plain yogurt.",
+      "image": "yogurt/yogurt-juices-pomegranate-blueberry-cinnamon-probiotic-elixir.webp",
+      "image_alt": "A clear glass holds smooth deep berry-pink pomegranate and blueberry yogurt cooler over ice.",
       "ingredients": [
         "yogurt",
         "pomegranate arils",
@@ -4267,6 +4363,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky sunlit coral melon-lassi juice combining strained cantaloupe juice, fresh ginger, toasted coriander seed, lemon, and chilled thinned live-culture yogurt.",
+      "image": "yogurt/yogurt-juices-cantaloupe-ginger-coriander-lassi-cooler.webp",
+      "image_alt": "Coral cantaloupe juice swirls through pale yogurt and ice in a clear glass.",
       "ingredients": [
         "yogurt",
         "cantaloupe",
@@ -4345,6 +4443,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Zesty pale-emerald probiotic juice blending crisp pressed celery stalk, orchard apple, cilantro, ginger, and lemon into light kefir-style thinned plain yogurt.",
+      "image": "yogurt/yogurt-juices-celery-apple-cilantro-ginger-green-probiotic.webp",
+      "image_alt": "A clear glass holds bright pale green celery, apple, and yogurt cooler over ice.",
       "ingredients": [
         "yogurt",
         "celery stalk",

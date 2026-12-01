@@ -11,6 +11,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Creamy rolled oats simmered with diced sweet apple and cinnamon, finished off the stove with fragrant cold-pressed walnut oil and maple syrup.",
+      "image": "walnut-oil/walnut-oil-breakfast-maple-apple-oats.webp",
+      "image_alt": "Finely diced apple softens into creamy cinnamon oats with a light sheen of maple syrup and walnut oil.",
       "ingredients": [
         "walnut oil",
         "oats",
@@ -89,6 +91,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp whole-grain toast spread with creamy ricotta and thin pear slices, finished with delicate cold-pressed walnut oil, honey, and thyme.",
+      "image": "walnut-oil/walnut-oil-breakfast-ricotta-pear-toast.webp",
+      "image_alt": "Thin pear slices sit over creamy ricotta on whole grain toast with honey, walnut oil and thyme.",
       "ingredients": [
         "walnut oil",
         "whole grain bread",
@@ -167,6 +171,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Thick plain Greek yogurt swirled silky with nutty cold-pressed walnut oil, sweet berries or cherries, honey, and rolled oats.",
+      "image": "walnut-oil/walnut-oil-breakfast-yogurt-berry-honey.webp",
+      "image_alt": "Halved dark cherries, toasted oats and cinnamon top creamy Greek yogurt streaked with honey and walnut oil.",
       "ingredients": [
         "walnut oil",
         "greek yogurt",
@@ -242,6 +248,8 @@
       "cook_minutes": 7,
       "servings": 1,
       "summary": "Savory breakfast toast topped with thyme mushrooms and gentle scrambled eggs, finished off-heat with nutty cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-breakfast-soft-egg-mushroom-toast.webp",
+      "image_alt": "Soft scrambled eggs with sliced mushrooms sit on whole grain toast topped with finely snipped chives.",
       "ingredients": [
         "walnut oil",
         "egg",
@@ -327,6 +335,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead creamy banana-cinnamon overnight oats enriched with cold-pressed walnut oil for true banana-nut flavor in a soft spoonable jar.",
+      "image": "walnut-oil/walnut-oil-breakfast-banana-overnight-oats.webp",
+      "image_alt": "A clear jar holds creamy chilled banana overnight oats flecked with chia seeds and cinnamon.",
       "ingredients": [
         "walnut oil",
         "oats",
@@ -411,6 +421,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic bistro lunch of tender cooked beets, sweet pear, baby greens, and creamy goat cheese dressed in Dijon-sherry walnut oil vinaigrette.",
+      "image": "walnut-oil/walnut-oil-lunch-french-beet-goat-cheese-salad.webp",
+      "image_alt": "Diced steamed beets, sliced pear and spinach are dressed with walnut oil and topped with crumbled goat cheese.",
       "ingredients": [
         "walnut oil",
         "beet",
@@ -494,6 +506,8 @@
       "cook_minutes": 5,
       "servings": 2,
       "summary": "Earthy Puy-style green lentils warmed gently and dressed in cold-pressed walnut oil, cider vinegar, crisp diced apple, celery, and parsley.",
+      "image": "walnut-oil/walnut-oil-lunch-french-green-lentil-salad.webp",
+      "image_alt": "Warm green lentils are tossed with finely diced apple, celery and chopped parsley in a shallow stoneware bowl.",
       "ingredients": [
         "walnut oil",
         "lentils",
@@ -580,6 +594,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Silky orange carrot and butternut squash soup blended smooth and crowned at the table with aromatic cold-pressed walnut oil and thyme.",
+      "image": "walnut-oil/walnut-oil-lunch-butternut-soup-walnut-swirl.webp",
+      "image_alt": "A stoneware bowl holds velvety orange carrot and squash soup with a thin swirl of walnut oil.",
       "ingredients": [
         "walnut oil",
         "butternut squash",
@@ -659,6 +675,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright mayo-free Waldorf salad tossing tender poached chicken, halved grapes, diced apple, and celery in Greek yogurt and cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-lunch-waldorf-chicken-salad.webp",
+      "image_alt": "Yogurt dressed cubes of poached chicken, halved grapes, apple and celery sit over fresh butter lettuce.",
       "ingredients": [
         "walnut oil",
         "chicken",
@@ -744,6 +762,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Hearty cooked farro folded with thyme-sauteed mushrooms, baby spinach, lemon, and a generous finishing drizzle of cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-lunch-farro-spinach-mushroom-bowl.webp",
+      "image_alt": "Warm farro, sliced cremini mushrooms and wilted spinach are topped with thin Parmesan shavings and walnut oil.",
       "ingredients": [
         "walnut oil",
         "farro",
@@ -829,6 +849,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist baked salmon fillets and tender steamed green beans plated warm and glazed at the table with lemon and cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-dinner-baked-salmon-green-beans.webp",
+      "image_alt": "A baked salmon fillet and tender green beans are finished with parsley, garlic and walnut oil.",
       "ingredients": [
         "walnut oil",
         "salmon",
@@ -916,6 +938,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Short pasta folded into a silky blended squash-broth sauce finished off the heat with aromatic cold-pressed walnut oil, sage, and Parmesan.",
+      "image": "walnut-oil/walnut-oil-dinner-roasted-squash-pasta-sage.webp",
+      "image_alt": "Ridged rigatoni is coated with velvety golden butternut squash sauce flecked with sage and cracked pepper.",
       "ingredients": [
         "walnut oil",
         "pasta",
@@ -1000,6 +1024,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Oven-roasted chicken thighs and sweet carrots drizzled warm at serving with a light honey-apple cider and cold-pressed walnut oil dressing.",
+      "image": "walnut-oil/walnut-oil-dinner-rosemary-chicken-roasted-carrots.webp",
+      "image_alt": "Rosemary roasted chicken and caramelized carrot slices are drizzled with a glossy honey and walnut oil glaze.",
       "ingredients": [
         "walnut oil",
         "chicken",
@@ -1086,6 +1112,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Fast plant-based supper pairing warm cannellini beans and tender steamed broccoli with an emerald no-cook parsley, garlic, and walnut oil sauce.",
+      "image": "walnut-oil/walnut-oil-dinner-french-pesto-white-bean-bowl.webp",
+      "image_alt": "Tender broccoli florets and creamy cannellini beans sit in broth topped with a vivid green parsley sauce.",
       "ingredients": [
         "walnut oil",
         "cannellini beans",
@@ -1170,6 +1198,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Velvety Yukon Gold potatoes mashed butter-free with warm milk and cold-pressed walnut oil, crowned with gently poached lemon cod and chives.",
+      "image": "walnut-oil/walnut-oil-dinner-celery-root-mash-cod.webp",
+      "image_alt": "Flaky poached cod sits on smooth golden mashed potatoes finished with snipped chives and cracked pepper.",
       "ingredients": [
         "walnut oil",
         "potato",
@@ -1256,6 +1286,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety ruby antioxidant smoothie pairing frozen cherries, banana, Greek yogurt, milk, and nutty cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-smoothie-banana-cherry-omega.webp",
+      "image_alt": "A clear glass holds a deep magenta dark cherry and banana yogurt smoothie with a silky surface.",
       "ingredients": [
         "walnut oil",
         "cherry",
@@ -1331,6 +1363,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Nourishing morning glass blending wild blueberries, rolled oats, oat milk, vanilla, and omega-3-rich cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-smoothie-blueberry-oat-brain.webp",
+      "image_alt": "A tall clear glass holds a bright violet blueberry, banana and rolled oat smoothie with a smooth surface.",
       "ingredients": [
         "walnut oil",
         "blueberry",
@@ -1406,6 +1440,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Orchard-sweet smoothie blending crisp apple, plain yogurt, milk, cinnamon, maple syrup, and velvety cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-smoothie-apple-pie-maple.webp",
+      "image_alt": "A clear glass holds a frothy beige apple and maple smoothie blended with cinnamon and Greek yogurt.",
       "ingredients": [
         "walnut oil",
         "apple",
@@ -1482,6 +1518,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Delicate pale green smoothie combining juicy ripe pear, tender baby spinach, oat milk, lemon, and cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-smoothie-pear-spinach-silk.webp",
+      "image_alt": "A clear glass holds a light green pear and spinach smoothie with a fine layer of froth.",
       "ingredients": [
         "walnut oil",
         "pear",
@@ -1558,6 +1596,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Wholesome fudge-walnut flavor blending frozen banana, unsweetened cocoa, oat milk, date, and cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-smoothie-cocoa-banana-brownie.webp",
+      "image_alt": "A thick cocoa, banana and date shake fills a clear tumbler with a smooth swirled surface.",
       "ingredients": [
         "walnut oil",
         "banana",
@@ -1634,6 +1674,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Orchard-fresh unsweetened apple juice shaken smooth with bright lemon, fresh ginger, and a nutty teaspoon of cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-juice-apple-ginger-orchard.webp",
+      "image_alt": "Pale golden apple and ginger juice with a light walnut oil emulsion fills a clear tumbler over ice.",
       "ingredients": [
         "walnut oil",
         "apple",
@@ -1702,6 +1744,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sweet carrot and freshly squeezed orange juice shaken briskly with cold-pressed walnut oil to enhance vitamin A absorption with rich nutty warmth.",
+      "image": "walnut-oil/walnut-oil-juice-carrot-orange-nutty.webp",
+      "image_alt": "A clear glass holds bright orange carrot and citrus tonic with walnut oil and visible ice.",
       "ingredients": [
         "walnut oil",
         "carrot",
@@ -1770,6 +1814,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-toned pomegranate and beet juice balanced with chilled water, lemon, and a velvety shaken teaspoon of cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-juice-beet-pomegranate-press.webp",
+      "image_alt": "A short clear glass holds deep crimson beet and pomegranate tonic with walnut oil and ice.",
       "ingredients": [
         "walnut oil",
         "beet",
@@ -1838,6 +1884,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Delicate pressed pear juice shaken bright with fresh lemon, cold water, and an aromatic French teaspoon of cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-juice-pear-lemon-thyme.webp",
+      "image_alt": "A delicate thyme sprig tops a pale golden pear and lemon juice poured over clear ice.",
       "ingredients": [
         "walnut oil",
         "pear",
@@ -1907,6 +1955,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Soothing ruby tart cherry juice paired with sweet orange juice, cold water, and a smooth shaken teaspoon of cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-juice-tart-cherry-orange.webp",
+      "image_alt": "A clear tumbler holds a ruby red tart cherry and orange press with walnut oil over ice.",
       "ingredients": [
         "walnut oil",
         "cherry",
@@ -1975,6 +2025,8 @@
       "cook_minutes": 7,
       "servings": 2,
       "summary": "Creamy rolled oats cooked with mashed ripe banana and warm cinnamon, topped with wild blueberries and aromatic cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-breakfast-walnut-oil-banana-blueberry-cinnamon-oats.webp",
+      "image_alt": "Fresh blueberries dot a bowl of warm creamy banana and cinnamon oats drizzled with walnut oil.",
       "ingredients": [
         "walnut oil",
         "banana",
@@ -2052,6 +2104,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Warm quick-cooking pearl barley gently simmered with dark sweet cherries and cinnamon, swirled with melted 70% dark chocolate and cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-breakfast-walnut-oil-cherry-dark-choc-barley-bowl.webp",
+      "image_alt": "Cooked dark cherry pieces are folded into glossy chocolate pearl barley porridge in a stoneware bowl.",
       "ingredients": [
         "walnut oil",
         "cherry",
@@ -2129,6 +2183,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Whipped whole-milk ricotta drizzled with cold-pressed walnut oil, sweet orange segments, halved red grapes, and a whisper of fresh thyme.",
+      "image": "walnut-oil/walnut-oil-syn-breakfast-walnut-oil-orange-grape-ricotta-bowl.webp",
+      "image_alt": "Peeled orange segments, halved red grapes and tiny thyme leaves top a bowl of fluffy ricotta.",
       "ingredients": [
         "walnut oil",
         "orange",
@@ -2200,6 +2256,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Thick creamy Greek yogurt rippled with cooled brewed coffee, ground anise seed, fresh raspberries, and deeply nutty cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-breakfast-walnut-oil-coffee-anise-raspberry-yogurt.webp",
+      "image_alt": "Fresh raspberries top thick Greek yogurt swirled with coffee and anise and lightly drizzled with walnut oil.",
       "ingredients": [
         "walnut oil",
         "coffee",
@@ -2268,6 +2326,8 @@
       "cook_minutes": 4,
       "servings": 2,
       "summary": "Soft cottage cheese topped with gently warmed cantaloupe steeped in mild black tea and clove, finished with cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-breakfast-walnut-oil-black-tea-clove-cantaloupe-cottage.webp",
+      "image_alt": "Warm cantaloupe cubes and torn spearmint top soft cottage cheese with a little fragrant black tea.",
       "ingredients": [
         "walnut oil",
         "cantaloupe",
@@ -2344,6 +2404,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic bistro-style tender chicken salad pairing shredded poached chicken, halved red grapes, finely diced celery stalk, tarragon, black pepper, and walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-lunch-walnut-oil-chicken-celery-grape-tarragon-bowl.webp",
+      "image_alt": "Shredded poached chicken, halved red grapes and diced celery with tarragon are served over baby spinach.",
       "ingredients": [
         "walnut oil",
         "chicken",
@@ -2428,6 +2490,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Nourishing midday bowl uniting flaky poached salmon, cooled pearl barley, sweet orange segments, finely crushed fennel seed, and cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-lunch-walnut-oil-salmon-orange-fennel-barley-salad.webp",
+      "image_alt": "Flakes of poached salmon top chilled pearl barley tossed with peeled orange segments and torn basil.",
       "ingredients": [
         "walnut oil",
         "salmon",
@@ -2504,6 +2568,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Smooth autumn squash and celery puree gently seasoned with fresh sage, cinnamon, and black pepper, finished off-heat with cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-lunch-walnut-oil-celery-sage-butternut-veloute.webp",
+      "image_alt": "A pale stoneware bowl holds smooth orange butternut squash soup with a delicate swirl of walnut oil.",
       "ingredients": [
         "walnut oil",
         "celery stalk",
@@ -2597,6 +2663,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright Levantine-French midday bowl combining tender chickpeas, fresh blueberries, finely diced celery stalk, spearmint, sumac, and cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-lunch-walnut-oil-blueberry-sumac-spearmint-chickpea.webp",
+      "image_alt": "Soft chickpeas, fresh blueberries and finely diced celery are tossed with sumac and chopped spearmint.",
       "ingredients": [
         "walnut oil",
         "blueberry",
@@ -2680,6 +2748,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool soft lunch uniting fresh mozzarella pearls, quartered dark cherries, ribboned fresh shiso, black pepper, and cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-lunch-walnut-oil-shiso-cherry-mozzarella-plate.webp",
+      "image_alt": "Pearl barley is tossed with fresh mozzarella pearls, quartered dark cherries, shiso ribbons and cracked pepper.",
       "ingredients": [
         "walnut oil",
         "cherry",
@@ -2757,6 +2827,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Flaky baked salmon nestled over creamy rosemary-thyme pearl barley and celery stalk, finished off the heat with aromatic cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-dinner-walnut-oil-finished-salmon-rosemary-barley.webp",
+      "image_alt": "A baked salmon fillet rests on creamy pearl barley with diced celery, rosemary and a walnut oil sheen.",
       "ingredients": [
         "walnut oil",
         "salmon",
@@ -2856,6 +2928,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Tender diced chicken gently braised with halved red grapes, diced celery stalk, fresh sage, and black pepper, finished at the table with cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-dinner-walnut-oil-finished-chicken-sage-grape-braise.webp",
+      "image_alt": "Tender braised chicken, halved red grapes and diced celery sit over warm barley with a glossy pan sauce.",
       "ingredients": [
         "walnut oil",
         "chicken",
@@ -2950,6 +3024,8 @@
       "cook_minutes": 17,
       "servings": 3,
       "summary": "Velvety stovetop lentils simmered with celery stalk, summer savory, golden turmeric, cumin, and black pepper, swirled at the table with cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-dinner-walnut-oil-finished-lentil-turmeric-summer-savory.webp",
+      "image_alt": "A fine ribbon of walnut oil swirls across thick golden spiced red lentil stew in a stoneware bowl.",
       "ingredients": [
         "walnut oil",
         "summer savory",
@@ -3042,6 +3118,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Flaky poached cod infused with saffron and crushed fennel seed over cloud-soft mashed yellow potatoes drizzled with cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-dinner-walnut-oil-finished-cod-saffron-fennel-mash.webp",
+      "image_alt": "A flaky white cod fillet rests on creamy mashed potato surrounded by golden saffron and fennel broth.",
       "ingredients": [
         "walnut oil",
         "saffron",
@@ -3133,6 +3211,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender ground turkey simmered with halved dark cherries, cinnamon, a glossy touch of 70% dark chocolate, and celery stalk, finished off-heat with walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-dinner-walnut-oil-finished-turkey-dark-choc-cherry-bowl.webp",
+      "image_alt": "Crumbled turkey and halved dark cherries in glossy cocoa tinted sauce are spooned over warm pearl barley.",
       "ingredients": [
         "walnut oil",
         "cherry",
@@ -3227,6 +3307,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Velvety morning berry shake blending frozen banana, wild blueberries, ground cinnamon, oat milk, and cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-smoothie-walnut-oil-banana-blueberry-cinnamon-smoothie.webp",
+      "image_alt": "A clear glass holds a thick violet blueberry and banana smoothie with fine berry flecks.",
       "ingredients": [
         "walnut oil",
         "banana",
@@ -3295,6 +3377,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Decadent ruby-cacao blend pairing finely chopped 70% dark chocolate, frozen dark cherries, grated fresh ginger, milk, and cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-smoothie-walnut-oil-dark-choc-cherry-ginger-smoothie.webp",
+      "image_alt": "A clear glass holds a thick cherry-brown dark chocolate and ginger smoothie with a soft swirl.",
       "ingredients": [
         "walnut oil",
         "dark chocolate",
@@ -3364,6 +3448,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Smooth morning coffee shake combining chilled coffee, soft chilled cooked barley, frozen banana, a whisper of clove, and cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-smoothie-walnut-oil-coffee-barley-clove-smoothie.webp",
+      "image_alt": "A clear glass holds a creamy tan coffee and barley smoothie with a fine foam cap.",
       "ingredients": [
         "walnut oil",
         "coffee",
@@ -3439,6 +3525,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunlit orange smoothie blending peeled sweet orange, chilled cantaloupe, golden turmeric, a tiny pinch of black pepper, yogurt, and cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-smoothie-walnut-oil-orange-turmeric-cantaloupe-smoothie.webp",
+      "image_alt": "A clear glass holds a golden orange and cantaloupe smoothie with a softly swirled surface.",
       "ingredients": [
         "walnut oil",
         "orange",
@@ -3514,6 +3602,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Soothing coral-ruby smoothie blending frozen raspberries, red grapes, cooling spearmint, fresh lemon balm, and cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-smoothie-walnut-oil-raspberry-spearmint-lemon-balm-smoothie.webp",
+      "image_alt": "A clear glass holds bright coral-ruby raspberry, grape, and spearmint smoothie with fine froth.",
       "ingredients": [
         "walnut oil",
         "raspberry",
@@ -3590,6 +3680,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright golden citrus tonic whisking cold-pressed walnut oil smoothly into strained fresh orange juice, grated ginger, and warm cinnamon.",
+      "image": "walnut-oil/walnut-oil-syn-juice-walnut-oil-orange-cinnamon-ginger-press.webp",
+      "image_alt": "A clear glass holds a smooth orange, cinnamon, and ginger pressed tonic.",
       "ingredients": [
         "walnut oil",
         "orange",
@@ -3652,6 +3744,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep ruby-violet press blending fresh blueberries, sweet red grapes, and calming lemon balm, lightly emulsified with cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-juice-walnut-oil-grape-blueberry-lemon-balm-press.webp",
+      "image_alt": "A clear glass holds smooth deep purple grape, blueberry, and lemon balm juice.",
       "ingredients": [
         "walnut oil",
         "grape",
@@ -3721,6 +3815,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing melon-garden press combining sweet cantaloupe, celery stalk, and sweet basil, whisked gently with cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-juice-walnut-oil-cantaloupe-celery-basil-press.webp",
+      "image_alt": "A clear glass holds smooth golden cantaloupe and celery juice with a thin foam line.",
       "ingredients": [
         "walnut oil",
         "cantaloupe",
@@ -3791,6 +3887,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Aromatic chilled ruby iced tea mixing strained dark cherry juice, mild black tea, and a hint of anise seed whisked gently with cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-juice-walnut-oil-black-tea-cherry-anise-cooler.webp",
+      "image_alt": "A clear glass holds smooth dark cherry and black tea cooler with a narrow foam line.",
       "ingredients": [
         "walnut oil",
         "black tea",
@@ -3860,6 +3958,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Soothing golden tonic combining chilled strained barley water, orange juice, turmeric, black pepper, and spearmint whisked with cold-pressed walnut oil.",
+      "image": "walnut-oil/walnut-oil-syn-juice-walnut-oil-barley-water-turmeric-spearmint-press.webp",
+      "image_alt": "A clear glass holds smooth golden barley water, orange, and turmeric press.",
       "ingredients": [
         "walnut oil",
         "barley",
