@@ -11,6 +11,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Velvety copper-gold rolled oats simmered in oat milk with silky cooked mashed sweet potato, ripe banana, Ceylon cinnamon, ginger, clove, and walnut oil.",
+      "image": "sweet-potato/sweet-potato-breakfast-spiced-banana-cinnamon-oats.webp",
+      "image_alt": "Banana slices and a sheen of walnut oil top a stoneware bowl of creamy sweet potato rolled oats.",
       "ingredients": [
         "sweet potato",
         "oats",
@@ -103,6 +105,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Fork-tender roasted sweet potato medallions spread thickly with creamy almond butter and crowned with warm wild blueberries, chia seeds, and cinnamon.",
+      "image": "sweet-potato/sweet-potato-breakfast-almond-butter-blueberry-sweet-potato-toast.webp",
+      "image_alt": "Roasted sweet potato rounds are spread with almond butter and topped with wild blueberries and chia seeds.",
       "ingredients": [
         "sweet potato",
         "almond",
@@ -181,6 +185,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Steam-sauteed pre-cubed sweet potato and red bell pepper folded with golden turmeric-seasoned crumbled tofu, onion, black pepper, and fresh thyme.",
+      "image": "sweet-potato/sweet-potato-breakfast-savory-turmeric-tofu-sweet-potato-hash.webp",
+      "image_alt": "Tender sweet potato cubes and diced red pepper are folded into a golden turmeric and crumbled tofu hash.",
       "ingredients": [
         "sweet potato",
         "tofu",
@@ -276,6 +282,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Hearty toasted buckwheat groats simmered soft in oat milk and folded with warm mashed sweet potato, freshly grated ginger, minced pecans, and Medjool dates.",
+      "image": "sweet-potato/sweet-potato-breakfast-pecan-ginger-sweet-potato-buckwheat-porridge.webp",
+      "image_alt": "Finely minced toasted pecans top a warm bowl of creamy sweet potato buckwheat porridge with soft date pieces.",
       "ingredients": [
         "sweet potato",
         "buckwheat groats",
@@ -363,6 +371,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Make-ahead creamy blend of chilled mashed sweet potato, oat milk, Medjool dates, Ceylon cinnamon, clove, and chia seeds chilled into velvet morning pudding.",
+      "image": "sweet-potato/sweet-potato-breakfast-spiced-date-sweet-potato-chia-pudding.webp",
+      "image_alt": "Finely chopped walnuts top a clear jar of softly set orange sweet potato chia pudding flecked with seeds.",
       "ingredients": [
         "sweet potato",
         "chia seed",
@@ -449,6 +459,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Sweet-savory harvest skillet uniting fork-tender pre-cubed sweet potato and peeled sweet apple with fresh garden sage, rosemary, olive oil, and finely chopped walnuts.",
+      "image": "sweet-potato/sweet-potato-breakfast-skillet-apple-sage-sweet-potato-bowl.webp",
+      "image_alt": "Soft sweet potato cubes and diced apple fill a warm bowl topped with finely chopped toasted walnuts.",
       "ingredients": [
         "sweet potato",
         "apple",
@@ -537,6 +549,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Rich morning oats swirled with smooth mashed sweet potato, melted 70% dark chocolate, juicy pitted cherries, oat milk, and cold-pressed flaxseed oil.",
+      "image": "sweet-potato/sweet-potato-breakfast-dark-chocolate-cherry-sweet-potato-oats.webp",
+      "image_alt": "Glossy halved cherries top a bowl of creamy dark chocolate rolled oats blended with mashed sweet potato.",
       "ingredients": [
         "sweet potato",
         "oats",
@@ -623,6 +637,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Soft, tender morning griddle cakes mixing mashed sweet potato, oat flour, oat milk, chia gel, fresh orange zest, cinnamon, and ginger.",
+      "image": "sweet-potato/sweet-potato-breakfast-orange-ginger-sweet-potato-oat-griddle-cakes.webp",
+      "image_alt": "Small round sweet potato and oat griddle cakes with golden browned faces overlap on a stoneware plate.",
       "ingredients": [
         "sweet potato",
         "oats",
@@ -718,6 +734,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Fluffy microwave-steamed sweet potatoes split open and filled with lemon-mashed avocado, warm smashed chickpeas, tangy ruby sumac, and olive oil.",
+      "image": "sweet-potato/sweet-potato-breakfast-avocado-chickpea-sumac-sweet-potato-boat.webp",
+      "image_alt": "A split orange sweet potato holds creamy avocado and chickpea mash dusted with sumac and snipped cilantro.",
       "ingredients": [
         "sweet potato",
         "avocado",
@@ -806,6 +824,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Fragrant warm pearl barley simmered with saffron threads, velvety mashed sweet potato, diced dried apricots, pistachio slivers, and oat milk.",
+      "image": "sweet-potato/sweet-potato-breakfast-saffron-apricot-sweet-potato-barley-bowl.webp",
+      "image_alt": "Finely minced pistachios top creamy golden sweet potato pearl barley with soft diced apricots.",
       "ingredients": [
         "sweet potato",
         "barley",
@@ -893,6 +913,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Glowing golden puree simmering pre-cubed sweet potato and sliced carrots with ginger, turmeric, cracked black pepper, olive oil, and bright orange juice.",
+      "image": "sweet-potato/sweet-potato-lunch-carrot-ginger-turmeric-sweet-potato-soup.webp",
+      "image_alt": "A thin swirl of olive oil tops a bowl of smooth orange sweet potato and carrot soup.",
       "ingredients": [
         "sweet potato",
         "carrot",
@@ -985,6 +1007,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Caramelized cumin-and-coriander roasted sweet potato cubes and tender chickpeas served over baby arugula with lemon-olive oil tahini drizzle and pomegranate arils.",
+      "image": "sweet-potato/sweet-potato-lunch-moroccan-chickpea-sweet-potato-arugula-bowl.webp",
+      "image_alt": "Roasted sweet potato and chickpeas top baby arugula with ribbons of creamy tahini and scattered pomegranate arils.",
       "ingredients": [
         "sweet potato",
         "chickpeas",
@@ -1085,6 +1109,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Cozy fork-mashed steamed sweet potato swirled with olive oil and topped with cumin-warmed black beans, ripe avocado, fresh cilantro, and bright lime.",
+      "image": "sweet-potato/sweet-potato-lunch-smashed-sweet-potato-black-bean-avocado-bowl.webp",
+      "image_alt": "Juicy black beans, diced bell pepper, avocado cubes, and cilantro top a bowl of orange smashed sweet potato.",
       "ingredients": [
         "sweet potato",
         "black beans",
@@ -1179,6 +1205,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Thick, fragrant Mediterranean stew simmering red lentils and tender sweet potato cubes with crushed tomatoes, garlic, fresh rosemary, and extra-virgin olive oil.",
+      "image": "sweet-potato/sweet-potato-lunch-red-lentil-sweet-potato-rosemary-stew.webp",
+      "image_alt": "Tender sweet potato cubes and soft red lentils sit in a thick rosemary-scented tomato stew.",
       "ingredients": [
         "sweet potato",
         "lentils",
@@ -1273,6 +1301,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Jewel-toned warm grain bowl pairing steamed sweet potato and pre-cooked beetroot with pearl barley, finely chopped walnuts, fresh parsley, and walnut-oil dressing.",
+      "image": "sweet-potato/sweet-potato-lunch-beetroot-sweet-potato-walnut-barley-salad.webp",
+      "image_alt": "Warm pearl barley is tossed with diced beetroot, tender sweet potato, chopped toasted walnuts, and fresh parsley.",
       "ingredients": [
         "sweet potato",
         "beetroot",
@@ -1367,6 +1397,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Velvet orange-gold hummus blending steamed sweet potato, chickpeas, tahini, lemon, garlic, and cumin, served with peeled cucumber rounds and soft rye toast.",
+      "image": "sweet-potato/sweet-potato-lunch-whipped-sweet-potato-hummus-cucumber-rye-plate.webp",
+      "image_alt": "Smooth orange sweet potato hummus with an olive oil swirl is served beside peeled cucumber rounds and rye toast strips.",
       "ingredients": [
         "sweet potato",
         "chickpeas",
@@ -1468,6 +1500,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Japanese-inspired restorative lunch pairing tender steamed sweet potato and small broccoli florets over warm brown rice with ginger-tamari sesame oil dressing.",
+      "image": "sweet-potato/sweet-potato-lunch-sesame-ginger-sweet-potato-broccoli-rice-bowl.webp",
+      "image_alt": "Steamed sweet potato and broccoli sit on brown rice topped with toasted sesame seeds and sliced scallions.",
       "ingredients": [
         "sweet potato",
         "broccoli",
@@ -1560,6 +1594,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Soothing Italian broth simmering sweet potato cubes, creamy cannellini beans, finely ribboned baby kale, fresh sage, garlic, and fruity olive oil.",
+      "image": "sweet-potato/sweet-potato-lunch-tuscan-white-bean-kale-sweet-potato-broth.webp",
+      "image_alt": "Sweet potato cubes, white cannellini beans, and finely chopped kale fill a golden olive oil-finished broth.",
       "ingredients": [
         "sweet potato",
         "cannellini beans",
@@ -1655,6 +1691,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Nutty cooked buckwheat groats tossed with tender sweet potato, softened diced apple, tender celery leaves, thyme, pumpkin seeds, and bright apple-olive dressing.",
+      "image": "sweet-potato/sweet-potato-lunch-apple-celery-sweet-potato-buckwheat-salad.webp",
+      "image_alt": "Warm buckwheat groats are tossed with tender sweet potato cubes, diced apple, chopped celery leaves, and pumpkin seeds.",
       "ingredients": [
         "sweet potato",
         "buckwheat groats",
@@ -1750,6 +1788,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Sunset-orange creamy soup blending steamed sweet potato with jarred roasted red bell peppers, garlic, fresh sweet basil, olive oil, and cracked black pepper.",
+      "image": "sweet-potato/sweet-potato-lunch-roasted-bell-pepper-sweet-potato-basil-bisque.webp",
+      "image_alt": "Torn basil and a swirl of olive oil top a bowl of smooth red pepper and sweet potato bisque.",
       "ingredients": [
         "sweet potato",
         "bell pepper",
@@ -1838,6 +1878,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Flaky baked wild salmon perfumed with fresh dill and lemon nested over cloud-soft olive oil-whipped sweet potato mash and tender steamed broccoli.",
+      "image": "sweet-potato/sweet-potato-dinner-lemon-dill-salmon-olive-oil-sweet-potato-mash.webp",
+      "image_alt": "Dill-flecked baked salmon, smooth orange sweet potato mash, and steamed broccoli share a stoneware plate.",
       "ingredients": [
         "sweet potato",
         "salmon",
@@ -1926,6 +1968,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Comforting velvety stew simmering pre-cubed sweet potato, crushed tomatoes, ginger, cumin, garlic, and tender baby kale in a rich smooth almond-butter broth.",
+      "image": "sweet-potato/sweet-potato-dinner-west-african-almond-butter-sweet-potato-stew.webp",
+      "image_alt": "Tender sweet potato cubes and chopped kale in creamy tomato and almond butter broth sit over brown rice.",
       "ingredients": [
         "sweet potato",
         "almond",
@@ -2026,6 +2070,8 @@
       "cook_minutes": 20,
       "servings": 2,
       "summary": "Mild golden curry simmering diced sweet potato and tender chickpeas in oat milk with turmeric, coriander seed, ginger, curry leaf, and cracked black pepper.",
+      "image": "sweet-potato/sweet-potato-dinner-turmeric-coriander-chickpea-sweet-potato-curry.webp",
+      "image_alt": "Tender orange sweet potato cubes and chickpeas sit in a silky golden turmeric curry with cooked curry leaves.",
       "ingredients": [
         "sweet potato",
         "chickpeas",
@@ -2125,6 +2171,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Easy single-tray dinner roasting tender bite-size chicken thigh pieces with pre-cubed sweet potato, small broccoli florets, rosemary, garlic, and olive oil.",
+      "image": "sweet-potato/sweet-potato-dinner-sheet-pan-rosemary-chicken-sweet-potato-broccoli.webp",
+      "image_alt": "Roasted chicken pieces, orange sweet potato cubes, and browned broccoli florets share a stoneware plate.",
       "ingredients": [
         "sweet potato",
         "chicken",
@@ -2219,6 +2267,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Fluffy steamed sweet potatoes loaded with deeply browned, thoroughly cooked shiitake caps, warm brown lentils, fresh sage, garlic, and fruity olive oil.",
+      "image": "sweet-potato/sweet-potato-dinner-shiitake-sage-lentil-stuffed-sweet-potatoes.webp",
+      "image_alt": "A split fluffy sweet potato is filled with warm brown lentils, diced browned shiitakes, and cooked sage.",
       "ingredients": [
         "sweet potato",
         "shiitake mushroom",
@@ -2314,6 +2364,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Skillet shepherd's-style supper layering thyme-scented lentil and button mushroom gravy beneath a velvet blanket of olive oil-whipped sweet potato.",
+      "image": "sweet-potato/sweet-potato-dinner-lentil-mushroom-ragout-sweet-potato-shepherds-mash.webp",
+      "image_alt": "A mound of whipped orange sweet potato crowns brown lentil and mushroom ragout with diced carrots in a shallow bowl.",
       "ingredients": [
         "sweet potato",
         "lentils",
@@ -2407,6 +2459,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Steamed sweet potato medallions, tender broccoli florets, and creamy white beans tossed warm in fragrant fresh basil, walnut, lemon, and olive oil pesto.",
+      "image": "sweet-potato/sweet-potato-dinner-sweet-potato-broccoli-basil-walnut-pesto-skillet.webp",
+      "image_alt": "Sweet potato cubes, tender broccoli florets, and white beans are coated with green basil and walnut pesto.",
       "ingredients": [
         "sweet potato",
         "broccoli",
@@ -2499,6 +2553,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Buckwheat soba noodles tossed with sweet caramelized sweet potato cubes, golden seared tofu, bok choy, ginger, and toasted sesame oil.",
+      "image": "sweet-potato/sweet-potato-dinner-ginger-sesame-tofu-sweet-potato-soba-bowl.webp",
+      "image_alt": "Dark buckwheat soba is tossed with seared tofu cubes, roasted sweet potato, and tender baby bok choy.",
       "ingredients": [
         "sweet potato",
         "buckwheat groats",
@@ -2592,6 +2648,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Tender skillet braise simmering sweet potato cubes with water-packed artichoke hearts, sweet cherry tomatoes, fennel seed, oregano, and fruity olive oil over barley.",
+      "image": "sweet-potato/sweet-potato-dinner-mediterranean-artichoke-tomato-sweet-potato-braise.webp",
+      "image_alt": "Braised sweet potato cubes, quartered artichoke hearts, and softened cherry tomatoes are served over warm pearl barley.",
       "ingredients": [
         "sweet potato",
         "artichoke",
@@ -2693,6 +2751,8 @@
       "cook_minutes": 22,
       "servings": 2,
       "summary": "Vibrant autumn sheet-pan supper pairing fork-tender sweet potato cubes and silky shaved Brussels sprouts with ruby cranberries, fresh thyme, finely chopped pecans, and olive oil.",
+      "image": "sweet-potato/sweet-potato-dinner-brussels-sprouts-cranberry-pecan-sweet-potato-bake.webp",
+      "image_alt": "Roasted sweet potato cubes, shaved Brussels sprouts, and cranberries are scattered with finely chopped toasted pecans.",
       "ingredients": [
         "sweet potato",
         "brussels sprouts",
@@ -2786,6 +2846,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Plush autumn-spiced shake blending chilled steamed sweet potato with frozen banana, smooth almond butter, Ceylon cinnamon, ginger, clove, and chilled oat milk.",
+      "image": "sweet-potato/sweet-potato-smoothies-spiced-pie-banana-almond-shake.webp",
+      "image_alt": "A clear tumbler holds a thick golden-orange sweet potato and banana smoothie lightly dusted with cinnamon.",
       "ingredients": [
         "sweet potato",
         "banana",
@@ -2869,6 +2931,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep indigo smoothie marrying creamy chilled sweet potato with frozen wild blueberries, ripe banana, oat milk, chia seeds, and cold-pressed flaxseed oil.",
+      "image": "sweet-potato/sweet-potato-smoothies-wild-blueberry-sweet-potato-flax-velvet.webp",
+      "image_alt": "A clear glass holds a thick deep violet wild blueberry and sweet potato smoothie with a softly swirled surface.",
       "ingredients": [
         "sweet potato",
         "blueberry",
@@ -2945,6 +3009,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky cocoa smoothie blending chilled sweet potato with finely chopped 70% dark chocolate, pitted Medjool dates, smooth walnut butter, and chilled oat milk.",
+      "image": "sweet-potato/sweet-potato-smoothies-dark-chocolate-date-sweet-potato-fudge-shake.webp",
+      "image_alt": "A clear tumbler holds a frothy cocoa-brown sweet potato and dark chocolate shake.",
       "ingredients": [
         "sweet potato",
         "dark chocolate",
@@ -3023,6 +3089,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright citrus-gold blend combining chilled steamed sweet potato, peeled navel orange, fresh ginger, golden turmeric, cracked black pepper, and oat milk.",
+      "image": "sweet-potato/sweet-potato-smoothies-orange-turmeric-ginger-sweet-potato-sunshine.webp",
+      "image_alt": "A clear glass holds a bright marigold sweet potato, orange, and turmeric smoothie with fine blended spice flecks.",
       "ingredients": [
         "sweet potato",
         "orange",
@@ -3107,6 +3175,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Caffeine-free crimson-amber blend uniting chilled brewed rooibos tea, tart cherries, cooked sweet potato, banana, cinnamon, and chia seeds.",
+      "image": "sweet-potato/sweet-potato-smoothies-tart-cherry-rooibos-sweet-potato-blend.webp",
+      "image_alt": "A clear glass holds a thick ruby-colored smoothie blended with tart cherries, sweet potato, and rooibos.",
       "ingredients": [
         "sweet potato",
         "rooibos",
@@ -3183,6 +3253,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Autumn cafe-style morning shake combining chilled brewed coffee, cooked sweet potato, smooth pecan butter, Medjool dates, Ceylon cinnamon, and oat milk.",
+      "image": "sweet-potato/sweet-potato-smoothies-iced-coffee-pecan-sweet-potato-latte-shake.webp",
+      "image_alt": "A tall glass holds a caramel-colored sweet potato and coffee shake with a frothy surface.",
       "ingredients": [
         "sweet potato",
         "coffee",
@@ -3260,6 +3332,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fragrant pink-coral smoothie pairing chilled cooked sweet potato with raspberries, ripe banana, fresh lemon balm leaves, oat milk, and walnut oil.",
+      "image": "sweet-potato/sweet-potato-smoothies-raspberry-lemon-balm-sweet-potato-silk.webp",
+      "image_alt": "A clear tumbler holds a silky rosy pink raspberry and sweet potato smoothie with a smooth surface.",
       "ingredients": [
         "sweet potato",
         "raspberry",
@@ -3337,6 +3411,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating sunset smoothie uniting chilled cantaloupe cubes, steamed sweet potato, soft dried apricots, fresh ginger, oat milk, and chia seeds.",
+      "image": "sweet-potato/sweet-potato-smoothies-apricot-cantaloupe-ginger-sweet-potato-blend.webp",
+      "image_alt": "A clear glass holds a thick apricot-colored cantaloupe and sweet potato smoothie speckled with blended chia.",
       "ingredients": [
         "sweet potato",
         "cantaloupe",
@@ -3414,6 +3490,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Lush magenta blend combining pre-cooked beetroot, frozen blackberries, chilled cooked sweet potato, ginger, chilled oat milk, and roasted walnut oil.",
+      "image": "sweet-potato/sweet-potato-smoothies-beetroot-blackberry-sweet-potato-velvet.webp",
+      "image_alt": "A clear tumbler holds a smooth, deep magenta sweet potato smoothie blended with beetroot and blackberries.",
       "ingredients": [
         "sweet potato",
         "beetroot",
@@ -3492,6 +3570,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cozy apple-harvest smoothie blending peeled sweet apple, rolled oats, cooked sweet potato, Ceylon cinnamon, clove, Medjool date, and chilled oat milk.",
+      "image": "sweet-potato/sweet-potato-smoothies-apple-clove-oat-sweet-potato-harvest-shake.webp",
+      "image_alt": "A clear glass holds a thick golden-orange sweet potato, apple, and oat shake with a frosty surface.",
       "ingredients": [
         "sweet potato",
         "apple",
@@ -3577,6 +3657,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant harvest press juicing raw pre-cubed sweet potato with sweet carrots, crisp apple, peeled navel orange, fresh ginger, turmeric, and black pepper.",
+      "image": "sweet-potato/sweet-potato-juices-golden-carrot-apple-ginger-press.webp",
+      "image_alt": "A clear glass holds bright orange sweet potato, carrot, and apple juice with fine froth.",
       "ingredients": [
         "sweet potato",
         "carrot",
@@ -3664,6 +3746,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright morning citrus tonic pressing raw pre-cubed sweet potato and sweet carrot with navel oranges, fresh ginger, golden turmeric, cinnamon, and black pepper.",
+      "image": "sweet-potato/sweet-potato-juices-orange-turmeric-cinnamon-sunrise-press.webp",
+      "image_alt": "A clear glass holds vivid orange sweet potato and citrus juice with a foamy top.",
       "ingredients": [
         "sweet potato",
         "orange",
@@ -3750,6 +3834,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp amber-green garden press uniting raw pre-cubed sweet potato, sweet apple, hydrating celery stalks, fresh spearmint leaves, ginger, and bright lemon.",
+      "image": "sweet-potato/sweet-potato-juices-crisp-apple-celery-spearmint-garden-press.webp",
+      "image_alt": "A clear glass holds golden green sweet potato, apple, and celery juice with fine froth.",
       "ingredients": [
         "sweet potato",
         "apple",
@@ -3828,6 +3914,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-colored vitality press pairing raw sweet potato, sweet red beetroot, crisp apple, and fresh ginger swirled with pure pomegranate juice and lemon.",
+      "image": "sweet-potato/sweet-potato-juices-ruby-beetroot-pomegranate-ginger-press.webp",
+      "image_alt": "A clear glass holds deep ruby sweet potato, beetroot, and pomegranate juice.",
       "ingredients": [
         "sweet potato",
         "beetroot",
@@ -3907,6 +3995,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Delicate pale-gold spa cooler pressing raw pre-cubed sweet potato with English cucumber, sweet pear, soothing lemon balm leaves, and lemon juice.",
+      "image": "sweet-potato/sweet-potato-juices-cucumber-lemon-balm-pear-cooling-press.webp",
+      "image_alt": "A clear glass holds pale golden sweet potato, cucumber, and pear juice.",
       "ingredients": [
         "sweet potato",
         "cucumber",
@@ -3978,6 +4068,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Fragrant peach-gold press blending juicy cantaloupe, raw sweet potato, and sweet navel orange infused with lightly crushed digestive fennel seed.",
+      "image": "sweet-potato/sweet-potato-juices-cantaloupe-orange-fennel-seed-nectar.webp",
+      "image_alt": "A clear glass holds peach-gold cantaloupe, sweet potato, and orange juice with a thin foam cap.",
       "ingredients": [
         "sweet potato",
         "cantaloupe",
@@ -4050,6 +4142,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp orchard tonic uniting raw pressed sweet potato and sweet apple with tart unsweetened cranberry juice, fresh ginger, and a dusting of Ceylon cinnamon.",
+      "image": "sweet-potato/sweet-potato-juices-cranberry-apple-cinnamon-autumn-press.webp",
+      "image_alt": "A clear glass holds smooth ruby sweet potato, cranberry, and apple juice with fine froth.",
       "ingredients": [
         "sweet potato",
         "apple",
@@ -4121,6 +4215,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "No-juicer-needed silky botanical cooler blending softly steamed sweet potato with red grapes, tart cherry juice, chilled rooibos tea, and spearmint, strained crystal smooth.",
+      "image": "sweet-potato/sweet-potato-juices-red-grape-cherry-rooibos-sweet-potato-elixir.webp",
+      "image_alt": "A clear glass holds dark ruby grape, tart cherry, and rooibos juice over ice.",
       "ingredients": [
         "sweet potato",
         "grape",
@@ -4191,6 +4287,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp sunlit vegetable press combining raw pre-cubed sweet potato, yellow bell pepper, celery stalk, sweet carrot, fresh parsley, and lemon juice.",
+      "image": "sweet-potato/sweet-potato-juices-celery-bell-pepper-lemon-savory-press.webp",
+      "image_alt": "A clear glass holds golden sweet potato, yellow pepper, and celery juice.",
       "ingredients": [
         "sweet potato",
         "bell pepper",
@@ -4270,6 +4368,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Smooth iced spiced tea cooler blending chilled steamed sweet potato with strong brewed black tea, Medjool date, ginger, cinnamon, and clove, strained light and silky.",
+      "image": "sweet-potato/sweet-potato-juices-spiced-black-tea-sweet-potato-strained-chai.webp",
+      "image_alt": "A clear glass holds amber sweet potato and spiced black tea cooler over ice.",
       "ingredients": [
         "sweet potato",
         "black tea",

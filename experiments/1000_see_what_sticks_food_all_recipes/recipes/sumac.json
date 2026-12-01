@@ -11,6 +11,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Classic Middle Eastern morning toast spread thick with creamy Greek yogurt or labneh, sweet cherry tomatoes, extra-virgin olive oil, and ruby tangy ground sumac.",
+      "image": "sumac/sumac-breakfast-labneh-olive-oil-toast.webp",
+      "image_alt": "Greek yogurt, cherry tomato halves, and cucumber rounds top whole-grain toast dusted with red sumac.",
       "ingredients": [
         "sumac",
         "whole grain bread",
@@ -88,6 +90,8 @@
       "cook_minutes": 4,
       "servings": 1,
       "summary": "Tender low-heat scrambled eggs with wilted baby spinach and olive oil, plated warm and brightened with tangy crimson ground sumac and parsley.",
+      "image": "sumac/sumac-breakfast-turkish-sumac-soft-eggs.webp",
+      "image_alt": "Soft scrambled eggs and wilted spinach are dusted with ruby ground sumac and chopped parsley.",
       "ingredients": [
         "sumac",
         "egg",
@@ -156,6 +160,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Whole-grain toast topped with velvety smashed avocado, toasted sesame seeds, olive oil, and generous tangy crimson ground sumac.",
+      "image": "sumac/sumac-breakfast-avocado-sumac-toast.webp",
+      "image_alt": "Mashed avocado covers whole-grain toast, with toasted sesame seeds and ruby sumac scattered on top.",
       "ingredients": [
         "sumac",
         "avocado",
@@ -225,6 +231,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool plain Greek yogurt layered with juicy strawberries and blueberries, toasted rolled oats, honey, and tart citrusy ground sumac.",
+      "image": "sumac/sumac-breakfast-berry-sumac-yogurt-bowl.webp",
+      "image_alt": "Strawberries, blueberries, toasted oats, and a dusting of red sumac top thick Greek yogurt.",
       "ingredients": [
         "sumac",
         "greek yogurt",
@@ -300,6 +308,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Inspired by Middle Eastern ful breakfast bowls: creamy warmed cannellini beans lightly mashed with garlic, olive oil, diced tomato, parsley, and ground sumac.",
+      "image": "sumac/sumac-breakfast-warm-white-bean-sumac-bowl.webp",
+      "image_alt": "Creamy white beans are topped with diced tomatoes, chopped parsley, olive oil, and a dusting of sumac.",
       "ingredients": [
         "sumac",
         "cannellini beans",
@@ -378,6 +388,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Classic crisp Levantine salad uniting chickpeas, juicy tomatoes, diced cucumber, tender greens, olive oil, lemon, and abundant tart ground sumac.",
+      "image": "sumac/sumac-lunch-lebanese-fattoush-chickpea-bowl.webp",
+      "image_alt": "Chickpeas, diced tomatoes, and cucumber are tossed with spinach and red sumac in a shallow bowl.",
       "ingredients": [
         "sumac",
         "chickpea",
@@ -461,6 +473,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Caramelized olive-oil roasted carrots piled warm over velvety hummus and cooked quinoa, showered generously with tart crimson ground sumac.",
+      "image": "sumac/sumac-lunch-hummus-sumac-roasted-carrot-plate.webp",
+      "image_alt": "Sumac roasted carrot slices and chopped parsley top a bowl of creamy hummus and warm quinoa.",
       "ingredients": [
         "sumac",
         "hummus",
@@ -540,6 +554,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Soothing smooth Middle Eastern red lentil soup brightened richly with crimson ground sumac, sweet onion, olive oil, and fresh lemon.",
+      "image": "sumac/sumac-lunch-red-lentil-sumac-lemon-soup.webp",
+      "image_alt": "Velvety orange red lentil and tomato soup sits under a dusting of red sumac.",
       "ingredients": [
         "sumac",
         "red lentils",
@@ -626,6 +642,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Tender shredded poached chicken tossed in extra-virgin olive oil and crimson ground sumac, rolled with cool Greek yogurt, cucumber, and spinach inside warm wraps.",
+      "image": "sumac/sumac-lunch-sumac-poached-chicken-yogurt-wrap.webp",
+      "image_alt": "Two whole-wheat wrap halves show shredded sumac chicken, spinach, cucumber, and a layer of Greek yogurt.",
       "ingredients": [
         "sumac",
         "chicken",
@@ -708,6 +726,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Earthy diced beets, baby spinach, toasted walnuts, and tangy feta brightened with extra-virgin olive oil, lemon juice, and abundant crimson ground sumac.",
+      "image": "sumac/sumac-lunch-roasted-beet-feta-sumac-salad.webp",
+      "image_alt": "Diced beets and spinach are topped with crumbled feta, chopped walnuts, and a dusting of sumac.",
       "ingredients": [
         "sumac",
         "beet",
@@ -790,6 +810,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Beloved Levantine signature dish roasting tender chicken thighs and sweet sliced red onions generously coated in extra-virgin olive oil and crimson ground sumac.",
+      "image": "sumac/sumac-dinner-musakhan-roasted-chicken-onions.webp",
+      "image_alt": "Sumac roasted chicken and softened red onions cover flatbread beside a spoonful of plain yogurt.",
       "ingredients": [
         "sumac",
         "chicken",
@@ -876,6 +898,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Moist baked salmon fillets crusted lightly in bright tangy crimson ground sumac, olive oil, garlic, and lemon beside tender roasted zucchini.",
+      "image": "sumac/sumac-dinner-sumac-citrus-baked-salmon.webp",
+      "image_alt": "A baked salmon fillet and browned zucchini half moons are dusted with dark ruby sumac.",
       "ingredients": [
         "sumac",
         "salmon",
@@ -956,6 +980,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Caramelized cauliflower florets and chickpeas roasted in olive oil, cumin, and crimson ground sumac, served warm over lemony Greek yogurt.",
+      "image": "sumac/sumac-dinner-roasted-cauliflower-chickpea-tahini.webp",
+      "image_alt": "Roasted cauliflower and chickpeas sit over creamy lemon yogurt with a generous dusting of red sumac.",
       "ingredients": [
         "sumac",
         "cauliflower",
@@ -1041,6 +1067,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Moist baked lean turkey kofta meatballs seasoned with crimson ground sumac, fresh parsley, grated onion, and garlic over fluffy rice.",
+      "image": "sumac/sumac-dinner-turkish-sumac-turkey-kofta.webp",
+      "image_alt": "Golden turkey meatballs sit on white rice beside cucumber yogurt sauce dusted with red sumac.",
       "ingredients": [
         "sumac",
         "ground turkey",
@@ -1127,6 +1155,8 @@
       "cook_minutes": 22,
       "servings": 3,
       "summary": "Meltingly soft diced eggplant and cannellini beans baked with burst cherry tomatoes, garlic, olive oil, and fragrant crimson ground sumac.",
+      "image": "sumac/sumac-dinner-eggplant-white-bean-sumac-bake.webp",
+      "image_alt": "Roasted eggplant, cherry tomatoes, and white beans are ladled over couscous with parsley and sumac.",
       "ingredients": [
         "sumac",
         "eggplant",
@@ -1214,6 +1244,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lively pink antioxidant smoothie uniting frozen raspberries, plain Greek yogurt, milk, banana, honey, and tart citrusy ground sumac.",
+      "image": "sumac/sumac-smoothie-raspberry-sumac-yogurt.webp",
+      "image_alt": "A vivid raspberry pink and Greek yogurt smoothie fills a clear glass with a finely frothy surface.",
       "ingredients": [
         "sumac",
         "raspberry",
@@ -1289,6 +1321,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Dairy-free breakfast smoothie blending sweet frozen strawberries, rolled oats, oat milk, banana, and tangy crimson ground sumac.",
+      "image": "sumac/sumac-smoothie-strawberry-oat-pink-lemonade.webp",
+      "image_alt": "A pale strawberry pink oat smoothie fills a tall clear glass with fine berry specks throughout.",
       "ingredients": [
         "sumac",
         "strawberry",
@@ -1357,6 +1391,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep violet probiotic glass pairing plain kefir, wild frozen blueberries, ripe banana, honey, and antioxidant-rich ground sumac.",
+      "image": "sumac/sumac-smoothie-blueberry-kefir-sumac.webp",
+      "image_alt": "A deep violet blueberry and kefir smoothie fills a clear glass with fine bubbles on top.",
       "ingredients": [
         "sumac",
         "blueberry",
@@ -1425,6 +1461,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Sunny tropical blend balancing lush frozen mango and creamy almond milk with bright citrus-berry ground sumac and vanilla.",
+      "image": "sumac/sumac-smoothie-mango-sumac-citrus.webp",
+      "image_alt": "A golden orange mango smoothie with fine red sumac specks fills a tall clear glass.",
       "ingredients": [
         "sumac",
         "mango",
@@ -1493,6 +1531,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Deep ruby-purple smoothie hiding a full cup of tender baby spinach inside sweet dark cherries, oat milk, banana, and tangy ground sumac.",
+      "image": "sumac/sumac-smoothie-cherry-spinach-sumac.webp",
+      "image_alt": "A deep burgundy cherry and spinach smoothie with a velvety surface fills a tall clear glass.",
       "ingredients": [
         "sumac",
         "cherry",
@@ -1561,6 +1601,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Traditional tangy pink-lemonade-style herbal press steeping ruby ground sumac in warm water, straining crystal smooth, and chilling with honey and lemon.",
+      "image": "sumac/sumac-juice-traditional-ruby-sumac-ade.webp",
+      "image_alt": "A tall clear glass holds bright ruby sumac and lemon cooler over several ice cubes.",
       "ingredients": [
         "sumac",
         "lemon",
@@ -1631,6 +1673,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating summer watermelon juice pulsed briefly with tart ground sumac and spearmint, strained silky smooth over ice.",
+      "image": "sumac/sumac-juice-watermelon-sumac-mint-press.webp",
+      "image_alt": "A clear glass holds chilled watermelon and lime cooler with several ice cubes at the surface.",
       "ingredients": [
         "sumac",
         "watermelon",
@@ -1700,6 +1744,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Jewel-crimson polyphenol spritzer pairing 100% pomegranate juice, clear strained sumac infusion, honey, and chilled sparkling water.",
+      "image": "sumac/sumac-juice-pomegranate-sumac-sparkling-tonic.webp",
+      "image_alt": "Deep ruby pomegranate and sumac spritz bubbles over ice cubes in a clear glass.",
       "ingredients": [
         "sumac",
         "pomegranate",
@@ -1776,6 +1822,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright sunrise-layered citrus press pouring sweet freshly squeezed orange juice over ice topped with a strained crimson sumac infusion.",
+      "image": "sumac/sumac-juice-orange-sumac-citrus-press.webp",
+      "image_alt": "A ruby sumac infusion floats above golden orange juice and ice in a tall clear glass.",
       "ingredients": [
         "sumac",
         "orange",
@@ -1838,6 +1886,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant crimson orchard cooler steeping hibiscus and ground sumac together, strained clean and blended with naturally sweet pressed apple juice over ice.",
+      "image": "sumac/sumac-juice-hibiscus-apple-sumac-cooler.webp",
+      "image_alt": "A tall clear glass holds deep red hibiscus and apple cooler over several ice cubes.",
       "ingredients": [
         "sumac",
         "hibiscus",
@@ -1907,6 +1957,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cloud-soft whipped ricotta dusted with vibrant ruby sumac, topped with sweet orange segments, fresh blueberries, torn spearmint, and fruity extra-virgin olive oil.",
+      "image": "sumac/sumac-syn-breakfast-sumac-orange-blueberry-olive-oil-ricotta.webp",
+      "image_alt": "Orange segments, blueberries, and torn spearmint top creamy ricotta dusted with ruby sumac.",
       "ingredients": [
         "sumac",
         "orange",
@@ -1984,6 +2036,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Creamy gentle scrambled eggs folded with softened celery stalk, flaky poached salmon, fresh thyme, and extra-virgin olive oil, finished with bright ruby sumac.",
+      "image": "sumac/sumac-syn-breakfast-sumac-salmon-celery-thyme-soft-eggs.webp",
+      "image_alt": "Flaked pink salmon is folded through soft scrambled eggs with green herbs and a dusting of sumac.",
       "ingredients": [
         "sumac",
         "salmon",
@@ -2061,6 +2115,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Thick creamy Greek yogurt layered with sliced ripe banana, quartered dark cherries, a bright dusting of ruby sumac, cinnamon, and cold-pressed walnut oil.",
+      "image": "sumac/sumac-syn-breakfast-sumac-cherry-banana-walnut-yogurt-bowl.webp",
+      "image_alt": "Banana slices and dark cherries top Greek yogurt with a light red spice dusting.",
       "ingredients": [
         "sumac",
         "cherry",
@@ -2138,6 +2194,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Savory Middle Eastern morning bowl combining warm cooked pearl barley, soft chickpeas, finely diced celery stalk, generous sumac, toasted nigella seed, cilantro, and olive oil.",
+      "image": "sumac/sumac-syn-breakfast-sumac-barley-nigella-chickpea-breakfast-bowl.webp",
+      "image_alt": "Pearl barley, chickpeas, and diced celery are topped with nigella seeds, chopped cilantro, and sumac.",
       "ingredients": [
         "sumac",
         "barley",
@@ -2221,6 +2279,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing high-protein cottage cheese topped with ripe cantaloupe cubes, fresh raspberries, vibrant sumac, torn sweet basil, and cold-pressed flaxseed oil.",
+      "image": "sumac/sumac-syn-breakfast-sumac-raspberry-cantaloupe-flax-cottage-bowl.webp",
+      "image_alt": "Raspberries, cantaloupe cubes, and torn basil top cottage cheese with a scatter of red sumac.",
       "ingredients": [
         "sumac",
         "raspberry",
@@ -2297,6 +2357,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Levantine grain bowl pairing cooked pearl barley, shredded poached chicken, finely diced celery stalk, fresh spearmint, generous sumac, and olive oil.",
+      "image": "sumac/sumac-syn-lunch-sumac-chicken-barley-spearmint-fattoush-bowl.webp",
+      "image_alt": "Shredded chicken, pearl barley, diced celery, and chopped spearmint are tossed with sumac in a shallow bowl.",
       "ingredients": [
         "sumac",
         "chicken",
@@ -2380,6 +2442,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Moist baked salmon fillets coated gently in extra-virgin olive oil, generous sumac, thyme, and black pepper over halved grapes, celery stalk, and tarragon.",
+      "image": "sumac/sumac-syn-lunch-sumac-salmon-grape-tarragon-olive-plate.webp",
+      "image_alt": "A salmon fillet dusted with sumac rests on sliced celery, red grape halves, and tarragon.",
       "ingredients": [
         "sumac",
         "salmon",
@@ -2464,6 +2528,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky no-cook white bean mash whipped with extra-virgin olive oil, orange juice, ground cumin, generous sumac, finely diced celery stalk, and cilantro.",
+      "image": "sumac/sumac-syn-lunch-sumac-cumin-white-bean-cilantro-velvet-dip.webp",
+      "image_alt": "Creamy white bean purée is swirled with olive oil and topped with diced celery, cilantro, and sumac.",
       "ingredients": [
         "sumac",
         "cumin",
@@ -2547,6 +2613,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Velvety golden red lentil soup gently seasoned with turmeric, cumin, celery stalk, and olive oil, brightened right before serving with tangy ruby sumac and spearmint.",
+      "image": "sumac/sumac-syn-lunch-sumac-turmeric-lentil-celery-lemon-free-soup.webp",
+      "image_alt": "Smooth golden red lentil soup is topped with ruby sumac and chopped fresh spearmint.",
       "ingredients": [
         "sumac",
         "turmeric",
@@ -2638,6 +2706,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Jewel-toned plant-forward lunch tossing tender chickpeas, sweet blueberries, finely diced celery stalk, torn basil, generous ruby sumac, and cold-pressed walnut oil.",
+      "image": "sumac/sumac-syn-lunch-sumac-blueberry-chickpea-walnut-oil-salad.webp",
+      "image_alt": "Chickpeas, blueberries, diced celery, and torn basil are tossed with sumac in a shallow bowl.",
       "ingredients": [
         "sumac",
         "blueberry",
@@ -2721,6 +2791,8 @@
       "cook_minutes": 17,
       "servings": 2,
       "summary": "Gentle tribute to Palestinian musakhan—tender diced chicken braised in olive oil and broth with generous sumac, cinnamon, cumin, celery stalk, and warm pearl barley.",
+      "image": "sumac/sumac-syn-dinner-sumac-musakhan-inspired-chicken-barley-skillet.webp",
+      "image_alt": "Diced chicken, pearl barley, and tender celery fill a shallow bowl dusted with red sumac.",
       "ingredients": [
         "sumac",
         "chicken",
@@ -2812,6 +2884,8 @@
       "cook_minutes": 17,
       "servings": 2,
       "summary": "Moist baked salmon and fork-tender sweet potato seasoned with ruby sumac, crushed fennel seed, and olive oil, finished with orange zest and pumpkin seed oil.",
+      "image": "sumac/sumac-syn-dinner-sumac-salmon-fennel-orange-pumpkin-oil-plate.webp",
+      "image_alt": "A baked salmon fillet and roasted sweet potato cubes are finished with orange zest and pumpkin seed oil.",
       "ingredients": [
         "sumac",
         "salmon",
@@ -2894,6 +2968,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Flaky white cod gently poached in golden saffron broth with celery stalk, fresh thyme, and extra-virgin olive oil, brightened at serving with ruby sumac.",
+      "image": "sumac/sumac-syn-dinner-sumac-cod-saffron-thyme-celery-braise.webp",
+      "image_alt": "A flaky cod fillet dusted with sumac sits in golden saffron broth with softened sliced celery.",
       "ingredients": [
         "sumac",
         "saffron",
@@ -2977,6 +3053,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Tender crumbled lean turkey simmered with diced celery stalk, halved dark cherries, finely minced rosemary, black pepper, and sunflower oil, finished with ruby sumac.",
+      "image": "sumac/sumac-syn-dinner-sumac-turkey-cherry-rosemary-skillet.webp",
+      "image_alt": "Crumbled turkey, dark cherry halves, and diced celery sit over warm barley with a dusting of sumac.",
       "ingredients": [
         "sumac",
         "cherry",
@@ -3068,6 +3146,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Comforting Mediterranean stew simmering small-diced squash and soft chickpeas with olive oil, cumin, toasted nigella seed, cilantro, and vibrant ruby sumac.",
+      "image": "sumac/sumac-syn-dinner-sumac-nigella-roasted-squash-chickpea-stew.webp",
+      "image_alt": "Butternut squash and chickpea stew is topped with chopped cilantro, black nigella seeds, and red sumac.",
       "ingredients": [
         "sumac",
         "nigella seed",
@@ -3157,6 +3237,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant ruby-violet berry smoothie uniting frozen raspberries, wild blueberries, ripe banana, tangy ground sumac, oat milk, and cold-pressed flaxseed oil.",
+      "image": "sumac/sumac-syn-smoothie-sumac-raspberry-banana-blueberry-flax-smoothie.webp",
+      "image_alt": "A ruby magenta raspberry and blueberry smoothie fills a clear tumbler with a velvety surface.",
       "ingredients": [
         "sumac",
         "raspberry",
@@ -3233,6 +3315,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich dark-berry cacao shake balancing finely chopped 70% dark chocolate and sweet dark cherries with tangy ruby sumac, milk, and cold-pressed walnut oil.",
+      "image": "sumac/sumac-syn-smoothie-sumac-cherry-dark-choc-walnut-smoothie.webp",
+      "image_alt": "A dark burgundy cherry and chocolate smoothie fills a clear glass with fine blended specks.",
       "ingredients": [
         "sumac",
         "cherry",
@@ -3302,6 +3386,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing Mediterranean yogurt smoothie pairing ripe sweet cantaloupe, fresh spearmint, tangy ruby sumac, Greek yogurt, and fruity olive oil.",
+      "image": "sumac/sumac-syn-smoothie-sumac-cantaloupe-spearmint-yogurt-smoothie.webp",
+      "image_alt": "A creamy pale orange cantaloupe and yogurt smoothie fills a clear glass with fine green spearmint flecks.",
       "ingredients": [
         "sumac",
         "cantaloupe",
@@ -3377,6 +3463,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Uplifting whole-grain smoothie combining peeled sweet orange, grated fresh ginger, tangy sumac, chilled soft cooked barley, and sunflower oil.",
+      "image": "sumac/sumac-syn-smoothie-sumac-orange-ginger-barley-smoothie.webp",
+      "image_alt": "A muted peach orange and barley smoothie fills a clear glass with fine red specks throughout.",
       "ingredients": [
         "sumac",
         "orange",
@@ -3452,6 +3540,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Soothing crimson smoothie blending frozen seedless red grapes, calming lemon balm, ruby sumac, Greek yogurt, and roasted pumpkin seed oil.",
+      "image": "sumac/sumac-syn-smoothie-sumac-grape-lemon-balm-pumpkin-oil-smoothie.webp",
+      "image_alt": "A deep pink red grape smoothie fills a clear tumbler with a softly frothy surface.",
       "ingredients": [
         "sumac",
         "grape",
@@ -3527,6 +3617,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Traditional North American and Levantine crimson sumac-ade steeping ruby sumac in cool water, strained and mixed with fresh orange juice, spearmint, and ginger.",
+      "image": "sumac/sumac-syn-juice-sumac-ade-orange-spearmint-ginger-press.webp",
+      "image_alt": "A clear tumbler holds a smooth ruby sumac and orange cooler with a thin ring of bubbles.",
       "ingredients": [
         "sumac",
         "orange",
@@ -3590,6 +3682,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Deep ruby antioxidant juice pressing sweet red grapes, fresh blueberries, calming lemon balm, and tangy ground sumac.",
+      "image": "sumac/sumac-syn-juice-sumac-grape-blueberry-lemon-balm-press.webp",
+      "image_alt": "A deep burgundy grape and blueberry cooler fills a clear glass with a lightly foamy edge.",
       "ingredients": [
         "sumac",
         "grape",
@@ -3659,6 +3753,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating coral-gold garden press combining ripe cantaloupe, crisp celery stalk, sweet basil, and a tangy pinch of ruby sumac.",
+      "image": "sumac/sumac-syn-juice-sumac-cantaloupe-celery-basil-press.webp",
+      "image_alt": "A tall clear glass holds golden cantaloupe and celery juice with a thin rim of foam.",
       "ingredients": [
         "sumac",
         "cantaloupe",
@@ -3729,6 +3825,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant iced tea pressing fresh raspberries, aromatic shiso, and tangy sumac into chilled mild black tea.",
+      "image": "sumac/sumac-syn-juice-sumac-black-tea-raspberry-shiso-iced.webp",
+      "image_alt": "A clear tumbler holds chilled ruby raspberry and black tea with fine condensation on the outside.",
       "ingredients": [
         "sumac",
         "black tea",
@@ -3798,6 +3896,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Silky ruby tonic pairing chilled strained barley water, pitted dark cherries, tangy ruby sumac, and a warm pinch of cinnamon.",
+      "image": "sumac/sumac-syn-juice-sumac-barley-water-cherry-cinnamon-tonic.webp",
+      "image_alt": "A clear tumbler holds a deep red cherry and barley water tonic with a fine ring of bubbles.",
       "ingredients": [
         "sumac",
         "barley",

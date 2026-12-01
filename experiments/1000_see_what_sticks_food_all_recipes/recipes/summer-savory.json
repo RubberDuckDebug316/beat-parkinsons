@@ -11,6 +11,8 @@
       "cook_minutes": 5,
       "servings": 1,
       "summary": "Tender low-heat scrambled eggs brightened with delicate peppery leaves of fresh summer savory, wilted baby spinach, olive oil, and creamy goat cheese.",
+      "image": "summer-savory/summer-savory-breakfast-herb-egg-scramble.webp",
+      "image_alt": "Soft scrambled eggs with wilted spinach are dotted with creamy goat cheese and finely chopped summer savory.",
       "ingredients": ["summer savory", "egg", "spinach", "goat cheese", "olive oil"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1, "unit": "tbsp", "item": "fresh summer savory leaves", "note": "stripped from stems and chopped" },
@@ -41,6 +43,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Warm cannellini beans gently simmered with garlic, olive oil, lemon, and fresh summer savory—Europe's classic bean herb—spooned onto whole-grain toast.",
+      "image": "summer-savory/summer-savory-breakfast-white-bean-toast.webp",
+      "image_alt": "A thick slice of whole grain toast is heaped with softly mashed cannellini beans and chopped summer savory.",
       "ingredients": ["summer savory", "cannellini beans", "whole grain bread", "olive oil", "garlic", "lemon"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1, "unit": "tbsp", "item": "chopped fresh summer savory leaves" },
@@ -72,6 +76,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Crisp-tender diced baby potatoes sautéed in olive oil with sweet onion, fresh summer savory leaves, and soft skillet-steamed eggs.",
+      "image": "summer-savory/summer-savory-breakfast-potato-chive-skillet.webp",
+      "image_alt": "Two softly set eggs sit in wells of golden baby potato and onion hash in a cast iron skillet.",
       "ingredients": ["summer savory", "potato", "onion", "egg", "olive oil"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1.5, "unit": "tbsp", "item": "fresh summer savory leaves", "note": "chopped" },
@@ -102,6 +108,8 @@
       "cook_minutes": 9,
       "servings": 1,
       "summary": "Soothing broth-cooked rolled oats crowned with golden mushrooms scented with fresh summer savory, olive oil, and grated Parmesan.",
+      "image": "summer-savory/summer-savory-breakfast-savory-broth-oats.webp",
+      "image_alt": "Sautéed cremini mushroom slices and grated Parmesan crown creamy savory oats in a stoneware bowl.",
       "ingredients": ["summer savory", "oats", "mushroom", "vegetable broth", "olive oil", "parmesan"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 2, "unit": "tsp", "item": "chopped fresh summer savory leaves" },
@@ -133,6 +141,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp whole-grain toast spread with cool part-skim ricotta, juicy cherry tomato halves, extra-virgin olive oil, and tender fresh summer savory.",
+      "image": "summer-savory/summer-savory-breakfast-ricotta-tomato-toast.webp",
+      "image_alt": "Halved red cherry tomatoes and tender summer savory leaves top whipped ricotta on whole grain toast.",
       "ingredients": ["summer savory", "whole grain bread", "ricotta", "tomato", "olive oil"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 2, "unit": "tsp", "item": "tender fresh summer savory leaves" },
@@ -163,6 +173,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Classic German Bohnensalat pairing tender steamed green beans and baby potatoes with apple cider vinegar, olive oil, white beans, and fresh summer savory.",
+      "image": "summer-savory/summer-savory-lunch-german-green-bean-potato-salad.webp",
+      "image_alt": "A shallow bowl holds halved baby potatoes, green beans and white beans tossed with chopped summer savory.",
       "ingredients": ["summer savory", "green beans", "potato", "cannellini beans", "apple cider vinegar", "olive oil"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 2, "unit": "tbsp", "item": "chopped fresh summer savory leaves" },
@@ -194,6 +206,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Nourishing French countryside soup simmering green lentils, carrots, celery, garlic, and sprigs of fresh summer savory into a fragrant broth.",
+      "image": "summer-savory/summer-savory-lunch-french-lentil-carrot-soup.webp",
+      "image_alt": "Green lentils, diced carrots and celery fill a bowl of warm broth topped with chopped summer savory.",
       "ingredients": ["summer savory", "lentils", "carrot", "celery stalk", "garlic", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 3, "unit": "sprigs", "item": "fresh summer savory sprigs", "note": "plus 1 tsp chopped leaves for finish" },
@@ -226,6 +240,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp no-cook lunch tossing tender chickpeas, sweet cherry tomatoes, diced cucumber, feta, lemon, olive oil, and fresh summer savory.",
+      "image": "summer-savory/summer-savory-lunch-chickpea-cucumber-herb-bowl.webp",
+      "image_alt": "Chickpeas, cucumber and halved cherry tomatoes are tossed with summer savory and topped with crumbled feta.",
       "ingredients": ["summer savory", "chickpea", "tomato", "cucumber", "feta", "lemon", "olive oil"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1.5, "unit": "tbsp", "item": "fresh summer savory leaves", "note": "chopped" },
@@ -258,6 +274,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Moist shredded poached chicken and creamy cannellini beans warmed lightly with olive oil, baby spinach, lemon, and abundant fresh summer savory.",
+      "image": "summer-savory/summer-savory-lunch-poached-chicken-white-bean-salad.webp",
+      "image_alt": "Shredded poached chicken, cannellini beans and wilted spinach fill a shallow bowl flecked with chopped summer savory.",
       "ingredients": ["summer savory", "chicken", "cannellini beans", "spinach", "olive oil", "lemon", "garlic"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1.5, "unit": "tbsp", "item": "chopped fresh summer savory leaves" },
@@ -290,6 +308,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Light, creamy dairy-free summer soup blending tender zucchini, Yukon Gold potato, sweet onion, olive oil, and fragrant fresh summer savory.",
+      "image": "summer-savory/summer-savory-lunch-velvet-zucchini-savory-soup.webp",
+      "image_alt": "A stoneware bowl holds silky pale green zucchini and potato soup with tiny summer savory flecks.",
       "ingredients": ["summer savory", "zucchini", "potato", "onion", "vegetable broth", "olive oil"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 2, "unit": "tbsp", "item": "fresh summer savory leaves", "note": "divided" },
@@ -321,6 +341,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Juicy skillet-braised chicken thighs simmered with garlic, white beans, green beans, lemon, and abundant fresh summer savory.",
+      "image": "summer-savory/summer-savory-dinner-provencal-chicken-green-beans.webp",
+      "image_alt": "A lightly browned chicken thigh sits among tender green beans and cannellini beans in summer savory broth.",
       "ingredients": ["summer savory", "chicken", "green beans", "cannellini beans", "garlic", "chicken broth", "lemon"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 2, "unit": "tbsp", "item": "chopped fresh summer savory leaves" },
@@ -353,6 +375,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Moist oven-baked salmon fillets and halved baby potatoes roasted together with extra-virgin olive oil, garlic, lemon, and fragrant fresh summer savory.",
+      "image": "summer-savory/summer-savory-dinner-baked-trout-summer-savory.webp",
+      "image_alt": "Flaky baked salmon and roasted baby potato halves are scattered with fresh summer savory on a stoneware plate.",
       "ingredients": ["summer savory", "salmon", "potato", "olive oil", "garlic", "lemon"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 2, "unit": "tbsp", "item": "fresh summer savory leaves", "note": "divided" },
@@ -384,6 +408,8 @@
       "cook_minutes": 20,
       "servings": 3,
       "summary": "Hearty plant-based one-pot stew simmering sweet potato cubes, black beans, crushed tomatoes, onion, and generous fresh summer savory.",
+      "image": "summer-savory/summer-savory-dinner-black-bean-squash-stew.webp",
+      "image_alt": "A stoneware bowl holds a rich stew of black beans, orange sweet potato cubes, tomatoes and summer savory.",
       "ingredients": ["summer savory", "black beans", "sweet potato", "tomato", "onion", "olive oil", "vegetable broth"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 2, "unit": "tbsp", "item": "chopped fresh summer savory leaves" },
@@ -416,6 +442,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Melt-in-your-mouth cod fillets poached gently in burst sweet cherry tomatoes, garlic, olive oil, and fresh summer savory sprigs.",
+      "image": "summer-savory/summer-savory-dinner-herbed-cod-tomato-braise.webp",
+      "image_alt": "A flaky poached cod fillet sits on creamy polenta with softened cherry tomatoes and fresh summer savory.",
       "ingredients": ["summer savory", "cod", "tomato", "garlic", "olive oil", "vegetable broth", "lemon"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 2, "unit": "tbsp", "item": "fresh summer savory leaves" },
@@ -448,6 +476,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Earthy cremini mushrooms, creamy white beans, and cooked farro tossed with olive oil, garlic, baby spinach, and fresh summer savory.",
+      "image": "summer-savory/summer-savory-dinner-mushroom-farro-summer-savory.webp",
+      "image_alt": "Browned sliced mushrooms, white beans and wilted spinach are folded into glossy farro with chopped summer savory.",
       "ingredients": ["summer savory", "farro", "mushroom", "cannellini beans", "spinach", "garlic", "olive oil"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 2, "unit": "tbsp", "item": "chopped fresh summer savory leaves" },
@@ -480,6 +510,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Bright botanical berry smoothie uniting chilled freshly steeped summer savory herbal tea, frozen blueberries, Greek yogurt, banana, and honey.",
+      "image": "summer-savory/summer-savory-smoothie-blueberry-lemon-herb.webp",
+      "image_alt": "A clear glass holds a velvety deep violet blueberry and Greek yogurt smoothie with a swirled surface.",
       "ingredients": ["summer savory", "blueberry", "greek yogurt", "banana", "honey", "water"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 2, "unit": "sprigs", "item": "fresh summer savory sprigs", "note": "steeped in 1/2 cup hot water 4 minutes and strained" },
@@ -511,6 +543,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Sunny dairy-free breakfast smoothie blending frozen peaches, rolled oats, oat milk, vanilla, and chilled brewed fresh summer savory infusion.",
+      "image": "summer-savory/summer-savory-smoothie-peach-oat-botanical.webp",
+      "image_alt": "A clear glass holds a thick pale peach smoothie blended with rolled oats and summer savory tea.",
       "ingredients": ["summer savory", "peach", "oats", "oat milk", "vanilla", "water"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 2, "unit": "sprigs", "item": "fresh summer savory sprigs", "note": "steeped in 1/3 cup hot water 4 minutes and strained" },
@@ -542,6 +576,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp green garden smoothie blending ripe pear, baby spinach, tender fresh summer savory leaves, lemon juice, banana, and cold water.",
+      "image": "summer-savory/summer-savory-smoothie-pear-spinach-citrus.webp",
+      "image_alt": "A bright green pear, spinach and summer savory smoothie fills a clear glass on pale stone.",
       "ingredients": ["summer savory", "pear", "spinach", "banana", "lemon", "water"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1, "unit": "tsp", "item": "tender fresh summer savory leaves" },
@@ -573,6 +609,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Cultured probiotic smoothie uniting chilled brewed summer savory tea, plain kefir, frozen strawberries, banana, and a drop of honey.",
+      "image": "summer-savory/summer-savory-smoothie-strawberry-honey-kefir.webp",
+      "image_alt": "A low clear glass holds a smooth pink strawberry and kefir smoothie speckled with tiny strawberry seeds.",
       "ingredients": ["summer savory", "strawberry", "kefir", "banana", "honey", "water"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 2, "unit": "sprigs", "item": "fresh summer savory sprigs", "note": "steeped in 1/3 cup hot water 4 minutes and strained" },
@@ -604,6 +642,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Vibrant yellow tropical smoothie combining chilled brewed summer savory infusion, frozen mango, pineapple, and fresh lime juice.",
+      "image": "summer-savory/summer-savory-smoothie-mango-pineapple-herb.webp",
+      "image_alt": "A tall clear glass holds a frothy golden mango and pineapple smoothie on a pale stone tabletop.",
       "ingredients": ["summer savory", "mango", "pineapple", "lime", "water"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 2, "unit": "sprigs", "item": "fresh summer savory sprigs", "note": "steeped in 3/4 cup hot water 4 minutes and chilled" },
@@ -634,6 +674,8 @@
       "cook_minutes": 2,
       "servings": 2,
       "summary": "Crisp French-garden herbal cooler steeping fresh summer savory sprigs with honey, freshly squeezed lemon juice, and sparkling water.",
+      "image": "summer-savory/summer-savory-juice-lemon-honey-spritz.webp",
+      "image_alt": "A tall glass holds pale yellow lemon and honey spritz with summer savory, fine bubbles and ice.",
       "ingredients": ["summer savory", "lemon", "honey", "water", "sparkling water", "ice"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 4, "unit": "sprigs", "item": "fresh summer savory sprigs" },
@@ -665,6 +707,8 @@
       "cook_minutes": 3,
       "servings": 2,
       "summary": "Orchard-sweet pressed apple juice gently infused with fresh summer savory sprigs, ginger, and lemon, served iced or lightly warmed.",
+      "image": "summer-savory/summer-savory-juice-crisp-apple-cooler.webp",
+      "image_alt": "Amber pressed apple and ginger juice infused with summer savory is poured over ice in a clear glass.",
       "ingredients": ["summer savory", "apple", "ginger", "lemon", "ice"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 3, "unit": "sprigs", "item": "fresh summer savory sprigs" },
@@ -695,6 +739,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean green spa press blending chopped cucumber, fresh summer savory leaves, lime juice, and chilled water, strained spotless over ice.",
+      "image": "summer-savory/summer-savory-juice-cucumber-lime-spa.webp",
+      "image_alt": "A clear tumbler holds fresh pale green cucumber and lime juice with summer savory and visible ice.",
       "ingredients": ["summer savory", "cucumber", "lime", "water", "honey", "ice"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1, "unit": "tbsp", "item": "tender fresh summer savory leaves" },
@@ -726,6 +772,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Bright Mediterranean fruit press layering freshly squeezed orange juice, pure pear juice, and chilled brewed fresh summer savory tea over ice.",
+      "image": "summer-savory/summer-savory-juice-orange-pear-botanical.webp",
+      "image_alt": "A clear glass holds golden orange and pear juice infused with summer savory and poured over ice.",
       "ingredients": ["summer savory", "orange", "pear", "water", "ice"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 2, "unit": "sprigs", "item": "fresh summer savory sprigs" },
@@ -756,6 +804,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp chilled vegetable tonic pulsing low-sodium tomato juice with fresh summer savory leaves, lemon juice, and olive oil, strained smooth.",
+      "image": "summer-savory/summer-savory-juice-savory-tomato-garden.webp",
+      "image_alt": "Crimson tomato and lemon juice with summer savory fills a clear tumbler with a few visible ice cubes.",
       "ingredients": ["summer savory", "tomato", "lemon", "olive oil", "ice"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1, "unit": "tbsp", "item": "fresh summer savory leaves" },
@@ -786,6 +836,8 @@
       "cook_minutes": 10,
       "servings": 1,
       "summary": "Hearty rustic morning bowl simmering cooked pearl barley and finely diced celery stalk in broth with fresh summer savory, thyme, cracked black pepper, and nutty sunflower oil under a soft egg.",
+      "image": "summer-savory/summer-savory-syn-breakfast-barley-celery-sunflower-porridge.webp",
+      "image_alt": "A soft poached egg with a runny yolk crowns creamy pearl barley porridge flecked with diced celery.",
       "ingredients": ["summer savory", "barley", "celery stalk", "sunflower oil", "thyme", "black pepper", "vegetable broth", "egg"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 0.75, "unit": "tsp", "item": "dried summer savory (or 2 tsp finely chopped fresh)" },
@@ -819,6 +871,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Celebrating summer savory's traditional role as the bean herb, folding creamy white beans, finely diced celery stalk, olive oil, golden turmeric, cumin, and black pepper into soft scrambled eggs.",
+      "image": "summer-savory/summer-savory-syn-breakfast-turmeric-cumin-white-bean-scramble.webp",
+      "image_alt": "Soft golden scrambled eggs are mixed with creamy white beans and diced celery on a stoneware plate.",
       "ingredients": ["summer savory", "turmeric", "cumin", "celery stalk", "olive oil", "black pepper", "cannellini beans", "egg"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 0.75, "unit": "tsp", "item": "dried summer savory (or 1 tbsp fresh snipped)" },
@@ -852,6 +906,8 @@
       "cook_minutes": 3,
       "servings": 1,
       "summary": "Toasted whole-grain bread piled with flaky cooked salmon gently tossed with finely diced celery stalk, fresh summer savory, thyme, cracked black pepper, lemon juice, and velvety walnut oil.",
+      "image": "summer-savory/summer-savory-syn-breakfast-salmon-thyme-walnut-toast.webp",
+      "image_alt": "Flaked salmon, finely diced celery and chopped herbs are mounded on a thick slice of whole grain toast.",
       "ingredients": ["summer savory", "salmon", "thyme", "walnut oil", "celery stalk", "black pepper", "lemon", "whole grain bread"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1, "unit": "tbsp", "item": "finely chopped fresh summer savory (or 1/2 tsp dried)" },
@@ -885,6 +941,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Cozy one-pan savory breakfast hash crisping cooked pearl barley and shredded chicken in extra-virgin olive oil with baby spinach, fresh summer savory, minced rosemary, and black pepper.",
+      "image": "summer-savory/summer-savory-syn-breakfast-rosemary-chicken-barley-hash.webp",
+      "image_alt": "Shredded chicken and wilted spinach are folded through a warm pearl barley hash with minced herbs.",
       "ingredients": ["summer savory", "chicken", "rosemary", "barley", "olive oil", "black pepper", "spinach"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1, "unit": "tbsp", "item": "chopped fresh summer savory (or 3/4 tsp dried)" },
@@ -917,6 +975,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Cool creamy Greek yogurt topped with sweet halved grapes, juicy orange segments, toasted cinnamon, a delicate garden pinch of summer savory, and emerald pumpkin seed oil.",
+      "image": "summer-savory/summer-savory-syn-breakfast-orange-grape-pumpkin-oil-yogurt.webp",
+      "image_alt": "Diced orange and halved grapes sit on Greek yogurt with cinnamon, snipped summer savory and pumpkin seed oil.",
       "ingredients": ["summer savory", "orange", "grape", "pumpkin seed oil", "cinnamon", "greek yogurt"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 0.25, "unit": "tsp", "item": "very finely snipped fresh summer savory (or 1/8 tsp dried)" },
@@ -948,6 +1008,8 @@
       "cook_minutes": 24,
       "servings": 3,
       "summary": "Restorative European farmhouse soup simmering pearl barley, sliced celery stalks, shredded chicken, extra-virgin olive oil, thyme, cracked black pepper, and aromatic summer savory.",
+      "image": "summer-savory/summer-savory-syn-lunch-barley-celery-chicken-soup.webp",
+      "image_alt": "Shredded chicken, plump pearl barley and tender celery crescents sit in warm golden broth flecked with herbs.",
       "ingredients": ["summer savory", "barley", "celery stalk", "chicken", "thyme", "olive oil", "black pepper", "chicken broth"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1, "unit": "tsp", "item": "dried summer savory (or 1.5 tbsp fresh chopped)" },
@@ -981,6 +1043,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Inspired by Bulgarian chubritsa comfort cooking, simmering creamy white beans, warm pearl barley, and diced celery stalk in sunflower oil with cumin, golden turmeric, black pepper, and summer savory.",
+      "image": "summer-savory/summer-savory-syn-lunch-balkan-cumin-turmeric-bean-barley.webp",
+      "image_alt": "A warm golden stew of white beans, pearl barley and finely diced celery fills a shallow stoneware bowl.",
       "ingredients": ["summer savory", "barley", "cumin", "turmeric", "celery stalk", "sunflower oil", "black pepper", "cannellini beans", "vegetable broth"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1, "unit": "tsp", "item": "dried summer savory (chubritsa)" },
@@ -1015,6 +1079,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Cool crisp no-cook midday salad tossing flaky cooked salmon with thinly sliced celery stalk, sweet halved grapes, fresh sweet basil, summer savory leaves, lemon, and walnut oil.",
+      "image": "summer-savory/summer-savory-syn-lunch-salmon-grape-walnut-celery-salad.webp",
+      "image_alt": "Cool flaked salmon, thin celery slices and halved red grapes are tossed with basil in a shallow bowl.",
       "ingredients": ["summer savory", "salmon", "grape", "walnut oil", "celery stalk", "basil", "lemon"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1.5, "unit": "tbsp", "item": "fresh summer savory leaves, finely chopped (or 3/4 tsp dried)" },
@@ -1047,6 +1113,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Earthy warm French green lentils folded with tender diced celery stalk, rosemary, rubbed sage, black pepper, and summer savory, finished with emerald pumpkin seed oil.",
+      "image": "summer-savory/summer-savory-syn-lunch-rosemary-sage-pumpkin-oil-lentils.webp",
+      "image_alt": "Glossy green lentils and finely diced celery fill a stoneware bowl drizzled with dark pumpkin seed oil.",
       "ingredients": ["summer savory", "rosemary", "sage", "pumpkin seed oil", "celery stalk", "black pepper", "lentils", "vegetable broth"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 0.75, "unit": "tsp", "item": "dried summer savory (or 1 tbsp chopped fresh)" },
@@ -1080,6 +1148,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating no-cook warm-weather lunch arranging tender poached chicken beside sweet cantaloupe wedges and juicy orange segments drizzled with olive oil, fresh summer savory, and spearmint.",
+      "image": "summer-savory/summer-savory-syn-lunch-cantaloupe-orange-chicken-plate.webp",
+      "image_alt": "Sliced poached chicken, cantaloupe wedges and orange segments are finished with herb oil and torn spearmint.",
       "ingredients": ["summer savory", "chicken", "cantaloupe", "orange", "olive oil", "spearmint"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1, "unit": "tbsp", "item": "fresh summer savory leaves, finely chopped" },
@@ -1111,6 +1181,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Classic Southern French-style skillet braise uniting juicy chicken thighs, tender sliced celery stalks, olive oil, fragrant summer savory, rosemary, thyme, and black pepper.",
+      "image": "summer-savory/summer-savory-syn-dinner-rosemary-thyme-braised-chicken.webp",
+      "image_alt": "Browned braised chicken thighs sit among diagonal slices of tender celery in golden herb broth.",
       "ingredients": ["summer savory", "chicken", "rosemary", "thyme", "olive oil", "celery stalk", "black pepper", "chicken broth"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1, "unit": "tsp", "item": "dried summer savory (or 1.5 tbsp fresh)" },
@@ -1144,6 +1216,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Tender oven-baked salmon brushed with light sunflower oil, crushed fennel seeds, fresh orange juice and zest, aromatic summer savory, and cracked black pepper alongside soft zucchini.",
+      "image": "summer-savory/summer-savory-syn-dinner-fennel-orange-sunflower-salmon.webp",
+      "image_alt": "Flaky baked salmon glazed with orange and crushed fennel sits beside roasted half moons of zucchini.",
       "ingredients": ["summer savory", "salmon", "fennel seed", "orange", "sunflower oil", "black pepper", "zucchini"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1, "unit": "tsp", "item": "dried summer savory (or 1 tbsp fresh chopped)" },
@@ -1176,6 +1250,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Comforting one-pot plant-based supper simmering pearl barley, tender chickpeas, and sliced celery stalks in olive oil with golden turmeric, cumin, black pepper, and earthy summer savory.",
+      "image": "summer-savory/summer-savory-syn-dinner-barley-turmeric-celery-stew.webp",
+      "image_alt": "A deep bowl holds golden turmeric stew with plump pearl barley, chickpeas and sliced celery.",
       "ingredients": ["summer savory", "barley", "turmeric", "cumin", "celery stalk", "olive oil", "black pepper", "chickpeas", "vegetable broth"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1, "unit": "tsp", "item": "dried summer savory (or 1.5 tbsp fresh)" },
@@ -1210,6 +1286,8 @@
       "cook_minutes": 15,
       "servings": 2,
       "summary": "Juicy chicken cutlets simmered with halved dark sweet cherries, light broth, fresh summer savory, thyme, and black pepper, finished warm with fragrant toasted walnut oil.",
+      "image": "summer-savory/summer-savory-syn-dinner-cherry-thyme-walnut-chicken.webp",
+      "image_alt": "A seared chicken breast cutlet is topped with glossy halved dark cherries and ruby pan sauce.",
       "ingredients": ["summer savory", "chicken", "cherry", "thyme", "walnut oil", "olive oil", "black pepper", "chicken broth"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1, "unit": "tbsp", "item": "fresh summer savory leaves, chopped (or 3/4 tsp dried)" },
@@ -1243,6 +1321,8 @@
       "cook_minutes": 16,
       "servings": 2,
       "summary": "Comforting pearl barley tossed with softened diced celery stalk, rubbed sage, summer savory, olive oil, and black pepper, served beneath flaky herb-roasted salmon fillets.",
+      "image": "summer-savory/summer-savory-syn-dinner-sage-barley-salmon-skillet.webp",
+      "image_alt": "A flaky baked salmon fillet rests on pearl barley mixed with diced celery, sage and summer savory.",
       "ingredients": ["summer savory", "salmon", "sage", "barley", "celery stalk", "olive oil", "black pepper", "vegetable broth"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 0.75, "unit": "tsp", "item": "dried summer savory (or 1 tbsp fresh chopped)" },
@@ -1276,6 +1356,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Cooling coral-gold smoothie combining ripe cantaloupe, freshly squeezed orange juice, chilled summer savory infusion, mild fresh ginger, and cold-pressed flaxseed oil.",
+      "image": "summer-savory/summer-savory-syn-smoothie-cantaloupe-orange-ginger.webp",
+      "image_alt": "A clear glass holds frosty bright orange cantaloupe and summer savory smoothie.",
       "ingredients": ["summer savory", "cantaloupe", "orange", "ginger", "flaxseed oil", "water", "ice"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 0.5, "unit": "tsp", "item": "dried summer savory (or 1 tsp fresh leaves)" },
@@ -1308,6 +1390,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Creamy violet garden smoothie blending chilled steeped summer savory and spearmint tea with wild blueberries, ripe banana, plain Greek yogurt, and flaxseed oil.",
+      "image": "summer-savory/summer-savory-syn-smoothie-blueberry-banana-spearmint.webp",
+      "image_alt": "A clear glass holds a velvety deep purple blueberry and summer savory smoothie with a soft swirl.",
       "ingredients": ["summer savory", "blueberry", "banana", "spearmint", "flaxseed oil", "greek yogurt", "water"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 0.5, "unit": "tsp", "item": "dried summer savory (or 1 tsp fresh leaves)" },
@@ -1340,6 +1424,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Bright Mediterranean garden smoothie blending chilled summer savory infusion and fresh sweet basil leaves with frozen raspberries, purple grapes, ripe banana, and oat milk.",
+      "image": "summer-savory/summer-savory-syn-smoothie-raspberry-grape-basil.webp",
+      "image_alt": "A clear glass holds a thick ruby-violet raspberry and grape smoothie with fine froth.",
       "ingredients": ["summer savory", "raspberry", "grape", "basil", "banana", "oat milk", "water"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 0.5, "unit": "tsp", "item": "dried summer savory (or 1 tsp fresh)" },
@@ -1372,6 +1458,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Soothing ruby probiotic smoothie whirling chilled steeped summer savory tea, pitted dark sweet cherries, ripe banana, warm cinnamon, kefir, and cold-pressed flaxseed oil.",
+      "image": "summer-savory/summer-savory-syn-smoothie-cherry-cinnamon-flaxseed.webp",
+      "image_alt": "A clear glass holds a silky dark cherry and kefir smoothie with a softly swirled surface.",
       "ingredients": ["summer savory", "cherry", "banana", "cinnamon", "flaxseed oil", "kefir", "water"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 0.5, "unit": "tsp", "item": "dried summer savory" },
@@ -1404,6 +1492,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Light revitalizing garden smoothie uniting chilled summer savory and lemon balm tea with sweet ripe cantaloupe, crisp celery stalk, mild fresh ginger, and baby spinach.",
+      "image": "summer-savory/summer-savory-syn-smoothie-cantaloupe-celery-lemon-balm.webp",
+      "image_alt": "A clear glass holds a frothy bright green cantaloupe and celery smoothie.",
       "ingredients": ["summer savory", "cantaloupe", "celery stalk", "lemon balm", "ginger", "spinach", "water", "ice"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 0.5, "unit": "tsp", "item": "dried summer savory (or 1 tsp fresh leaves)" },
@@ -1437,6 +1527,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean garden press blending fresh tender summer savory leaves, crisp celery stalk, sweet cantaloupe, fresh sweet basil, and mild ginger, finely strained over ice.",
+      "image": "summer-savory/summer-savory-syn-juice-celery-cantaloupe-basil.webp",
+      "image_alt": "A clear glass holds pale emerald celery, cantaloupe, and summer savory juice over ice.",
       "ingredients": ["summer savory", "celery stalk", "cantaloupe", "basil", "ginger", "water", "ice"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 1.5, "unit": "tsp", "item": "fresh tender summer savory leaves" },
@@ -1469,6 +1561,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Crisp chilled orchard refresher layering steeped summer savory and spearmint herbal tea with freshly squeezed sweet orange juice and pure white grape juice over ice.",
+      "image": "summer-savory/summer-savory-syn-juice-orange-grape-spearmint.webp",
+      "image_alt": "A tall clear glass holds golden orange and white grape summer savory cooler over ice.",
       "ingredients": ["summer savory", "orange", "grape", "spearmint", "water", "ice"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 0.5, "unit": "tsp", "item": "dried summer savory (or 1 tsp fresh leaves)" },
@@ -1500,6 +1594,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Clean green-gold garden tonic pairing strained crisp celery stalk and fresh ginger with chilled white grape juice and a fragrant steeped infusion of summer savory and lemon balm.",
+      "image": "summer-savory/summer-savory-syn-juice-celery-grape-ginger.webp",
+      "image_alt": "A rounded clear glass holds pale green celery and white grape tonic over ice.",
       "ingredients": ["summer savory", "celery stalk", "grape", "ginger", "lemon balm", "water", "ice"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 0.5, "unit": "tsp", "item": "dried summer savory (or 1 tsp fresh)" },
@@ -1532,6 +1628,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Jewel-red botanical press combining a brisk steeped infusion of summer savory and fresh ginger coins with pure tart cherry juice and freshly squeezed sweet orange juice over ice.",
+      "image": "summer-savory/summer-savory-syn-juice-cherry-orange-ginger.webp",
+      "image_alt": "A clear glass holds ruby tart cherry and orange summer savory juice with visible ice.",
       "ingredients": ["summer savory", "cherry", "orange", "ginger", "water", "ice"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 0.5, "unit": "tsp", "item": "dried summer savory (or 1 tsp fresh leaves)" },
@@ -1563,6 +1661,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Bubbly coral-pink garden spritz layering strained ripe cantaloupe juice and crushed raspberries with chilled summer savory-spearmint tea and sparkling water.",
+      "image": "summer-savory/summer-savory-syn-juice-raspberry-cantaloupe-spearmint.webp",
+      "image_alt": "A clear glass holds sparkling coral raspberry and cantaloupe spritz with visible ice.",
       "ingredients": ["summer savory", "raspberry", "cantaloupe", "spearmint", "water", "sparkling water", "ice"],
       "ingredient_details": [
         { "key": "summer savory", "amount": 0.5, "unit": "tsp", "item": "dried summer savory (or 1 tsp fresh)" },

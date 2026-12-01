@@ -11,6 +11,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Light, tender whole-wheat skillet pancakes made with mild vitamin-E-rich refined sunflower oil, Greek yogurt, and warm blueberries.",
+      "image": "sunflower-oil/sunflower-oil-breakfast-fluffy-oat-waffles.webp",
+      "image_alt": "A stack of golden whole wheat pancakes is studded with cooked blueberries.",
       "ingredients": [
         "sunflower oil",
         "whole wheat flour",
@@ -96,6 +98,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Crisp golden baby potatoes sautéed smoke-free in high-heat sunflower oil with sweet bell pepper, chives, and soft skillet-steamed eggs.",
+      "image": "sunflower-oil/sunflower-oil-breakfast-herb-potato-eggs.webp",
+      "image_alt": "Two softly set eggs sit over golden baby potatoes and diced red peppers with chives.",
       "ingredients": [
         "sunflower oil",
         "potato",
@@ -173,6 +177,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Warm, tender single-serve spiced carrot-oat cake made moist in minutes with mild refined sunflower oil, grated carrot, egg, and cinnamon.",
+      "image": "sunflower-oil/sunflower-oil-breakfast-cinnamon-carrot-mug-cake.webp",
+      "image_alt": "A ceramic mug holds warm carrot oat cake topped with a spoonful of plain yogurt.",
       "ingredients": [
         "sunflower oil",
         "oats",
@@ -255,6 +261,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Make-ahead fluffy savory egg muffins baked in sunflower-oil-brushed cups with tender sautéed zucchini, spinach, and mild cheddar.",
+      "image": "sunflower-oil/sunflower-oil-breakfast-zucchini-egg-muffins.webp",
+      "image_alt": "A golden baked egg cup shows bits of zucchini, spinach, and melted cheddar.",
       "ingredients": [
         "sunflower oil",
         "egg",
@@ -332,6 +340,8 @@
       "cook_minutes": 8,
       "servings": 1,
       "summary": "Sweet pear slices gently sautéed in clean refined sunflower oil and cinnamon, spooned warm over creamy rolled oats and sunflower seeds.",
+      "image": "sunflower-oil/sunflower-oil-breakfast-spiced-pear-skillet-oats.webp",
+      "image_alt": "Caramelized pear slices and toasted sunflower seeds top a bowl of creamy cinnamon oatmeal.",
       "ingredients": [
         "sunflower oil",
         "pear",
@@ -409,6 +419,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright everyday lunch salad tossing tender chickpeas, sweet cherry tomatoes, cucumber, and fresh herbs in a clean lemon-sunflower oil vinaigrette.",
+      "image": "sunflower-oil/sunflower-oil-lunch-herb-lemon-chickpea-salad.webp",
+      "image_alt": "Chickpeas, tomatoes, and cucumber are tossed with fresh herbs and roasted sunflower seeds.",
       "ingredients": [
         "sunflower oil",
         "chickpea",
@@ -492,6 +504,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Crisp-tender shredded cabbage, carrot, and apple slaw dressed mayo-free in tangy apple cider vinegar and light sunflower oil alongside tender chicken.",
+      "image": "sunflower-oil/sunflower-oil-lunch-creamy-sunflower-coleslaw-bowl.webp",
+      "image_alt": "Shredded poached chicken tops a slaw of cabbage, carrots, and thin apple strips.",
       "ingredients": [
         "sunflower oil",
         "cabbage",
@@ -575,6 +589,8 @@
       "cook_minutes": 18,
       "servings": 3,
       "summary": "Mild, velvety red lentil soup built on sweet onions, carrots, and celery gently sautéed in clean refined sunflower oil and turmeric.",
+      "image": "sunflower-oil/sunflower-oil-lunch-warm-golden-lentil-soup.webp",
+      "image_alt": "A ceramic bowl holds smooth golden red lentil and carrot soup with a soft swirl.",
       "ingredients": [
         "sunflower oil",
         "red lentils",
@@ -661,6 +677,8 @@
       "cook_minutes": 9,
       "servings": 2,
       "summary": "Soft, spoonable whole-wheat orzo tossed with a bright nut-free pesto of fresh basil, sunflower seeds, lemon, and refined sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-lunch-basil-sunflower-pesto-orzo.webp",
+      "image_alt": "Whole wheat orzo is tossed with green sunflower seed pesto and halved cherry tomatoes.",
       "ingredients": [
         "sunflower oil",
         "orzo",
@@ -744,6 +762,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Lightly griddled whole-wheat quesadillas brushed with neutral sunflower oil and stuffed with mashed black beans, wilted spinach, and mild cheese.",
+      "image": "sunflower-oil/sunflower-oil-lunch-skillet-black-bean-quesadilla.webp",
+      "image_alt": "Golden quesadilla triangles filled with black beans and spinach are served with sliced avocado.",
       "ingredients": [
         "sunflower oil",
         "tortilla",
@@ -829,6 +849,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Clean, delicate white fish fillets pan-seared lightly golden in high-heat sunflower oil, served alongside sweet butter-free peas and parsley.",
+      "image": "sunflower-oil/sunflower-oil-dinner-pan-seared-tilapia-lemon.webp",
+      "image_alt": "Golden pan-seared white fish shares a plate with bright peas and chopped parsley.",
       "ingredients": [
         "sunflower oil",
         "cod",
@@ -913,6 +935,8 @@
       "cook_minutes": 25,
       "servings": 3,
       "summary": "Lean roasted turkey tenderloin alongside caramelized sweet potatoes and broccoli florets tossed in high-heat sunflower oil, garlic, and thyme.",
+      "image": "sunflower-oil/sunflower-oil-dinner-sheet-pan-turkey-veggies.webp",
+      "image_alt": "Sliced roasted turkey tenderloin shares a plate with golden sweet potatoes and broccoli florets.",
       "ingredients": [
         "sunflower oil",
         "turkey",
@@ -997,6 +1021,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Sweet carrots roasted tender in neutral sunflower oil alongside flaky salmon brushed with gentle Dijon mustard, honey, and thyme.",
+      "image": "sunflower-oil/sunflower-oil-dinner-crispy-baked-salmon-carrots.webp",
+      "image_alt": "A honey-mustard baked salmon fillet sits beside tender roasted carrot slices.",
       "ingredients": [
         "sunflower oil",
         "salmon",
@@ -1082,6 +1108,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Soothing, mildly spiced chickpea and spinach simmer started by blooming onion, ginger, cumin, and turmeric in light refined sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-dinner-golden-chickpea-spinach-curry.webp",
+      "image_alt": "Chickpeas and wilted spinach in golden coconut curry sit over a bowl of rice.",
       "ingredients": [
         "sunflower oil",
         "chickpea",
@@ -1166,6 +1194,8 @@
       "cook_minutes": 14,
       "servings": 2,
       "summary": "Pillow-soft shelf-stable potato gnocchi lightly browned in refined sunflower oil with tender steamed squash cubes, sage, and wilted spinach.",
+      "image": "sunflower-oil/sunflower-oil-dinner-roasted-squash-sage-gnocchi.webp",
+      "image_alt": "Pan-toasted potato gnocchi, squash, and wilted spinach are topped with grated Parmesan.",
       "ingredients": [
         "sunflower oil",
         "gnocchi",
@@ -1249,6 +1279,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Creamy ruby berry smoothie blended cleanly with mild vitamin-E-rich refined sunflower oil, Greek yogurt, banana, and milk.",
+      "image": "sunflower-oil/sunflower-oil-smoothie-berry-vitamin-e.webp",
+      "image_alt": "A clear glass holds a thick ruby mixed berry and yogurt smoothie with a soft swirl.",
       "ingredients": [
         "sunflower oil",
         "strawberry",
@@ -1324,6 +1356,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Bright orange smoothie uniting frozen mango, sweet carrot juice, oat milk, ginger, and mild sunflower oil to support carotenoid uptake.",
+      "image": "sunflower-oil/sunflower-oil-smoothie-mango-carrot-glow.webp",
+      "image_alt": "A clear glass holds a smooth vivid orange mango and carrot smoothie.",
       "ingredients": [
         "sunflower oil",
         "mango",
@@ -1399,6 +1433,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Filling breakfast smoothie blending frozen peaches, rolled oats, milk, vanilla, and silky neutral sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-smoothie-peach-oat-vanilla.webp",
+      "image_alt": "A clear glass holds a creamy pale peach and oat smoothie with fine bubbles.",
       "ingredients": [
         "sunflower oil",
         "peach",
@@ -1474,6 +1510,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Fresh tropical green smoothie blending baby spinach, sweet frozen pineapple, banana, water, and clean sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-smoothie-spinach-pineapple-lime.webp",
+      "image_alt": "A clear glass holds a bright green spinach and pineapple smoothie with a frothy top.",
       "ingredients": [
         "sunflower oil",
         "spinach",
@@ -1549,6 +1587,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Lush magenta smoothie pairing frozen dark cherries, oat milk, Greek yogurt, banana, and mild refined sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-smoothie-cherry-almond-free.webp",
+      "image_alt": "A clear glass holds a magenta cherry and banana shake with a fine foam cap.",
       "ingredients": [
         "sunflower oil",
         "cherry",
@@ -1624,6 +1664,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Crisp carrot and freshly squeezed orange juice shaken smooth with a neutral vitamin-E-rich teaspoon of refined sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-juice-carrot-orange-vitamin-e.webp",
+      "image_alt": "A clear glass holds bright orange carrot and orange juice poured over ice.",
       "ingredients": [
         "sunflower oil",
         "carrot",
@@ -1692,6 +1734,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Chilled low-sodium tomato juice shaken bright with fresh lemon, torn basil, black pepper, and refined sunflower oil for lycopene absorption.",
+      "image": "sunflower-oil/sunflower-oil-juice-tomato-basil-lycopene.webp",
+      "image_alt": "A clear glass holds savory red tomato juice with visible ice and fresh basil leaves.",
       "ingredients": [
         "sunflower oil",
         "tomato",
@@ -1761,6 +1805,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing chilled citrus-mango drink shaken with cold water, lime juice, and a light silky teaspoon of refined sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-juice-mango-orange-press.webp",
+      "image_alt": "A clear glass holds golden mango and orange juice poured over visible ice.",
       "ingredients": [
         "sunflower oil",
         "mango",
@@ -1829,6 +1875,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean orchard apple and earthy beet juice brightened with fresh ginger and lemon, shaken smooth with refined sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-juice-beet-apple-ginger.webp",
+      "image_alt": "A clear glass holds ruby beet and apple juice with visible ice.",
       "ingredients": [
         "sunflower oil",
         "beet",
@@ -1897,6 +1945,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Hydrating pressed cucumber and golden pineapple juice shaken light with fresh lime, spearmint, and refined sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-juice-pineapple-cucumber-mint.webp",
+      "image_alt": "A clear glass holds yellow-green cucumber and pineapple juice with ice and floating spearmint leaves.",
       "ingredients": [
         "sunflower oil",
         "cucumber",
@@ -1965,6 +2015,8 @@
       "cook_minutes": 8,
       "servings": 2,
       "summary": "Fluffy tender banana-oat cakes lightly griddled in vitamin E-rich sunflower oil with wild blueberries and warm ground cinnamon.",
+      "image": "sunflower-oil/sunflower-oil-syn-breakfast-sunflower-oil-banana-blueberry-oat-griddle-cakes.webp",
+      "image_alt": "Golden banana oat griddle cakes are studded with blueberries and topped with more fresh berries.",
       "ingredients": [
         "sunflower oil",
         "banana",
@@ -2042,6 +2094,8 @@
       "cook_minutes": 12,
       "servings": 2,
       "summary": "Golden quick-cooking pearl barley gently perfumed with saffron, grated ginger, fresh orange zest, and cold-pressed sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-syn-breakfast-sunflower-oil-orange-saffron-barley-porridge.webp",
+      "image_alt": "Golden saffron barley with fine orange zest is finished with a glistening sunflower oil drizzle.",
       "ingredients": [
         "sunflower oil",
         "barley",
@@ -2118,6 +2172,8 @@
       "cook_minutes": 6,
       "servings": 2,
       "summary": "Creamy gentle eggs cooked in sunflower oil with finely diced celery stalk, shredded poached chicken, fresh thyme leaves, and black pepper.",
+      "image": "sunflower-oil/sunflower-oil-syn-breakfast-sunflower-oil-chicken-celery-thyme-soft-scramble.webp",
+      "image_alt": "Soft scrambled eggs are folded with shredded poached chicken, diced celery, and fresh thyme.",
       "ingredients": [
         "sunflower oil",
         "chicken",
@@ -2195,6 +2251,8 @@
       "cook_minutes": 2,
       "servings": 1,
       "summary": "Soft single-serve oat mug cake made moist with sunflower oil, mashed banana, 70% dark chocolate, ground anise seed, and quartered cherries.",
+      "image": "sunflower-oil/sunflower-oil-syn-breakfast-sunflower-oil-cherry-dark-choc-anise-muffin-bowl.webp",
+      "image_alt": "A ceramic mug holds a warm cocoa oat cake dotted with dark cherries.",
       "ingredients": [
         "sunflower oil",
         "cherry",
@@ -2280,6 +2338,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light whipped ricotta layered with sweet cantaloupe, fresh raspberries, torn spearmint, and a delicate drizzle of cold-pressed sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-syn-breakfast-sunflower-oil-cantaloupe-raspberry-spearmint-ricotta.webp",
+      "image_alt": "Whipped ricotta is topped with cantaloupe cubes, raspberries, torn spearmint, and sunflower oil.",
       "ingredients": [
         "sunflower oil",
         "cantaloupe",
@@ -2349,6 +2409,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Light coastal lunch combining flaky poached salmon, halved red grapes, thinly sliced celery stalk, fresh tarragon, black pepper, and cold-pressed sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-syn-lunch-sunflower-oil-salmon-tarragon-grape-celery-salad.webp",
+      "image_alt": "Flaked poached salmon, halved red grapes, and sliced celery are tossed in tarragon vinaigrette.",
       "ingredients": [
         "sunflower oil",
         "salmon",
@@ -2433,6 +2495,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Silky bright-orange soup simmering carrots and celery stalk in sunflower oil with turmeric, cumin, grated ginger, black pepper, and fresh cilantro.",
+      "image": "sunflower-oil/sunflower-oil-syn-lunch-sunflower-oil-turmeric-cumin-carrot-celery-soup.webp",
+      "image_alt": "Silky orange carrot and celery soup is topped with a scattering of chopped cilantro.",
       "ingredients": [
         "sunflower oil",
         "celery stalk",
@@ -2530,6 +2594,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Clean, bright grain bowl uniting cooled cooked pearl barley, shredded poached chicken, diced celery stalk, sweet basil, ruby sumac, and sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-syn-lunch-sunflower-oil-chicken-barley-basil-sumac-bowl.webp",
+      "image_alt": "Shredded poached chicken, diced celery, and torn basil are tossed with pearl barley and sumac dressing.",
       "ingredients": [
         "sunflower oil",
         "chicken",
@@ -2613,6 +2679,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing Mediterranean plant-forward lunch tossing soft chickpeas with sweet orange segments, crushed fennel seed, cilantro, black pepper, and sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-syn-lunch-sunflower-oil-chickpea-fennel-orange-cilantro.webp",
+      "image_alt": "Orange segments and chickpeas are tossed with chopped cilantro in a light fennel dressing.",
       "ingredients": [
         "sunflower oil",
         "orange",
@@ -2689,6 +2757,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Delicate cool midday plate uniting chilled silken tofu, fresh blueberries, ribboned shiso, grated ginger, orange zest, and cold-pressed sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-syn-lunch-sunflower-oil-shiso-blueberry-tofu-salad.webp",
+      "image_alt": "Chilled silken tofu is topped with blueberries, grated ginger, orange zest, and shiso ribbons.",
       "ingredients": [
         "sunflower oil",
         "blueberry",
@@ -2765,6 +2835,8 @@
       "cook_minutes": 18,
       "servings": 2,
       "summary": "Golden one-pan dinner roasting fork-tender butternut squash and moist salmon fillets brushed with sunflower oil, minced rosemary, thyme, and black pepper.",
+      "image": "sunflower-oil/sunflower-oil-syn-dinner-sunflower-oil-baked-salmon-rosemary-thyme-squash.webp",
+      "image_alt": "Baked salmon brushed with herbs shares a plate with golden roasted butternut squash cubes.",
       "ingredients": [
         "sunflower oil",
         "salmon",
@@ -2840,6 +2912,8 @@
       "cook_minutes": 17,
       "servings": 2,
       "summary": "Tender diced chicken gently braised in sunflower oil and broth with finely diced celery stalk, pearl barley, minced sage, summer savory, and black pepper.",
+      "image": "sunflower-oil/sunflower-oil-syn-dinner-sunflower-oil-chicken-sage-summer-savory-barley.webp",
+      "image_alt": "Diced braised chicken, celery, and pearl barley sit in pale herbed pan juices.",
       "ingredients": [
         "sunflower oil",
         "chicken",
@@ -2931,6 +3005,8 @@
       "cook_minutes": 16,
       "servings": 3,
       "summary": "Comforting stovetop bowl cooking lean ground turkey and red lentils in sunflower oil with turmeric, cumin, black pepper, toasted nigella seed, and cilantro.",
+      "image": "sunflower-oil/sunflower-oil-syn-dinner-sunflower-oil-turkey-nigella-cumin-lentils.webp",
+      "image_alt": "Ground turkey and red lentils are topped with chopped cilantro and toasted black nigella seeds.",
       "ingredients": [
         "sunflower oil",
         "turmeric",
@@ -3028,6 +3104,8 @@
       "cook_minutes": 13,
       "servings": 2,
       "summary": "Delicate white cod gently poached in golden saffron-orange broth started with sunflower oil, thinly sliced celery stalk, and fresh thyme.",
+      "image": "sunflower-oil/sunflower-oil-syn-dinner-sunflower-oil-cod-saffron-orange-celery-pot.webp",
+      "image_alt": "White cod rests in golden saffron-orange broth with sliced celery and fine orange zest.",
       "ingredients": [
         "sunflower oil",
         "saffron",
@@ -3111,6 +3189,8 @@
       "cook_minutes": 10,
       "servings": 2,
       "summary": "Clean aromatic braise pairing cubed soft tofu and thinly sliced celery stalk in sunflower oil with grated ginger, a floral pinch of Sichuan pepper, and shiso.",
+      "image": "sunflower-oil/sunflower-oil-syn-dinner-sunflower-oil-sichuan-ginger-tofu-rice-skillet.webp",
+      "image_alt": "Soft tofu and sliced celery sit over rice with thin shiso ribbons.",
       "ingredients": [
         "sunflower oil",
         "celery stalk",
@@ -3196,6 +3276,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Clean-tasting purple morning smoothie blending frozen banana, wild blueberries, ground cinnamon, oat milk, and cold-pressed sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-syn-smoothie-sunflower-oil-banana-blueberry-cinnamon-smoothie.webp",
+      "image_alt": "A clear glass holds a thick purple blueberry and banana smoothie speckled with berry skins.",
       "ingredients": [
         "sunflower oil",
         "banana",
@@ -3264,6 +3346,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Luminous citrus-golden smoothie combining peeled sweet orange, golden turmeric, grated ginger, a tiny pinch of black pepper, yogurt, and sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-syn-smoothie-sunflower-oil-orange-turmeric-ginger-smoothie.webp",
+      "image_alt": "A clear glass holds a golden orange and turmeric smoothie with fine bubbles.",
       "ingredients": [
         "sunflower oil",
         "orange",
@@ -3346,6 +3430,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Rich cherry-cacao shake blending frozen dark cherries, finely chopped 70% dark chocolate, soft chilled cooked barley, oat milk, and cold-pressed sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-syn-smoothie-sunflower-oil-cherry-dark-choc-barley-smoothie.webp",
+      "image_alt": "A clear glass holds a rich cherry-brown cacao and barley smoothie with fine froth.",
       "ingredients": [
         "sunflower oil",
         "cherry",
@@ -3415,6 +3501,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Refreshing golden-peach smoothie blending ripe cantaloupe, fresh spearmint, calming lemon balm, yogurt, and cold-pressed sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-syn-smoothie-sunflower-oil-cantaloupe-spearmint-lemon-balm-smoothie.webp",
+      "image_alt": "A clear glass holds a golden peach-colored cantaloupe and mint smoothie with tiny green flecks.",
       "ingredients": [
         "sunflower oil",
         "cantaloupe",
@@ -3490,6 +3578,8 @@
       "cook_minutes": 0,
       "servings": 1,
       "summary": "Vibrant ruby garden smoothie blending frozen raspberries, seedless red grapes, tender sweet basil, grated ginger, and cold-pressed sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-syn-smoothie-sunflower-oil-raspberry-grape-basil-smoothie.webp",
+      "image_alt": "A clear glass holds a bright ruby raspberry and grape smoothie with a soft swirl.",
       "ingredients": [
         "sunflower oil",
         "raspberry",
@@ -3566,6 +3656,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Bright golden juice whisking cold-pressed sunflower oil smoothly into strained fresh orange juice, grated ginger, turmeric, and a tiny pinch of black pepper.",
+      "image": "sunflower-oil/sunflower-oil-syn-juice-sunflower-oil-orange-ginger-turmeric-press.webp",
+      "image_alt": "A clear glass holds smooth golden orange, ginger, and turmeric juice.",
       "ingredients": [
         "sunflower oil",
         "orange",
@@ -3635,6 +3727,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Hydrating golden-green juice pressing cantaloupe, celery stalk, and sweet basil, emulsified lightly with cold-pressed sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-syn-juice-sunflower-oil-cantaloupe-celery-basil-press.webp",
+      "image_alt": "A clear glass holds smooth golden-green cantaloupe and celery juice with fine froth.",
       "ingredients": [
         "sunflower oil",
         "cantaloupe",
@@ -3705,6 +3799,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Vibrant purple press blending blueberries, sweet purple grapes, and cooling spearmint, finished with a subtle whisk of cold-pressed sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-syn-juice-sunflower-oil-blueberry-grape-spearmint-press.webp",
+      "image_alt": "A clear glass holds deep purple blueberry and grape juice with a thin line of foam.",
       "ingredients": [
         "sunflower oil",
         "blueberry",
@@ -3774,6 +3870,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Refreshing ruby iced tea pairing mild black tea, strained sweet cherries, and calming lemon balm whisked gently with cold-pressed sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-syn-juice-sunflower-oil-black-tea-cherry-lemon-balm-press.webp",
+      "image_alt": "A clear glass holds ruby cherry and black tea cooler with a thin foam line.",
       "ingredients": [
         "sunflower oil",
         "black tea",
@@ -3843,6 +3941,8 @@
       "cook_minutes": 0,
       "servings": 2,
       "summary": "Velvet ruby press uniting chilled strained barley water, fresh raspberries, and aromatic shiso leaves whisked with cold-pressed sunflower oil.",
+      "image": "sunflower-oil/sunflower-oil-syn-juice-sunflower-oil-barley-water-raspberry-shiso-press.webp",
+      "image_alt": "A clear glass holds deep red raspberry and barley water press with fine froth.",
       "ingredients": [
         "sunflower oil",
         "barley",
