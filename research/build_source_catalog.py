@@ -180,11 +180,15 @@ def local_documents(buckets):
     return documents, counts
 
 
+def annotation_files(bucket):
+    for path in sorted(bucket.glob("*.md")):
+        if path != bucket / "README.md":
+            yield path
+    yield from sorted((bucket / "Observations").glob("*.md"))
+
+
 def source_links(bucket):
-    annotation_files = sorted(bucket.glob("*.md")) + sorted((bucket / "Observations").glob("*.md"))
-    for path in annotation_files:
-        if path == bucket / "README.md":
-            continue
+    for path in annotation_files(bucket):
         relative = path.relative_to(bucket).as_posix()
         heading = ""
         seen = set()

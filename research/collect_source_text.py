@@ -15,6 +15,7 @@ from pathlib import Path
 from threading import local
 from urllib.parse import parse_qs, unquote, urlencode, urlsplit
 
+from build_source_catalog import annotation_files
 from collect_indexes import LITERATURE_API, LITERATURE_QUERY, ROOT, fetch_json, write_tsv
 
 
@@ -25,6 +26,7 @@ MANIFEST = "PMC-Text-Retrieval.tsv"
 MANIFEST_FIELDS = ("pmcid", "retrieval_status", "license", "version")
 THREAD = local()
 PMCID = re.compile(r"PMC\d+")
+LINK_DESTINATION = re.compile(r"\]\((<https?://[^>\n]+>|https?://[^)\s]+)\)")
 
 
 def read_tsv(path):
@@ -173,11 +175,12 @@ def annotated_targets(root, coverage, indexes):
     targets = {}
     for period in coverage:
         bucket = period["bucket"]
-        for page in sorted((root / bucket).glob("*.md")):
-            if page.name == "README.md":
-                continue
-            for url in re.findall(r"\]\((https?://[^)\s]+)\)", page.read_text(encoding="utf-8")):
-                parsed = urlsplit(unquote(url))
+        directory = root / bucket
+        for page in annotation_files(directory):
+            # Observations can cite studies from earlier or later periods.
+            fallback_bucket = bucket if page.parent == directory else None
+            for url in LINK_DESTINATION.findall(page.read_text(encoding="utf-8-sig")):
+                parsed = urlsplit(unquote(url.strip("<>")))
                 match = PMCID.search(parsed.path) if parsed.hostname == "pmc.ncbi.nlm.nih.gov" else None
                 if match:
                     pmcid = match[0]
@@ -188,8 +191,9 @@ def annotated_targets(root, coverage, indexes):
                     pmcid = by_doi.get(doi[0].rstrip("/").lower()) if doi else None
                     if parsed.hostname == "www.nature.com" and parsed.path.startswith("/articles/"):
                         pmcid = by_doi.get(f"10.1038/{parsed.path.split('/')[2]}") or pmcid
-                if pmcid:
-                    targets.setdefault(pmcid, by_pmcid.get(pmcid, bucket))
+                target_bucket = by_pmcid.get(pmcid, fallback_bucket)
+                if pmcid and target_bucket:
+                    targets.setdefault(pmcid, target_bucket)
     return targets
 
 

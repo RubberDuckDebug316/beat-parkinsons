@@ -93,4 +93,6 @@ python -B research/collect_trial_text.py
 python -B research/build_source_catalog.py
 ```
 
-`--scope annotated` collects only PMC sources matched to annotated entries. Repeated runs reuse previously saved files and lookup outcomes. To recheck unavailable versions after a later rights or availability change, refresh the retrieval manifest by removing the relevant rows before rerunning the collector.
+`--scope annotated` collects PMC sources linked from period notes and observations. For links found only in observations, the collector needs a matching literature or archival index entry to identify the source’s publication period. A direct PMC link in a top-level period note can use that period when the article has no index entry.
+
+Repeated runs reuse previously saved files and lookup outcomes. To recheck unavailable versions after a later rights or availability change, refresh the retrieval manifest by removing the relevant rows before rerunning the collector.
