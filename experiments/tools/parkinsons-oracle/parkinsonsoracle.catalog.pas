@@ -61,7 +61,7 @@ implementation
 
 uses
   {$IFDEF WINDOWS}JwaNative, JwaWinternl, Windows,{$ELSE}BaseUnix, cwstring, Linux,{$ENDIF}
-  BufStream, Classes, Generics.Collections, Math, StrUtils,
+  Classes, Generics.Collections, Math, StrUtils,
   foodexperiment.archiveidentity, parkinsonsoracle.compat, parkinsonsoracle.presentation,
   parkinsonsoracle.culture;
 
@@ -1949,6 +1949,13 @@ begin
 end;
 
 procedure TResearchCatalog.ExportSearch(const AOutputDirectory: String);
+const
+  ShardBufferBytes = 8192;
+type
+  TPostingShard = record
+    Buffer: TMemoryStream;
+    BytesWritten: Int64;
+  end;
 var
   LDirectory: String;
   LPostingsDirectory: String;
@@ -1960,7 +1967,7 @@ var
   LDocumentIds: TList<Integer>;
   LDocumentRows: TSqlStatement;
   LTermRows: TSqlStatement;
-  LStreams: array[0..ExportShardCount - 1] of TBufferedFileStream;
+  LShards: array[0..ExportShardCount - 1] of TPostingShard;
   LBuffer: TMemoryStream;
   LPreviousTerm: UTF8String;
   LTerm: UTF8String;
@@ -1972,13 +1979,36 @@ var
   LMembershipCount: Int64;
   LPostingsBytes: Int64;
 
+  procedure FlushShard(AShard: Integer);
+  var
+    LFile: TFileStream;
+    LMode: Word;
+    LData: TMemoryStream;
+  begin
+    LData := LShards[AShard].Buffer;
+    if LData.Size = 0 then Exit;
+    if LShards[AShard].BytesWritten = 0 then
+      LMode := fmCreate
+    else
+      LMode := fmOpenWrite or fmShareDenyWrite;
+    LFile := TFileStream.Create(LPostingsDirectory + ShardKey(AShard) + '.bin', LMode);
+    try
+      LFile.Position := LShards[AShard].BytesWritten;
+      LFile.WriteBuffer(LData.Memory^, LData.Size);
+      Inc(LShards[AShard].BytesWritten, LData.Size);
+    finally
+      LFile.Free;
+    end;
+    LData.Clear;
+  end;
+
   procedure WriteTerm;
   var
     LShardIndex: Integer;
     LId: Integer;
     LPreviousId: Integer;
     LMemberCount: Integer;
-    LStream: TBufferedFileStream;
+    LStream: TMemoryStream;
   begin
     if LDocumentIds.Count = 0 then
     begin
@@ -1999,19 +2029,20 @@ var
     end;
 
     LShardIndex := ShardNumber(LPreviousTerm);
-    LStream := LStreams[LShardIndex];
+    LStream := LShards[LShardIndex].Buffer;
     if LStream = nil then
     begin
-      LStream := TBufferedFileStream.Create(LPostingsDirectory + ShardKey(LShardIndex) + '.bin',
-        fmCreate);
-      LStreams[LShardIndex] := LStream;
-      LStream.InitializeCache(4096, 1);
+      LStream := TMemoryStream.Create;
+      LShards[LShardIndex].Buffer := LStream;
       LStream.WriteBuffer(ExportPostingMagic[1], Length(ExportPostingMagic));
     end;
     WriteUnsigned(LStream, QWord(Length(LPreviousTerm)));
     LStream.WriteBuffer(LPreviousTerm[1], Length(LPreviousTerm));
     WriteUnsigned(LStream, QWord(LMemberCount));
     LStream.WriteBuffer(LBuffer.Memory^, LBuffer.Position);
+    // Keep at most one postings file open as terms move between shards.
+    if LStream.Size >= ShardBufferBytes then
+      FlushShard(LShardIndex);
     Inc(LTermCount);
     Inc(LMembershipCount, LMemberCount);
   end;
@@ -2032,7 +2063,7 @@ begin
   LDocumentRows := nil;
   LTermRows := nil;
   LBuffer := nil;
-  FillChar(LStreams, SizeOf(LStreams), 0);
+  FillChar(LShards, SizeOf(LShards), 0);
   LTermCount := 0;
   LMembershipCount := 0;
   LPostingsBytes := 0;
@@ -2116,13 +2147,13 @@ begin
     LSnapshot := nil;
     LShardKeys := TJSONArray.Create;
     LManifest.Add('shards', LShardKeys);
-    for LShard := Low(LStreams) to High(LStreams) do
+    for LShard := Low(LShards) to High(LShards) do
     begin
-      if LStreams[LShard] <> nil then
+      if LShards[LShard].Buffer <> nil then
       begin
-        LStreams[LShard].Flush;
-        Inc(LPostingsBytes, LStreams[LShard].Size);
-        FreeAndNil(LStreams[LShard]);
+        FlushShard(LShard);
+        Inc(LPostingsBytes, LShards[LShard].BytesWritten);
+        FreeAndNil(LShards[LShard].Buffer);
         LShardKeys.Add(ShardKey(LShard));
       end;
     end;
@@ -2135,9 +2166,9 @@ begin
       raise EInOutError.Create('Cannot publish the completed catalog export manifest.');
     end;
   finally
-    for LShard := Low(LStreams) to High(LStreams) do
+    for LShard := Low(LShards) to High(LShards) do
     begin
-      LStreams[LShard].Free;
+      LShards[LShard].Buffer.Free;
     end;
     LBuffer.Free;
     LTermRows.Free;

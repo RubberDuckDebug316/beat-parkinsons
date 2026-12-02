@@ -5,7 +5,7 @@ program TestCatalogSourceKinds;
 
 uses
   {$IFDEF LINUX}BaseUnix,{$ENDIF}
-  Classes, SysUtils, fpjson, parkinsonsoracle.catalog;
+  Classes, SysUtils, fpjson, jsonparser, parkinsonsoracle.catalog;
 
 const
   CCulture = 'research/2020-2024/Cultural-and-Experiential/';
@@ -241,6 +241,101 @@ begin
   end;
 end;
 
+function ReadExportFile(const APath: String): RawByteString;
+var
+  LFile: TFileStream;
+begin
+  LFile := TFileStream.Create(APath, fmOpenRead);
+  try
+    SetLength(Result, LFile.Size);
+    if Result <> '' then
+      LFile.ReadBuffer(Result[1], Length(Result));
+  finally
+    LFile.Free;
+  end;
+end;
+
+procedure CheckExport;
+const
+  CShortTerms = 64;
+var
+  LCatalog: TResearchCatalog;
+  LOutput, LBody, LSuffix, LTerm: String;
+  LIndex: Integer;
+  LManifest: TJSONObject;
+  {$IFDEF LINUX}
+  LSaved, LBudget: TRLimit;
+  {$ENDIF}
+
+  procedure CheckShard(const AFirstTerm, ARecords: RawByteString);
+  var
+    LByte: AnsiChar;
+    LHash, LKeyIndex: Integer;
+    LKey: String;
+  begin
+    LHash := 0;
+    for LByte in AFirstTerm do
+      LHash := (LHash * 31 + Ord(LByte)) and 4095;
+    LKey := LowerCase(IntToHex(LHash, 3));
+    if ReadExportFile(LOutput + 'postings/' + LKey + '.bin') <> 'POC1' + ARecords then
+      raise Exception.Create('Incomplete exported postings in shard ' + LKey);
+    for LKeyIndex := 0 to LManifest.Arrays['shards'].Count - 1 do
+      if LManifest.Arrays['shards'].Strings[LKeyIndex] = LKey then
+        Exit;
+    raise Exception.Create('Missing shard in the export manifest: ' + LKey);
+  end;
+
+begin
+  LBody := '';
+  for LIndex := 100 to 100 + CShortTerms - 1 do
+    LBody := LBody + 'cacao' + IntToStr(LIndex) + ' ';
+  // cacao and melon have the same polynomial hash. Their common suffix makes
+  // each record large enough to flush the shard before its next write.
+  LSuffix := StringOfChar('x', 8192 - Length('cacao'));
+  Put('research/terms.txt', LBody + 'cacao' + LSuffix + ' melon' + LSuffix);
+  LOutput := GRoot + 'search' + PathDelim;
+  LCatalog := TResearchCatalog.Create(GRoot, GRoot + 'catalog.sqlite3');
+  try
+    LCatalog.Refresh;
+    {$IFDEF LINUX}
+    if fpGetRLimit(RLIMIT_NOFILE, @LSaved) <> 0 then
+      raise EInOutError.Create('Cannot read the descriptor limit.');
+    LBudget := LSaved;
+    if LBudget.rlim_cur > 32 then
+      LBudget.rlim_cur := 32;
+    if fpSetRLimit(RLIMIT_NOFILE, @LBudget) <> 0 then
+      raise EInOutError.Create('Cannot limit export descriptors.');
+    try
+    {$ENDIF}
+      LCatalog.ExportSearch(LOutput);
+    {$IFDEF LINUX}
+    finally
+      if fpSetRLimit(RLIMIT_NOFILE, @LSaved) <> 0 then
+        raise EInOutError.Create('Cannot restore the descriptor limit.');
+    end;
+    {$ENDIF}
+  finally
+    LCatalog.Free;
+  end;
+  LManifest := GetJSON(ReadExportFile(LOutput + 'manifest.json')) as TJSONObject;
+  try
+    if (LManifest.Arrays['shards'].Count <> CShortTerms + 1) or
+      (LManifest.Integers['term_count'] <> CShortTerms + 2) then
+      raise Exception.Create('The manifest must include every exported shard and term.');
+    // Every term belongs only to document 1. Its posting count and delta are both 1.
+    for LIndex := 100 to 100 + CShortTerms - 1 do
+    begin
+      LTerm := 'cacao' + IntToStr(LIndex);
+      CheckShard(LTerm, #8 + LTerm + #1#1);
+    end;
+    // 8192 encoded as an unsigned varint is $80 $40.
+    CheckShard('cacao' + LSuffix, #$80#$40'cacao' + LSuffix + #1#1#$80#$40'melon' + LSuffix + #1#1);
+    Inc(GChecks);
+  finally
+    LManifest.Free;
+  end;
+end;
+
 procedure Run;
 var
   LCatalog: TResearchCatalog;
@@ -345,7 +440,9 @@ begin
   CheckReopen(LFirstRoot);
   {$ENDIF}
   CheckRepositoryIdentity(LFixtureRoot, LDatabase);
-  WriteLn(GChecks, ' catalog category, identity, refresh, reopen and paging checks passed.');
+  GRoot := LFixtureRoot + 'ExportRepo' + PathDelim;
+  CheckExport;
+  WriteLn(GChecks, ' catalog category, identity, refresh, reopen, paging and export checks passed.');
 end;
 
 begin
