@@ -19682,7 +19682,7 @@ pmid	pmcid	doi	citation_index	text_status	text_coverage	text_path
 25700593	PMC4406253	10.1016/j.mcna.2014.11.013	../Literature-Index.tsv	text_pending		
 25547860		10.1007/s00702-014-1354-4	../Literature-Index.tsv	text_pending		
 25549971	PMC4369168	10.1007/s00401-014-1380-1	../Literature-Index.tsv	text_pending		
-25552576	PMC4335992	10.1212/wnl.0000000000001155	../Literature-Index.tsv	text_pending		
+25552576	PMC4335992	10.1212/wnl.0000000000001155	../Literature-Index.tsv	text_available	Summary of trial methods, results and Table 2	2014-PMID25552576-Canning-Exercise-and-Falls.txt
 25552609	PMC4281545	10.1136/bmjopen-2014-006095	../Literature-Index.tsv	text_pending		
 25578289		10.1016/j.parkreldis.2014.12.018	../Literature-Index.tsv	text_pending		
 25585991		10.1016/j.parkreldis.2014.12.021	../Literature-Index.tsv	text_pending		

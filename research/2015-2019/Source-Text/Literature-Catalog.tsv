@@ -21388,7 +21388,7 @@ pmid	pmcid	doi	citation_index	text_status	text_coverage	text_path
 32110517	PMC7015015	10.4103/tcmj.tcmj_226_18	../Literature-Index.tsv	text_pending		
 30941738	PMC7242263	10.1007/s12253-019-00641-0	../Literature-Index.tsv	text_available	article text	PMC7242263.txt
 30943221	PMC6447220	10.1371/journal.pone.0214438	../Literature-Index.tsv	text_available	article text	PMC6447220.txt
-30944149	PMC6585265	10.1136/jnnp-2018-319448	../Literature-Index.tsv	no_eligible_version		
+30944149	PMC6585265	10.1136/jnnp-2018-319448	../Literature-Index.tsv	text_available	Summary of trial results and subgroup analyses from the companion report	2019-PMID30944149-PDSAFE-Physiotherapy-and-Repeat-Falls.txt
 30944237	PMC6512881	10.1212/wnl.0000000000006800	../Literature-Index.tsv	text_pending		
 30944240		10.1212/wnl.0000000000007453	../Literature-Index.tsv	text_pending		
 30944381	PMC6447580	10.1038/s41598-019-41914-7	../Literature-Index.tsv	text_available	article text	PMC6447580.txt

@@ -1,0 +1,19 @@
+Title: Exercise for falls prevention in Parkinson disease: a randomized controlled trial
+Authors: Canning CG and colleagues
+PMID: 25552576
+PMCID: PMC4335992
+DOI: 10.1212/WNL.0000000000001155
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC4335992/
+Publication date: 2014-12-31 (online). Neurology 84(3), 304–312, appeared 2015-01-20.
+Trial registration: ACTRN12608000303347
+Registry: https://anzctr.org.au/Trial/Registration/TrialReview.aspx?id=82782
+Text coverage: Summary of trial methods, results and Table 2
+
+Canning and colleagues randomized 231 independently mobile adults with Parkinson’s and a history or assessed risk of falls in New South Wales. The exercise group (115) practiced balance and leg strengthening with limited supervision for six months. Participants who reported freezing also received cueing strategies. The usual-care group (116) received the same fall-prevention booklet. Participants returned monthly falls calendars. All contributed data, and 225 supplied all six months.
+
+Exercise participants recorded 467 falls and controls recorded 810. The estimated fall rate ratio was 0.73 (95% CI 0.45–1.17, p=0.18). At least one fall occurred in 75/115 exercise participants and 81/116 controls (risk ratio 0.93, 95% CI 0.78–1.12). Neither overall comparison established a reduction. Some secondary measures, including sit-to-stand performance and fear of falling, favored exercise.
+
+In a prespecified comparison by baseline motor UPDRS score, the fall rate ratio was 0.31 (95% CI 0.15–0.62) for scores of 26 or lower and 1.61 (0.86–3.03) for scores of 27 or higher (interaction p<0.001). In the higher-score subgroup the risk ratio for falling at least once was 1.28 (1.01–1.62). These estimates concern this program and these subgroups.
+
+Published Table 2 (p. 310): https://www.bu.edu/neurorehab/files/2017/10/Exercise-for-Falls-Prevention.pdf#page=7
+Original protocol: https://pmc.ncbi.nlm.nih.gov/articles/PMC2637228/

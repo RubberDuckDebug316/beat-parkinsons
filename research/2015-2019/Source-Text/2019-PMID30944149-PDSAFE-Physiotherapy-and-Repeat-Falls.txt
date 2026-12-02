@@ -1,0 +1,30 @@
+Title: Multicentre, randomised controlled trial of PDSAFE, a physiotherapist-delivered fall prevention programme for people with Parkinson’s
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6585265/
+PubMed: https://pubmed.ncbi.nlm.nih.gov/30944149/
+PMID: 30944149
+PMCID: PMC6585265
+DOI: 10.1136/jnnp-2018-319448
+Authors: Chivers Seymour K and colleagues
+Publication date: 2019-04-03
+Date basis: Online publication. The July 2019 issue of Journal of Neurology, Neurosurgery & Psychiatry carried the article on pages 774–782.
+Trial registration: ISRCTN48152791 (registered 2014-04-17)
+Registry: https://www.isrctn.com/pdf/ISRCTN48152791
+Funding: UK National Institute for Health Research, Health Technology Assessment programme, project 10/57/21.
+Text coverage: Summary of trial results and subgroup analyses from the companion report
+
+Who took part and what they received
+The trial recruited people in eight regions of England who lived at home, had Parkinson’s, could walk independently with or without an aid, and had fallen in the previous year. Eligibility required a Mini-Mental State Examination score of at least 24. All 474 participants continued usual care. The 238 assigned to PDSAFE were offered 12 home visits over six months for tailored balance and strength exercises and strategies to avoid falls, with daily practice between visits. The 236 controls received an informational DVD and a fall-prevention advice session at trial completion. Assessors were masked. Participants knew their assignments and recorded falls in monthly diaries.
+
+Six-month outcomes
+The primary outcome was falling at least twice. Investigators used diaries and other trial records. They could classify a participant with two recorded falls even when diary coverage was incomplete. To classify someone as a non-repeat faller, they required at least half the diary days and no other record of repeat falling. Table 2 reports repeat falls in 125 of 203 PDSAFE participants and 116 of 211 controls whose status could be determined. The adjusted odds ratio was 1.21 (95% CI 0.74–1.98, p=0.447). The groups differed in fall frequency during the three-month run-in, which the analysis accounted for.
+
+The adjusted fall rate ratio was 0.98 (95% CI 0.80–1.19, 461 diary contributors). For near-falls, events in which the participant recovered before reaching the ground or a lower level, the rate ratio was 0.67 (95% CI 0.53–0.86, 447 contributors). At months 6–12, when fewer participants were followed, the near-fall rate ratio was 1.01 (95% CI 0.67–1.52). Table 3 gives a six-month balance advantage of 0.95 points on the 28-point Mini-BESTest (95% CI 0.24–1.67).
+Outcome classification, NIHR Table 6: https://www.ncbi.nlm.nih.gov/books/NBK544195/
+Journal Table 2: https://pmc.ncbi.nlm.nih.gov/articles/PMC6585265/table/T2/
+Journal Table 3: https://pmc.ncbi.nlm.nih.gov/articles/PMC6585265/table/T3/
+
+Subgroup results from the same trial
+The July 2019 NIHR report by Ashburn and colleagues gives results by baseline freezing of gait, a prespecified comparison. With freezing, 98/126 PDSAFE participants and 78/118 controls fell repeatedly (adjusted odds ratio 2.04, 95% CI 1.03–4.06). Without freezing, the corresponding counts were 27/76 and 38/93 (0.66, 95% CI 0.32–1.38). The interaction p-value was 0.025. A separate exploratory analysis split the baseline MDS-UPDRS motor scores into thirds. The fall rate ratios were 0.97 (95% CI 0.69–1.37) for scores of 22 or lower, 0.70 (0.50–0.98) for scores of 23–38, and 1.43 (1.04–1.95) for scores of 39 or higher (interaction p=0.009). These differences need independent confirmation. The NIHR tables and the 2020 economic evaluation describe the same randomized participants.
+NIHR Tables 29–31, appendices 8–10: https://www.ncbi.nlm.nih.gov/books/n/ukhta2336/pdf/#page=139
+Companion report: https://pubmed.ncbi.nlm.nih.gov/31339100/
+Economic evaluation: https://pmc.ncbi.nlm.nih.gov/articles/PMC7418432/
