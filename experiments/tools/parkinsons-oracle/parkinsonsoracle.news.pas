@@ -136,6 +136,8 @@ type
     property Items[AIndex: Integer]: TNewsArticle read GetItem; default;
   end;
 
+function ResolveNewsRelatedRecipes(AArticle: TNewsArticle;
+  ARecipes: TRecipeCatalog): TRecipeArray;
 function NormalizeNewsSlug(const AValue: String): String;
 function IsValidNewsDate(const AValue: String): Boolean;
 function FormatNewsDisplayDate(const AIsoDate: String): String;
@@ -856,6 +858,61 @@ begin
     Result := Trim(FUpdated)
   else
     Result := Trim(FPublished);
+end;
+
+function ResolveNewsRelatedRecipes(AArticle: TNewsArticle;
+  ARecipes: TRecipeCatalog): TRecipeArray;
+var
+  LIndex, LCheck, LLen: Integer;
+  LRec: TRecipe;
+  LAllIngs: TNewsStrings;
+  LMatches: TRecipeArray;
+  LDup: Boolean;
+begin
+  Result := nil;
+  if (AArticle = nil) or (ARecipes = nil) then
+    Exit;
+
+  // Explicit selections are complete; never pad a curated list.
+  if Length(AArticle.RelatedRecipes) > 0 then
+  begin
+    for LIndex := 0 to High(AArticle.RelatedRecipes) do
+    begin
+      if Length(Result) >= 4 then
+        Break;
+      LRec := ARecipes.FindById(AArticle.RelatedRecipes[LIndex]);
+      if LRec = nil then
+        raise EConvertError.Create('News article "' + AArticle.Slug +
+          '" references unknown recipe ID: ' + AArticle.RelatedRecipes[LIndex]);
+      LLen := Length(Result);
+      SetLength(Result, LLen + 1);
+      Result[LLen] := LRec;
+    end;
+    Exit;
+  end;
+
+  // Preserve ingredient matching for articles without an explicit selection.
+  LAllIngs := AArticle.AllIngredients;
+  for LIndex := 0 to High(LAllIngs) do
+  begin
+    if Length(Result) >= 4 then
+      Break;
+    LMatches := ARecipes.QueryByCoreIngredient(LAllIngs[LIndex]);
+    if Length(LMatches) > 0 then
+    begin
+      LRec := LMatches[0];
+      LDup := False;
+      for LCheck := 0 to High(Result) do
+        if Result[LCheck].Id = LRec.Id then
+          LDup := True;
+      if not LDup then
+      begin
+        LLen := Length(Result);
+        SetLength(Result, LLen + 1);
+        Result[LLen] := LRec;
+      end;
+    end;
+  end;
 end;
 
 function TNewsArticle.AllIngredients: TNewsStrings;

@@ -34,6 +34,10 @@ var
   LRefIdx: Integer;
   LArticle: TNewsArticle;
   LArchivePath: String;
+  LSelected: TRecipeArray;
+  LAllIngs: TNewsStrings;
+  LFixture: TNewsArticle;
+  LHasBlackTea, LRejected: Boolean;
 begin
   LRepo := '.';
   if ParamCount >= 1 then
@@ -111,12 +115,12 @@ begin
         'Article ' + LArticle.Slug + ' has valid published date.');
       Check(Length(LArticle.Takeaways) >= 3,
         'Article ' + LArticle.Slug + ' includes caregiver takeaways.');
-      Check((Length(LArticle.RelatedRecipes) >= 3) and (Length(LArticle.RelatedRecipes) <= 4),
-        'Article ' + LArticle.Slug + ' links 3-4 related recipes.');
+      Check((Length(LArticle.RelatedRecipes) >= 1) and (Length(LArticle.RelatedRecipes) <= 4),
+        'Article ' + LArticle.Slug + ' links 1-4 related recipes.');
       for LRecIdx := 0 to High(LArticle.RelatedRecipes) do
         Check(LRecipes.FindById(LArticle.RelatedRecipes[LRecIdx]) <> nil,
           'Article ' + LArticle.Slug + ' related recipe exists: ' + LArticle.RelatedRecipes[LRecIdx]);
-      Check(Length(LArticle.MentionedIngredients) >= 4,
+      Check(Length(LArticle.MentionedIngredients) >= 1,
         'Article ' + LArticle.Slug + ' uses reusable [[ingredient]] references.');
       Check(Length(LArticle.References) >= 2,
         'Article ' + LArticle.Slug + ' cites structured references.');
@@ -131,6 +135,59 @@ begin
             'Article ' + LArticle.Slug + ' archive reference exists: ' + LArticle.References[LRefIdx].ArchivePath);
         end;
       end;
+    end;
+
+    // A symptom-linked article may curate one recipe without generic padding.
+    LArticle := LCatalog.FindBySlug('magnetic-stimulation-freezing-of-gait-small-trial');
+    Check(LArticle <> nil, 'Freezing-of-gait digest is present.');
+    Check((Length(LArticle.RelatedRecipes) = 1) and
+      (LArticle.RelatedRecipes[0] = 'black-tea-juice-lemon-mint-iced-cooler'),
+      'Freezing digest curates only the MCP-linked black tea cooler.');
+    LAllIngs := LArticle.AllIngredients;
+    Check((Length(LAllIngs) = 1) and (LAllIngs[0] = 'black tea'),
+      'Freezing digest has only the black tea ingredient linkage.');
+    Check((Length(LArticle.MentionedIngredients) = 1) and
+      (LArticle.MentionedIngredients[0] = 'black tea'),
+      'Freezing digest body and takeaways contain no generic ingredient mentions.');
+    LSelected := ResolveNewsRelatedRecipes(LArticle, LRecipes);
+    Check((Length(LSelected) = 1) and
+      (LSelected[0].Id = 'black-tea-juice-lemon-mint-iced-cooler'),
+      'Reader recipe selection contains exactly the one curated recipe.');
+    LHasBlackTea := False;
+    for LRecIdx := 0 to High(LSelected[0].Ingredients) do
+      if LSelected[0].Ingredients[LRecIdx] = 'black tea' then
+        LHasBlackTea := True;
+    Check(LHasBlackTea, 'The selected catalog recipe actually contains black tea.');
+
+    LFixture := LArticle.Clone;
+    try
+      SetLength(LAllIngs, 2);
+      LAllIngs[0] := 'black tea';
+      LAllIngs[1] := 'oats';
+      LFixture.FeaturedIngredients := LAllIngs;
+      LSelected := ResolveNewsRelatedRecipes(LFixture, LRecipes);
+      Check((Length(LSelected) = 1) and
+        (LSelected[0].Id = 'black-tea-juice-lemon-mint-iced-cooler'),
+        'Explicit selection is not padded by generic ingredient fallbacks.');
+
+      LFixture.RelatedRecipes := nil;
+      LSelected := ResolveNewsRelatedRecipes(LFixture, LRecipes);
+      Check(Length(LSelected) = 2,
+        'Articles without curated IDs retain legacy ingredient matching.');
+
+      SetLength(LAllIngs, 1);
+      LAllIngs[0] := 'missing-recipe-id';
+      LFixture.RelatedRecipes := LAllIngs;
+      LRejected := False;
+      try
+        LSelected := ResolveNewsRelatedRecipes(LFixture, LRecipes);
+      except
+        on E: EConvertError do
+          LRejected := True;
+      end;
+      Check(LRejected, 'Unknown explicit recipe IDs are rejected instead of replaced.');
+    finally
+      LFixture.Free;
     end;
 
     // 5. JSON round-trip check.

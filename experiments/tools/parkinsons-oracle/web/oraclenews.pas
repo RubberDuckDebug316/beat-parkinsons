@@ -1125,58 +1125,8 @@ begin
 end;
 
 function TOracleNewsPage.CollectRelatedRecipes(AArticle: TNewsArticle): TRecipeArray;
-var
-  LIndex: Integer;
-  LRec: TRecipe;
-  LLen: Integer;
-  LAllIngs: TNewsStrings;
-  LMatches: TRecipeArray;
-  LDup: Boolean;
-  LCheck: Integer;
 begin
-  Result := nil;
-  if (AArticle = nil) or (FRecipesCatalog = nil) then
-    Exit;
-
-  // 1. Explicit curated related_recipes IDs first (up to 4)
-  for LIndex := 0 to High(AArticle.RelatedRecipes) do
-  begin
-    if Length(Result) >= 4 then
-      Break;
-    LRec := FRecipesCatalog.FindById(AArticle.RelatedRecipes[LIndex]);
-    if LRec <> nil then
-    begin
-      LLen := Length(Result);
-      SetLength(Result, LLen + 1);
-      Result[LLen] := LRec;
-    end;
-  end;
-
-  // 2. Fallback: fill up to 4 recipes matching article's featured/mentioned ingredients
-  if Length(Result) < 3 then
-  begin
-    LAllIngs := AArticle.AllIngredients;
-    for LIndex := 0 to High(LAllIngs) do
-    begin
-      if Length(Result) >= 4 then
-        Break;
-      LMatches := FRecipesCatalog.QueryByCoreIngredient(LAllIngs[LIndex]);
-      if Length(LMatches) > 0 then
-      begin
-        LRec := LMatches[0];
-        LDup := False;
-        for LCheck := 0 to High(Result) do
-          if Result[LCheck].Id = LRec.Id then
-            LDup := True;
-        if not LDup then
-        begin
-          LLen := Length(Result);
-          SetLength(Result, LLen + 1);
-          Result[LLen] := LRec;
-        end;
-      end;
-    end;
-  end;
+  Result := ResolveNewsRelatedRecipes(AArticle, FRecipesCatalog);
 end;
 
 function TOracleNewsPage.BuildRelatedRecipesSidebar(AArticle: TNewsArticle): TJSHTMLElement;

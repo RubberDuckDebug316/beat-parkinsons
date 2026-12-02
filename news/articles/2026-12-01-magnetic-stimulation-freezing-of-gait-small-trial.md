@@ -11,14 +11,12 @@ reading_minutes: 3
 summary: A caregiver guide to the difference between research scores and everyday benefit.
 tags: freezing-of-gait, caregivers, clinical-trial, brain-stimulation
 related_recipes:
-- walnut-breakfast-creamy-walnut-butter-banana-cinnamon-oats
-- kale-lunch-massaged-lacinato-kale-apple-celery-walnut-salad
-- salmon-dinner-classic-lemon-dill-poached-salmon
-featured_ingredients: oats, walnut, kale, salmon
+- black-tea-juice-lemon-mint-iced-cooler
+featured_ingredients: black tea
 takeaways:
 - An average research score cannot promise a noticeable benefit for one person.
 - Larger studies with longer follow-up can test whether an early result holds up.
-- The recipe links are separate meal ideas; this trial tested no foods.
+- The Cookbook links [[black tea]] to freezing of gait frequency with the verdict Maybe True.
 ---
 
 A treatment headline raises an immediate caregiver question: would this make ordinary walking easier? A new trial offers a reason to keep asking, alongside reasons to keep expectations measured.
@@ -45,9 +43,9 @@ The protocol required participants to walk at least 10 meters without aids and e
 
 For families, the useful question remains: what would a helpful change look like during everyday walking, and how could it be measured? This result supports further investigation, not a cure claim or a recommendation to begin brain stimulation.
 
-## Separate Cookbook Resources
+## Cookbook Links for Freezing of Gait
 
-The linked recipes use [[oats]], [[walnut]], [[kale]], and [[salmon]]. They are ordinary meal ideas for readers who also use the cookbook. This trial tested none of these foods and offers no evidence that they improve freezing.
+The Parkinson's Cookbook links [[black tea]] to freezing of gait frequency with the verdict **Maybe True** (minimal_signal). Its related recipe is [Classic Brewed Black Tea, Fresh Lemon & Mint Cooler](https://parkinsonscookbook.com/?recipe=black-tea-juice-lemon-mint-iced-cooler).
 
 ## References
 
