@@ -16,6 +16,10 @@ A retrospective comparison examined 13 patients with Parkinson’s disease and 1
 
 A placebo-controlled randomized study reported changes in some microbial taxa and inflammatory measures. Improvements in levodopa time-to-on and nonmotor scores were reported within the active group, with the strength of inference depending on the between-group analysis for each endpoint. [Primary source](https://pubmed.ncbi.nlm.nih.gov/41126787/)
 
+### 2025 — Probiotic capsules and spontaneous bowel movements in Parkinson’s
+
+Zareie and colleagues randomized 72 people with Parkinson’s and constipation to a six-species probiotic capsule or a starch placebo. At six weeks, the probiotic group gained an adjusted 2.97 more spontaneous bowel movements per week than the placebo group (95% CI 2.46 to 3.53). Participants also reported less disruption from constipation. The motor examination showed no clear difference between groups (UPDRS Part III, +2.04 points, 95% CI −2.73 to 6.73). [Primary article, PMC13500074](https://pmc.ncbi.nlm.nih.gov/articles/PMC13500074/) · [Trial results, participant flow and publication dates](Source-Text/2025-PMID42634734-Zareie-Probiotic-Parkinson-Constipation-Trial.txt)
+
 ### 2026 — Mediterranean-ketogenic diet crossover feasibility
 
 Two eight-week Mediterranean-based interventions compared a ketogenic version with one supplemented with medium-chain triglycerides. The ketogenic version produced ketosis more often, while preliminary patient-reported motor changes appeared after the triglyceride-supplemented version. A 37% dropout rate and modest adherence limit feasibility and efficacy conclusions. [Primary source](https://pubmed.ncbi.nlm.nih.gov/41637153/) · [Local methods, safety and anxiety extract](Food-Experiment-Oil-Followup.md#kim-olive-oil-advice-and-individual-symptom-reporting)
