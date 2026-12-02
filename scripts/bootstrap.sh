@@ -6,10 +6,8 @@
 # - Verifies Free Pascal (fpc)
 # - Builds the pinned SHA-256-verified pas2js 3.3.1 browser compiler under build/
 # - Builds the Nyx web bundle (app.js, oracle.css, recipes.json, graph.json, thumbnails)
-# - Optionally compiles and runs all 7 strict portability unit tests
-#
-# Note: The local SQLite FTS5 / MCP stdio server binary (parkinsons-oracle.exe)
-# currently targets Windows winsqlite3.dll; see README.md for details.
+# - Builds the native Linux Oracle (catalog indexer, MCP stdio and HTTP server)
+# - Optionally runs strict tests and refreshes the Linux research catalog
 
 set -euo pipefail
 
@@ -20,11 +18,18 @@ FPC_SOURCE_SHA256="84c70c67fd6b7da2be53bfc2613da2710a302432505489abdc732f89485fd
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
+ORACLE_DIR="${REPO_ROOT}/experiments/tools/parkinsons-oracle"
+WFC_SRC="${REPO_ROOT}/experiments/tools/vendor/wfc/src"
 BUILD_ROOT="${REPO_ROOT}/build/parkinsons-oracle"
 FPC_BIN="${FPC:-}"
 SKIP_SUBMODULES=0
 SKIP_PAS2JS=0
 SKIP_WEB=0
+BUILD_NATIVE=0
+if [[ "${OSTYPE}" == linux* ]]; then
+  BUILD_NATIVE=1
+fi
+REFRESH_CATALOG=0
 RUN_TESTS=0
 
 usage() {
@@ -33,11 +38,13 @@ Usage: ./scripts/bootstrap.sh [options]
 
 Options:
   --fpc PATH          Path to the Free Pascal compiler (default: $FPC or fpc on PATH)
-  --build-root DIR    Ignored build output directory (default: build/parkinsons-oracle)
+  --build-root DIR    Build output directory (default: build/parkinsons-oracle)
   --skip-submodules   Skip git submodule initialization
-  --skip-pas2js       Skip building the pinned pas2js 3.3.1 compiler
+  --skip-pas2js       Skip the pinned pas2js 3.3.1 compiler and web bundle
   --skip-web          Skip building the Nyx web bundle and embed assets
-  --run-tests         Compile and run all 7 strict portability unit tests
+  --skip-native       Skip the Linux Oracle binary and catalog tests
+  --refresh-catalog   Index the research archive after building the Linux Oracle
+  --run-tests         Run strict portability tests and, on native Linux, catalog tests
   -h, --help          Show this help message
 EOF
 }
@@ -64,6 +71,14 @@ while [[ $# -gt 0 ]]; do
       SKIP_WEB=1
       shift
       ;;
+    --skip-native)
+      BUILD_NATIVE=0
+      shift
+      ;;
+    --refresh-catalog)
+      REFRESH_CATALOG=1
+      shift
+      ;;
     --run-tests)
       RUN_TESTS=1
       shift
@@ -79,6 +94,11 @@ while [[ $# -gt 0 ]]; do
       ;;
   esac
 done
+
+if [[ "${REFRESH_CATALOG}" -eq 1 && "${BUILD_NATIVE}" -eq 0 ]]; then
+  echo "Error: --refresh-catalog requires the native Linux build." >&2
+  exit 1
+fi
 
 require_cmd() {
   if ! command -v "$1" >/dev/null 2>&1; then
@@ -143,10 +163,25 @@ Install Free Pascal 3.2.2+ and re-run:
 EOF
   exit 1
 fi
+if [[ "${FPC_BIN}" == */* && "${FPC_BIN}" != /* ]]; then
+  FPC_BIN="${PWD}/${FPC_BIN}"
+fi
 FPC_VER="$("${FPC_BIN}" -iV | tr -d '\r\n')"
 echo "==> Using Free Pascal: ${FPC_BIN} (version ${FPC_VER})"
 
-# 3. Build or reuse pinned pas2js 3.3.1
+# 3. Build the native Linux Oracle
+if [[ "${BUILD_NATIVE}" -eq 1 ]]; then
+  echo "==> Building the native Linux Oracle..."
+  mkdir -p "${BUILD_ROOT}/units" "${BUILD_ROOT}/bin"
+  "${FPC_BIN}" "-Fu${ORACLE_DIR}" "-Fu${WFC_SRC}" \
+    "-Fu${REPO_ROOT}/experiments/1000_see_what_sticks_food/tools" \
+    "-FU${BUILD_ROOT}/units" "-FE${BUILD_ROOT}/bin" "${ORACLE_DIR}/parkinsons-oracle.lpr"
+  if [[ "${REFRESH_CATALOG}" -eq 1 ]]; then
+    "${BUILD_ROOT}/bin/parkinsons-oracle" index "${REPO_ROOT}"
+  fi
+fi
+
+# 4. Build or reuse pinned pas2js 3.3.1
 DEFAULT_TOOLCHAIN_ROOT="${REPO_ROOT}/build/parkinsons-oracle"
 PAS2JS_DIR="${BUILD_ROOT}/pas2js-aug"
 PAS2JS_BIN="${PAS2JS_DIR}/pas2js"
@@ -213,13 +248,24 @@ if [[ "${SKIP_PAS2JS}" -eq 0 ]]; then
   fi
 fi
 
-# 4. Run strict portability unit tests when requested
+# 5. Run strict unit tests when requested
 if [[ "${RUN_TESTS}" -eq 1 ]]; then
   echo "==> Running strict portability unit tests (-Mdelphi -Sa -Cr -Co -Ci -gl)..."
   TEST_OUT="${BUILD_ROOT}/ci-tests"
   mkdir -p "${TEST_OUT}/units" "${TEST_OUT}/bin"
   (
     cd "${REPO_ROOT}"
+    run_test() {
+      local test_src="$1"
+      shift
+      echo "  -> ${test_src}"
+      "${FPC_BIN}" -Mdelphi -Sa -Cr -Co -Ci -gl \
+        "-Fu${ORACLE_DIR}" "-Fu${WFC_SRC}" \
+        -Fuexperiments/1000_see_what_sticks_food/tools \
+        "-FU${TEST_OUT}/units" "-FE${TEST_OUT}/bin" "${ORACLE_DIR}/${test_src}"
+      "${TEST_OUT}/bin/${test_src%.lpr}" "$@"
+    }
+
     for test_src in \
       compat.tests.lpr \
       graph.tests.lpr \
@@ -229,27 +275,23 @@ if [[ "${RUN_TESTS}" -eq 1 ]]; then
       ingredients.tests.lpr \
       recipes.tests.lpr \
       news.tests.lpr; do
-      echo "  -> ${test_src}"
-      "${FPC_BIN}" -Mdelphi -Sa -Cr -Co -Ci -gl \
-        -Fuexperiments/tools/parkinsons-oracle \
-        -Fuexperiments/tools/vendor/wfc/src \
-        -Fuexperiments/1000_see_what_sticks_food/tools \
-        "-FU${TEST_OUT}/units" "-FE${TEST_OUT}/bin" \
-        "experiments/tools/parkinsons-oracle/${test_src}"
-      "${TEST_OUT}/bin/${test_src%.lpr}"
+      run_test "${test_src}"
     done
+    if [[ "${BUILD_NATIVE}" -eq 1 ]]; then
+      fixture_dir="$(mktemp -d "${TEST_OUT}/catalog.XXXXXX")"
+      trap 'rm -rf "${fixture_dir}"' EXIT
+      run_test catalog.sourcekinds.tests.lpr "${fixture_dir}/fixture"
+    fi
   )
 fi
 
-# 5. Build Nyx web bundle and embedded assets
+# 6. Build Nyx web bundle and embedded assets
 if [[ "${SKIP_WEB}" -eq 0 && "${SKIP_PAS2JS}" -eq 0 ]]; then
   echo "==> Building Nyx web bundle and embedded assets..."
   WEB_OUT="${BUILD_ROOT}/web"
   TOOLS_OUT="${BUILD_ROOT}/embed-tools"
-  ORACLE_DIR="${REPO_ROOT}/experiments/tools/parkinsons-oracle"
   WEB_DIR="${ORACLE_DIR}/web"
   NYX_SRC="${REPO_ROOT}/experiments/tools/vendor/nyx/src"
-  WFC_SRC="${REPO_ROOT}/experiments/tools/vendor/wfc/src"
   mkdir -p "${WEB_OUT}" "${TOOLS_OUT}/units" "${TOOLS_OUT}/bin"
 
   (
@@ -306,16 +348,14 @@ else
   echo "Note: python3 not found (optional; only needed for research/collect_*.py scripts)."
 fi
 
-cat <<EOF
-
-Bootstrap complete.
-  pas2js binary: ${PAS2JS_BIN}
-  Web bundle:    ${BUILD_ROOT}/web
-
-Notes:
-  - All 7 portability unit tests, WFC/recipe/graph generators, Nyx web builds,
-    and Python archive collectors run natively on Linux and macOS.
-  - The local SQLite FTS5 / MCP stdio server binary (parkinsons-oracle.exe)
-    currently links Windows winsqlite3.dll; run scripts/bootstrap.ps1 on Windows
-    to host the local MCP server or local HTTP workbench.
-EOF
+echo
+echo "Bootstrap complete."
+if [[ "${BUILD_NATIVE}" -eq 1 ]]; then
+  echo "  Oracle binary: ${BUILD_ROOT}/bin/parkinsons-oracle"
+fi
+if [[ "${SKIP_PAS2JS}" -eq 0 ]]; then
+  echo "  pas2js binary: ${PAS2JS_BIN}"
+  if [[ "${SKIP_WEB}" -eq 0 ]]; then
+    echo "  Web bundle:    ${BUILD_ROOT}/web"
+  fi
+fi

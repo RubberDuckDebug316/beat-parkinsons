@@ -85,15 +85,25 @@ See [experiments/tools/parkinsons-oracle/README.md](experiments/tools/parkinsons
 
 ### Connecting the MCP Server
 
-After bootstrapping on Windows (see below):
+After bootstrapping, run the registration command from the repository root.
 
-**Codex CLI**:
+**Codex CLI on Windows**
+
 ```powershell
 $OracleBinary = (Resolve-Path ./build/parkinsons-oracle/bin/parkinsons-oracle.exe).Path
 codex mcp add parkinsons-oracle -- $OracleBinary serve (Get-Location).Path
 ```
 
-**Generic MCP client config** (Claude Desktop, Claude Code, Cursor, Antigravity, etc.):
+**Codex CLI on Linux**
+
+```bash
+codex mcp add parkinsons-oracle -- "$PWD/build/parkinsons-oracle/bin/parkinsons-oracle" serve "$PWD"
+```
+
+**Generic MCP client config** (Claude Desktop, Claude Code, Cursor, Antigravity, etc.)
+
+Use absolute paths to the binary and repository, as in this Windows example.
+
 ```json
 {
   "mcpServers": {
@@ -113,7 +123,7 @@ codex mcp add parkinsons-oracle -- $OracleBinary serve (Get-Location).Path
 
 - **Git** (with submodule support)
 - **Free Pascal (`fpc`) 3.2.2+** (Windows bootstrap can optionally install verified FPC 3.2.2 locally into `build/` via `-InstallFpc`)
-- **Windows SQLite (`winsqlite3.dll`, SQLite 3.43+ FTS5)** — built into modern Windows, required for the local MCP/SQLite server binary
+- **SQLite 3.43+ with FTS5** for the native Oracle. Windows uses `winsqlite3.dll`. Linux uses `libsqlite3.so.0` and needs the Free Pascal database units at build time (Debian/Ubuntu package `fp-units-db`).
 - **Python 3.8+** *(optional)* — only needed if running `research/collect_*.py` archive refresh scripts
 
 ### 1. Clone the repository (including submodules)
@@ -154,20 +164,27 @@ Start the local web workbench (http://127.0.0.1:8795/):
 #   Ubuntu/Debian: sudo apt-get update && sudo apt-get install -y fpc
 #   macOS:         brew install fpc
 
-# Initialize submodules, build pinned SHA-256-verified pas2js 3.3.1,
-# build the Nyx web bundle & embed assets, and run all 7 strict unit test suites:
 ./scripts/bootstrap.sh --run-tests
 ```
 
-> **Platform note:** All 7 strict portability unit tests, the pinned `pas2js 3.3.1` compiler, the WFC/recipe/graph generators, the complete Nyx web bundle, and the Python literature collectors run natively on **Windows, Linux, and macOS**. The local SQLite FTS5 / MCP stdio server executable (`parkinsons-oracle.exe`) currently links Windows `winsqlite3.dll` and Win32 directory APIs; cross-platform SQLite/POSIX support is a welcome contribution area.
+Linux and macOS build the pinned `pas2js 3.3.1` compiler and the Nyx web bundle. Linux also builds the native Oracle. Pass `--skip-native` for a browser-only Linux build or `--skip-pas2js` for a native-only Linux build.
+
+On Linux, build or refresh the research index before the first catalog lookup, then start the workbench at <http://127.0.0.1:8795/>.
+
+```bash
+./build/parkinsons-oracle/bin/parkinsons-oracle index "$PWD"
+./build/parkinsons-oracle/bin/parkinsons-oracle web "$PWD" 8795
+```
+
+Passing `--refresh-catalog` to the Linux bootstrap runs the same indexing command.
 
 ### 3. Quick Start for Coding Agents
 
 If you are an AI coding agent bootstrapping into this workspace:
 
 1. Read [`AGENTS.md`](AGENTS.md) first for repository layout, submodule rules, Oracle-first research procedures, inclusive evidence standards, and privacy checks.
-2. Run `./scripts/bootstrap.ps1 -RefreshCatalog -RunTests` (Windows) or `./scripts/bootstrap.sh --run-tests` (Linux/macOS) to initialize `wfc` and `nyx`, compile the pinned `pas2js 3.3.1` toolchain, and confirm a green baseline.
-3. Connect to `parkinsons-oracle` over MCP (or via `experiments/tools/parkinsons-oracle/serve.ps1`) and consult `oracle_evidence_rubric` before any evidence review.
+2. Run `./scripts/bootstrap.ps1 -RefreshCatalog -RunTests` on Windows, `./scripts/bootstrap.sh --refresh-catalog --run-tests` on Linux, or `./scripts/bootstrap.sh --run-tests` on macOS to initialize the submodules, build the toolchain and run the test suites.
+3. On Linux or Windows, connect to `parkinsons-oracle` over MCP and consult `oracle_evidence_rubric` before any evidence review. Windows also has a launcher at `experiments/tools/parkinsons-oracle/serve.ps1`.
 
 ---
 
@@ -179,7 +196,7 @@ beat-parkinsons/
 ├── AGENTS.md                                        # High-level contributor & agent guidelines
 ├── scripts/
 │   ├── bootstrap.ps1                                # Windows toolchain & Oracle bootstrap
-│   └── bootstrap.sh                                 # Linux/macOS toolchain & web/test bootstrap
+│   └── bootstrap.sh                                 # Linux Oracle and Linux/macOS web/test bootstrap
 ├── research/                                        # Chronological archive (1595–2029)
 │   ├── README.md                                    # Archive structure, indexes & collector commands
 │   ├── Cultural-and-Experiential.md                 # Policy for cultural & lived-experience records
@@ -206,7 +223,7 @@ Contributions are warmly welcome across research, curation, recipes, and enginee
 
 - **Evidence reviews & archive expansion:** Add verified primary studies, clinical trial texts, historical transcriptions, or cultural/experiential accounts to their publication-date bucket under `research/`, preserving full provenance headers and null/competing results.
 - **Recipes:** Add low-to-medium effort, Parkinson’s-friendly recipes following the `parkinsons-oracle-recipes-1` JSON schema in [1000_see_what_sticks_food_all_recipes](experiments/1000_see_what_sticks_food_all_recipes/README.md).
-- **Tooling & portability:** Improve accessibility, browser UX, WFC tooling, test coverage, or Linux/macOS native SQLite/MCP server parity.
+- **Tooling & portability:** Improve accessibility, browser UX, WFC tooling, test coverage, or native Oracle support for macOS.
 
 Before opening a pull request:
 1. Run all portability unit tests (`./scripts/bootstrap.ps1 -RunTests` or `./scripts/bootstrap.sh --run-tests`).

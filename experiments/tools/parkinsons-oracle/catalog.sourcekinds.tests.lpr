@@ -1,14 +1,19 @@
 { Copyright (c) 2026 beat-parkinsons contributors. All rights reserved. }
 program TestCatalogSourceKinds;
 
-{$mode delphi}{$H+}
+{$mode delphi}{$H+}{$codepage utf8}
 
 uses
+  {$IFDEF LINUX}BaseUnix,{$ENDIF}
   Classes, SysUtils, fpjson, parkinsonsoracle.catalog;
 
 const
   CCulture = 'research/2020-2024/Cultural-and-Experiential/';
+  {$IFDEF LINUX}
+  CForum = CCulture + 'Conversations/a discussion: phase 2.txt';
+  {$ELSE}
   CForum = CCulture + 'Conversations/a.txt';
+  {$ENDIF}
   CSecondForum = CCulture + 'Conversations/b.txt';
   COlderForum = 'research/2015-2019/Cultural-and-Experiential/Conversations/c.txt';
   CHistorical = 'research/1595-1599/Cultural-and-Experiential/Traditional-Practices/d.txt';
@@ -16,6 +21,7 @@ const
   CPersonal = CCulture + 'Personal-Reports/f.txt';
   CLocal = CCulture + 'Local-Knowledge/g.txt';
   CArchive = 'research/2020-2024/Source-Text/article.txt';
+  CPageTail: UTF8String = 'étude';
   CText = 'coffee tremor conversation cultural experiential';
   CForumText = 'Title: Discussion citing a paper'#10 +
     'Source: https://example.org/pmc.ncbi.nlm.nih.gov/articles/PMC85000001/'#10 +
@@ -43,15 +49,43 @@ begin
   end;
 end;
 
+{$IFDEF LINUX}
+function utimes(APath: PChar; ATimes: PTimeVal): cint; cdecl; external 'c';
+{$ENDIF}
+
+procedure SetArchiveStamp(ARevision: Integer);
+{$IFDEF LINUX}
+var
+  LTimes: array[0..1] of TTimeVal;
+  LInfo: Stat;
+{$ENDIF}
+begin
+  {$IFDEF LINUX}
+  // Two writes in the same second must still be distinguishable.
+  LTimes[0].tv_sec := 1700000000;
+  LTimes[0].tv_usec := ARevision * 100000;
+  LTimes[1] := LTimes[0];
+  if (utimes(PChar(GRoot + CArchive), @LTimes[0]) <> 0) or
+    (fpStat(GRoot + CArchive, LInfo) <> 0) then
+    raise EInOutError.Create('Cannot set the archive fixture timestamp.');
+  if LInfo.st_mtime_nsec = LTimes[0].tv_usec * 1000 then
+    Exit;
+  // Some mounted filesystems only retain whole seconds.
+  {$ENDIF}
+  if FileSetDate(GRoot + CArchive, DateTimeToFileDate(EncodeDate(2023, 11, ARevision))) <> 0 then
+    raise EInOutError.Create('Cannot set the archive fixture timestamp.');
+end;
+
 procedure CheckPage(ACatalog: TResearchCatalog; const AKind, APeriod: String;
-  AOffset, ALimit, ATotal, ANext: Integer; const APaths: array of String);
+  AOffset, ALimit, ATotal, ANext: Integer; const APaths: array of String;
+  const ATerms: String = 'coffee tremor');
 var
   LPage: TJSONObject;
   LMatches: TJSONArray;
   LIndex: Integer;
   LNext: TJSONData;
 begin
-  LPage := ACatalog.Search('coffee tremor', APeriod, AOffset, ALimit, AKind);
+  LPage := ACatalog.Search(ATerms, APeriod, AOffset, ALimit, AKind);
   try
     LMatches := LPage.Arrays['matches'];
     LNext := LPage.Find('next_offset');
@@ -89,9 +123,10 @@ begin
       (LRecord.Strings['summary'] <> CText) or
       (LRecord.Strings['evidence_role'] <> 'cultural_context') then
       raise Exception.Create('The catalog response must include the cultural record summary.');
-    LSource := ACatalog.ReadSource(CForum, 0);
+    LSource := ACatalog.ReadSource(LPage.Arrays['matches'].Objects[0].Strings['path'], 0);
     try
-      if LSource.Objects['cultural'].AsJSON <> LRecord.AsJSON then
+      if (LSource.Strings['text'] <> CForumText) or
+        (LSource.Objects['cultural'].AsJSON <> LRecord.AsJSON) then
         raise Exception.Create('Direct source reads must expose the same cultural metadata.');
     finally
       LSource.Free;
@@ -133,16 +168,112 @@ begin
   end;
 end;
 
+procedure CheckSourcePages(ACatalog: TResearchCatalog; const APrefix: UTF8String);
+var
+  LPage: TJSONObject;
+  LNext: Int64;
+begin
+  LPage := ACatalog.ReadSource(CArchive, 0);
+  try
+    LNext := LPage.Int64s['next_offset'];
+    if (LPage.Strings['text'] <> APrefix) or (LNext <> Length(APrefix)) then
+      raise Exception.Create('The first source page must end before the split UTF-8 character.');
+  finally
+    LPage.Free;
+  end;
+  LPage := ACatalog.ReadSource(CArchive, LNext);
+  try
+    if (LPage.Int64s['offset'] <> LNext) or (LPage.Strings['text'] <> CPageTail) or
+      (LPage.Find('next_offset') <> nil) then
+      raise Exception.Create('The final source page must contain the complete UTF-8 suffix.');
+    Inc(GChecks);
+  finally
+    LPage.Free;
+  end;
+end;
+
+procedure CheckStaleSource(ACatalog: TResearchCatalog);
+begin
+  try
+    ACatalog.ReadSource(CArchive, 0).Free;
+  except
+    on ESourceReadError do
+    begin
+      Inc(GChecks);
+      Exit;
+    end;
+  end;
+  raise Exception.Create('Reading a same-size source edit must require an index refresh.');
+end;
+
+procedure CheckRepositoryIdentity(const AFixtureRoot, ADatabase: String);
+var
+  LOtherRoot: String;
+begin
+  LOtherRoot := AFixtureRoot + 'repo';
+  if DirectoryExists(LOtherRoot) then
+    LOtherRoot := AFixtureRoot + 'Other';
+  if not ForceDirectories(LOtherRoot + PathDelim + 'research') then
+    raise EInOutError.Create('Cannot create the second repository fixture.');
+  try
+    TResearchCatalog.Create(LOtherRoot, ADatabase).Free;
+  except
+    on E: Exception do
+    begin
+      if Pos('bound to a different repository', E.Message) = 0 then
+        raise;
+      Inc(GChecks);
+      Exit;
+    end;
+  end;
+  raise Exception.Create('Separate repository directories must retain separate catalog identities.');
+end;
+
+function CatalogRevision(ACatalog: TResearchCatalog): Int64;
+var
+  LStatus: TJSONObject;
+begin
+  LStatus := ACatalog.Status(False);
+  try
+    Result := LStatus.Int64s['revision'];
+  finally
+    LStatus.Free;
+  end;
+end;
+
 procedure Run;
 var
   LCatalog: TResearchCatalog;
+  LFixtureRoot, LFirstRoot, LDatabase: String;
+  LPrefix: UTF8String;
+  LRevision: Int64;
+
+  procedure CheckReopen(const ARoot: String);
+  var
+    LReopened: TResearchCatalog;
+  begin
+    LReopened := TResearchCatalog.Create(ARoot, IncludeTrailingPathDelimiter(ARoot) + 'catalog.sqlite3');
+    try
+      if CatalogRevision(LReopened) <> LRevision then
+        raise Exception.Create('Reopening the indexed checkout must preserve its catalog revision.');
+      Inc(GChecks);
+      CheckPage(LReopened, 'source_text', '2020-2024', 0, 2, 0, -1, []);
+      CheckPage(LReopened, 'source_text', '2020-2024', 0, 2, 1, -1, [CArchive], 'summer tremor');
+      CheckIdentifier(LReopened, 'PMID:85000002', CLocal);
+      CheckSourcePages(LReopened, LPrefix);
+    finally
+      LReopened.Free;
+    end;
+  end;
+
 begin
   if (ParamCount <> 1) or (ParamStr(1) = '') or DirectoryExists(ParamStr(1)) or
     FileExists(ParamStr(1)) then
   begin
     raise EArgumentException.Create('Pass a fresh fixture directory under the build output.');
   end;
-  GRoot := IncludeTrailingPathDelimiter(ExpandFileName(ParamStr(1)));
+  LFixtureRoot := IncludeTrailingPathDelimiter(ExpandFileName(ParamStr(1)));
+  GRoot := LFixtureRoot + 'Repo' + PathDelim;
   Put(CForum, CForumText);
   Put(COlderForum);
   Put(CHistorical);
@@ -151,12 +282,23 @@ begin
   Put(CLocal, 'Title: Published food use in local knowledge'#10 +
     'Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC85000001/'#10 +
     'PMID: 85000001'#10'PMCID: PMC85000001'#10'DOI: 10.1234/food-use'#10#10 + CText);
-  Put(CArchive);
+  // The 2-byte é starts in the last byte of the 16 KiB page window.
+  LPrefix := CText + StringOfChar(' ', 16383 - Length(CText));
+  Put(CArchive, LPrefix + CPageTail);
+  SetArchiveStamp(1);
   Put(CCulture + 'README.md');
   Put('research/Cultural-and-Experiential.md');
   Put('research/2020-2024/Observations/Cultural-and-Experiential/Conversations/note.txt');
 
-  LCatalog := TResearchCatalog.Create(GRoot, GRoot + 'catalog.sqlite3');
+  {$IFDEF LINUX}
+  LFirstRoot := LFixtureRoot + 'Checkout';
+  if fpSymlink('Repo', PChar(LFirstRoot)) <> 0 then
+    raise EInOutError.Create('Cannot create the checkout alias.');
+  {$ELSE}
+  LFirstRoot := GRoot;
+  {$ENDIF}
+  LDatabase := IncludeTrailingPathDelimiter(LFirstRoot) + 'catalog.sqlite3';
+  LCatalog := TResearchCatalog.Create(LFirstRoot, LDatabase);
   try
     LCatalog.Refresh;
     CheckPage(LCatalog, 'all', '', 0, 1, 10, 1, [CHistorical]);
@@ -170,6 +312,7 @@ begin
     CheckPage(LCatalog, 'personal_reports', '', 0, 2, 1, -1, [CPersonal]);
     CheckPage(LCatalog, 'local_knowledge', '', 0, 2, 1, -1, [CLocal]);
     CheckPage(LCatalog, 'source_text', '2020-2024', 0, 2, 1, -1, [CArchive]);
+    CheckSourcePages(LCatalog, LPrefix);
     CheckCulturalMetadata(LCatalog);
     CheckIdentifier(LCatalog, 'PMID:85000001', CLocal);
     CheckIdentifier(LCatalog, 'PMCID:PMC85000001', CLocal);
@@ -179,18 +322,38 @@ begin
     Put(CSecondForum, CForumText);
     Put(CLocal, 'Title: Revised published source'#10 +
       'Source: https://pubmed.ncbi.nlm.nih.gov/85000002/'#10'PMID: 85000002'#10#10 + CText);
+    LPrefix := StringReplace(LPrefix, 'coffee', 'summer', []);
+    Put(CArchive, LPrefix + CPageTail);
+    SetArchiveStamp(2);
+    CheckStaleSource(LCatalog);
     LCatalog.Refresh;
     CheckPage(LCatalog, 'conversations', '2020-2024', 0, 2, 2, -1, [CForum, CSecondForum]);
     CheckIdentifier(LCatalog, 'PMID:85000002', CLocal);
     CheckIdentifier(LCatalog, 'PMID:85000001', '');
     CheckIdentifier(LCatalog, 'PMCID:PMC85000001', '');
     CheckIdentifier(LCatalog, 'DOI:10.1234/food-use', '');
+    LRevision := CatalogRevision(LCatalog);
   finally
     LCatalog.Free;
   end;
-  WriteLn(GChecks, ' catalog category, identity, cache, period and paging checks passed.');
+  {$IFDEF WINDOWS}
+  if DirectoryExists(LFixtureRoot + 'rEpO') then
+    GRoot := LFixtureRoot + 'rEpO' + PathDelim;
+  {$ENDIF}
+  CheckReopen(GRoot);
+  {$IFDEF LINUX}
+  CheckReopen(LFirstRoot);
+  {$ENDIF}
+  CheckRepositoryIdentity(LFixtureRoot, LDatabase);
+  WriteLn(GChecks, ' catalog category, identity, refresh, reopen and paging checks passed.');
 end;
 
 begin
+  {$IFDEF LINUX}
+  AllowDirectorySeparators := [DirectorySeparator];
+  SetMultiByteFileSystemCodePage(CP_UTF8);
+  SetMultiByteRTLFileSystemCodePage(CP_UTF8);
+  {$ENDIF}
+  SetMultiByteConversionCodePage(CP_UTF8);
   Run;
 end.

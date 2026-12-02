@@ -131,14 +131,25 @@ The [native catalog fixtures](catalog.sourcekinds.tests.lpr) cover every categor
 
 ## Build and connect
 
-From the repository root in PowerShell:
+On Windows, run the build from the repository root in PowerShell.
 
 ```powershell
 git submodule update --init -- experiments/tools/vendor/wfc
 & ./experiments/tools/parkinsons-oracle/build.ps1 -Compiler 'path-to-fpc' -RefreshCatalog
 ```
 
-The Windows build uses native Free Pascal and system SQLite with FTS5 contentless deletion support (SQLite 3.43 or later). Set `FPC` or install it on PATH to omit the compiler argument. Results, compiler output and the SQLite database live under `build/parkinsons-oracle/`, which Git ignores. The WFC submodule pins the solver version.
+On Linux, build and launch the workbench from the repository root.
+
+```bash
+./scripts/bootstrap.sh --refresh-catalog
+./build/parkinsons-oracle/bin/parkinsons-oracle web "$PWD" 8795
+```
+
+The Linux bootstrap builds both the native server and the browser assets for the workbench at <http://127.0.0.1:8795/>. Use `--skip-pas2js` to build just the server for indexing and MCP. To build without indexing the archive, omit `--refresh-catalog`.
+
+Both platforms use native Free Pascal and system SQLite 3.43 or later with FTS5 contentless deletion support. Linux loads `libsqlite3.so.0` and uses Free Pascal’s `sqlite3dyn` unit (Debian/Ubuntu package `fp-units-db`). The Linux Oracle requires procfs mounted at `/proc`. The catalog skips Linux files and directories whose names cannot be decoded as UTF-8. Set `FPC` or install the compiler on PATH. The WFC submodule pins the solver version.
+
+The default output is `build/parkinsons-oracle/`, which Git ignores. With a custom `--build-root`, the Linux binary and web assets go under that directory. The catalog stays at `build/parkinsons-oracle/catalog.sqlite3` in the repository passed to the executable.
 
 The repository includes project MCP configuration for a trusted Codex workspace. For a machine-level registration, use the built program and the absolute repository path:
 
@@ -146,6 +157,12 @@ The repository includes project MCP configuration for a trusted Codex workspace.
 $OracleBinary = (Resolve-Path ./build/parkinsons-oracle/bin/parkinsons-oracle.exe).Path
 codex mcp add parkinsons-oracle -- $OracleBinary serve (Get-Location).Path
 codex mcp get parkinsons-oracle
+```
+
+On Linux, register the stdio server from the repository root.
+
+```bash
+codex mcp add parkinsons-oracle -- "$PWD/build/parkinsons-oracle/bin/parkinsons-oracle" serve "$PWD"
 ```
 
 Codex reads MCP configuration at session startup. The server uses newline-delimited JSON-RPC over stdio. It makes local reads and leaves research files untouched. [Codex MCP setup](https://developers.openai.com/codex/mcp) · [MCP stdio protocol](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports)
@@ -162,6 +179,10 @@ Refresh the text index after adding local research. This reuses the existing ind
 
 ```powershell
 & ./build/parkinsons-oracle/bin/parkinsons-oracle.exe index (Get-Location).Path
+```
+
+```bash
+./build/parkinsons-oracle/bin/parkinsons-oracle index "$PWD"
 ```
 
 The catalog refresh records its own timestamp and failed reads. Check `oracle_status` before treating the index as current.
@@ -288,7 +309,7 @@ On a narrow screen the graph opens top-to-bottom so the selected node and its fi
 
 Green **May ease** and red **May worsen** links show the recorded qualified direction. Amber **Claim challenged** labels mark evidence opposing the proposed effect and leave the opposite direction uncertain. Gray links carry related, inconclusive, pending and source relationships. Where the same two items have several directional or challenge signals, a single purple connector leads to their individual entries. The connection cards retain the preparation, symptom, study key, assessment and source reference. Saved sources link through recorded assessments or explicit claim citations. A catalog source without either relationship displays its current graph coverage. Exact ledger study keys remain distinct.
 
-The graph projects the same committed claim model used by the oracle, including all 6,930 frozen pairs. The local web build exports `graph.json` and its gzip copy. The browser loads the snapshot when the first graph is opened and reuses it for later graph views. Claim searches use the paginated live API without downloading the graph. Portable builds use their existing `claims.json` for both search and graph. The interface shows the model revision and checks it against the oracle. Running `build.ps1` (with or without `-RefreshCatalog`) now automatically rebuilds the local Nyx web assets and `graph.json` alongside the oracle binary unless `-SkipWeb` is passed, auto-discovering the local `pas2js` toolchain under `build/parkinsons-oracle/` when `-Pas2js`/`-Runtime`/`-UnitRoot` are omitted.
+The graph projects the same committed claim model used by the oracle, including all 6,930 frozen pairs. The local web build exports `graph.json`. The PowerShell build also writes a gzip copy. The browser loads the snapshot when the first graph is opened and reuses it for later graph views. Claim searches use the paginated live API without downloading the graph. Portable builds use their existing `claims.json` for both search and graph. The interface shows the model revision and checks it against the oracle. Running `build.ps1` (with or without `-RefreshCatalog`) now automatically rebuilds the local Nyx web assets and `graph.json` alongside the oracle binary unless `-SkipWeb` is passed, auto-discovering the local `pas2js` toolchain under `build/parkinsons-oracle/` when `-Pas2js`/`-Runtime`/`-UnitRoot` are omitted.
 
 ```powershell
 git submodule update --init -- experiments/tools/vendor/nyx

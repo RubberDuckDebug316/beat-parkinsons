@@ -224,7 +224,7 @@ end;
 constructor TOracle.Create(const ARepoRoot: String);
 begin
   inherited Create;
-  FRepoRoot := IncludeTrailingPathDelimiter(ExpandFileName(ARepoRoot));
+  FRepoRoot := String(CatalogRepositoryRoot(ARepoRoot));
   if not DirectoryExists(FRepoRoot + 'research') or not DirectoryExists(FRepoRoot + 'experiments') then
     raise EInOutError.Create('Pass the beat-parkinsons repository root.');
   FClaimsLock := TCriticalSection.Create;
@@ -753,7 +753,7 @@ begin
         begin
           if (ParamCount < 3) or (ParamCount > 4) then
             raise EArgumentException.Create('Use model <repo> <output-dir> [repository-url].');
-          LOutputDirectory := IncludeTrailingPathDelimiter(ExpandFileName(ParamStr(3)));
+          LOutputDirectory := CatalogExportDirectory(LOracle.FRepoRoot, ParamStr(3));
           if DirectoryExists(LOutputDirectory) or
             FileExists(ExcludeTrailingPathDelimiter(LOutputDirectory)) then
             raise EInOutError.Create('The public model requires a new output directory.');
@@ -797,6 +797,12 @@ begin
 end;
 
 begin
+  {$IFDEF LINUX}
+  // FPC also accepts backslashes as separators by default on Unix.
+  AllowDirectorySeparators := [DirectorySeparator];
+  SetMultiByteFileSystemCodePage(CP_UTF8);
+  SetMultiByteRTLFileSystemCodePage(CP_UTF8);
+  {$ENDIF}
   SetMultiByteConversionCodePage(CP_UTF8);
   SetTextCodePage(Input, CP_UTF8);
   SetTextCodePage(Output, CP_UTF8);
