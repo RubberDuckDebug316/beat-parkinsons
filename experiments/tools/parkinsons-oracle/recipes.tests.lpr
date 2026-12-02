@@ -204,6 +204,26 @@ begin
     Check(FormatRecipeAmount(0.25) = '1/4', 'FormatRecipeAmount(0.25) -> 1/4');
     Check(FormatRecipeAmount(0.333) = '1/3', 'FormatRecipeAmount(0.333) -> 1/3');
     Check(FormatRecipeAmount(0.75 * 0.5) = '3/8', 'Half of 3/4 cup displays as 3/8.');
+    Check(FormatRecipeAmount(1.25 * 0.5) = '5/8', 'Half of 1 1/4 cups displays as 5/8.');
+    Check(FormatRecipeAmount(3.25 * 0.5) = '1 5/8', 'Mixed amounts retain the five-eighths remainder.');
+    Check(FormatRecipeAmount(0.125 * 0.5) = '1/16', 'Halving 1/8 tsp gives 1/16 tsp.');
+    Check(FormatRecipeAmount(0.0625 * 0.5) = '1/32', 'Halving 1/16 tsp gives 1/32 tsp.');
+    Check(FormatRecipeAmount(0.0625 * 3) = '3/16', 'Tripling 1/16 tsp gives 3/16 tsp.');
+    Check(FormatRecipeAmount(0.875 * 0.5) = '7/16', 'Halving 7/8 cup gives 7/16 cup.');
+    Check(FormatRecipeAmount(0.33 * 0.5) = '1/6', 'Half of a third recorded to hundredths displays as 1/6.');
+    Check(FormatRecipeAmount(0.06 * 0.5) = '1/32', 'Handles a small spice measure recorded to hundredths.');
+    Check(FormatRecipeAmount(0.6) = '0.6', 'An existing decimal measure keeps its precision.');
+    Check((FormatRecipeAmount(0.182) = '3/16') and (FormatRecipeAmount(0.183) = '3/16'),
+      'Nearby amounts on either side of 0.1825 both round to 3/16.');
+    Check((FormatRecipeAmount(0.205) = '0.2') and (FormatRecipeAmount(0.206) = '0.2'),
+      'A closer decimal stays available near a quarter.');
+    Check((FormatRecipeAmount(0.441) = '7/16') and (FormatRecipeAmount(0.444) = '7/16'),
+      'Increasing a measure near 7/16 does not lower its display.');
+    Check((FormatRecipeAmount(0.62) = '5/8') and (FormatRecipeAmount(0.63) = '5/8') and
+      (FormatRecipeAmount(1.62) = '1 5/8') and (FormatRecipeAmount(1.63) = '1 5/8'),
+      'Five-eighths rounds consistently with or without a whole cup.');
+    Check((FormatRecipeAmount(1.035) = '1 1/32') and (FormatRecipeAmount(1.037) = '1 1/32'),
+      'Increasing a measure above one does not round it back to one.');
     Check(FormatRecipeAmount(1.36) = '1 3/8', 'Mixed amounts use the closest kitchen fraction.');
     Check(FormatRecipeAmount(0.71) = '3/4', 'Chooses the closer of two-thirds and three-quarters.');
     Check(FormatRecipeAmount(0.56) = '0.6', 'Uses tenths outside the kitchen-fraction tolerance.');
@@ -214,9 +234,17 @@ begin
     Check(FormatIngredientUnit('stalk', 2.0) = 'stalks', 'Pluralizes stalks at 2');
     Check(FormatIngredientUnit('strips', 1.0) = 'strip', 'Singularizes strip at 1');
     Check(FormatIngredientUnit('strip', 2.0) = 'strips', 'Pluralizes strips at 2');
+    LDetail.Amount := 2.0625;
+    LDetail.UnitName := 'cups';
+    Check(FormatIngredientMeasure(LDetail, 0.5) = '1 1/32 cups',
+      'A mixed amount above one keeps the plural unit.');
+    LDetail.Amount := 1.01;
+    Check(FormatIngredientMeasure(LDetail) = '1 cup', 'A measure rounded to one takes the singular unit.');
     Check(FormatScaledServings(2, 0.5) = '1 serving', 'Scales 2 servings * 0.5 -> 1 serving');
     Check(FormatScaledServings(2, 2.0) = '4 servings', 'Scales 2 servings * 2 -> 4 servings');
     Check(FormatScaledServings(3, 0.5) = '1 1/2 servings', 'Scales 3 servings * 0.5 -> 1 1/2 servings');
+    Check(FormatScaledServings(1, 1.03125) = '1 1/32 servings',
+      'A serving count just above one retains its displayed fraction.');
     Check(FormatMinutesLabel(0) = 'No cook', 'FormatMinutesLabel(0) -> No cook');
     Check(FormatMinutesLabel(65) = '1 hr 5 min', 'FormatMinutesLabel(65) -> 1 hr 5 min');
     LDetail := LCelery[0].IngredientDetails[0];

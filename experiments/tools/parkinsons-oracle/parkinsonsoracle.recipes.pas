@@ -1013,40 +1013,40 @@ end;
 
 function FormatRecipeAmount(AAmount: Double): String;
 const
-  CFracValues: array[0..7] of Double = (
-    0.125, 0.25, 1.0 / 3.0, 0.375, 0.5, 2.0 / 3.0, 0.75, 0.875);
-  CFracLabels: array[0..7] of String = (
-    '1/8', '1/4', '1/3', '3/8', '1/2', '2/3', '3/4', '7/8');
+  CLastCommonFraction = 7;
+  CFracValues: array[0..13] of Double = (
+    0.125, 0.25, 1.0 / 3.0, 0.375, 0.5, 2.0 / 3.0, 0.75, 0.875,
+    1.0 / 32, 1.0 / 16, 1.0 / 6, 3.0 / 16, 7.0 / 16, 5.0 / 8);
+  CFracLabels: array[0..13] of String = (
+    '1/8', '1/4', '1/3', '3/8', '1/2', '2/3', '3/4', '7/8',
+    '1/32', '1/16', '1/6', '3/16', '7/16', '5/8');
 var
   LWhole: Integer;
   LFrac: Double;
   LIndex: Integer;
   LNearestIndex: Integer;
-  LTenths: Integer;
+  LDistance: Double;
+  LTenths: Int64;
 begin
   if AAmount <= 0 then
     Exit('');
   LWhole := Trunc(AAmount);
   LFrac := AAmount - LWhole;
-  if LFrac < 0.04 then
-  begin
-    if LWhole <= 0 then
-      Exit('1/8');
-    Exit(IntToStr(LWhole));
-  end;
-  if LFrac > 0.96 then
-    Exit(IntToStr(LWhole + 1));
   LNearestIndex := Low(CFracValues);
   for LIndex := Low(CFracValues) + 1 to High(CFracValues) do
     if Abs(LFrac - CFracValues[LIndex]) < Abs(LFrac - CFracValues[LNearestIndex]) then
       LNearestIndex := LIndex;
-  if Abs(LFrac - CFracValues[LNearestIndex]) <= 0.045 then
+  LDistance := Abs(LFrac - CFracValues[LNearestIndex]);
+  LTenths := Round(AAmount * 10);
+  // Prefer familiar kitchen fractions within tolerance. Use a finer scaled
+  // fraction when a decimal tenth would lose more precision or round to zero.
+  if (LDistance <= 0.045) and ((LNearestIndex <= CLastCommonFraction) or
+    (LDistance <= Abs(AAmount - LTenths / 10)) or (LTenths = 0)) then
   begin
     if LWhole > 0 then
       Exit(IntToStr(LWhole) + ' ' + CFracLabels[LNearestIndex]);
     Exit(CFracLabels[LNearestIndex]);
   end;
-  LTenths := Round(AAmount * 10);
   if (LTenths mod 10) = 0 then
     Result := IntToStr(LTenths div 10)
   else
@@ -1063,7 +1063,7 @@ begin
   if LTrimmed = '' then
     Exit('');
   LLower := LowerCase(LTrimmed);
-  LPlural := AAmount > 1.04;
+  LPlural := (AAmount > 1) and (FormatRecipeAmount(AAmount) <> '1');
   if (LLower = 'stalk') or (LLower = 'stalks') then
     Exit(IfThen(LPlural, 'stalks', 'stalk'));
   if (LLower = 'rib') or (LLower = 'ribs') then
@@ -1145,7 +1145,7 @@ begin
     AScale := 1.0;
   LScaled := ABaseServings * AScale;
   LText := FormatRecipeAmount(LScaled);
-  if Abs(LScaled - 1.0) <= 0.04 then
+  if LText = '1' then
     Result := '1 serving'
   else
     Result := LText + ' servings';
